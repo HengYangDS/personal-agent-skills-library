@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
+  "path": "knowledge-distillation-writer",
+  "path_key": "knowledge-distillation-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

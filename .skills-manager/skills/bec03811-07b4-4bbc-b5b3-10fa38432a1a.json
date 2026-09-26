@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+  "path": "automation-governance",
+  "path_key": "automation-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

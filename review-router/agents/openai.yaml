@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Router"
+  short_description: "Route review lenses"
+  default_prompt: "Choose the right review lenses for this change."

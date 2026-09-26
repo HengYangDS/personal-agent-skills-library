@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Synthesis Writer"
+  short_description: "Synthesize sources into research briefs"
+  default_prompt: "Use $research-synthesis-writer to synthesize multiple sources into a grounded research brief."

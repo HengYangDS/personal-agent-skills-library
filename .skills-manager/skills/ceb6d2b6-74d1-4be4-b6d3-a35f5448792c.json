@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
+  "path": "review-router",
+  "path_key": "review-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

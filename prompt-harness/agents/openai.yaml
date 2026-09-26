@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Harness"
+  short_description: "Evaluate prompt changes"
+  default_prompt: "Create a prompt test harness for this instruction change."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Writing Architect"
+  short_description: "Structure accurate technical docs"
+  default_prompt: "Use $technical-writing-architect to draft or revise a technical document with clear evidence, ownership, and verification."

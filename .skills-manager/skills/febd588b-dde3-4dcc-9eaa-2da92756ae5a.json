@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
+  "path": "api-contract-tester",
+  "path_key": "api-contract-tester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

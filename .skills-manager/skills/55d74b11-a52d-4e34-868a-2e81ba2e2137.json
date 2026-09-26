@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
+  "path": "technical-writing-architect",
+  "path_key": "technical-writing-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

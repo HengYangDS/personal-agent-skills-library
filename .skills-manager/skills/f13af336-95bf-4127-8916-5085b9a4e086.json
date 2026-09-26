@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f13af336-95bf-4127-8916-5085b9a4e086",
+  "path": "skill-stack-doctor",
+  "path_key": "skill-stack-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
