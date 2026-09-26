@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Cleaner"
+  short_description: "Clean and validate datasets"
+  default_prompt: "Clean this dataset and report quality checks."

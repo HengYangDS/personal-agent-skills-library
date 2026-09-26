@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5409f299-676f-40d7-a803-b8abf036e44b",
+  "path": "data-cleaner",
+  "path_key": "data-cleaner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
