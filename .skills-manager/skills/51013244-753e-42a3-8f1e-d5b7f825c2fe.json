@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51013244-753e-42a3-8f1e-d5b7f825c2fe",
+  "path": "quant-experiment-admission",
+  "path_key": "quant-experiment-admission",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
