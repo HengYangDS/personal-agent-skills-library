@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22d74b77-5059-4d62-9d70-885d86896e86",
+  "path": "analysis-memo-writer",
+  "path_key": "analysis-memo-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

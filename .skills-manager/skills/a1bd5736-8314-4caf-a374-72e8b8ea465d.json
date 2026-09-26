@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
+  "path": "local-provenance-index",
+  "path_key": "local-provenance-index",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

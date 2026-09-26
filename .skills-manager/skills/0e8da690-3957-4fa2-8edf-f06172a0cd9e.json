@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
+  "path": "capability-admission",
+  "path_key": "capability-admission",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
