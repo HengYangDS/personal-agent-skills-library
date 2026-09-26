@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
+  "path": "refactor-lens",
+  "path_key": "refactor-lens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
