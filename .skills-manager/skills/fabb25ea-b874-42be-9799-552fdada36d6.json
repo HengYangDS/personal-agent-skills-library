@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fabb25ea-b874-42be-9799-552fdada36d6",
+  "path": "marketplace-inventory-router",
+  "path_key": "marketplace-inventory-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
