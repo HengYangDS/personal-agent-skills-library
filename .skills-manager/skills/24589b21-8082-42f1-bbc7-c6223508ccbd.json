@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
+  "path": "managing-youtrack",
+  "path_key": "managing-youtrack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/forketyfork/agentic-skills.git",
+    "subpath": "skills/managing-youtrack/skills/managing-youtrack",
+    "branch": "main"
+  }
+}
