@@ -1,4 +1,0 @@
-interface:
-  display_name: "Framework Designer"
-  short_description: "Design clear reasoning frameworks"
-  default_prompt: "Use $framework-designer to derive a compact framework from primitives, boundaries, and test cases."

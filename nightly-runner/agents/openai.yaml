@@ -1,4 +1,0 @@
-interface:
-  display_name: "Nightly Runner"
-  short_description: "Design scheduled checks"
-  default_prompt: "Design a nightly regression check for this workflow."

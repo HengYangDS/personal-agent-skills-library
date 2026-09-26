@@ -1,4 +1,0 @@
-interface:
-  display_name: "Context Pack"
-  short_description: "Prepare compact handoffs"
-  default_prompt: "Create a context pack for continuing this work in another Codex session."
