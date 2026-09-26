@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
+  "path": "config-doctor",
+  "path_key": "config-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

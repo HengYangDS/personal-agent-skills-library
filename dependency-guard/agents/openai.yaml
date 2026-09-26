@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Guard"
+  short_description: "Audit dependency changes"
+  default_prompt: "Audit these dependency changes and identify risk."

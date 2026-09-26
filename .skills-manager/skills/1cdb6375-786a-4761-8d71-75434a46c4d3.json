@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
+  "path": "accessibility-audit",
+  "path_key": "accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

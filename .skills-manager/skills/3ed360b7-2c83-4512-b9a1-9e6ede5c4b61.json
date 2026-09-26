@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
+  "path": "dependency-guard",
+  "path_key": "dependency-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

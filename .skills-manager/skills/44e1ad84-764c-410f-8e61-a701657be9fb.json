@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44e1ad84-764c-410f-8e61-a701657be9fb",
+  "path": "api-stitcher",
+  "path_key": "api-stitcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
+  "path": "evidence-auditor",
+  "path_key": "evidence-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

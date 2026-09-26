@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
+  "path": "worktree-guardian",
+  "path_key": "worktree-guardian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

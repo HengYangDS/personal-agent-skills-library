@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d084c2f4-54f6-42e0-859f-65f0729351cc",
+  "path": "framework-designer",
+  "path_key": "framework-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
+  "path": "quant-research-writer",
+  "path_key": "quant-research-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
