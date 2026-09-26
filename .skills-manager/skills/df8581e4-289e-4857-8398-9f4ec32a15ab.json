@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+  "path": "mermaid-design-review",
+  "path_key": "mermaid-design-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

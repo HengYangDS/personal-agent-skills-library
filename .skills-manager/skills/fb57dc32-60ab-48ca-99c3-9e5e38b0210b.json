@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
+  "path": "docs-whisperer",
+  "path_key": "docs-whisperer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

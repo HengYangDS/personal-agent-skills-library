@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "618fcf8b-5ff3-4860-9e42-51542da59f4d",
+  "path": "issue-gardener",
+  "path_key": "issue-gardener",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

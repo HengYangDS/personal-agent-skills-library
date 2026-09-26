@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
+  "path": "migration-buddy",
+  "path_key": "migration-buddy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

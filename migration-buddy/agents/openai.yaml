@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migration Buddy"
+  short_description: "Plan staged migrations"
+  default_prompt: "Plan this migration with compatibility and rollback checks."

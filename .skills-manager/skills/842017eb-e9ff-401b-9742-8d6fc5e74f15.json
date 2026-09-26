@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "842017eb-e9ff-401b-9742-8d6fc5e74f15",
+  "path": "test-pilot",
+  "path_key": "test-pilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

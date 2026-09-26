@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23d94777-544e-4367-b7ed-7e1fc0d306c4",
+  "path": "onboarding-map",
+  "path_key": "onboarding-map",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

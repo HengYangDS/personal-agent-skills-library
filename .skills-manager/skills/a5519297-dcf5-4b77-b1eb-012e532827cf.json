@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
+  "path": "repo-cartographer",
+  "path_key": "repo-cartographer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

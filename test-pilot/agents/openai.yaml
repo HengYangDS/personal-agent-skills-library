@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Pilot"
+  short_description: "Design and run focused tests"
+  default_prompt: "Design the smallest credible test plan for this change."

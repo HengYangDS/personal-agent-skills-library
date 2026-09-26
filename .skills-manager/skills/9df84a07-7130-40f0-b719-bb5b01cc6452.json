@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9df84a07-7130-40f0-b719-bb5b01cc6452",
+  "path": "pr-narrator",
+  "path_key": "pr-narrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

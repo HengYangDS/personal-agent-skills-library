@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
+  "path": "screenshot-qa",
+  "path_key": "screenshot-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

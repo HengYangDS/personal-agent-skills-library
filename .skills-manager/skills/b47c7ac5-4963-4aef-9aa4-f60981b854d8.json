@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
+  "path": "agent-handoff-packet",
+  "path_key": "agent-handoff-packet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

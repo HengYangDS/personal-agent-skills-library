@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cf4526d-f377-4d0c-9759-438c19276cc2",
+  "path": "decision-log",
+  "path_key": "decision-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

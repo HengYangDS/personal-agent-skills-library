@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a380a022-7437-4a6b-87d7-a3984f9feb26",
+  "path": "spec-aligner",
+  "path_key": "spec-aligner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
