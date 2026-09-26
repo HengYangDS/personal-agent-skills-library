@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc00a0ce-49ce-47d3-87f0-0ecd42b6db81",
+  "path": "debug-radar",
+  "path_key": "debug-radar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

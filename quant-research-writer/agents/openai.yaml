@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quant Research Writer"
+  short_description: "Write lineage-safe quant research memos"
+  default_prompt: "Use $quant-research-writer to draft a quant research memo with explicit data lineage, metrics, limits, and promotion state."

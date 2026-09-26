@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08fd2f46-22f6-4b7c-b210-d564b61d2dd5",
+  "path": "marketplace-inventory-router",
+  "path_key": "marketplace-inventory-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

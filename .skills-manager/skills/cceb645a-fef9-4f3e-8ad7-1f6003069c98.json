@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cceb645a-fef9-4f3e-8ad7-1f6003069c98",
+  "path": "mcp-gateway-pilot-doctor",
+  "path_key": "mcp-gateway-pilot-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

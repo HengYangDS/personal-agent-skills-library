@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce521e53-6293-4b37-965b-ec702b658f36",
+  "path": "managing-youtrack",
+  "path_key": "managing-youtrack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

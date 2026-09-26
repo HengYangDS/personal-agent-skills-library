@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7becbfb0-5669-4328-8c16-fcfc51efd2a3",
+  "path": "productivity-first-resource-governance",
+  "path_key": "productivity-first-resource-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

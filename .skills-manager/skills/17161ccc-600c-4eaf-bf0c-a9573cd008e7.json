@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17161ccc-600c-4eaf-bf0c-a9573cd008e7",
+  "path": "context-pack",
+  "path_key": "context-pack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

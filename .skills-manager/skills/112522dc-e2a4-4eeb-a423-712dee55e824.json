@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "112522dc-e2a4-4eeb-a423-712dee55e824",
+  "path": "management-system-router",
+  "path_key": "management-system-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

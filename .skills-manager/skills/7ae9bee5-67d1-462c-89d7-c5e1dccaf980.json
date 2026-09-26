@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ae9bee5-67d1-462c-89d7-c5e1dccaf980",
+  "path": "claim-admission-auditor",
+  "path_key": "claim-admission-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

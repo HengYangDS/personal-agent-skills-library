@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8a1d7b4-112e-4a36-96f7-1d5aff5f563e",
+  "path": "security-threat-model",
+  "path_key": "security-threat-model",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

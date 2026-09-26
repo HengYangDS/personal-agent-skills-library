@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ship Checklist"
+  short_description: "Verify closeout readiness"
+  default_prompt: "Run a closeout checklist for this work."

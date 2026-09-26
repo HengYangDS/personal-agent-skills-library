@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Stitcher"
+  short_description: "Integrate APIs safely"
+  default_prompt: "Design a thin adapter for this API integration."

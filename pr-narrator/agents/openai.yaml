@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Narrator"
+  short_description: "Write PR summaries"
+  default_prompt: "Draft a PR description from the current diff."

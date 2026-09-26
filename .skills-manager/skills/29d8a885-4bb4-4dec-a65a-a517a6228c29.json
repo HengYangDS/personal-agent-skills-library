@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29d8a885-4bb4-4dec-a65a-a517a6228c29",
+  "path": "quant-data-lineage",
+  "path_key": "quant-data-lineage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

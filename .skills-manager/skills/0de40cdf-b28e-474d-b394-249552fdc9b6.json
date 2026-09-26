@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0de40cdf-b28e-474d-b394-249552fdc9b6",
+  "path": "agent-host-pressure",
+  "path_key": "agent-host-pressure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

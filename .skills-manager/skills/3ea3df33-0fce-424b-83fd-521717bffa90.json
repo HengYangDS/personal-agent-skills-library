@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ea3df33-0fce-424b-83fd-521717bffa90",
+  "path": "deployment-platform-router",
+  "path_key": "deployment-platform-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

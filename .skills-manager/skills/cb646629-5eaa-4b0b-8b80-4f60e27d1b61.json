@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb646629-5eaa-4b0b-8b80-4f60e27d1b61",
+  "path": "evaluate-plugin",
+  "path_key": "evaluate-plugin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

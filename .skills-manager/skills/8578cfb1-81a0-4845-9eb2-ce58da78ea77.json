@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8578cfb1-81a0-4845-9eb2-ce58da78ea77",
+  "path": "agent-workstation-status",
+  "path_key": "agent-workstation-status",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

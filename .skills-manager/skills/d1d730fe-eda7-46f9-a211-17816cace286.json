@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1d730fe-eda7-46f9-a211-17816cace286",
+  "path": "incident-runbook",
+  "path_key": "incident-runbook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b51e2334-3bf2-4bac-9541-640d05f8b3a8",
+  "path": "release-notes",
+  "path_key": "release-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

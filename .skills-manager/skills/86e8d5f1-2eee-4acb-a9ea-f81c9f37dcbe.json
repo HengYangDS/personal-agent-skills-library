@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86e8d5f1-2eee-4acb-a9ea-f81c9f37dcbe",
+  "path": "gh-address-comments",
+  "path_key": "gh-address-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

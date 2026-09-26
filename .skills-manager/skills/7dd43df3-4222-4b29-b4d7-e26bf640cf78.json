@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dd43df3-4222-4b29-b4d7-e26bf640cf78",
+  "path": "memory-curator",
+  "path_key": "memory-curator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

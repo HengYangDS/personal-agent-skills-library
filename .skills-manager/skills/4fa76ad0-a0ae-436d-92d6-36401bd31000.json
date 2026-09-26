@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fa76ad0-a0ae-436d-92d6-36401bd31000",
+  "path": "ui-ux-pro-max",
+  "path_key": "ui-ux-pro-max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

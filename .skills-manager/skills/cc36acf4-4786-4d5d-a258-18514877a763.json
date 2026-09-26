@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc36acf4-4786-4d5d-a258-18514877a763",
+  "path": "skill-optimization-governance",
+  "path_key": "skill-optimization-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

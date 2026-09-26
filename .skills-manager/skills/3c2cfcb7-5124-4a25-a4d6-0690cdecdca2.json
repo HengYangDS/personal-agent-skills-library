@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c2cfcb7-5124-4a25-a4d6-0690cdecdca2",
+  "path": "migrate-to-codex",
+  "path_key": "migrate-to-codex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

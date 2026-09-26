@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bf94e3d-a71a-4088-be9d-0e2ac01be38b",
+  "path": "ci-fixer",
+  "path_key": "ci-fixer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

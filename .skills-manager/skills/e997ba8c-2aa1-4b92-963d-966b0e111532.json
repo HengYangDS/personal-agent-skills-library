@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e997ba8c-2aa1-4b92-963d-966b0e111532",
+  "path": "research-domain-router",
+  "path_key": "research-domain-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

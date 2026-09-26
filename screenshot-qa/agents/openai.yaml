@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot QA"
+  short_description: "Review UI screenshots"
+  default_prompt: "Review this screenshot for visual regressions."

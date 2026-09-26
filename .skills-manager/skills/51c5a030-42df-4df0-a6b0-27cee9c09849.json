@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51c5a030-42df-4df0-a6b0-27cee9c09849",
+  "path": "manual-csv-lane",
+  "path_key": "manual-csv-lane",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53fee9e5-7022-4265-a96e-1af0bae7c90e",
+  "path": "nightly-runner",
+  "path_key": "nightly-runner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f6f76c2-7aac-495f-80ed-f45b25454dca",
+  "path": "changelog-miner",
+  "path_key": "changelog-miner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

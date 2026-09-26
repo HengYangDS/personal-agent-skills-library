@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "830063cb-79dc-4f87-bbcf-210342f50f9f",
+  "path": "code-simpler",
+  "path_key": "code-simpler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

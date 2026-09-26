@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fb3a8d3-c65f-45a4-9aa0-9a521a393c93",
+  "path": "playwright-scout",
+  "path_key": "playwright-scout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

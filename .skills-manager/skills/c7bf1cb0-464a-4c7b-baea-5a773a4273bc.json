@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7bf1cb0-464a-4c7b-baea-5a773a4273bc",
+  "path": "notion-meeting-intelligence",
+  "path_key": "notion-meeting-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

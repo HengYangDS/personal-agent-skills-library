@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Whisperer"
+  short_description: "Align docs with reality"
+  default_prompt: "Update these docs so they match the current implementation."

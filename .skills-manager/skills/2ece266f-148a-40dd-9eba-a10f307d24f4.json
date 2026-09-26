@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ece266f-148a-40dd-9eba-a10f307d24f4",
+  "path": "acceptance-evidence-gate",
+  "path_key": "acceptance-evidence-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

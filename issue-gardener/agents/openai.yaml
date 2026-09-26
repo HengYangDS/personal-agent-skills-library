@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Gardener"
+  short_description: "Triage issue queues"
+  default_prompt: "Triage these issues and propose next actions."

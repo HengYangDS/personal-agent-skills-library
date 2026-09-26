@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d094503f-cc48-4d94-9568-7a4a50a04d87",
+  "path": "improve-skill",
+  "path_key": "improve-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

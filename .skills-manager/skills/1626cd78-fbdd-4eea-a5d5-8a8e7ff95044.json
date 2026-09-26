@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1626cd78-fbdd-4eea-a5d5-8a8e7ff95044",
+  "path": "skill-router",
+  "path_key": "skill-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

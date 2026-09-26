@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51ab55a2-79d4-44b8-ab47-ccd52fe0b758",
+  "path": "experiment-closeout",
+  "path_key": "experiment-closeout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Distillation Writer"
+  short_description: "Distill raw context into reusable knowledge"
+  default_prompt: "Use $knowledge-distillation-writer to turn raw notes or project history into durable, retrievable knowledge."

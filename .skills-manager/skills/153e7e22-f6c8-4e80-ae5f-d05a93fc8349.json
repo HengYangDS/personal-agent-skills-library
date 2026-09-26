@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "153e7e22-f6c8-4e80-ae5f-d05a93fc8349",
+  "path": "data-lineage",
+  "path_key": "data-lineage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

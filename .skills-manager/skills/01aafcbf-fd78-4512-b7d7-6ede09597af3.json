@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01aafcbf-fd78-4512-b7d7-6ede09597af3",
+  "path": "jetbrains-codex-diagnostics",
+  "path_key": "jetbrains-codex-diagnostics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

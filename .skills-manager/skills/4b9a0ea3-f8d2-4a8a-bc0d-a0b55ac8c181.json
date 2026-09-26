@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b9a0ea3-f8d2-4a8a-bc0d-a0b55ac8c181",
+  "path": "agent-swarm",
+  "path_key": "agent-swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
