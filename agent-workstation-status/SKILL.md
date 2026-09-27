@@ -11,9 +11,12 @@ authorize changing them.
 
 Distinguish installed version, channel evidence, project constraints and functional
 health. Local metadata or a successful command proves only its stated scope.
-When a manager has multiple libraries, resolve the root backing the actual consumer
-from its configured deployment or an installed link and pass that root explicitly.
-An empty default library says nothing about a separately deployed library.
+For a Manager inventory of deployed Skills, first inspect the consumer's
+managed Skill links (Codex: `$HOME/.codex/skills`) and group their resolved
+targets by library parent. Pass each library root via `--skills-root` to Manager
+`repo` and `skills` status commands. The CLI default can be an unrelated empty
+library; its count is not evidence about the consumer. If no managed link can
+be resolved, report the consumer inventory as unverified.
 
 On macOS, a `codesign --verify` failure inside a constrained sandbox is not by
 itself proof that the installed bytes are damaged. Bind the exact file hash and
