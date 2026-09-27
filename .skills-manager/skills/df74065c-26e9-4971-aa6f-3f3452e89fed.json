@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df74065c-26e9-4971-aa6f-3f3452e89fed",
+  "path": "prompt-red-team",
+  "path_key": "prompt-red-team",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
