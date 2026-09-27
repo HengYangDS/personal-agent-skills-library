@@ -1,0 +1,549 @@
+{
+  "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
+  "captured_at_utc": "2026-09-27T22:53:06.383383+00:00",
+  "library_head_before_snapshot": "8c333f372bc8fa8b754116390816f6bdb1628aa1",
+  "skills": [
+    {
+      "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
+      "name": "accessibility-audit",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
+      "name": "agent-handoff-packet",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "6267bfcd-752c-40f8-8852-ad9c4dd076dd",
+      "name": "agent-workstation-status",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "22d74b77-5059-4d62-9d70-885d86896e86",
+      "name": "analysis-memo-writer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
+      "name": "api-contract-tester",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "44e1ad84-764c-410f-8e61-a701657be9fb",
+      "name": "api-stitcher",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+      "name": "automation-governance",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
+      "name": "capability-admission",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
+      "name": "changelog-miner",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "7be67091-3f9b-4946-a937-2755087a6d7a",
+      "name": "ci-fixer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
+      "name": "cli-creator",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "7af058f1-0027-4dba-801e-db4135bf7a82",
+      "name": "code-review",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
+      "name": "config-doctor",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
+      "name": "context-pack",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "5409f299-676f-40d7-a803-b8abf036e44b",
+      "name": "data-cleaner",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
+      "name": "data-lineage",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "5cf4526d-f377-4d0c-9759-438c19276cc2",
+      "name": "decision-log",
+      "agents": [
+        "claude_code",
+        "codex"
+      ]
+    },
+    {
+      "id": "daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8",
+      "name": "define-goal",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
+      "name": "dependency-guard",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
+      "name": "design-sync",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
+      "name": "docs-whisperer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
+      "name": "evidence-auditor",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "d084c2f4-54f6-42e0-859f-65f0729351cc",
+      "name": "framework-designer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
+      "name": "gh-address-comments",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
+      "name": "humanizer-zh",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
+      "name": "improve-skill",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
+      "name": "incident-runbook",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "618fcf8b-5ff3-4860-9e42-51542da59f4d",
+      "name": "issue-gardener",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
+      "name": "jupyter-notebook",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
+      "name": "knowledge-distillation-writer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
+      "name": "local-provenance-index",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
+      "name": "managing-youtrack",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
+      "name": "manual-csv-lane",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "fabb25ea-b874-42be-9799-552fdada36d6",
+      "name": "marketplace-inventory-router",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
+      "name": "mcp-builder",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "5992284a-2c69-417f-a1c3-4b3a0c0df77b",
+      "name": "meeting-doc-writer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "1b599790-7325-42fa-9054-ac2be8b0057a",
+      "name": "memory-curator",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+      "name": "mermaid-design-review",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "a179dfbe-902e-4e66-b5ec-761caa198855",
+      "name": "migrate-to-codex",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
+      "name": "migration-buddy",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "3db6fae4-5350-440a-910a-366bed1a0602",
+      "name": "nightly-runner",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
+      "name": "observability-integrator",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "23d94777-544e-4367-b7ed-7e1fc0d306c4",
+      "name": "onboarding-map",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
+      "name": "planning-with-files",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "352e0129-fda1-420b-b32c-0268a367be26",
+      "name": "playwright",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
+      "name": "ponytail-review",
+      "agents": [
+        "claude_code",
+        "codex"
+      ]
+    },
+    {
+      "id": "9df84a07-7130-40f0-b719-bb5b01cc6452",
+      "name": "pr-narrator",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "bc923687-eb76-4d4b-a4e2-361f768e5db6",
+      "name": "productivity-first-resource-governance",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "1ace5285-30c3-498e-802c-ac267327ced9",
+      "name": "prompt-harness",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "df74065c-26e9-4971-aa6f-3f3452e89fed",
+      "name": "prompt-red-team",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "d95a420d-8688-4364-a801-04eaa559245c",
+      "name": "public-market-data-ingestion",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
+      "name": "quant-data-lineage",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "51013244-753e-42a3-8f1e-d5b7f825c2fe",
+      "name": "quant-experiment-admission",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
+      "name": "quant-research-writer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
+      "name": "refactor-lens",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
+      "name": "release-notes",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
+      "name": "repo-cartographer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
+      "name": "research-synthesis-writer",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
+      "name": "review-animations",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
+      "name": "review-router",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "7c642233-acd9-43d5-b4bb-682fcd132799",
+      "name": "risk-aging-review",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
+      "name": "risk-register",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba",
+      "name": "router-benchmark-curator",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
+      "name": "screenshot-qa",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
+      "name": "security-best-practices",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
+      "name": "security-ownership-map",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "8ba4bf31-31da-43d2-8605-5bb389b862fc",
+      "name": "security-threat-model",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
+      "name": "ship-checklist",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "f13af336-95bf-4127-8916-5085b9a4e086",
+      "name": "skill-stack-doctor",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
+      "name": "source-grounded-research",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "a380a022-7437-4a6b-87d7-a3984f9feb26",
+      "name": "spec-aligner",
+      "agents": [
+        "claude_code",
+        "codex"
+      ]
+    },
+    {
+      "id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
+      "name": "technical-writing-architect",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
+      "name": "terminal-sense",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "842017eb-e9ff-401b-9742-8d6fc5e74f15",
+      "name": "test-pilot",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
+      "name": "ui-ux-pro-max",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "2798114b-8714-4106-80fd-d1e98b89906e",
+      "name": "weekly-local-ops-sweep",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
+      "name": "worktree-guardian",
+      "agents": [
+        "codex"
+      ]
+    }
+  ]
+}
