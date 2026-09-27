@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c642233-acd9-43d5-b4bb-682fcd132799",
+  "path": "risk-aging-review",
+  "path_key": "risk-aging-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
