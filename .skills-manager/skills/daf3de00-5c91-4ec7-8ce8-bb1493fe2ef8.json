@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8",
+  "path": "define-goal",
+  "path_key": "define-goal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills.git",
+    "subpath": "skills/.curated/define-goal",
+    "branch": "main"
+  }
+}

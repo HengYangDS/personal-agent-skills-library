@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
+  "path": "observability-integrator",
+  "path_key": "observability-integrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/yalishevant/kotlin-backend-agent-skills.git",
+    "subpath": ".agents/skills/observability-integrator",
+    "branch": "main"
+  }
+}
