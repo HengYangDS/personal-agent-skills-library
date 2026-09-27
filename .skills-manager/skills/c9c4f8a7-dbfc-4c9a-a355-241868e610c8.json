@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
+  "path": "risk-register",
+  "path_key": "risk-register",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
