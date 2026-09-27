@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Sync"
+  short_description: "Align UI with design"
+  default_prompt: "Compare this UI against the design intent."

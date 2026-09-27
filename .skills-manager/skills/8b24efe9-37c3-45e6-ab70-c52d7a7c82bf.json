@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
+  "path": "design-sync",
+  "path_key": "design-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
