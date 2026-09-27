@@ -1,4 +1,0 @@
-interface:
-  display_name: "Retrospective Bot"
-  short_description: "Synthesize retrospectives"
-  default_prompt: "Create a retrospective from this incident or project history."
