@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
+  "path": "terminal-sense",
+  "path_key": "terminal-sense",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
