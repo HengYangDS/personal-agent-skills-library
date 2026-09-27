@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
+  "path": "cli-creator",
+  "path_key": "cli-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45e14222-f5d6-479b-bea2-63dfb1847138",
+  "path": "humanizer-zh",
+  "path_key": "humanizer-zh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/op7418/Humanizer-zh.git",
+    "subpath": null,
+    "branch": null
+  }
+}
