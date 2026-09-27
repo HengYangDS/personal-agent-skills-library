@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba",
+  "path": "router-benchmark-curator",
+  "path_key": "router-benchmark-curator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
