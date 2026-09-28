@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
+  "path": "market-data-contract-test",
+  "path_key": "market-data-contract-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
