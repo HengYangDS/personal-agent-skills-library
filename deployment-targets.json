@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-27T22:53:06.383383+00:00",
-  "library_head_before_snapshot": "8c333f372bc8fa8b754116390816f6bdb1628aa1",
+  "captured_at_utc": "2026-09-28T02:58:40.890411+00:00",
+  "library_head_before_snapshot": "5bfda0c692a71d7768eaa0138f1774cf2d7ff635",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -231,6 +231,13 @@
     {
       "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
       "name": "manual-csv-lane",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
+      "name": "market-data-contract-test",
       "agents": [
         "codex"
       ]
