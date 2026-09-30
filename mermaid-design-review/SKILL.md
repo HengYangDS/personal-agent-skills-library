@@ -11,6 +11,7 @@ Keep the editable `.mmd` as the semantic source and inspect the actual render be
 
 - Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.
 - Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.
+- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.
 - Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.
 
 ## Render, judge, revise
