@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T03:48:58.154177+00:00",
-  "library_head_before_snapshot": "23a5c93ea50c16b7ed4dd9119be9e29bd2293fc2",
+  "captured_at_utc": "2026-09-30T04:11:45.672865+00:00",
+  "library_head_before_snapshot": "013fd1070f9f10f519eab506697fd74404716513",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -170,6 +170,20 @@
       "name": "gh-address-comments",
       "agents": [
         "codex"
+      ]
+    },
+    {
+      "id": "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+      "name": "grill-me",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
       ]
     },
     {
