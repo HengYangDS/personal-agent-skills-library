@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T05:13:55.233812+00:00",
-  "library_head_before_snapshot": "8896bd16fd133fa69aed2c571554f4438b77fe72",
+  "captured_at_utc": "2026-09-30T07:12:49.101200+00:00",
+  "library_head_before_snapshot": "f3e20b7cb8e46842367dd4c26c2fe54121e8e9b7",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -434,8 +434,7 @@
       "name": "mermaid-design-review",
       "agents": [
         "claude_code",
-        "codex",
-        "hermes"
+        "codex"
       ]
     },
     {
