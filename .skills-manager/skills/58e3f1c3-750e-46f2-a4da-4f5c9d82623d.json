@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+  "path": "i-have-adhd",
+  "path_key": "i-have-adhd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+    "subpath": "skills/i-have-adhd",
+    "branch": "main"
+  }
+}
