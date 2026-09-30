@@ -1297,5 +1297,19 @@
     "unique_known_native_hindsight_projections": 4,
     "native_gitlab_export_packages": 3,
     "not_runtime_acceptance": "Discovery/task acceptance and cross-agent compatibility are not these deployment counts."
-  }
+  },
+  "native_root_alias_recovery": [
+    {
+      "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
+      "source_root": "~/.kimi-code/skills",
+      "target_parent": "~/.kimi",
+      "target": "~/.kimi/skills",
+      "method": "Resolve destination HOME, native consumer root and original importer contract; create only an absent parent and one Skill-directory link after exact dry-run. No package copies or credential/config home alias.",
+      "owner": "Existing native Multica consumer compatibility projection; Skills Manager retains package/deployment source ownership.",
+      "collision_policy": "Preserve any existing target or unknown parent; do not overwrite. Remove only the exact owned alias and empty owned parent.",
+      "native_acceptance": "Live discovery before/after/withdraw/restore passed: 1 -> 9 -> 1 -> 9. Full ten selected native packages preserved; Archify import cap separately held.",
+      "rollback": "Verify exact symlink and empty owned parent; withdraw alias/parent, verify native baseline; restore the same link and complete source bytes/modes.",
+      "limits": "Not a new source, configured Agent, model task or natural triggering claim."
+    }
+  ]
 }
