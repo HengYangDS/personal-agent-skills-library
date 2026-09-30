@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T04:29:38.926356+00:00",
-  "library_head_before_snapshot": "c4366d0847d4042f9462058fff9e0d8bb88ce03e",
+  "captured_at_utc": "2026-09-30T04:37:54.046615+00:00",
+  "library_head_before_snapshot": "5e9fadf0102ef0621307338f0c885898f2993523",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -114,6 +114,19 @@
       ]
     },
     {
+      "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
+      "name": "codebase-design",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "kimi",
+        "opencode"
+      ]
+    },
+    {
       "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
       "name": "config-doctor",
       "agents": [
@@ -178,6 +191,19 @@
       ]
     },
     {
+      "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+      "name": "domain-modeling",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "kimi",
+        "opencode"
+      ]
+    },
+    {
       "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
       "name": "evidence-auditor",
       "agents": [
@@ -231,6 +257,11 @@
       "agents": [
         "codex"
       ]
+    },
+    {
+      "id": "ab975519-debc-4602-8db5-2a124d4630c6",
+      "name": "improve-codebase-architecture",
+      "agents": []
     },
     {
       "id": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
