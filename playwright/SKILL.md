@@ -22,12 +22,12 @@ On this workstation Homebrew Core owns stable `playwright-cli`. If it is absent,
 
 ## Skill path (set once)
 
+Resolve `SKILL_DIR` from the current agent's installed `playwright/SKILL.md` entry. Set it to the directory containing that file; do not infer another agent's Skill root or the project directory.
+
 ```bash
-export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
+export PWCLI="${SKILL_DIR:?Set SKILL_DIR to this installed Skill directory}/scripts/playwright_cli.sh"
 ```
 
-User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
 Choose a unique task-owned session name and pass `-s=<name>` on every command. If one caller-owned shell runs the entire loop, `PLAYWRIGHT_CLI_SESSION=<name>` can instead be exported for the wrapper. Do not reuse or close another task's session, and close only the exact owned session at the end.
 
 ## Quick start

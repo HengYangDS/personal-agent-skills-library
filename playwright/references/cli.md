@@ -2,12 +2,12 @@
 
 Use the already installed `playwright-cli` on PATH. On this workstation its
 installation owner is Homebrew Core; do not use `npx` or npm as an automatic
-fallback. This package's wrapper under `$CODEX_HOME/skills/playwright/scripts/`
-delegates to that same executable without downloading another copy.
+fallback. Resolve `SKILL_DIR` from the current agent's installed
+`playwright/SKILL.md` entry. The wrapper in that package delegates to the same
+executable without downloading another copy.
 
 ```bash
-export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
+export PWCLI="${SKILL_DIR:?Set SKILL_DIR to this installed Skill directory}/scripts/playwright_cli.sh"
 "$PWCLI" --help
 ```
 
