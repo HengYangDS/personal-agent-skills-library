@@ -1,20 +1,24 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T04:37:54.046615+00:00",
-  "library_head_before_snapshot": "5e9fadf0102ef0621307338f0c885898f2993523",
+  "captured_at_utc": "2026-09-30T04:52:35.832947+00:00",
+  "library_head_before_snapshot": "53b075bf4ffcca051e82cbc466f65f70b10ca06e",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
       "name": "accessibility-audit",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
       "name": "agent-handoff-packet",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -26,6 +30,7 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
+        "hermes",
         "kimi",
         "opencode"
       ]
@@ -34,28 +39,36 @@
       "id": "6267bfcd-752c-40f8-8852-ad9c4dd076dd",
       "name": "agent-workstation-status",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "22d74b77-5059-4d62-9d70-885d86896e86",
       "name": "analysis-memo-writer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
       "name": "api-contract-tester",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "44e1ad84-764c-410f-8e61-a701657be9fb",
       "name": "api-stitcher",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -67,6 +80,7 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
+        "hermes",
         "kimi",
         "opencode"
       ]
@@ -75,28 +89,36 @@
       "id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
       "name": "automation-governance",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
       "name": "capability-admission",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
       "name": "changelog-miner",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "7be67091-3f9b-4946-a937-2755087a6d7a",
       "name": "ci-fixer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -110,7 +132,9 @@
       "id": "7af058f1-0027-4dba-801e-db4135bf7a82",
       "name": "code-review",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -122,6 +146,7 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
+        "hermes",
         "kimi",
         "opencode"
       ]
@@ -130,28 +155,36 @@
       "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
       "name": "config-doctor",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
       "name": "context-pack",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "5409f299-676f-40d7-a803-b8abf036e44b",
       "name": "data-cleaner",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
       "name": "data-lineage",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -159,7 +192,8 @@
       "name": "decision-log",
       "agents": [
         "claude_code",
-        "codex"
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -173,21 +207,27 @@
       "id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
       "name": "dependency-guard",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
       "name": "design-sync",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
       "name": "docs-whisperer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -199,6 +239,7 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
+        "hermes",
         "kimi",
         "opencode"
       ]
@@ -207,7 +248,9 @@
       "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
       "name": "evidence-auditor",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -219,6 +262,7 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
+        "hermes",
         "kimi",
         "opencode"
       ]
@@ -227,14 +271,18 @@
       "id": "d084c2f4-54f6-42e0-859f-65f0729351cc",
       "name": "framework-designer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
       "name": "gh-address-comments",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -255,7 +303,9 @@
       "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
       "name": "humanizer-zh",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -267,21 +317,27 @@
       "id": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
       "name": "improve-skill",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
       "name": "incident-runbook",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "618fcf8b-5ff3-4860-9e42-51542da59f4d",
       "name": "issue-gardener",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -295,14 +351,18 @@
       "id": "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
       "name": "knowledge-distillation-writer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
       "name": "local-provenance-index",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -323,14 +383,18 @@
       "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
       "name": "manual-csv-lane",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
       "name": "market-data-contract-test",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -344,14 +408,18 @@
       "id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
       "name": "mcp-builder",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "5992284a-2c69-417f-a1c3-4b3a0c0df77b",
       "name": "meeting-doc-writer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -365,7 +433,9 @@
       "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
       "name": "mermaid-design-review",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -379,28 +449,36 @@
       "id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
       "name": "migration-buddy",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "3db6fae4-5350-440a-910a-366bed1a0602",
       "name": "nightly-runner",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
       "name": "observability-integrator",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "23d94777-544e-4367-b7ed-7e1fc0d306c4",
       "name": "onboarding-map",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -422,175 +500,224 @@
       "name": "ponytail-review",
       "agents": [
         "claude_code",
-        "codex"
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "9df84a07-7130-40f0-b719-bb5b01cc6452",
       "name": "pr-narrator",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "bc923687-eb76-4d4b-a4e2-361f768e5db6",
       "name": "productivity-first-resource-governance",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "1ace5285-30c3-498e-802c-ac267327ced9",
       "name": "prompt-harness",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "df74065c-26e9-4971-aa6f-3f3452e89fed",
       "name": "prompt-red-team",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "d95a420d-8688-4364-a801-04eaa559245c",
       "name": "public-market-data-ingestion",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
       "name": "quant-data-lineage",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "51013244-753e-42a3-8f1e-d5b7f825c2fe",
       "name": "quant-experiment-admission",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
       "name": "quant-research-writer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
       "name": "refactor-lens",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
       "name": "release-notes",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
       "name": "repo-cartographer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
       "name": "research-synthesis-writer",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
       "name": "review-animations",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
       "name": "review-router",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "7c642233-acd9-43d5-b4bb-682fcd132799",
       "name": "risk-aging-review",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
       "name": "risk-register",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba",
       "name": "router-benchmark-curator",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
       "name": "screenshot-qa",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
       "name": "security-best-practices",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
       "name": "security-ownership-map",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "8ba4bf31-31da-43d2-8605-5bb389b862fc",
       "name": "security-threat-model",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
       "name": "ship-checklist",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "f13af336-95bf-4127-8916-5085b9a4e086",
       "name": "skill-stack-doctor",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
       "name": "source-grounded-research",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -598,14 +725,17 @@
       "name": "spec-aligner",
       "agents": [
         "claude_code",
-        "codex"
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
       "name": "technical-writing-architect",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -619,7 +749,9 @@
       "id": "842017eb-e9ff-401b-9742-8d6fc5e74f15",
       "name": "test-pilot",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
@@ -633,14 +765,18 @@
       "id": "2798114b-8714-4106-80fd-d1e98b89906e",
       "name": "weekly-local-ops-sweep",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     },
     {
       "id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
       "name": "worktree-guardian",
       "agents": [
-        "codex"
+        "claude_code",
+        "codex",
+        "hermes"
       ]
     }
   ]
