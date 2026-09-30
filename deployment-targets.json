@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T13:36:19+00:00",
-  "library_head_before_snapshot": "c126d34f25be4255f2efbdec2536603dd91a1aa6",
+  "captured_at_utc": "2026-09-30T13:59:26.249966+00:00",
+  "library_head_before_snapshot": "1f739873b31cdfd211a28d11ef16162511e1bcc7",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -147,11 +147,15 @@
         "gemini_cli",
         "github_copilot",
         "hermes",
+        "jetbrains_codex",
         "junie",
         "kimi",
+        "muse_code",
         "omp_agent",
         "opencode",
-        "qwen_code"
+        "qoder",
+        "qwen_code",
+        "workbuddy"
       ]
     },
     {
@@ -243,11 +247,15 @@
         "gemini_cli",
         "github_copilot",
         "hermes",
+        "jetbrains_codex",
         "junie",
         "kimi",
+        "muse_code",
         "omp_agent",
         "opencode",
-        "qwen_code"
+        "qoder",
+        "qwen_code",
+        "workbuddy"
       ]
     },
     {
@@ -269,11 +277,15 @@
         "gemini_cli",
         "github_copilot",
         "hermes",
+        "jetbrains_codex",
         "junie",
         "kimi",
+        "muse_code",
         "omp_agent",
         "opencode",
-        "qwen_code"
+        "qoder",
+        "qwen_code",
+        "workbuddy"
       ]
     },
     {
@@ -825,6 +837,46 @@
         "codex",
         "hermes"
       ]
+    }
+  ],
+  "custom_agent_recovery": [
+    {
+      "key": "jetbrains_codex",
+      "display_name": "JetBrains Codex ACP",
+      "skills_dir": "~/Library/Application Support/JetBrains/Codex/skills",
+      "project_relative_skills_dir": ".codex/skills",
+      "category": "coding"
+    },
+    {
+      "key": "muse_code",
+      "display_name": "Muse Code",
+      "skills_dir": "~/.config/muse/skills",
+      "project_relative_skills_dir": ".agents/skills",
+      "category": "coding"
+    }
+  ],
+  "native_reference_recovery": [
+    {
+      "consumer": "prime-agent",
+      "setting_file": "~/.prime/agent/settings.json",
+      "key": "skills",
+      "paths": [
+        "~/.local/share/skills-manager/library/codebase-design",
+        "~/.local/share/skills-manager/library/domain-modeling",
+        "~/.local/share/skills-manager/library/find-skills"
+      ],
+      "preserve_existing_settings": true
+    },
+    {
+      "consumer": "DataSpell Kilo CLI",
+      "setting_file": "~/.config/kilo/kilo.jsonc",
+      "key": "skills.paths",
+      "paths": [
+        "~/.local/share/skills-manager/library/codebase-design",
+        "~/.local/share/skills-manager/library/domain-modeling",
+        "~/.local/share/skills-manager/library/find-skills"
+      ],
+      "preserve_existing_settings": true
     }
   ]
 }
