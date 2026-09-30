@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+  "path": "open-code-review-delegate",
+  "path_key": "open-code-review-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review-delegate",
+    "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
+    "branch": "v1.12.11"
+  }
+}

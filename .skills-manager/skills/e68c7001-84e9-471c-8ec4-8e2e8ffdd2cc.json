@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+  "path": "open-code-review",
+  "path_key": "open-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review",
+    "subpath": "plugins/open-code-review/skills/open-code-review",
+    "branch": "v1.12.11"
+  }
+}
