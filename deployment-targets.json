@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T04:18:08.950218+00:00",
-  "library_head_before_snapshot": "f0c73382f9330312dab693e3f80919d869c0db38",
+  "captured_at_utc": "2026-09-30T04:24:18.210357+00:00",
+  "library_head_before_snapshot": "57200d5321665263d6479275c4108ae09bab407c",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -56,6 +56,19 @@
       "name": "api-stitcher",
       "agents": [
         "codex"
+      ]
+    },
+    {
+      "id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
+      "name": "archify",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "kimi",
+        "opencode"
       ]
     },
     {

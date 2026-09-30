@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
+  "path": "archify",
+  "path_key": "archify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify/tree/v2.16.0/archify",
+    "subpath": "archify",
+    "branch": "v2.16.0"
+  }
+}
