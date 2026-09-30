@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T04:11:45.672865+00:00",
-  "library_head_before_snapshot": "013fd1070f9f10f519eab506697fd74404716513",
+  "captured_at_utc": "2026-09-30T04:18:08.950218+00:00",
+  "library_head_before_snapshot": "f0c73382f9330312dab693e3f80919d869c0db38",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -15,6 +15,19 @@
       "name": "agent-handoff-packet",
       "agents": [
         "codex"
+      ]
+    },
+    {
+      "id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+      "name": "agent-reach",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "kimi",
+        "opencode"
       ]
     },
     {

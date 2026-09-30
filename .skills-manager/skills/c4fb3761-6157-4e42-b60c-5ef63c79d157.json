@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+  "path": "agent-reach",
+  "path_key": "agent-reach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
