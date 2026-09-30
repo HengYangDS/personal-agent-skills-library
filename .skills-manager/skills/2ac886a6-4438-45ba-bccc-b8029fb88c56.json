@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
+  "path": "notion-spec-to-implementation",
+  "path_key": "notion-spec-to-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+    "subpath": "skills/.curated/notion-spec-to-implementation",
+    "branch": "main"
+  }
+}

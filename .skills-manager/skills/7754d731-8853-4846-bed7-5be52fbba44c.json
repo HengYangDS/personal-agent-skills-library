@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7754d731-8853-4846-bed7-5be52fbba44c",
+  "path": "notion-knowledge-capture",
+  "path_key": "notion-knowledge-capture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",
+    "subpath": "skills/.curated/notion-knowledge-capture",
+    "branch": "main"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
+  "path": "notion-meeting-intelligence",
+  "path_key": "notion-meeting-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+    "subpath": "skills/.curated/notion-meeting-intelligence",
+    "branch": "main"
+  }
+}

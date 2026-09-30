@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T10:51:28+00:00",
-  "library_head_before_snapshot": "180b1ba950d94a244819c3dcb9cf3523ffffbce8",
+  "captured_at_utc": "2026-09-30T11:55:40+00:00",
+  "library_head_before_snapshot": "0a144bd23652e64850951eb9c2899a28e43d77b6",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -460,6 +460,34 @@
         "claude_code",
         "codex",
         "hermes"
+      ]
+    },
+    {
+      "id": "7754d731-8853-4846-bed7-5be52fbba44c",
+      "name": "notion-knowledge-capture",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
+      "name": "notion-meeting-intelligence",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
+      "name": "notion-research-documentation",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
+      "name": "notion-spec-to-implementation",
+      "agents": [
+        "codex"
       ]
     },
     {
