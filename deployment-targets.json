@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T15:05:57.195235+00:00",
-  "library_head_before_snapshot": "84cf555ac480583c7cabdf83800b8a41e9dd359b",
+  "captured_at_utc": "2026-09-30T15:24:35.374324+00:00",
+  "library_head_before_snapshot": "cfe5cff77b598bea0fcb99fe26b5f728f740a0a2",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -555,6 +555,50 @@
       ]
     },
     {
+      "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+      "name": "open-code-review",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
+      ]
+    },
+    {
+      "id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+      "name": "open-code-review-delegate",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
+      ]
+    },
+    {
       "id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
       "name": "planning-with-files",
       "agents": [
@@ -886,9 +930,9 @@
       "setting_file": "~/.prime/agent/settings.json",
       "key": "skills",
       "paths": [
-        "~/.local/share/skills-manager/library/codebase-design",
-        "~/.local/share/skills-manager/library/domain-modeling",
-        "~/.local/share/skills-manager/library/find-skills"
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/find-skills"
       ],
       "preserve_existing_settings": true
     },
@@ -897,11 +941,23 @@
       "setting_file": "~/.config/kilo/kilo.jsonc",
       "key": "skills.paths",
       "paths": [
-        "~/.local/share/skills-manager/library/codebase-design",
-        "~/.local/share/skills-manager/library/domain-modeling",
-        "~/.local/share/skills-manager/library/find-skills"
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/find-skills"
       ],
       "preserve_existing_settings": true
     }
-  ]
+  ],
+  "default_library_recovery": {
+    "purpose": "Same-host native binding metadata, not a second runtime manager or portable absolute configuration. Resolve destination HOME and physical root during recovery.",
+    "native_config": "~/Library/Application Support/skills-manager/repo-config.json",
+    "base_dir": "~/.skills-manager/external/library-0e7f75ac1f",
+    "physical_skills_dir": "~/.skills-manager/external/library-0e7f75ac1f/skills",
+    "explicit_root_contract": "Canonical physical skills directory only; the native external state namespace resolves to this same DB.",
+    "namespace_alias": "~/.skills-manager/external/skills-f329e13aba",
+    "namespace_alias_target": "~/.skills-manager/external/library-0e7f75ac1f",
+    "credentials": "Keep existing native secret store; no credential migration or export.",
+    "native_cli": "Official standalone 1.40.2, one existing PATH link; prior 1.40.1 retained for rollback.",
+    "old_library_path": "Absent at accepted cutover; another writer later recreated a partial old-root copy. Preserve foreign state pending owner closeout, never use it as the native default."
+  }
 }
