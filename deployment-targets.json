@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-28T02:58:40.890411+00:00",
-  "library_head_before_snapshot": "5bfda0c692a71d7768eaa0138f1774cf2d7ff635",
+  "captured_at_utc": "2026-09-30T03:48:58.154177+00:00",
+  "library_head_before_snapshot": "23a5c93ea50c16b7ed4dd9119be9e29bd2293fc2",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -217,6 +217,13 @@
     {
       "id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
       "name": "local-provenance-index",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
+      "name": "mac-computer-use",
       "agents": [
         "codex"
       ]
