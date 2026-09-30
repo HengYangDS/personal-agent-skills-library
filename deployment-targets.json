@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T13:59:26.249966+00:00",
-  "library_head_before_snapshot": "1f739873b31cdfd211a28d11ef16162511e1bcc7",
+  "captured_at_utc": "2026-09-30T15:05:57.195235+00:00",
+  "library_head_before_snapshot": "84cf555ac480583c7cabdf83800b8a41e9dd359b",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -155,6 +155,7 @@
         "opencode",
         "qoder",
         "qwen_code",
+        "trae_cn",
         "workbuddy"
       ]
     },
@@ -255,6 +256,7 @@
         "opencode",
         "qoder",
         "qwen_code",
+        "trae_cn",
         "workbuddy"
       ]
     },
@@ -285,6 +287,7 @@
         "opencode",
         "qoder",
         "qwen_code",
+        "trae_cn",
         "workbuddy"
       ]
     },
@@ -327,6 +330,28 @@
         "claude_code",
         "codex",
         "hermes"
+      ]
+    },
+    {
+      "id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+      "name": "i-have-adhd",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
       ]
     },
     {
