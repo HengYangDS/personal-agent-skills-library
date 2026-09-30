@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
+  "path": "convergence-engine",
+  "path_key": "convergence-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

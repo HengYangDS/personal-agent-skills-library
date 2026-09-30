@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convergence Engine"
+  short_description: "Drive repository work with bounded evidence loops"
+  default_prompt: "Use the convergence engine to make measurable repository progress without redundant discovery."

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
+  "path": "knowledge-base",
+  "path_key": "knowledge-base",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

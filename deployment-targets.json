@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T15:39:58.061677+00:00",
-  "library_head_before_snapshot": "7514e1df560b89871785d2e4282f80d7a941ba0f",
+  "captured_at_utc": "2026-09-30T16:26:55.357684+00:00",
+  "library_head_before_snapshot": "046e3164955ec688dadc1966f747bb4d78364f67",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -33,6 +33,13 @@
         "hermes",
         "kimi",
         "opencode"
+      ]
+    },
+    {
+      "id": "f4fb5de7-f396-4974-8526-0c69ccc9f111",
+      "name": "agent-swarm",
+      "agents": [
+        "codex"
       ]
     },
     {
@@ -175,6 +182,13 @@
         "claude_code",
         "codex",
         "hermes"
+      ]
+    },
+    {
+      "id": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
+      "name": "convergence-engine",
+      "agents": [
+        "codex"
       ]
     },
     {
@@ -324,6 +338,28 @@
       ]
     },
     {
+      "id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "name": "hindsight-coding-agent",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
+      ]
+    },
+    {
       "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
       "name": "humanizer-zh",
       "agents": [
@@ -389,6 +425,13 @@
     {
       "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
       "name": "jupyter-notebook",
+      "agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
+      "name": "knowledge-base",
       "agents": [
         "codex"
       ]
@@ -951,5 +994,131 @@
     "credentials": "Keep existing native secret store; no credential migration or export.",
     "native_cli": "Official standalone 1.40.2, one existing PATH link; prior 1.40.1 retained for rollback.",
     "old_library_path": "Absent at accepted cutover; another writer later recreated a partial old-root copy. Preserve foreign state pending owner closeout, never use it as the native default."
+  },
+  "native_export_recovery": [
+    {
+      "consumer": "DataSpell GitLab Duo",
+      "package_id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
+      "name": "codebase-design",
+      "target": "~/.gitlab/duo/skills/codebase-design",
+      "source": "current Manager central package by exact ID/name",
+      "method": "skills-manager-cli skills export <name> --dest <resolved-native-target>",
+      "file_manifest": {
+        "DEEPENING.md": {
+          "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+          "mode": 420
+        },
+        "DESIGN-IT-TWICE.md": {
+          "sha256": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd",
+          "mode": 420
+        },
+        "LICENSE": {
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+          "mode": 420
+        },
+        "agents/openai.yaml": {
+          "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
+          "mode": 420
+        }
+      },
+      "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
+      "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
+      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
+    },
+    {
+      "consumer": "DataSpell GitLab Duo",
+      "package_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+      "name": "domain-modeling",
+      "target": "~/.gitlab/duo/skills/domain-modeling",
+      "source": "current Manager central package by exact ID/name",
+      "method": "skills-manager-cli skills export <name> --dest <resolved-native-target>",
+      "file_manifest": {
+        "ADR-FORMAT.md": {
+          "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+          "mode": 420
+        },
+        "CONTEXT-FORMAT.md": {
+          "sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+          "mode": 420
+        },
+        "LICENSE": {
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+          "mode": 420
+        },
+        "agents/openai.yaml": {
+          "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+          "mode": 420
+        }
+      },
+      "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
+      "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
+      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
+    },
+    {
+      "consumer": "DataSpell GitLab Duo",
+      "package_id": "c8187960-7577-494e-b4b8-58902ae67968",
+      "name": "find-skills",
+      "target": "~/.gitlab/duo/skills/find-skills",
+      "source": "current Manager central package by exact ID/name",
+      "method": "skills-manager-cli skills export <name> --dest <resolved-native-target>",
+      "file_manifest": {
+        "LICENSE": {
+          "sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
+          "mode": 420
+        }
+      },
+      "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
+      "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
+      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
+    }
+  ],
+  "native_projection_exceptions": [
+    {
+      "name": "hindsight-coding-agent",
+      "path": "~/.agents/skills/hindsight-coding-agent",
+      "source_package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "owner": "Existing official npm Hindsight coding-agent hook installer projection; arrived via another writer.",
+      "disposition": "Preserved current exact link; no new admission or task benefit inferred."
+    },
+    {
+      "name": "hindsight-coding-agent",
+      "path": "~/.grok/skills/hindsight-coding-agent",
+      "source_package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "owner": "Existing official npm Hindsight coding-agent hook installer projection; arrived via another writer.",
+      "disposition": "Preserved current exact link; no new admission or task benefit inferred."
+    },
+    {
+      "name": "hindsight-coding-agent",
+      "path": "~/.pi/agent/skills/hindsight-coding-agent",
+      "source_package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "owner": "Existing official npm Hindsight coding-agent hook installer projection; arrived via another writer.",
+      "disposition": "Preserved current exact link; no new admission or task benefit inferred."
+    },
+    {
+      "name": "hindsight-coding-agent",
+      "path": "~/.zcode/skills/hindsight-coding-agent",
+      "source_package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "owner": "Existing official npm Hindsight coding-agent hook installer projection; arrived via another writer.",
+      "disposition": "Preserved current exact link; no new admission or task benefit inferred."
+    }
+  ],
+  "count_boundary": {
+    "central_packages": 98,
+    "explicit_manager_links": 356,
+    "unique_known_native_hindsight_projections": 4,
+    "native_gitlab_export_packages": 3,
+    "not_runtime_acceptance": "Discovery/task acceptance and cross-agent compatibility are not these deployment counts."
   }
 }
