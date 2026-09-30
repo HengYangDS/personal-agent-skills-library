@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T04:24:18.210357+00:00",
-  "library_head_before_snapshot": "57200d5321665263d6479275c4108ae09bab407c",
+  "captured_at_utc": "2026-09-30T04:29:38.926356+00:00",
+  "library_head_before_snapshot": "c4366d0847d4042f9462058fff9e0d8bb88ce03e",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -182,6 +182,19 @@
       "name": "evidence-auditor",
       "agents": [
         "codex"
+      ]
+    },
+    {
+      "id": "c8187960-7577-494e-b4b8-58902ae67968",
+      "name": "find-skills",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "kimi",
+        "opencode"
       ]
     },
     {
