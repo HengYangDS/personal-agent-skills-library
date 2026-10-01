@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+  "path": "openmontage",
+  "path_key": "openmontage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -2007,13 +2007,24 @@
           "mode": 420
         },
         "SKILL.md": {
-          "sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
+          "sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
           "mode": 420
         }
       },
       "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
       "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
-      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
+      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified.",
+      "current_source_update_2026_10_02": {
+        "source_package_id": "c8187960-7577-494e-b4b8-58902ae67968",
+        "original_no_force_export": true,
+        "complete_source_entry_bytes": 8071,
+        "prior_short_export_entry_bytes": 1973,
+        "source_and_target_full_bytes_modes_match": true,
+        "isolated_exact_derived_directory_rollback": true,
+        "preserved_siblings_and_native_trust_settings": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-effective-entry-audit/GitLab-full-find-skills-export-cutover-acceptance.json",
+        "boundary": "Complete original staged-export/directory-rollback acceptance; fresh native loading is separate. Other concurrent 40-package/full-target recovery remains its installer owner."
+      }
     }
   ],
   "native_projection_exceptions": [
