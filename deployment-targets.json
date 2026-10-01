@@ -2517,6 +2517,51 @@
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
       "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+    },
+    {
+      "name": "local-mem0-memory",
+      "path": "~/.omp/agent/skills/local-mem0-memory",
+      "source_package_id": null,
+      "owner": "Existing native agent-memory service/source",
+      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+      "source_files": {
+        "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "owner_observed_HEAD": "1474dbe8d02cb9f422967f4f11404ed3c2978885",
+      "owner_dirty_paths_preserved": 8,
+      "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
+      "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
+      "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
+    },
+    {
+      "name": "remembering-conversations",
+      "path": "~/.omp/agent/skills/remembering-conversations",
+      "source_package_id": null,
+      "owner": "Existing native Episodic Memory plugin/source",
+      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_files": {
+        "SKILL.md": {
+          "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
+          "bytes": 1553,
+          "mode": "0644"
+        },
+        "MCP-TOOLS.md": {
+          "sha256": "d4a1dc01e6abd805cceb1e5f715c596cda684f3a0a448bfca188fb321ecd6f0d",
+          "bytes": 1898,
+          "mode": "0644"
+        }
+      },
+      "source_commit": "b3588169ea57728c7d0b8b28dc80d00b9ad00bf8",
+      "owner_observed_HEAD": "b97ef97b903750dd378088f0432706a03b08bde2",
+      "owner_dirty_paths_preserved": 0,
+      "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
+      "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
+      "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
   "count_boundary": "107 central full packages and 380 explicit Manager links across 16 target keys; 1,099 package-source files after the full handoff workflow repair. Original GUI-selected manage-skills remains Hermes-only. Reader/runtime/natural task and native exception claims stay separate.",
