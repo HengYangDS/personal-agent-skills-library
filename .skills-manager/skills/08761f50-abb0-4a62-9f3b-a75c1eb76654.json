@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+  "path": "birdview",
+  "path_key": "birdview",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Qiuner/birdview/tree/v0.3.1",
+    "subpath": null,
+    "branch": "v0.3.1"
+  }
+}
