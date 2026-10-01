@@ -5,15 +5,19 @@
 **Inputs:** current user instruction, project-local authority policy, code/tests,
 specs/docs/tickets, generated artifacts, dated evidence, scope, and owner.
 
-**Output:** authority-ranked drift matrix: source, observed state,
+**Output:** authority-resolved drift matrix: intended commitment, observed state,
 classification, canonical surface to change, owner, verifier, and open question.
 
 ## Procedure
 
 1. Inventory all competing authorities before editing any of them.
-2. Apply project-local ranking; absent that rule, use the `SKILL.md` fallback
-   order and record the reason.
-3. Compare implementation and tests with selected canonical truth.
+2. Apply the current project-local authority policy. Without a tie-break, separate
+   intended acceptance commitments from implementation/test observations; do not
+   infer that code supersedes intent or that a dated spec outranks shipped truth.
+   Ask one narrow decision when current authoritative commitments conflict.
+3. Compare implementation and tests with the selected intended/current-state task.
+   Require actual execution/rollback/consumer evidence for those claims; code or
+   test source alone cannot certify them.
 4. Classify bug, stale documentation, missing specification, deliberate
    divergence, or open question.
 5. Propose change only to the canonical surface. Preserve generated and dated
