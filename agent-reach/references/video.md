@@ -110,8 +110,10 @@ curl -s -b /tmp/bili_ck.txt -A "$UA" -e "https://www.bilibili.com/" \
 ### 检查状态
 
 ```bash
-agent-reach doctor
+agent-reach doctor --json
 ```
+
+> Use only `doctor --json` for a read-only status check. In installed Agent Reach 1.5.0, bare `doctor` invokes the native Skill installer and can replace centrally managed links. It is not a diagnostic-only command.
 
 > 输出 Markdown 文件默认保存到 `/tmp/`。
 

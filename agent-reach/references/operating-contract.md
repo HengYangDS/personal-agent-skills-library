@@ -37,6 +37,10 @@ underlying item.
 | Content requires a post, message, reaction, follow, or other write | Stop; this package has no authority for external writes. |
 | Sources conflict or are stale | Report the conflict and dates; do not force a single conclusion. |
 
+## Native diagnostic side effects
+
+Use `agent-reach doctor --json`, never bare `doctor`, for a route check. The installed 1.5.0 JSON branch returns before `_install_skill`; its text branch installs raw packages into existing Claude/shared Skill roots and replaces links. Original native dispatch reproduced both effects in an owned offline HOME with route checks stubbed. That is dispatch/installation evidence, not live platform health. Do not invoke setup, install, Skill registration or uninstall as diagnostic recovery; package projection belongs to the current central Manager.
+
 ## Authority boundary
 
 This package is an evidence-gathering route, not authority to alter hosts,
