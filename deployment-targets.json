@@ -1866,6 +1866,42 @@
       },
       "alternative_existing_setting_file": "~/.config/opencode/opencode.jsonc",
       "config_selection_boundary": "The first path is the captured source owner. On a destination, resolve its actual selected native JSON/JSONC path before recovery and edit only that existing file. Do not create both filenames or alter project-native overrides."
+    },
+    {
+      "consumer": "SkillsGate Desktop",
+      "native_version_at_acceptance": "0.7.3",
+      "setting_file": "~/.skillsgate/skillsgate.db (native Scan Sources UI-owned; metadata reads only)",
+      "key": "scan.customPaths",
+      "value": [
+        "~/.skills-manager/external/library-0e7f75ac1f/skills",
+        "~/projects/agent-memory/skills/local-mem0-memory",
+        "~/plugins/episodic-memory/skills/remembering-conversations"
+      ],
+      "purpose": "Register existing canonical Skill read roots; not another package source, deployment owner or permission to edit packages",
+      "destination_resolution": "Resolve destination HOME, native Manager repo status and a real managed package link to the actual physical library. Resolve both optional foreign package roots through their existing native memory/plugin owners. Recorded paths are this snapshot, not portable hardcoded runtime values; do not create a missing source merely to match them.",
+      "merge_policy": "Read current native settings metadata and preview exact additions before mutation. Through native Scan Sources UI only, merge the resolved existing Skill roots while preserving unrelated roots and current agents.active, install.defaultAgents and sync.mirrorAgents choices. No HOME/parent-library registration, reimport, mirror, copy, database/config transplant or vendor patch.",
+      "reason": "Cached records restore canonical paths outside ordinary Agent roots. Original isSkillPathAllowed denies them unless custom scan roots include their actual source; renderer misleadingly reports possibly missing SKILL.md.",
+      "acceptance": {
+        "persisted_roots": 3,
+        "cached_entries": 109,
+        "complete_original_body_reads": 109,
+        "complete_original_supporting_UTF8_reads": 1385,
+        "reader_scope": "Unchanged installed validator/body/list/supporting-read handlers in explicit read-only dependency context, not full live-App catalog test",
+        "actual_running_UI_cases": [
+          "hindsight-coding-agent",
+          "accessibility-audit (complete procedure and LICENSE preview)",
+          "agent-handoff-packet"
+        ],
+        "App_archive_and_main_hashes_preserved": true,
+        "native106_IDs_sources_selections_and379_actual_links_preserved": true,
+        "foreign21_native_projections_preserved": true
+      },
+      "rollback_policy": "After exact preview, remove only the root additions owned by this repair through native Scan Sources UI. Preserve preexisting/concurrent roots and Agent/default/mirror choices. Verify persisted paths and original reader negative/positive scope; never reset the whole settings store.",
+      "concurrent_settings_boundary": "Cursor was concurrently added to sync.mirrorAgents. Preserve current user/foreign choices; do not restore the older receipt or claim mirror selection was unchanged.",
+      "write_safety_boundary": "Existing SkillsGate install/update/remove/mirror admission remains held; read repair does not qualify write operations.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/skillsgate-content-read-repair/repair-acceptance.json",
+      "evidence_sha256": "561c254065f6e2b3d5187533ed7fa0064eaad7ece8d41b86eba53c19aafdd27a",
+      "limits": "Only named running-UI panes tested; no all-Agent live UI/model/natural-trigger, Hindsight memory wiring or cross-host/offsite recovery claim."
     }
   ],
   "default_library_recovery": {
@@ -2403,7 +2439,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "f9a1428299ba737cf646932eb94a7c75cffd7420",
+    "source_snapshot_commit": "b5d05c7532ebe752717e488051ba43811c5e4339",
     "library_snapshot_before_this_map": "4063614d827f33c202739229e7944e452f77b14d",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
