@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T08:42:15.178542+00:00",
-  "library_head_before_snapshot": "4dd5fac6c7cdfa5187bd10e068d0450cdae7d037",
+  "captured_at_utc": "2026-10-01T09:05:51.084825+00:00",
+  "library_head_before_snapshot": "4063614d827f33c202739229e7944e452f77b14d",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2385,7 +2385,7 @@
       "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
     }
   ],
-  "count_boundary": "106 central packages and 379 unique explicit Manager links; 1,094 maintained package-source files. Foreign native memory/plugin projections are separately classified; historical full 1,058-file recovery plus individually accepted deltas, not fresh full 1,094-file restore.",
+  "count_boundary": "106 central packages and 379 unique explicit Manager links; 1,095 maintained package-source files. Foreign native memory/plugin projections separately classified; historical full 1,058-file recovery plus individually accepted deltas, not fresh full 1,095-file restore.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2403,8 +2403,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "f84ab4adab78bdfe9bf43fdf233ec90d6e6e6220",
-    "library_snapshot_before_this_map": "4dd5fac6c7cdfa5187bd10e068d0450cdae7d037",
+    "source_snapshot_commit": "f9a1428299ba737cf646932eb94a7c75cffd7420",
+    "library_snapshot_before_this_map": "4063614d827f33c202739229e7944e452f77b14d",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
     "official_npm_source_packages": 1,
