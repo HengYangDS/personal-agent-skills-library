@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cada786b-f74d-4764-abeb-1039e8466121",
+  "path": "pdf",
+  "path_key": "pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills.git",
+    "subpath": "skills/.curated/pdf",
+    "branch": "main"
+  }
+}

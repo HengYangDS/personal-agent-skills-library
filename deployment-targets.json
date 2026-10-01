@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T03:25:21.564864+00:00",
-  "library_head_before_snapshot": "3978f7ad2af3fe644a6347bca2fbba208e1335ce",
+  "captured_at_utc": "2026-10-01T04:48:34Z",
+  "library_head_before_snapshot": "b7cf58d8d6d5402845916ba23515b08704c0998f",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -142,6 +142,19 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/automation-governance"
+      }
+    },
+    {
+      "id": "153a9309-4937-4884-8eba-80258d63a4a8",
+      "name": "canvas-design",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "local",
+        "source_relative_path": "skills/canvas-design"
       }
     },
     {
@@ -513,6 +526,22 @@
       }
     },
     {
+      "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+      "name": "humanizer",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/blader/humanizer.git",
+        "subpath": null,
+        "branch": "v3.1.0",
+        "selected_revision": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8"
+      }
+    },
+    {
       "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
       "name": "humanizer-zh",
       "agents": [
@@ -590,6 +619,22 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/incident-runbook"
+      }
+    },
+    {
+      "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
+      "name": "internal-comms",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/anthropics/skills.git",
+        "subpath": "skills/internal-comms",
+        "branch": "main",
+        "selected_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
       }
     },
     {
@@ -943,6 +988,21 @@
       }
     },
     {
+      "id": "cada786b-f74d-4764-abeb-1039e8466121",
+      "name": "pdf",
+      "agents": [
+        "claude_code",
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/openai/skills.git",
+        "subpath": "skills/.curated/pdf",
+        "branch": "main",
+        "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
+      }
+    },
+    {
       "id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
       "name": "planning-with-files",
       "agents": [
@@ -977,6 +1037,19 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/ponytail-review"
+      }
+    },
+    {
+      "id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
+      "name": "pptx-generator",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "local",
+        "source_relative_path": "skills/pptx-generator"
       }
     },
     {
@@ -1107,6 +1180,19 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/release-notes"
+      }
+    },
+    {
+      "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+      "name": "remotion-best-practices",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "local",
+        "source_relative_path": "skills/remotion-best-practices"
       }
     },
     {
@@ -1359,6 +1445,22 @@
       }
     },
     {
+      "id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
+      "name": "theme-factory",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/anthropics/skills.git",
+        "subpath": "skills/theme-factory",
+        "branch": "main",
+        "selected_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
+      }
+    },
+    {
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
       "name": "ui-ux-pro-max",
       "agents": [
@@ -1395,6 +1497,19 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/worktree-guardian"
+      }
+    },
+    {
+      "id": "42d9097e-5b76-437f-87a8-b053c015151d",
+      "name": "writing-clearly-and-concisely",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "source": {
+        "type": "local",
+        "source_relative_path": "skills/writing-clearly-and-concisely"
       }
     }
   ],
@@ -1451,6 +1566,7 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/api-stitcher",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/archify",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/automation-governance",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/canvas-design",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/capability-admission",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/changelog-miner",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/ci-fixer",
@@ -1471,10 +1587,12 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/gh-address-comments",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/grill-me",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/humanizer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/humanizer-zh",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/i-have-adhd",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/improve-skill",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/incident-runbook",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/internal-comms",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/issue-gardener",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/knowledge-distillation-writer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/local-provenance-index",
@@ -1488,8 +1606,10 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/onboarding-map",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/open-code-review",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/open-code-review-delegate",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/pdf",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/playwright",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/ponytail-review",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/pptx-generator",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/pr-narrator",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/productivity-first-resource-governance",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/prompt-harness",
@@ -1500,6 +1620,7 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/quant-research-writer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/refactor-lens",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/release-notes",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/remotion-best-practices",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/repo-cartographer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/research-synthesis-writer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/review-animations",
@@ -1517,19 +1638,21 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/spec-aligner",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/technical-writing-architect",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/test-pilot",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/theme-factory",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/ui-ux-pro-max",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/weekly-local-ops-sweep",
-        "~/.skills-manager/external/library-0e7f75ac1f/skills/worktree-guardian"
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/worktree-guardian",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/writing-clearly-and-concisely"
       ],
       "scope_control": "Exact canonical package references follow the current Manager Hermes selection; no whole-library exposure or added disabled list. Preserve native disabled choices.",
       "preserve_existing_settings": true,
       "native_writer": "hermes_cli.config.atomic_config_write; merge exact raw native config without reading/transferring .env, resolving credentials or replacing unrelated fields",
       "reason": "Native index follows links but Dashboard _find_skill uses Path.rglob and skips package-directory links. Exact selected canonical package references restore complete content without altering the active catalog, exposing unselected/future additions or copying packages.",
       "acceptance": {
-        "selected_full_entry_reads": 78,
-        "enabled_names_preserved": 139,
+        "selected_full_entry_reads": 86,
+        "enabled_names_preserved": 147,
         "exact_live_native_lookup": true,
-        "original_GET_handler_test": true,
+        "original_GET_handler_test": "Earlier original GET-handler test covers the prior 78; current new 8 tested through exact native CLI and Dashboard content lookup",
         "live_ui_model_not_tested": true
       },
       "recovery": "Resolve destination HOME/library first. Preserve destination native source and disabled choices. Dry-run, execute isolated reader and native config roundtrip/rollback, then change only those fields and repeat exact consumer acceptance.",
@@ -1543,6 +1666,7 @@
         "44e1ad84-764c-410f-8e61-a701657be9fb",
         "8e457245-adb8-46fc-9d1a-7f32136804dc",
         "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+        "153a9309-4937-4884-8eba-80258d63a4a8",
         "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
         "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
         "7be67091-3f9b-4946-a937-2755087a6d7a",
@@ -1563,10 +1687,12 @@
         "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
         "adeb28c1-fa35-491f-aac6-03ca73e95e21",
         "0484b15d-7b3f-4837-9606-0dfa358cc806",
+        "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
         "45e14222-f5d6-479b-bea2-63dfb1847138",
         "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
         "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
         "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
+        "87d90248-27c8-49d6-aee3-0077a4cca924",
         "618fcf8b-5ff3-4860-9e42-51542da59f4d",
         "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
         "a1bd5736-8314-4caf-a374-72e8b8ea465d",
@@ -1580,8 +1706,10 @@
         "23d94777-544e-4367-b7ed-7e1fc0d306c4",
         "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
         "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+        "cada786b-f74d-4764-abeb-1039e8466121",
         "352e0129-fda1-420b-b32c-0268a367be26",
         "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
+        "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
         "9df84a07-7130-40f0-b719-bb5b01cc6452",
         "bc923687-eb76-4d4b-a4e2-361f768e5db6",
         "1ace5285-30c3-498e-802c-ac267327ced9",
@@ -1592,6 +1720,7 @@
         "23c17ab3-d458-4f52-8dc4-7a77d536df96",
         "b7fef1d4-05b9-455f-b512-ee487453b4b7",
         "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
+        "a057a7fb-32b6-4374-bd3c-a439e6b35590",
         "a5519297-dcf5-4b77-b1eb-012e532827cf",
         "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
         "1e981cb0-b8b7-4238-a826-31e5c95e4376",
@@ -1609,9 +1738,11 @@
         "a380a022-7437-4a6b-87d7-a3984f9feb26",
         "55d74b11-a52d-4e34-868a-2e81ba2e2137",
         "842017eb-e9ff-401b-9742-8d6fc5e74f15",
+        "3a7a90ae-eefe-4818-9127-d3d3c3750461",
         "cc7a1808-f812-49d7-b86b-22c0a5268f25",
         "2798114b-8714-4106-80fd-d1e98b89906e",
-        "59ce281d-695c-415d-b49c-f29c71acb1b4"
+        "59ce281d-695c-415d-b49c-f29c71acb1b4",
+        "42d9097e-5b76-437f-87a8-b053c015151d"
       ],
       "preserved_native_external_dirs": [
         {
@@ -1642,6 +1773,25 @@
         "live_config_changes": 0,
         "model_tasks": 0,
         "scope": "Original native writer/config/readers in a synthetic destination profile, not live UI/model tasks, full native settings or cross-host/offsite disaster recovery."
+      },
+      "current_batch": {
+        "added_selected_packages": [
+          "humanizer",
+          "writing-clearly-and-concisely",
+          "internal-comms",
+          "theme-factory",
+          "canvas-design",
+          "pptx-generator",
+          "pdf",
+          "remotion-best-practices"
+        ],
+        "previous_selected_entries": 78,
+        "new_selected_entries": 86,
+        "current_external_dirs": 88,
+        "native_extra_roots_preserved": 2,
+        "native_writer_comment_mode_unrelated_settings_preserved": true,
+        "isolated_exact_rollback": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/native-hermes-live-reference-acceptance.json"
       }
     },
     {
@@ -1842,8 +1992,8 @@
     }
   ],
   "count_boundary": {
-    "central_packages": 98,
-    "explicit_manager_links": 356,
+    "central_packages": 106,
+    "explicit_manager_links": 379,
     "unique_known_native_hindsight_projections": 4,
     "native_gitlab_export_packages": 3,
     "not_runtime_acceptance": "Discovery/task acceptance and cross-agent compatibility are not these deployment counts."
@@ -1865,12 +2015,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "c64f199ad3faff47f8829afcef380f27da7056c2",
-    "library_snapshot_before_this_map": "3978f7ad2af3fe644a6347bca2fbba208e1335ce",
-    "local_source_packages": 82,
-    "versioned_local_source_packages": 81,
+    "source_snapshot_commit": "9dfdd06c6c3ccf75e4f7a1059edcb44b1c0096d2",
+    "library_snapshot_before_this_map": "b7cf58d8d6d5402845916ba23515b08704c0998f",
+    "local_source_packages": 86,
+    "versioned_local_source_packages": 85,
     "official_npm_source_packages": 1,
-    "git_source_packages": 16,
+    "git_source_packages": 20,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -1904,7 +2054,7 @@
         "skill_ids": []
       }
     ],
-    "selection_boundary": "Current original Default is the only preset and has no memberships. Explicit 356 deployment pairs are independent and restored by existing skills[].agents. Do not add those pairs to the empty preset or invoke legacy apply to rebuild them.",
+    "selection_boundary": "Current original Default is the only preset and has no memberships. Explicit 379 deployment pairs are independent and restored by existing skills[].agents. Do not add those pairs to the empty preset or invoke legacy apply to rebuild them.",
     "empty_membership_directory": ".skills-manager/scenario-skills",
     "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
     "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",

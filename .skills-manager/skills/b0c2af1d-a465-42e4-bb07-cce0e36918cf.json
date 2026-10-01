@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+  "path": "humanizer",
+  "path_key": "humanizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/blader/humanizer.git",
+    "subpath": null,
+    "branch": "v3.1.0"
+  }
+}
