@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T06:01:31.027058+00:00",
-  "library_head_before_snapshot": "fdb933e997d36cc8678c27cc28b0687966cbe85b",
+  "captured_at_utc": "2026-10-01T06:09:17.523441+00:00",
+  "library_head_before_snapshot": "9d08e40f5bf18d0d15a02ef58234bd71b09c5b49",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2023,7 +2023,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "2452e880f0de941e0f5aa990c367e55b7097d3d0",
+    "source_snapshot_commit": "3f8f3638f28a3204db3365f13bea11670387f9ad",
     "library_snapshot_before_this_map": "b7cf58d8d6d5402845916ba23515b08704c0998f",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
