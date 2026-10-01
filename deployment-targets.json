@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T11:14:24.764119+00:00",
+  "captured_at_utc": "2026-10-01T11:57:10.877116+00:00",
   "library_head_before_snapshot": "50dfe14107760e6b8c8147b63950518e8d5f17b6",
   "skills": [
     {
@@ -1542,14 +1542,22 @@
       "display_name": "JetBrains Codex ACP",
       "skills_dir": "~/Library/Application Support/JetBrains/Codex/skills",
       "project_relative_skills_dir": ".codex/skills",
-      "category": "coding"
+      "category": "coding",
+      "registration_method": "Original Skills Manager GUI Settings -> custom tools; resolve destination HOME and native target directories, preview and register only through the supported UI",
+      "CLI_registration_available": false,
+      "recovery_acceptance": "Current CLI deploy dry-run refuses absent custom definition without writes. Earlier direct custom_tools DB fixture is downstream-deploy evidence only, not original registration acceptance. Live target remains preserved; isolated GUI setup unproved.",
+      "recovery_effect_boundary": "No direct SQLite inserts, host DB transplant, arbitrary adapter or foreground seizure. Preserve any current destination definition and unrelated paths; hold when supported GUI cannot be exercised."
     },
     {
       "key": "muse_code",
       "display_name": "Muse Code",
       "skills_dir": "~/.config/muse/skills",
       "project_relative_skills_dir": ".agents/skills",
-      "category": "coding"
+      "category": "coding",
+      "registration_method": "Original Skills Manager GUI Settings -> custom tools; resolve destination HOME and native target directories, preview and register only through the supported UI",
+      "CLI_registration_available": false,
+      "recovery_acceptance": "Current CLI deploy dry-run refuses absent custom definition without writes. Earlier direct custom_tools DB fixture is downstream-deploy evidence only, not original registration acceptance. Live target remains preserved; isolated GUI setup unproved.",
+      "recovery_effect_boundary": "No direct SQLite inserts, host DB transplant, arbitrary adapter or foreground seizure. Preserve any current destination definition and unrelated paths; hold when supported GUI cannot be exercised."
     }
   ],
   "native_reference_recovery": [
@@ -1904,8 +1912,8 @@
     "namespace_alias": "~/.skills-manager/external/skills-f329e13aba",
     "namespace_alias_target": "~/.skills-manager/external/library-0e7f75ac1f",
     "credentials": "Keep existing native secret store; no credential migration or export.",
-    "native_cli": "Official standalone 1.40.2, one existing PATH link; prior 1.40.1 retained for rollback.",
-    "old_library_path": "Absent at accepted cutover; another writer later recreated a partial old-root copy. Preserve foreign state pending owner closeout, never use it as the native default."
+    "native_cli": "Original Skills Manager GUI-published verified 1.40.2 bridge at ~/.skills-manager/bin/skills-manager-cli, identified by its .version stamp; existing standalone fallback is separately owned and not default after a bridge failure.",
+    "old_library_path": "The partial old-root recreation was later removed by a foreign/user operation and is currently absent. That deletion is not this task acceptance; never restore or choose the old root automatically."
   },
   "native_export_recovery": [
     {
@@ -2542,7 +2550,22 @@
     "runtime_and_cache_boundary": "Generated Swift/Python caches are native disposable/rebuildable output, not package source. Keep live working caches; do not export them as publisher source.",
     "versioned_local_restore": "For local rows with source_relative_path, resolve that path under the verified destination source checkout. Native install --local exact package path without --sync restores binding and keeps ID.",
     "official_npm_restore": "Resolve the single npm-source row through its existing destination installation owner or exact staged npm package with scripts disabled. Verify dist integrity and full Skill bytes before native install --local. Do not install hooks, copy credentials or start memory.",
-    "git_restore": "For git rows, use native set-source dry-run with ref/subpath/branch. Apply without force only when returned revision equals selected_revision and content_changed=false. Otherwise preserve recovered package bytes and record unrecovered binding."
+    "git_restore": "For git rows, use native set-source dry-run with ref/subpath/branch. Apply without force only when returned revision equals selected_revision and content_changed=false. Otherwise preserve recovered package bytes and record unrecovered binding.",
+    "current_native_rebind_rehearsal": {
+      "source_commit": "e4dfd91eb2bc7090e8f577dd52fe4c8e1ebae7d3",
+      "library_commit": "6fea631ca1c981a99706d202b8c8646c9c2aefc0",
+      "package_ids": 107,
+      "complete_package_files_bytes_modes": 1096,
+      "native_local_bindings": 86,
+      "native_exact_Git_revisions": 21,
+      "builtin_target_keys": 14,
+      "native_exact_restored_links": 366,
+      "live_managed_links_preserved": 380,
+      "custom_target_pairs_unrecovered": 14,
+      "full380_native_recovery_complete": false,
+      "no_live_SQLite_configuration_credential_or_model_transfer": true,
+      "evidence_scope": "Same-Mac remote-clone native CLI rebind/deploy/read/rollback only; original custom registration, native exceptions, running UI, natural tasks and cross-host recovery remain unproved."
+    }
   },
   "package_mode_recovery": [
     {
