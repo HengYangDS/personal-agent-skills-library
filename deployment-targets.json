@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-09-30T22:00:21.797520+00:00",
-  "library_head_before_snapshot": "c2cd0250f973e4721d65193e4e81dc66c3707830",
+  "captured_at_utc": "2026-10-01T03:25:21.564864+00:00",
+  "library_head_before_snapshot": "3978f7ad2af3fe644a6347bca2fbba208e1335ce",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -424,7 +424,18 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/find-skills"
+        "source_relative_path": "skills/find-skills",
+        "selected_package_fidelity": {
+          "publisher_repository": "https://github.com/vercel-labs/skills",
+          "publisher_tag": "v1.7.0",
+          "publisher_revision": "7407f3893ad4dceab546ac002c3ef806e4000c73",
+          "publisher_package_path": "skills/find-skills",
+          "entry_sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
+          "LICENSE_sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+          "tracked_files": 2,
+          "source_map_relative_path": "provenance/find-skills/full-restoration-source-map.json",
+          "adaptation_boundary": "Complete publisher procedure plus declared host command, package owner and source-verification adaptations. Not an unmodified publisher package or unique task-benefit claim."
+        }
       }
     },
     {
@@ -1854,8 +1865,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "4a4ff58ffa1b14a6025bc23b65354b5208c4b877",
-    "library_snapshot_before_this_map": "c2cd0250f973e4721d65193e4e81dc66c3707830",
+    "source_snapshot_commit": "c64f199ad3faff47f8829afcef380f27da7056c2",
+    "library_snapshot_before_this_map": "3978f7ad2af3fe644a6347bca2fbba208e1335ce",
     "local_source_packages": 82,
     "versioned_local_source_packages": 81,
     "official_npm_source_packages": 1,
