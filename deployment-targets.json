@@ -1811,6 +1811,19 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/prompt-harness"
+      },
+      "content_provenance": {
+        "kind": "Complete licensed forward reference source with exact host adaptation, not historical ancestry.",
+        "publisher": "https://github.com/daymade/claude-code-skills",
+        "stable_release": "v1.64.0",
+        "fixed_commit": "e17e16137e4619f1c499f5d95cd5a8d1bcc395fa",
+        "publisher_package": "promptfoo-evaluation",
+        "full_original_MIT_notice_included": true,
+        "versioned_maintenance_source": "personal-agent-skills:skills/prompt-harness",
+        "lineage": "personal-agent-skills:provenance/prompt-harness/lineage.json",
+        "full_source_files": 6,
+        "full_installed_entry_sha256": "0a37361d09a95b0cfa991fd79e2e6317ac84c57eb35314c834da46bb86d9ab5e",
+        "no_model_natural_trigger_or_UI_claim": true
       }
     },
     {
@@ -3681,6 +3694,16 @@
           "codex"
         ],
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/installed-reader-acceptance.json"
+      },
+      {
+        "package": "prompt-harness",
+        "id": "1ace5285-30c3-498e-802c-ac267327ced9",
+        "source_relative_path": "skills/prompt-harness",
+        "complete_fixed_publisher_reference_and_notice": true,
+        "full_source_files": 6,
+        "original_same-ID_update_withdraw_restore_rollback_and_fresh_native_read": true,
+        "native_echo_reference_task_not_model_gain": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-role-source-review-20261002/prompt-harness-native-full/installed-original-native-reader-acceptance.json"
       }
     ],
     "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
