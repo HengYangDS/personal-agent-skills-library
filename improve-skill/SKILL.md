@@ -5,6 +5,8 @@ description: Use when revising an existing Skill after evaluation findings, cont
 
 # Improve Skill
 
+Host integration (1 October 2026): retains the complete fixed `openai/plugins` improve-skill procedure and UI metadata at `1dc195897af4161d039b80d8471ec0a10c9bbc89`, plus the full referenced chat-first workflow in-package. Current official `5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f` has the same selected blobs; no stable release was observed. The existing source/behavior/rollback checks remain below. Native diagnostics are optional, not a license to shorten full procedures or create a manager.
+
 Improve the requested Skill's task behavior while preserving its source identity and host authority boundary. A smaller file or a better static score is not, by itself, an improvement.
 
 ## Establish the baseline
@@ -23,3 +25,42 @@ Improve the requested Skill's task behavior while preserving its source identity
 
 7. Validate frontmatter, links, helper behavior, and host policy. Promote only from an isolated candidate with an exact preimage check, rollback path, and fresh consumer readback; preserve unrelated Skill directories and foreign profiles.
 8. Report source identity, adaptation map, baseline and candidate evidence, remaining risk, and the precise claim supported. If the task comparison, authority, or consumer proof is missing, retain the candidate as a hold and do not claim a completed improvement.
+
+## Complete publisher diagnostic workflow
+
+This is the publisher's four-step improvement path under the source/task/owner checks above. Use it when a real installed evaluator is available and the requested task needs its findings; a static grade does not choose what can be removed.
+
+1. Resolve the actual `plugin-eval` executable or original packaged `scripts/plugin-eval.js` through its current native installation metadata. A PATH miss is not absence: an existing plugin cache can contain the shipped launcher. Use `node <resolved-native-root>/scripts/plugin-eval.js --help` and verify source identity before the optional diagnostic. Do not install an alias, wrapper, second evaluator, vendor checkout or enable the plugin merely for this repair.
+2. Run the admitted `analyze <skill-path> --brief-out <owned-brief.json>` path, read the whole brief and separate required source/behavior repairs from advisory score/token recommendations. Retain complete preimages and keep outputs outside the active package unless its owner intentionally manages them. Do not treat example links as real broken paths or sample code as required installation.
+3. Apply the current native `skill-creator` guidance, resolved from this consumer's actual installed Skill inventory. Never copy another user's absolute path. Preserve the full procedures, scripts, assets, references, licenses and UI metadata; the recorded source/behavior gap selects the adaptation.
+4. Re-run the same optional diagnostic and compare before/after reports through the original native `compare` command, then perform the actual task and complete consumer/rollback checks above. Measured usage, native task gain and natural triggering remain separate from static estimates.
+
+## Chat requests to recognize
+
+- `Improve this skill based on the evaluation.`
+- `Rewrite this skill using the plugin-eval findings.`
+- `What should I fix first in this skill?`
+
+## Publisher focus areas, qualified by actual task value
+
+- Reduce trigger/invoke overhead only when it is measured and preserves the complete capability. Do not replace full publisher procedures with short cards for a grade.
+- Keep `SKILL.md` as clear as the task permits; length alone is not damage or a quality target.
+- Move bulky mode-specific detail into reachable in-package references/scripts without losing instructions, dependencies or offline resources.
+- Improve trigger descriptions from actual near-miss/use evidence rather than force-load every task.
+- Fix broken links and manifest/frontmatter problems only after verifying the full source and exact consumer semantics.
+
+## Original native command contract
+
+If an admitted PATH launcher is the current owner, the publisher syntax is:
+
+```bash
+plugin-eval analyze <owned-skill-copy> --brief-out <owned-brief.json>
+plugin-eval compare <before.json> <after.json>
+```
+
+If only its original native package launcher exists, use that same shipped CLI through Node, with the resolved installation root and identical arguments. Placeholders are not runnable host paths. Inspect actual effects: static `start`, `analyze` and `compare` differ from `init-benchmark`, benchmark inference and metric-pack execution. Authorization for a rewrite is not authorization to run those additional effects. Keep model/provider/native effort choices, closed budgets, credentials and user foreground unchanged; an auth denial stops the dependent command.
+
+## References and source boundary
+
+- Read [`references/chat-first-workflows.md`](references/chat-first-workflows.md) only for a requested evaluator/measurement workflow. All seven complete publisher paths are retained with source-mapped host/effect qualifications; no implicit benchmark or new state follows from reading them.
+- The exact [`references/publisher-plugin.json`](references/publisher-plugin.json) declares MIT and names OpenAI Codex. No full license text was present in the pinned repository/plugin subtree. Preserve this declaration and attribution; do not invent a notice or claim complete license-text compliance from metadata alone.

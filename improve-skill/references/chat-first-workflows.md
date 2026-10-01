@@ -1,0 +1,100 @@
+# Plugin Eval Chat-First Workflows
+
+Host integration: the complete publisher workflows below are optional reference, not commands automatically admitted by Skill discovery. Resolve the original installed launcher (PATH or native package), use an exact owned Skill copy/output root and inspect its current help. `start`/`analyze` are static guidance/inspection; `init-benchmark` creates state, metric packs can execute code and `benchmark` can invoke models/tools. Never apply those effects to the central live package implicitly, change the selected model, harvest private archives, reopen a frozen budget or bypass credentials/security. No installation or runtime activation is authorized by these examples.
+
+`plugin-eval` should feel usable from Codex chat before a user knows any CLI flags.
+
+## One Paved Road
+
+If the user speaks in natural language first, use:
+
+```bash
+plugin-eval start <path> --request "<chat request>" --format markdown
+```
+
+That entrypoint recognizes the request, explains why the workflow fits, and shows the exact local command sequence behind it.
+
+## Recommended Beginner Requests
+
+Use these exact phrases as the paved road:
+
+- `Give me an analysis of the game dev skill.`
+- `Evaluate this skill.`
+- `Evaluate this plugin.`
+- `Explain the token budget for this skill.`
+- `Measure the real token usage of this skill.`
+- `Help me benchmark this plugin.`
+- `What should I run next?`
+
+## How Those Requests Map To Local Workflows
+
+### Give me an analysis of the game dev skill
+
+Start with:
+
+```bash
+plugin-eval start <owned-skill-copy> --request "give me an analysis of the game dev skill" --format markdown
+plugin-eval analyze <owned-skill-copy> --format markdown
+plugin-eval init-benchmark <owned-skill-copy>
+plugin-eval benchmark <owned-skill-copy> --config <owned-skill-copy>/.plugin-eval/benchmark.json
+```
+
+Use this full path only when the user requested and the exact owner admitted both static inspection and benchmark scaffolding/inference in the named owned copy. An analysis request alone does not admit the later commands; leave them explicitly pending.
+
+### Evaluate this skill
+
+Start with:
+
+```bash
+plugin-eval start <skill-path> --request "Evaluate this skill." --format markdown
+plugin-eval analyze <skill-path> --format markdown
+```
+
+Use this when the user wants the overall report first.
+
+### Explain the token budget for this skill
+
+Start with:
+
+```bash
+plugin-eval start <skill-path> --request "Explain the token budget for this skill." --format markdown
+plugin-eval explain-budget <skill-path> --format markdown
+```
+
+Use this when the question is about cost, context pressure, or why a skill feels heavy.
+
+### Measure the real token usage of this skill
+
+Start with:
+
+```bash
+plugin-eval start <skill-path> --request "Measure the real token usage of this skill." --format markdown
+plugin-eval init-benchmark <skill-path>
+plugin-eval benchmark <skill-path> --config <benchmark.json>
+plugin-eval analyze <skill-path> --observed-usage <benchmark-usage.jsonl> --format markdown
+plugin-eval measurement-plan <skill-path> --observed-usage <benchmark-usage.jsonl> --format markdown
+```
+
+Use this when the user wants measured usage from a real Codex run, not just the static estimate. Keep the same explicit model/provider/effort and actual observed usage; a generated plan, tool attempt or aborted task is not measured completed work.
+
+### Help me benchmark this plugin
+
+Start with:
+
+```bash
+plugin-eval start <plugin-root> --request "Help me benchmark this plugin." --format markdown
+plugin-eval init-benchmark <plugin-root>
+plugin-eval benchmark <plugin-root> --config <benchmark.json>
+```
+
+Use this when the user wants starter scenarios or a repeatable real-Codex measurement harness.
+
+### What should I run next?
+
+Start with:
+
+```bash
+plugin-eval start <path> --request "What should I run next?" --format markdown
+```
+
+Use this when the user is unsure whether they should evaluate, explain a budget, benchmark, or collect measured usage next.
