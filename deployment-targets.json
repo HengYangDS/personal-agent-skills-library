@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T18:04:45.697436+00:00",
-  "library_head_before_snapshot": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
+  "captured_at_utc": "2026-10-01T19:44:42.771087+00:00",
+  "library_head_before_snapshot": "414250552f4c8aacf061dc3b46b9a596fb3c1dbc",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1298,10 +1298,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/xingkongliang/skills-manager/tree/main/skills/manage-skills",
+        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.2/skills/manage-skills",
         "subpath": "skills/manage-skills",
-        "branch": "main",
-        "selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a"
+        "branch": "v1.40.2",
+        "selected_revision": "9e7f2cb7a84aca1af3473e2b3c5a947d807ade04"
       }
     },
     {
@@ -4025,6 +4025,17 @@
       "exact_scope": "Only append 41 already-selected canonical package paths; existing 89 references, active 191 names, full 1,233 files and every unrelated raw byte/value/comment/mode preserved.",
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Hermes-current128-live-reference-repair-20261002/live-reference-acceptance.json",
       "running_ui_model_and_natural_trigger_unproved": true
+    },
+    "manage_skills_stable_source_transition": {
+      "version": "v1.40.2",
+      "selected_revision": "9e7f2cb7a84aca1af3473e2b3c5a947d807ade04",
+      "previous_main_selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
+      "native_ID": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+      "full_source_content_unchanged": true,
+      "original_sameID_preview_apply_repeat_and_exact_native_revision_readback": true,
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json",
+      "boundary": "Forward no-content-change live maintenance source; historical selected-main recovery remains distinct",
+      "complete_current149_recovery_rerun": false
     }
   },
   "package_mode_recovery": [
