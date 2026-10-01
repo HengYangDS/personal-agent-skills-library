@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T19:44:42.771087+00:00",
-  "library_head_before_snapshot": "414250552f4c8aacf061dc3b46b9a596fb3c1dbc",
+  "captured_at_utc": "2026-10-01T23:50:55.270855+00:00",
+  "library_head_before_snapshot": "8cd78582a69cf1593041f862cb288d005f19f4e6",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -103,6 +103,15 @@
         "subpath": "skills/animate",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -124,6 +133,15 @@
         "subpath": "skills/animate-expo",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -145,6 +163,15 @@
         "subpath": "skills/animation-vocabulary",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -166,6 +193,15 @@
         "subpath": "skills/api-and-interface-design",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -213,6 +249,15 @@
         "subpath": "skills/apple-design",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -255,6 +300,15 @@
         "subpath": "skills/ask-sonner",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -310,6 +364,15 @@
         "subpath": "skills/browser-testing-with-devtools",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -370,6 +433,15 @@
         "subpath": "skills/ci-cd-and-automation",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -436,6 +508,15 @@
         "subpath": "skills/code-review-and-quality",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -457,6 +538,15 @@
         "subpath": "skills/code-simplification",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -517,6 +607,15 @@
         "subpath": "skills/constraint-driven-development",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -538,6 +637,15 @@
         "subpath": "skills/context-engineering",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -609,6 +717,15 @@
         "subpath": "skills/debugging-and-error-recovery",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -670,6 +787,15 @@
         "subpath": "skills/deprecation-and-migration",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -717,6 +843,15 @@
         "subpath": "skills/documentation-and-adrs",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -764,6 +899,15 @@
         "subpath": "skills/doubt-driven-development",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -785,6 +929,15 @@
         "subpath": "skills/emil-design-eng",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -819,6 +972,15 @@
         "subpath": "skills/find-animation-opportunities",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -890,6 +1052,15 @@
         "subpath": "skills/frontend-ui-engineering",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -924,6 +1095,15 @@
         "subpath": "skills/git-workflow-and-versioning",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -945,6 +1125,15 @@
         "subpath": "agents/skills/gpt-image-2-style-library",
         "branch": null,
         "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/freestylefly/awesome-gpt-image-2",
+        "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4",
+        "sha256": "27a75c48bac29eb78f43c19f75c4e175974c8f1046d848d5562eae1ead2f1176",
+        "bytes": 1069,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -984,6 +1173,15 @@
         "subpath": "skills/hallmark",
         "branch": null,
         "selected_revision": "13ac0ec7e148655948100b6396439e481361d690"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/Nutlope/hallmark",
+        "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+        "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+        "bytes": 1078,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1096,6 +1294,15 @@
         "subpath": "skills/idea-refine",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1117,6 +1324,15 @@
         "subpath": "skills/improve-animations",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1173,6 +1389,15 @@
         "subpath": "skills/incremental-implementation",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1210,6 +1435,15 @@
         "subpath": "skills/interview-me",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1447,6 +1681,15 @@
         "subpath": "skills/mobile-native",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1529,6 +1772,15 @@
         "subpath": "skills/observability-and-instrumentation",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1680,6 +1932,15 @@
         "subpath": "skills/performance-optimization",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1701,6 +1962,15 @@
         "subpath": "skills/pick-ui-library",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1722,6 +1992,15 @@
         "subpath": "skills/planning-and-task-breakdown",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -1858,6 +2137,15 @@
         "subpath": "skills/prototype",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2088,6 +2376,15 @@
         "subpath": "skills/security-and-hardening",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2164,6 +2461,15 @@
         "subpath": "skills/shipping-and-launch",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2210,6 +2516,15 @@
         "subpath": "skills/source-driven-development",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2257,6 +2572,15 @@
         "subpath": "skills/spec-driven-development",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2302,6 +2626,15 @@
         "subpath": "skills/test-driven-development",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2365,6 +2698,15 @@
         "subpath": "skills/using-agent-skills",
         "branch": null,
         "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/addyosmani/agent-skills",
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -2412,6 +2754,15 @@
         "subpath": "skills/write-swift",
         "branch": null,
         "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "distribution_notice": {
+        "relative_path": "LICENSE",
+        "publisher": "https://github.com/emilkowalski/skills",
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": "0644",
+        "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
     },
     {
@@ -3611,7 +3962,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "149 complete central packages and 710 exact explicit native Manager links across 16 target keys. This is current recovery metadata, not deployment. Original same-package recovery qualifies 696 built-in links; 14 custom GUI pairs, native settings/hook/export exceptions, source-parent/notices/runtime closure and model/UI/cross-host recovery remain separate.",
+  "count_boundary": "149 complete central packages and 710 individually verified explicit native Manager links across 16 target keys. Original same-package recovery qualifies 696 built-in links; 14 supported custom-GUI registration pairs remain unproved. The approved 39-notice/20-file portable-source closure is accepted locally with complete original native reads, exports, rollback and source-rebind constraints. Native settings/hooks/exports, real model tasks, natural triggering, running UI and independent-host/offsite recovery remain separate.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -3741,7 +4092,7 @@
       "later_current_stable_source_transition": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json"
     },
     "parent_resource_recovery": {
-      "purpose": "Complete original resources currently outside the library Git root; exact source dependency metadata, not a second source runtime or installer",
+      "purpose": "Complete fixed original shared resources retained inside the versioned central library, with exact original relative references and publisher notices",
       "full_original_files": [
         {
           "publisher": "addyosmani/agent-skills",
@@ -3750,7 +4101,8 @@
           "relative_to_library_parent": "references/accessibility-checklist.md",
           "git_blob": "c8c61e5f3d5a010a0d0ecb918bfaffe6c76fca78",
           "sha256": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/accessibility-checklist.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3759,7 +4111,8 @@
           "relative_to_library_parent": "references/definition-of-done.md",
           "git_blob": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a",
           "sha256": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/definition-of-done.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3768,7 +4121,8 @@
           "relative_to_library_parent": "references/observability-checklist.md",
           "git_blob": "ad40d7aa3fca5d2091fa45be234c14aee22c3588",
           "sha256": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/observability-checklist.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3777,7 +4131,8 @@
           "relative_to_library_parent": "references/orchestration-patterns.md",
           "git_blob": "09cddd31d52a95be1d9bca814547d184b9945e44",
           "sha256": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/orchestration-patterns.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3786,7 +4141,8 @@
           "relative_to_library_parent": "references/performance-checklist.md",
           "git_blob": "ba9744fe60dbe4f04f3f907029638d923158d7a2",
           "sha256": "40f564d1e62341e277c01ba42c42d95264b9ef3b8e5a23249dc6e121a7e70067",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/performance-checklist.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3795,7 +4151,8 @@
           "relative_to_library_parent": "references/security-checklist.md",
           "git_blob": "fc5e29b92c183fa69e0952b61a99761dc48b4c0b",
           "sha256": "37774056502fe8970dcd2fd27dca5fa31f2a55232649fc3056c89c3af7d62755",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/security-checklist.md"
         },
         {
           "publisher": "addyosmani/agent-skills",
@@ -3804,7 +4161,8 @@
           "relative_to_library_parent": "references/testing-patterns.md",
           "git_blob": "bc96e271ad241ca567f06d21c6ecc001455b80f1",
           "sha256": "f0bf05acd0edcadc27297ad5b74f104c8103ccfedba1a05cd6d6ae4af8364c56",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/references/testing-patterns.md"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3813,7 +4171,8 @@
           "relative_to_library_parent": "docs/recipes.md",
           "git_blob": "5cca1cc5bab91b1472deb1bae5b27951536cbfe8",
           "sha256": "f7c732c49c698c103035fb0450a15385170a2db2c23075180890757524b5ee2c",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/docs/recipes.md"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3822,7 +4181,8 @@
           "relative_to_library_parent": "docs/study-examples.md",
           "git_blob": "491477482ce3c3be695f7602484bd1603a1ddc21",
           "sha256": "3cbbbc1e1515114e0e1cee6eb8534793539342f33ed074b0917ff378aac91616",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/docs/study-examples.md"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3831,7 +4191,8 @@
           "relative_to_library_parent": "site/css/tokens.css",
           "git_blob": "31c00b0b2dbd2763b4ed2ab7c26354a01ea0a5a1",
           "sha256": "5418e4ee538f456af5112aaa59baa662f6c4209c5ff82161443683f0f848e0c7",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/css/tokens.css"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3840,7 +4201,8 @@
           "relative_to_library_parent": "site/_tests/03-maple-bakery/brief.md",
           "git_blob": "3cf9b86c216253d70d3fdc25b54bfc788d9c9a26",
           "sha256": "bc7419a83a03f43a034becf8a00fa713d557ed128d1822ff117f9fd24aaf4359",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/03-maple-bakery/brief.md"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3849,7 +4211,8 @@
           "relative_to_library_parent": "site/_tests/03-maple-bakery/index.html",
           "git_blob": "c66af06551ecb6aeeeb4aad8193e8b950418c4bb",
           "sha256": "8217a9261f82152eb66a4b928c210e3c6c9cc024a3011d2d14fc6087a5b8048a",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/03-maple-bakery/index.html"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3858,7 +4221,8 @@
           "relative_to_library_parent": "site/_tests/03-maple-bakery/style.css",
           "git_blob": "ce166890614d6ef3f19f8012e0b321cfe3caa07e",
           "sha256": "c199958f4da082c98537e69982f463b100a249780a3be16831f90785903a6c1a",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/03-maple-bakery/style.css"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3867,7 +4231,8 @@
           "relative_to_library_parent": "site/_tests/05-tracejam-saas/brief.md",
           "git_blob": "26481684f6245d14366c04086aef49db165b20af",
           "sha256": "bf0f654597d56be4e9a7d0b58b5d448a598b1c35bd65ae7462f9b7a51111a2d7",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/05-tracejam-saas/brief.md"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3876,7 +4241,8 @@
           "relative_to_library_parent": "site/_tests/05-tracejam-saas/index.html",
           "git_blob": "59e35b0874e72be27a4e038e50d7255d0d75df1f",
           "sha256": "80780dd4c99e9f1edf46d74ba6a2a42fe663ccf267d9875d2ab2f1d077ba4ffa",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/05-tracejam-saas/index.html"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3885,7 +4251,8 @@
           "relative_to_library_parent": "site/_tests/05-tracejam-saas/style.css",
           "git_blob": "7c9cfe42d208cd677e3390ac6ab68b92e8b20584",
           "sha256": "74a0afe80b022cb4499eb76aac1f00401b822cba02ecaee43c444a4d9b4ebcb3",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/_tests/05-tracejam-saas/style.css"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3894,7 +4261,8 @@
           "relative_to_library_parent": "site/examples/cobalt-01/index.html",
           "git_blob": "21f4fa6b636b0b86f9654199919d06fe868bba3b",
           "sha256": "af706ef5367a88fc88965551aa82c7a6c0ed849eb03294b827a57a02c8c2422f",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/examples/cobalt-01/index.html"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3903,7 +4271,8 @@
           "relative_to_library_parent": "site/examples/cobalt-01/script.js",
           "git_blob": "066a027a55b201d2e6a1f0c76f59878aee2d70c8",
           "sha256": "0c94ec7d54d41ff8fd680d5d6404956e74703d4e2f9fe21e2e97a273ca6e7432",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/examples/cobalt-01/script.js"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3912,7 +4281,8 @@
           "relative_to_library_parent": "site/examples/cobalt-01/styles.css",
           "git_blob": "4d03d6dfccdedd593608d8a920014d663b3ed8c5",
           "sha256": "2a4d262f234839ca9799831ca2fee999f3df4cdf23304cddbddbb7f1a2c2e582",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/examples/cobalt-01/styles.css"
         },
         {
           "publisher": "Nutlope/hallmark",
@@ -3921,14 +4291,51 @@
           "relative_to_library_parent": "site/examples/cobalt-01/tokens.css",
           "git_blob": "d7e3dd28523277622ae8ae07924e746cf8786fb7",
           "sha256": "81ac69a84d5d9975e4651648bbc014e087f3f63c7ccec9b0f7d4e01012b6645a",
-          "mode": "0o644"
+          "mode": "0o644",
+          "library_relative_path": "shared-resources/site/examples/cobalt-01/tokens.css"
         }
       ],
       "package_only_clone_missing_relative_links": 13,
-      "actual_source_kind": "Regular files/directories; not linked to an audit fixture",
-      "existing_installation_owner": "Separately authorized original source installation; no file relocation/update/withdraw in this metadata batch",
-      "live_portable_distribution_owner_complete": false,
-      "recovery": "Acquire full fixed original publisher source/notice; restore exact declared parent paths only after destination inventory, no unknown overwrite and dry-run. Verify every blob/hash/mode and relative link. Package-only clone does not restore these 20 files. Do not rewrite/shorten Skill or invent a source updater."
+      "actual_source_kind": "One tracked regular-file copy at shared-resources; three exact relative parent-directory links preserve original publisher references",
+      "existing_installation_owner": "Separately authorized installation preserved. The user explicitly authorized only its39notice/20portable-source repair; no source/version/Agentsetting/selection takeover.",
+      "live_portable_distribution_owner_complete": true,
+      "recovery": "Clone the exact library source including all shared-resources files and notices. Resolve destination HOME and canonical Manager library. For each absent declared parent path, inventory its exact target and create only the three relative links recorded here; never overwrite unknown content. Verify every source blob/hash/mode and original relative reference through canonical native entry paths before deployment. No reference text/Skill body/source pin change. Independent-host recovery remains unproved.",
+      "versioned_storage": "shared-resources",
+      "parent_compatibility_links": [
+        {
+          "path_relative_to_library_parent": "references",
+          "relative_target": "skills/shared-resources/references"
+        },
+        {
+          "path_relative_to_library_parent": "docs",
+          "relative_target": "skills/shared-resources/docs"
+        },
+        {
+          "path_relative_to_library_parent": "site",
+          "relative_target": "skills/shared-resources/site"
+        }
+      ],
+      "original_notice_files": [
+        {
+          "library_relative_path": "shared-resources/LICENSE.addyosmani",
+          "publisher": "https://github.com/addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": "0644"
+        },
+        {
+          "library_relative_path": "shared-resources/LICENSE.hallmark",
+          "publisher": "https://github.com/Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+          "bytes": 1078,
+          "mode": "0644"
+        }
+      ],
+      "repair_accepted_at_utc": "2026-10-01T23:50:55.270855+00:00",
+      "repair_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/live-original-native-maintenance-acceptance.json",
+      "native_alias_boundary": "Original Codex and Claude file readers normalize dot-dot before directory-symlink traversal. Reference reads through their canonical Skill source paths pass; references rooted at consumer package aliases can miss. Resolve the actual native catalog source path, not the deployment alias; do not add Agent-home parent links or weaken permissions to hide this. Hermes CLI/Dashboard native paths pass both tested routes."
     },
     "publisher_notice_recovery": {
       "original_notice_files": [
@@ -3951,8 +4358,8 @@
           ],
           "original_root_notice_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
           "original_notice_retained": true,
-          "runtime_distribution_notice_complete": false,
-          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+          "runtime_distribution_notice_complete": true,
+          "recovery": "Include the exact complete publisher notice with every original source distribution. Preserve current Git ref/subpath/branch/selected revision; qualify native no-force binding and update-removal guard separately."
         },
         {
           "publisher": "https://github.com/addyosmani/agent-skills",
@@ -3986,8 +4393,8 @@
           ],
           "original_root_notice_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
           "original_notice_retained": true,
-          "runtime_distribution_notice_complete": false,
-          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+          "runtime_distribution_notice_complete": true,
+          "recovery": "Include the exact complete publisher notice with every original source distribution. Preserve current Git ref/subpath/branch/selected revision; qualify native no-force binding and update-removal guard separately."
         },
         {
           "publisher": "https://github.com/Nutlope/hallmark",
@@ -3997,8 +4404,8 @@
           ],
           "original_root_notice_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
           "original_notice_retained": true,
-          "runtime_distribution_notice_complete": false,
-          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+          "runtime_distribution_notice_complete": true,
+          "recovery": "Include the exact complete publisher notice with every original source distribution. Preserve current Git ref/subpath/branch/selected revision; qualify native no-force binding and update-removal guard separately."
         },
         {
           "publisher": "https://github.com/freestylefly/awesome-gpt-image-2",
@@ -4008,15 +4415,23 @@
           ],
           "original_root_notice_sha256": "27a75c48bac29eb78f43c19f75c4e175974c8f1046d848d5562eae1ead2f1176",
           "original_notice_retained": true,
-          "runtime_distribution_notice_complete": false,
-          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+          "runtime_distribution_notice_complete": true,
+          "recovery": "Include the exact complete publisher notice with every original source distribution. Preserve current Git ref/subpath/branch/selected revision; qualify native no-force binding and update-removal guard separately."
         }
       ],
-      "packages_without_notice_in_distribution": 39,
-      "live_packages_modified": false,
-      "distribution_owner_repaired": false
+      "packages_without_notice_in_distribution": 0,
+      "live_packages_modified": true,
+      "distribution_owner_repaired": true,
+      "packages_repaired": 39,
+      "package_change_scope": "Only complete original LICENSE additions; all existing procedure/resources/UI bytes, modes, versions,IDs,source bindings and selected deployments preserved.",
+      "accepted_at_utc": "2026-10-01T23:50:55.270855+00:00",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/live-original-native-maintenance-acceptance.json",
+      "original_native_update_removal_guard_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/native-public-update-notice-loss-refusal-acceptance.json",
+      "no_force_source_recovery_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/native-notice-source-recovery-acceptance.json",
+      "automatic_apply_or_force": "Not authorized or configured by this repair. Held-back notice removals must remain held until a complete licensed candidate and actual task/consumer acceptance are available.",
+      "source_rebind_recovery": "Before exposing a restored destination, verify every original file and the exact added LICENSE. Current native no-force set-source sees this notice as content_changed=true. Only the hash/mode-qualified added notice may be temporarily removed in an owned recovery phase; no-force native preview/apply must match the recorded selected revision and content_changed=false. Immediately restore the original notice and verify every final package/export/consumer byte and mode. On any mismatch, restore the notice and hold the binding. No reimport, force or database edits."
     },
-    "native_reader_contract": "Original native Hermes writer accepts the complete raw destination state, not a partial mapping; preserve unrelated values/comments/disabled/platform choice/modes. Match native Codex full canonical entry path and namespace; original JSONL fs/readFile can read the complete source even when a third-party parser cap rejects it. These are finite diagnostic constraints, not new runtime tools.",
+    "native_reader_contract": "Original native Hermes writer accepts the complete raw destination state, not a partial mapping; preserve unrelated values/comments/disabled/platform choice/modes. Match native Codex full canonical entry path and namespace; original JSONL fs/readFile can read the complete source even when a third-party parser cap rejects it. These are finite diagnostic constraints, not new runtime tools. Original Claude readFile returns null for permission-denied, missing or transport error. Canonical shared targets are within the library; normalized publisher parent compatibility paths also need their exact directory grant in an owned SDK fixture. Keep those test grants process-only. Native Codex/Claude consumer-alias .. references miss normalized parent paths; canonical source entry paths are accepted. File reads are not native model triggering or running-UI acceptance.",
     "native_reference_current_acceptance": {
       "consumer": "Hermes CLI and Desktop",
       "native_selected_canonical_packages": 128,
@@ -4038,6 +4453,24 @@
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json",
       "boundary": "Forward no-content-change live maintenance source; historical selected-main recovery remains distinct",
       "complete_current149_recovery_rerun": false
+    },
+    "publisher_notice_and_shared_source_repair": {
+      "at_utc": "2026-10-01T23:50:55.270855+00:00",
+      "user_scope": "39 complete original notices and 20 portable shared source files only",
+      "preserved_package_IDs": 149,
+      "preserved_explicit_links": 710,
+      "unchanged_Git_bindings": 61,
+      "unchanged_local_bindings": 88,
+      "complete_native_exports": 39,
+      "complete_native_export_files": 201,
+      "full_native_reads_per_primary_consumer": 223,
+      "shared_source_bytes": 249082,
+      "shared_resource_is_Skill": false,
+      "original_native_rollback_and_withdraw_restore_accepted": true,
+      "source_rebinding_requires_qualified_notice_handling": true,
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/live-original-native-maintenance-acceptance.json",
+      "runningUI_model_task_natural_trigger_crosshost_recovery": false,
+      "native_source_backup_commit": "8cd78582a69cf1593041f862cb288d005f19f4e6"
     }
   },
   "package_mode_recovery": [
