@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T09:05:51.084825+00:00",
-  "library_head_before_snapshot": "4063614d827f33c202739229e7944e452f77b14d",
+  "captured_at_utc": "2026-10-01T11:14:24.764119+00:00",
+  "library_head_before_snapshot": "50dfe14107760e6b8c8147b63950518e8d5f17b6",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -722,6 +722,21 @@
         "branch": "v0.2.0",
         "selected_revision": "f0351844eb43c2f211fd87a80d4d0d5e742a7b9c"
       }
+    },
+    {
+      "id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+      "name": "manage-skills",
+      "agents": [
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/xingkongliang/skills-manager/tree/main/skills/manage-skills",
+        "subpath": "skills/manage-skills",
+        "branch": "main",
+        "selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a"
+      },
+      "source_boundary": "Original native GUI/manage-skills setup from a concurrent human/foreign operation; exact full package captured, not this task's new-source install."
     },
     {
       "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
@@ -1604,6 +1619,7 @@
         "~/.skills-manager/external/library-0e7f75ac1f/skills/issue-gardener",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/knowledge-distillation-writer",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/local-provenance-index",
+        "~/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/manual-csv-lane",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/market-data-contract-test",
         "~/.skills-manager/external/library-0e7f75ac1f/skills/mcp-builder",
@@ -1657,10 +1673,10 @@
       "native_writer": "hermes_cli.config.atomic_config_write; merge exact raw native config without reading/transferring .env, resolving credentials or replacing unrelated fields",
       "reason": "Native index follows links but Dashboard _find_skill uses Path.rglob and skips package-directory links. Exact selected canonical package references restore complete content without altering the active catalog, exposing unselected/future additions or copying packages.",
       "acceptance": {
-        "selected_full_entry_reads": 86,
-        "enabled_names_preserved": 147,
+        "selected_full_entry_reads": 87,
+        "enabled_names_preserved": 150,
         "exact_live_native_lookup": true,
-        "original_GET_handler_test": "Earlier original GET-handler test covers the prior 78; current new 8 tested through exact native CLI and Dashboard content lookup",
+        "original_GET_handler_test": "Earlier original GET handler scope remains historical; all87 current selected full files resolve through actual installed CLI/Dashboard lookup owners.",
         "live_ui_model_not_tested": true
       },
       "recovery": "Resolve destination HOME/library first. Preserve destination native source and disabled choices. Dry-run, execute isolated reader and native config roundtrip/rollback, then change only those fields and repeat exact consumer acceptance.",
@@ -1750,7 +1766,8 @@
         "cc7a1808-f812-49d7-b86b-22c0a5268f25",
         "2798114b-8714-4106-80fd-d1e98b89906e",
         "59ce281d-695c-415d-b49c-f29c71acb1b4",
-        "42d9097e-5b76-437f-87a8-b053c015151d"
+        "42d9097e-5b76-437f-87a8-b053c015151d",
+        "1d86f12d-8bc9-4498-a35c-bd5f336b972e"
       ],
       "preserved_native_external_dirs": [
         {
@@ -1800,6 +1817,16 @@
         "native_writer_comment_mode_unrelated_settings_preserved": true,
         "isolated_exact_rollback": true,
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/native-hermes-live-reference-acceptance.json"
+      },
+      "native_gui_addition_2026_10_01": {
+        "selected_package": "manage-skills",
+        "source_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
+        "selected_complete_packages": 87,
+        "native_reference_total": 89,
+        "complete_CLI_Dashboard_file_reads": 892,
+        "native_index_names_unchanged": true,
+        "native_serializer_scope": "Two unrelated lines were re-spelled by original YAML serializer without loaded-value changes; raw config byte-preservation is not claimed",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/central-manager-comparison/native-manage-skills-Hermes-live-reference-acceptance.json"
       }
     },
     {
@@ -1866,42 +1893,6 @@
       },
       "alternative_existing_setting_file": "~/.config/opencode/opencode.jsonc",
       "config_selection_boundary": "The first path is the captured source owner. On a destination, resolve its actual selected native JSON/JSONC path before recovery and edit only that existing file. Do not create both filenames or alter project-native overrides."
-    },
-    {
-      "consumer": "SkillsGate Desktop",
-      "native_version_at_acceptance": "0.7.3",
-      "setting_file": "~/.skillsgate/skillsgate.db (native Scan Sources UI-owned; metadata reads only)",
-      "key": "scan.customPaths",
-      "value": [
-        "~/.skills-manager/external/library-0e7f75ac1f/skills",
-        "~/projects/agent-memory/skills/local-mem0-memory",
-        "~/plugins/episodic-memory/skills/remembering-conversations"
-      ],
-      "purpose": "Register existing canonical Skill read roots; not another package source, deployment owner or permission to edit packages",
-      "destination_resolution": "Resolve destination HOME, native Manager repo status and a real managed package link to the actual physical library. Resolve both optional foreign package roots through their existing native memory/plugin owners. Recorded paths are this snapshot, not portable hardcoded runtime values; do not create a missing source merely to match them.",
-      "merge_policy": "Read current native settings metadata and preview exact additions before mutation. Through native Scan Sources UI only, merge the resolved existing Skill roots while preserving unrelated roots and current agents.active, install.defaultAgents and sync.mirrorAgents choices. No HOME/parent-library registration, reimport, mirror, copy, database/config transplant or vendor patch.",
-      "reason": "Cached records restore canonical paths outside ordinary Agent roots. Original isSkillPathAllowed denies them unless custom scan roots include their actual source; renderer misleadingly reports possibly missing SKILL.md.",
-      "acceptance": {
-        "persisted_roots": 3,
-        "cached_entries": 109,
-        "complete_original_body_reads": 109,
-        "complete_original_supporting_UTF8_reads": 1385,
-        "reader_scope": "Unchanged installed validator/body/list/supporting-read handlers in explicit read-only dependency context, not full live-App catalog test",
-        "actual_running_UI_cases": [
-          "hindsight-coding-agent",
-          "accessibility-audit (complete procedure and LICENSE preview)",
-          "agent-handoff-packet"
-        ],
-        "App_archive_and_main_hashes_preserved": true,
-        "native106_IDs_sources_selections_and379_actual_links_preserved": true,
-        "foreign21_native_projections_preserved": true
-      },
-      "rollback_policy": "After exact preview, remove only the root additions owned by this repair through native Scan Sources UI. Preserve preexisting/concurrent roots and Agent/default/mirror choices. Verify persisted paths and original reader negative/positive scope; never reset the whole settings store.",
-      "concurrent_settings_boundary": "Cursor was concurrently added to sync.mirrorAgents. Preserve current user/foreign choices; do not restore the older receipt or claim mirror selection was unchanged.",
-      "write_safety_boundary": "Existing SkillsGate install/update/remove/mirror admission remains held; read repair does not qualify write operations.",
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/skillsgate-content-read-repair/repair-acceptance.json",
-      "evidence_sha256": "561c254065f6e2b3d5187533ed7fa0064eaad7ece8d41b86eba53c19aafdd27a",
-      "limits": "Only named running-UI panes tested; no all-Agent live UI/model/natural-trigger, Hindsight memory wiring or cross-host/offsite recovery claim."
     }
   ],
   "default_library_recovery": {
@@ -2042,13 +2033,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2079,13 +2079,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2116,13 +2125,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "local-mem0-memory",
@@ -2132,13 +2150,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2169,13 +2196,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2206,13 +2242,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2243,13 +2288,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2280,13 +2334,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2317,13 +2380,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2354,13 +2426,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2391,13 +2472,22 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
+          "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+          "bytes": 3126,
+          "mode": "0644"
+        }
+      },
+      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "previous_source_files_snapshot": {
+        "SKILL.md": {
           "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
           "bytes": 2699,
           "mode": "0644"
         }
       },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+      "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback."
     },
     {
       "name": "remembering-conversations",
@@ -2421,7 +2511,7 @@
       "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
     }
   ],
-  "count_boundary": "106 central packages and 379 unique explicit Manager links; 1,095 maintained package-source files. Foreign native memory/plugin projections separately classified; historical full 1,058-file recovery plus individually accepted deltas, not fresh full 1,095-file restore.",
+  "count_boundary": "107 central full packages and 380 explicit Manager links across16 target keys;1,096 tracked package-source files. Original GUI-selected manage-skills is Hermes-only. Runtime/catalog/natural tasks and native foreign exceptions remain separate.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2440,11 +2530,11 @@
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
     "source_snapshot_commit": "b5d05c7532ebe752717e488051ba43811c5e4339",
-    "library_snapshot_before_this_map": "4063614d827f33c202739229e7944e452f77b14d",
+    "library_snapshot_before_this_map": "50dfe14107760e6b8c8147b63950518e8d5f17b6",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
     "official_npm_source_packages": 1,
-    "git_source_packages": 20,
+    "git_source_packages": 21,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -2478,12 +2568,66 @@
         "skill_ids": []
       }
     ],
-    "selection_boundary": "Current original Default is the only preset and has no memberships. Explicit 379 deployment pairs are independent and restored by existing skills[].agents. Do not add those pairs to the empty preset or invoke legacy apply to rebuild them.",
+    "selection_boundary": "Current original Default is the only preset and has no memberships. All380 explicit deployment pairs are independent and recovered by skills[].agents; never add them to Default or invoke legacy apply to rebuild them.",
     "empty_membership_directory": ".skills-manager/scenario-skills",
     "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
     "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",
     "multiple_preset_boundary": "If several presets later exist, this record is selection intent, not automatic activation. Preview the recorded preset and all deployment effects before native selection. Never use exclusive apply blindly or write active_scenario/source rows directly.",
     "source_fidelity": "Validate the complete clone bytes and actual file modes, including restrictive mode records; Git archive modes are not this host source modes. Do not reset or patch a publisher package to turn a mode verifier green.",
     "recovery_scope": "Original current same-Mac preset ID/empty membership was restored in original native isolation. Cross-host/offsite credentials, native Agent settings, running UI and task benefit remain separate unproved requirements."
+  },
+  "retired_native_reference_recovery": [
+    {
+      "consumer": "SkillsGate Desktop",
+      "retired_at_utc": "2026-10-01T11:14:24.764119+00:00",
+      "status": "Original app and exact app-owned state roots removed from active paths, recoverable in ordinary Trash; do not restore automatically",
+      "reason": "User asked to retire if no demonstrated unique task value;0 remote servers/remote skills/favorites",
+      "historical_recipe": {
+        "consumer": "SkillsGate Desktop",
+        "native_version_at_acceptance": "0.7.3",
+        "setting_file": "~/.skillsgate/skillsgate.db (native Scan Sources UI-owned; metadata reads only)",
+        "key": "scan.customPaths",
+        "value": [
+          "~/.skills-manager/external/library-0e7f75ac1f/skills",
+          "~/projects/agent-memory/skills/local-mem0-memory",
+          "~/plugins/episodic-memory/skills/remembering-conversations"
+        ],
+        "purpose": "Register existing canonical Skill read roots; not another package source, deployment owner or permission to edit packages",
+        "destination_resolution": "Resolve destination HOME, native Manager repo status and a real managed package link to the actual physical library. Resolve both optional foreign package roots through their existing native memory/plugin owners. Recorded paths are this snapshot, not portable hardcoded runtime values; do not create a missing source merely to match them.",
+        "merge_policy": "Read current native settings metadata and preview exact additions before mutation. Through native Scan Sources UI only, merge the resolved existing Skill roots while preserving unrelated roots and current agents.active, install.defaultAgents and sync.mirrorAgents choices. No HOME/parent-library registration, reimport, mirror, copy, database/config transplant or vendor patch.",
+        "reason": "Cached records restore canonical paths outside ordinary Agent roots. Original isSkillPathAllowed denies them unless custom scan roots include their actual source; renderer misleadingly reports possibly missing SKILL.md.",
+        "acceptance": {
+          "persisted_roots": 3,
+          "cached_entries": 109,
+          "complete_original_body_reads": 109,
+          "complete_original_supporting_UTF8_reads": 1385,
+          "reader_scope": "Unchanged installed validator/body/list/supporting-read handlers in explicit read-only dependency context, not full live-App catalog test",
+          "actual_running_UI_cases": [
+            "hindsight-coding-agent",
+            "accessibility-audit (complete procedure and LICENSE preview)",
+            "agent-handoff-packet"
+          ],
+          "App_archive_and_main_hashes_preserved": true,
+          "native106_IDs_sources_selections_and379_actual_links_preserved": true,
+          "foreign21_native_projections_preserved": true
+        },
+        "rollback_policy": "After exact preview, remove only the root additions owned by this repair through native Scan Sources UI. Preserve preexisting/concurrent roots and Agent/default/mirror choices. Verify persisted paths and original reader negative/positive scope; never reset the whole settings store.",
+        "concurrent_settings_boundary": "Cursor was concurrently added to sync.mirrorAgents. Preserve current user/foreign choices; do not restore the older receipt or claim mirror selection was unchanged.",
+        "write_safety_boundary": "Existing SkillsGate install/update/remove/mirror admission remains held; read repair does not qualify write operations.",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/skillsgate-content-read-repair/repair-acceptance.json",
+        "evidence_sha256": "561c254065f6e2b3d5187533ed7fa0064eaad7ece8d41b86eba53c19aafdd27a",
+        "limits": "Only named running-UI panes tested; no all-Agent live UI/model/natural-trigger, Hindsight memory wiring or cross-host/offsite recovery claim."
+      },
+      "retirement_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/central-manager-comparison/SkillsGate-retirement-acceptance.json"
+    }
+  ],
+  "native_GUI_recovery": {
+    "owner": "Original Homebrew Skills Manager GUI1.40.2 and native CLI bridge",
+    "app": "/Applications/skills-manager.app",
+    "native_bridge": "~/.skills-manager/bin/skills-manager-cli",
+    "native_bridge_version": "~/.skills-manager/bin/.version",
+    "user_selected_auto_backup": "on",
+    "automatic_setting_boundary": "The user/another operation re-enabled native automatic backup after this task turned it off. Preserve current on choice; not a new scheduler, and do not export/replicate credentials.",
+    "restoration": "Resolve destination HOME/install owner, native repo config, current library and selected sources/targets separately; do not copy this host DB or secrets."
   }
 }
