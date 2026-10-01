@@ -3736,7 +3736,9 @@
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/current149-recovery-acceptance.json",
       "evidence_sha256": "cb9d8f57809863c4782531f1b6b5506eb1d7e589b18c222628506b8775657c7f",
       "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/housekeeping-acceptance.json",
-      "scope": "Original native same-Mac source/link/read/withdraw/restore qualification; runtime dependencies, original GUI custom setup, live consumer settings, model tasks and independent-host recovery remain separate."
+      "scope": "Original native same-Mac source/link/read/withdraw/restore qualification; runtime dependencies, original GUI custom setup, live consumer settings, model tasks and independent-host recovery remain separate.",
+      "historical_snapshot_only": true,
+      "later_current_stable_source_transition": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json"
     },
     "parent_resource_recovery": {
       "purpose": "Complete original resources currently outside the library Git root; exact source dependency metadata, not a second source runtime or installer",
