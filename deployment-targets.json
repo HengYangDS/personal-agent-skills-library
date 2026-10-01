@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T11:57:10.877116+00:00",
-  "library_head_before_snapshot": "50dfe14107760e6b8c8147b63950518e8d5f17b6",
+  "captured_at_utc": "2026-10-01T12:11:50.431750+00:00",
+  "library_head_before_snapshot": "90bc76508da491fb42d4eb4be7f43c42babe4626",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2519,7 +2519,7 @@
       "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
     }
   ],
-  "count_boundary": "107 central full packages and 380 explicit Manager links across16 target keys;1,096 tracked package-source files. Original GUI-selected manage-skills is Hermes-only. Runtime/catalog/natural tasks and native foreign exceptions remain separate.",
+  "count_boundary": "107 central full packages and 380 explicit Manager links across 16 target keys; 1,099 package-source files after the full handoff workflow repair. Original GUI-selected manage-skills remains Hermes-only. Reader/runtime/natural task and native exception claims stay separate.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2565,6 +2565,23 @@
       "full380_native_recovery_complete": false,
       "no_live_SQLite_configuration_credential_or_model_transfer": true,
       "evidence_scope": "Same-Mac remote-clone native CLI rebind/deploy/read/rollback only; original custom registration, native exceptions, running UI, natural tasks and cross-host recovery remain unproved."
+    },
+    "package_delta_after_rehearsal": {
+      "package": "agent-handoff-packet",
+      "package_id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
+      "source_relative_path": "skills/agent-handoff-packet",
+      "stable_publisher": "EveryInc/compound-engineering-plugin compound-engineering-v3.30.1, 0bad48863a53a9eb0c996dbf0a6d2bfe243c9689",
+      "old_files": 1,
+      "current_files": 4,
+      "current_package_source_files": 1099,
+      "actual_sameID_update_native_full_read_rollback": true,
+      "full_catalog_recovery_rerun": false,
+      "selection_unchanged": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "natural_trigger_running_UI_or_independent_superiority": false
     }
   },
   "package_mode_recovery": [
