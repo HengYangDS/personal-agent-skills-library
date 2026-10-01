@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T07:38:51.491116+00:00",
-  "library_head_before_snapshot": "bebb7a30f50c014a6585ca5180c75f0481489da6",
+  "captured_at_utc": "2026-10-01T08:05:52.707348+00:00",
+  "library_head_before_snapshot": "7263f3a7b3071f27b21311f0d175a305ee197e10",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1999,13 +1999,7 @@
       "disposition": "Preserved current exact link; no new admission or task benefit inferred."
     }
   ],
-  "count_boundary": {
-    "central_packages": 106,
-    "explicit_manager_links": 379,
-    "unique_known_native_hindsight_projections": 4,
-    "native_gitlab_export_packages": 3,
-    "not_runtime_acceptance": "Discovery/task acceptance and cross-agent compatibility are not these deployment counts."
-  },
+  "count_boundary": "106 maintained packages and 379 unique explicit native links; 1,088 tracked package-source files. Complete source/read/rollback deltas supplement historical full 1,058-file base, not a fresh full 1,088-file recovery.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2023,8 +2017,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "7896ba6893fe60df72af9531daeb1b77a99ee848",
-    "library_snapshot_before_this_map": "bebb7a30f50c014a6585ca5180c75f0481489da6",
+    "source_snapshot_commit": "e7e536cea9a4692c8b747591477cd09e52d514c9",
+    "library_snapshot_before_this_map": "7263f3a7b3071f27b21311f0d175a305ee197e10",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
     "official_npm_source_packages": 1,

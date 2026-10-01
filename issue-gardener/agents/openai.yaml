@@ -1,4 +1,4 @@
 interface:
   display_name: "Issue Gardener"
-  short_description: "Triage issue queues"
-  default_prompt: "Triage these issues and propose next actions."
+  short_description: "Draft evidence-backed issues and triage"
+  default_prompt: "Use $issue-gardener to triage these issues and draft evidence-backed next actions."
