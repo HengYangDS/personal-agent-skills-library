@@ -1782,5 +1782,28 @@
       "sha256": "803c172cf18e8703d944b4ed3254df9430dbe0a72fb201733c85afa7aedfa989",
       "git_blob": "9fc7f4a62e70bb9e09adc138e0aefe7c8e533323"
     }
-  ]
+  ],
+  "preset_recovery": {
+    "purpose": "Portable native preset recovery metadata; existing Manager commands and tracked sync metadata remain owners, not an extra preset controller.",
+    "captured_at_utc": "2026-10-01T01:32:37.826974+00:00",
+    "native_cli": "1.40.2",
+    "active_preset_id": "4d7f9850-680c-4482-80d0-d752df3a3c6f",
+    "presets": [
+      {
+        "id": "4d7f9850-680c-4482-80d0-d752df3a3c6f",
+        "name": "Default",
+        "description": "Default startup scenario",
+        "icon": null,
+        "sort_order": 0,
+        "skill_ids": []
+      }
+    ],
+    "selection_boundary": "Current original Default is the only preset and has no memberships. Explicit 356 deployment pairs are independent and restored by existing skills[].agents. Do not add those pairs to the empty preset or invoke legacy apply to rebuild them.",
+    "empty_membership_directory": ".skills-manager/scenario-skills",
+    "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
+    "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",
+    "multiple_preset_boundary": "If several presets later exist, this record is selection intent, not automatic activation. Preview the recorded preset and all deployment effects before native selection. Never use exclusive apply blindly or write active_scenario/source rows directly.",
+    "source_fidelity": "Validate the complete clone bytes and actual file modes, including restrictive mode records; Git archive modes are not this host source modes. Do not reset or patch a publisher package to turn a mode verifier green.",
+    "recovery_scope": "Original current same-Mac preset ID/empty membership was restored in original native isolation. Cross-host/offsite credentials, native Agent settings, running UI and task benefit remain separate unproved requirements."
+  }
 }
