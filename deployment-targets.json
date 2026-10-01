@@ -2023,7 +2023,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "3f8f3638f28a3204db3365f13bea11670387f9ad",
+    "source_snapshot_commit": "ccc9890a768db1ce4ea4f34ebc8d40e56c674f6b",
     "library_snapshot_before_this_map": "b7cf58d8d6d5402845916ba23515b08704c0998f",
     "local_source_packages": 86,
     "versioned_local_source_packages": 85,
