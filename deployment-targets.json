@@ -1601,7 +1601,102 @@
         "cc7a1808-f812-49d7-b86b-22c0a5268f25",
         "2798114b-8714-4106-80fd-d1e98b89906e",
         "59ce281d-695c-415d-b49c-f29c71acb1b4"
-      ]
+      ],
+      "preserved_native_external_dirs": [
+        {
+          "path": "~/.agents/skills",
+          "owner": "Existing official Hindsight native shared projection",
+          "recovery": "Restore the existing native projection through its official owner after the complete package is available. Never alias or expose the whole central library."
+        },
+        {
+          "path": "~/.omh/skills",
+          "owner": "Official Oh My Hermes native package owner",
+          "recovery": "Restore the native complete package through its original installation owner; do not copy or rename it into the central library."
+        }
+      ],
+      "merge_policy": "Resolve destination HOME and actual library first. Keep existing destination external roots and disabled/platform_disabled/create_dir/nudge settings. Merge only the recorded selected central package directories and preserved native-owner references; deduplicate resolved paths. Do not replace the skills mapping or include the whole library. Refuse changed/unreadable/malformed destination configuration and missing package/owner prerequisites before write.",
+      "rollback_policy": "Retain exact readable destination preimage and mode, rehearse original atomic_config_write restore and native readers, then verify complete bytes/mode and unrelated settings. No source credentials, model, .env or database transfer.",
+      "skills_only_recovery_acceptance": {
+        "source_selected_paths": 78,
+        "source_native_extra_roots": 2,
+        "source_reference_total": 80,
+        "isolated_destination_existing_extra_preserved": true,
+        "native_Dashboard_complete_entry_reads": 78,
+        "native_extra_entry_reads": 11,
+        "isolated_index_names_preserved": 88,
+        "destination_disabled_and_platform_disabled_preserved": true,
+        "native_and_exact_preimage_rollback_passed": true,
+        "malformed_destination_native_writer_refused": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/Hermes-settings-recovery-acceptance.json",
+        "live_config_changes": 0,
+        "model_tasks": 0,
+        "scope": "Original native writer/config/readers in a synthetic destination profile, not live UI/model tasks, full native settings or cross-host/offsite disaster recovery."
+      }
+    },
+    {
+      "consumer": "OpenCode CLI",
+      "setting_file": "~/.config/opencode/opencode.json",
+      "key": "permission.skill",
+      "value": {
+        "*": "deny",
+        "customize-opencode": "allow",
+        "agent-reach": "allow",
+        "archify": "allow",
+        "codebase-design": "allow",
+        "domain-modeling": "allow",
+        "find-skills": "allow",
+        "grill-me": "allow"
+      },
+      "projected_package_ids": [
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "8e457245-adb8-46fc-9d1a-7f32136804dc",
+        "654e9c47-19fb-471f-b819-3400d5bec4e4",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "c8187960-7577-494e-b4b8-58902ae67968",
+        "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+        "0484b15d-7b3f-4837-9606-0dfa358cc806",
+        "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+        "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+        "36f8c297-51ff-4e0b-84a7-f443dbacdfff"
+      ],
+      "allowed_projected_package_names": [
+        "agent-reach",
+        "archify",
+        "codebase-design",
+        "domain-modeling",
+        "find-skills",
+        "grill-me"
+      ],
+      "denied_projected_package_names": [
+        "hindsight-coding-agent",
+        "i-have-adhd",
+        "open-code-review",
+        "open-code-review-delegate"
+      ],
+      "native_builtin_allowed_names": [
+        "customize-opencode"
+      ],
+      "owner": "OpenCode native permission policy, separate from Manager deployed_to projections",
+      "native_writer": "Installed jsonc-parser modify/applyEdits on [permission, skill] for an existing JSONC destination; standard JSON parser/writer for an existing JSON destination. Preserve the destination owner, exact preimage/mode/comments, unrelated settings and native precedence.",
+      "merge_policy": "Preview exact source/target mapping and caller-approved native Skill policy. Do not derive allows from projected_package_ids, create a competing config filename, copy source models/credentials, or override explicit destination restrictions. An exact restore is not authority to expand another destination policy. Verify the exact project config because it can override this global setting.",
+      "rollback_policy": "Restore the exact destination preimage/mode, then original debug config/debug agent build. Preserve existing config selection and permissions; do not migrate the whole source config.",
+      "acceptance": {
+        "native_version": "1.18.33",
+        "complete_projected_body_reads": 10,
+        "native_frontmatter_separate": true,
+        "deny_all_baseline_tools_skill": false,
+        "restored_tools_skill": true,
+        "native_ordered_allow_deny_rules_match": true,
+        "four_denied_projected_packages_preserved": true,
+        "unrelated_models_settings_comment_and_0600_mode_preserved": true,
+        "rollback_exact_bytes_and_native_effective_deny_all": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/OpenCode-settings-recovery-acceptance.json",
+        "live_config_changes": 0,
+        "model_tasks": 0,
+        "scope": "Original native effective configuration and ordered permission/tool exposure, not repeated actual Skill-tool calls, natural triggering or comparative task benefit."
+      },
+      "alternative_existing_setting_file": "~/.config/opencode/opencode.jsonc",
+      "config_selection_boundary": "The first path is the captured source owner. On a destination, resolve its actual selected native JSON/JSONC path before recovery and edit only that existing file. Do not create both filenames or alter project-native overrides."
     }
   ],
   "default_library_recovery": {
