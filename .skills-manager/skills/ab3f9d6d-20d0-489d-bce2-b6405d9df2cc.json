@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
+  "path": "observability-and-instrumentation",
+  "path_key": "observability-and-instrumentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

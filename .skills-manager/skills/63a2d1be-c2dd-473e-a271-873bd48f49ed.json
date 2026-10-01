@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63a2d1be-c2dd-473e-a271-873bd48f49ed",
+  "path": "git-workflow-and-versioning",
+  "path_key": "git-workflow-and-versioning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2903797-af14-4c1c-a1b0-07b8aebfcd57",
+  "path": "write-swift",
+  "path_key": "write-swift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

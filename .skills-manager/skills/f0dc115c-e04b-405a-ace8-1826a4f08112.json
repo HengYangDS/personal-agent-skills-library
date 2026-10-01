@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
+  "path": "frontend-ui-engineering",
+  "path_key": "frontend-ui-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

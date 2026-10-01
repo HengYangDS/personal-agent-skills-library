@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a982f30d-38bd-4473-8d46-797c36cc3320",
+  "path": "interview-me",
+  "path_key": "interview-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

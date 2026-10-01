@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
+  "path": "pick-ui-library",
+  "path_key": "pick-ui-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

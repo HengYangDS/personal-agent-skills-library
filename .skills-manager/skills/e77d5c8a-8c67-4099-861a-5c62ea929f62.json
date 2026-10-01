@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+  "path": "code-simplification",
+  "path_key": "code-simplification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

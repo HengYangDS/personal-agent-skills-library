@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+  "path": "idea-refine",
+  "path_key": "idea-refine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

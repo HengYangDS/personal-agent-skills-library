@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
+  "path": "doubt-driven-development",
+  "path_key": "doubt-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

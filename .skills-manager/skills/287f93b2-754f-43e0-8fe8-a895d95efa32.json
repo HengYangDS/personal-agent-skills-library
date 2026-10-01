@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
+  "path": "animate",
+  "path_key": "animate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

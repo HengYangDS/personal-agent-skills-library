@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c93d5026-175a-4371-88e6-9721ad2968a7",
+  "path": "code-review-and-quality",
+  "path_key": "code-review-and-quality",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

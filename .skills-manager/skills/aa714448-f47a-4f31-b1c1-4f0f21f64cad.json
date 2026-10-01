@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+  "path": "documentation-and-adrs",
+  "path_key": "documentation-and-adrs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

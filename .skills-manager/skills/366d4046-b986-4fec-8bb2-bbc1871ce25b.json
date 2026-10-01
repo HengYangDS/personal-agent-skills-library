@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "366d4046-b986-4fec-8bb2-bbc1871ce25b",
+  "path": "animate-expo",
+  "path_key": "animate-expo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
