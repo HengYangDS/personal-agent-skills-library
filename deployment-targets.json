@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T15:45:50.866590+00:00",
-  "library_head_before_snapshot": "ebb35ed241f1bf503da7d6ed357208b60077d4a9",
+  "captured_at_utc": "2026-10-01T18:04:45.697436+00:00",
+  "library_head_before_snapshot": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -85,6 +85,90 @@
       }
     },
     {
+      "id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
+      "name": "animate",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/animate",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
+      "id": "366d4046-b986-4fec-8bb2-bbc1871ce25b",
+      "name": "animate-expo",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/animate-expo",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
+      "id": "7d80cd7b-0e68-4d6c-9c67-7221f7b7c965",
+      "name": "animation-vocabulary",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/animation-vocabulary",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
+      "id": "5fbca808-7b15-4320-aa40-b93ca4530bf0",
+      "name": "api-and-interface-design",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/api-and-interface-design",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
       "name": "api-contract-tester",
       "agents": [
@@ -111,6 +195,27 @@
       }
     },
     {
+      "id": "6c653449-4a8f-46d4-a0f9-b41b5b3de3db",
+      "name": "apple-design",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/apple-design",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
       "id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
       "name": "archify",
       "agents": [
@@ -132,6 +237,27 @@
       }
     },
     {
+      "id": "ec2494b1-8b8c-4b7f-8652-1acbb3a4c167",
+      "name": "ask-sonner",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/ask-sonner",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
       "id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
       "name": "automation-governance",
       "agents": [
@@ -142,6 +268,48 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/automation-governance"
+      }
+    },
+    {
+      "id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+      "name": "birdview",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/Qiuner/birdview/tree/v0.3.1",
+        "subpath": null,
+        "branch": "v0.3.1",
+        "selected_revision": "a9e6c60f30b02fbb5aedbc64b2d4b49c89a5fdb7"
+      }
+    },
+    {
+      "id": "5eca554b-dcc7-47a3-a96f-d329766d23dc",
+      "name": "browser-testing-with-devtools",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/browser-testing-with-devtools",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -181,6 +349,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/changelog-miner"
+      }
+    },
+    {
+      "id": "fc8caecf-682a-48ba-934a-9934d163c081",
+      "name": "ci-cd-and-automation",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/ci-cd-and-automation",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -229,6 +418,48 @@
       }
     },
     {
+      "id": "c93d5026-175a-4371-88e6-9721ad2968a7",
+      "name": "code-review-and-quality",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/code-review-and-quality",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+      "name": "code-simplification",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/code-simplification",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
       "name": "codebase-design",
       "agents": [
@@ -265,6 +496,48 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/config-doctor"
+      }
+    },
+    {
+      "id": "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+      "name": "constraint-driven-development",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/constraint-driven-development",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "3580596c-84bd-46a0-a7e4-23d16e5fa500",
+      "name": "context-engineering",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/context-engineering",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -318,6 +591,27 @@
       }
     },
     {
+      "id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+      "name": "debugging-and-error-recovery",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/debugging-and-error-recovery",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "5cf4526d-f377-4d0c-9759-438c19276cc2",
       "name": "decision-log",
       "agents": [
@@ -358,6 +652,27 @@
       }
     },
     {
+      "id": "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
+      "name": "deprecation-and-migration",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/deprecation-and-migration",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
       "name": "design-sync",
       "agents": [
@@ -381,6 +696,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/docs-whisperer"
+      }
+    },
+    {
+      "id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+      "name": "documentation-and-adrs",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/documentation-and-adrs",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -410,6 +746,48 @@
       }
     },
     {
+      "id": "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
+      "name": "doubt-driven-development",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/doubt-driven-development",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
+      "name": "emil-design-eng",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/emil-design-eng",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
       "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
       "name": "evidence-auditor",
       "agents": [
@@ -420,6 +798,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/evidence-auditor"
+      }
+    },
+    {
+      "id": "34cc7d7a-c162-4924-935c-8398ba00671a",
+      "name": "find-animation-opportunities",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/find-animation-opportunities",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
       }
     },
     {
@@ -473,6 +872,27 @@
       }
     },
     {
+      "id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
+      "name": "frontend-ui-engineering",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/frontend-ui-engineering",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
       "name": "gh-address-comments",
       "agents": [
@@ -483,6 +903,48 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/gh-address-comments"
+      }
+    },
+    {
+      "id": "63a2d1be-c2dd-473e-a271-873bd48f49ed",
+      "name": "git-workflow-and-versioning",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/git-workflow-and-versioning",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
+      "name": "gpt-image-2-style-library",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/freestylefly/awesome-gpt-image-2",
+        "subpath": "agents/skills/gpt-image-2-style-library",
+        "branch": null,
+        "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4"
       }
     },
     {
@@ -501,6 +963,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/grill-me"
+      }
+    },
+    {
+      "id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+      "name": "hallmark",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/Nutlope/hallmark",
+        "subpath": "skills/hallmark",
+        "branch": null,
+        "selected_revision": "13ac0ec7e148655948100b6396439e481361d690"
       }
     },
     {
@@ -595,6 +1078,48 @@
       }
     },
     {
+      "id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+      "name": "idea-refine",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/idea-refine",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "1373fef8-317e-4130-835b-b317a06b5f23",
+      "name": "improve-animations",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/improve-animations",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
       "id": "ab975519-debc-4602-8db5-2a124d4630c6",
       "name": "improve-codebase-architecture",
       "agents": [],
@@ -630,6 +1155,27 @@
       }
     },
     {
+      "id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
+      "name": "incremental-implementation",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/incremental-implementation",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
       "name": "internal-comms",
       "agents": [
@@ -643,6 +1189,27 @@
         "subpath": "skills/internal-comms",
         "branch": "main",
         "selected_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
+      }
+    },
+    {
+      "id": "a982f30d-38bd-4473-8d46-797c36cc3320",
+      "name": "interview-me",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/interview-me",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -735,8 +1302,7 @@
         "subpath": "skills/manage-skills",
         "branch": "main",
         "selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a"
-      },
-      "source_boundary": "Original native GUI/manage-skills setup from a concurrent human/foreign operation; exact full package captured, not this task's new-source install."
+      }
     },
     {
       "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
@@ -863,6 +1429,27 @@
       }
     },
     {
+      "id": "fae0be56-0fe2-4239-871c-6f2152391432",
+      "name": "mobile-native",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/mobile-native",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
       "id": "3db6fae4-5350-440a-910a-366bed1a0602",
       "name": "nightly-runner",
       "agents": [
@@ -921,6 +1508,27 @@
         "subpath": "skills/.curated/notion-spec-to-implementation",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
+      }
+    },
+    {
+      "id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
+      "name": "observability-and-instrumentation",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/observability-and-instrumentation",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -1011,6 +1619,34 @@
       }
     },
     {
+      "id": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+      "name": "openmontage",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "local",
+        "native_toolkit": {
+          "repository": "https://github.com/calesthio/OpenMontage",
+          "selected_revision": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+          "destination_relative_runtime_root": ".local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7",
+          "entry_relative_path": ".runtime/agent-skill",
+          "entry_sha256": "f1d01e16291b145fb047fda6713bfe43a294ab7f8dc8fd431264c13cdb3e6d80",
+          "entry_origin": "Toolkit-generated local discovery entry, not a publisher-original self-contained Skill",
+          "recovery_boundary": "Resolve destination native toolkit through its existing installation owner and verify pinned full runtime/source plus current entry. The tracked entry can be retained before runtime recovery, but a standalone entry clone does not recreate the renderer/pipeline/provider/budget/settings.",
+          "source_archive_sha256": "d38f9507d7fd6f46ef23630539cbd4bbf3324a9e30f7fa30bcafb894b56dfc3a",
+          "original_source_manifest_scope": "Complete fixed official toolkit source inventory retained by its installation owner; this map is only Skill-entry/source-recovery metadata."
+        }
+      }
+    },
+    {
       "id": "cada786b-f74d-4764-abeb-1039e8466121",
       "name": "pdf",
       "agents": [
@@ -1023,6 +1659,69 @@
         "subpath": "skills/.curated/pdf",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
+      }
+    },
+    {
+      "id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+      "name": "performance-optimization",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/performance-optimization",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
+      "id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
+      "name": "pick-ui-library",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/pick-ui-library",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      }
+    },
+    {
+      "id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
+      "name": "planning-and-task-breakdown",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/planning-and-task-breakdown",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -1125,6 +1824,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/prompt-red-team"
+      }
+    },
+    {
+      "id": "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
+      "name": "prototype",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/prototype",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
       }
     },
     {
@@ -1337,6 +2057,27 @@
       }
     },
     {
+      "id": "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+      "name": "security-and-hardening",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/security-and-hardening",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
       "name": "security-best-practices",
       "agents": [
@@ -1392,6 +2133,27 @@
       }
     },
     {
+      "id": "abace1d4-0732-49eb-b99d-101d87dc9441",
+      "name": "shipping-and-launch",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/shipping-and-launch",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
       "name": "show-me",
       "agents": [
@@ -1414,6 +2176,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/skill-stack-doctor"
+      }
+    },
+    {
+      "id": "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
+      "name": "source-driven-development",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/source-driven-development",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -1443,6 +2226,27 @@
       }
     },
     {
+      "id": "8c782234-1c0c-412d-ad92-c20217d78929",
+      "name": "spec-driven-development",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/spec-driven-development",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
       "name": "technical-writing-architect",
       "agents": [
@@ -1464,6 +2268,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/terminal-sense"
+      }
+    },
+    {
+      "id": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
+      "name": "test-driven-development",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/test-driven-development",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
       }
     },
     {
@@ -1509,6 +2334,27 @@
       }
     },
     {
+      "id": "cda30d3f-86df-49a8-88a8-406959608fd7",
+      "name": "using-agent-skills",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/using-agent-skills",
+        "branch": null,
+        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+      }
+    },
+    {
       "id": "2798114b-8714-4106-80fd-d1e98b89906e",
       "name": "weekly-local-ops-sweep",
       "agents": [
@@ -1532,6 +2378,27 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/worktree-guardian"
+      }
+    },
+    {
+      "id": "c2903797-af14-4c1c-a1b0-07b8aebfcd57",
+      "name": "write-swift",
+      "agents": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/write-swift",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
       }
     },
     {
@@ -2587,7 +3454,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "108 central full packages and 382 explicit Manager links across 16 target keys; historical full107 recovery plus accepted source/install deltas is not a fresh full108 recovery or natural-task/UI claim.",
+  "count_boundary": "149 complete central packages and 710 exact explicit native Manager links across 16 target keys. This is current recovery metadata, not deployment. Original same-package recovery qualifies 696 built-in links; 14 custom GUI pairs, native settings/hook/export exceptions, source-parent/notices/runtime closure and model/UI/cross-host recovery remain separate.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2605,12 +3472,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "b5d05c7532ebe752717e488051ba43811c5e4339",
-    "library_snapshot_before_this_map": "50dfe14107760e6b8c8147b63950518e8d5f17b6",
-    "local_source_packages": 86,
-    "versioned_local_source_packages": 85,
+    "source_snapshot_commit": "5cf07610fe4c0880d8c7777e01453a574a0b4ce4",
+    "library_snapshot_before_this_map": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
+    "local_source_packages": 88,
+    "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
-    "git_source_packages": 21,
+    "git_source_packages": 61,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -2632,7 +3499,8 @@
       "custom_target_pairs_unrecovered": 14,
       "full380_native_recovery_complete": false,
       "no_live_SQLite_configuration_credential_or_model_transfer": true,
-      "evidence_scope": "Same-Mac remote-clone native CLI rebind/deploy/read/rollback only; original custom registration, native exceptions, running UI, natural tasks and cross-host recovery remain unproved."
+      "evidence_scope": "Same-Mac remote-clone native CLI rebind/deploy/read/rollback only; original custom registration, native exceptions, running UI, natural tasks and cross-host recovery remain unproved.",
+      "historical_snapshot_only": true
     },
     "package_delta_after_rehearsal": {
       "package": "agent-handoff-packet",
@@ -2671,7 +3539,323 @@
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/installed-reader-acceptance.json"
       }
     ],
-    "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment."
+    "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
+    "native_toolkit_entry_packages": 1,
+    "native_toolkit_restore": "For a native_toolkit local entry, resolve the destination runtime installation owner and immutable source. Only after complete source/runtime and entry hashes agree, rebind through native install --local <runtime>/<entry_relative_path> without --sync; do not copy host absolute paths, install another copy, or treat the entry as runtime recovery.",
+    "current149_original_native_recovery": {
+      "source_commit": "5cf07610fe4c0880d8c7777e01453a574a0b4ce4",
+      "library_commit": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
+      "package_IDs": 149,
+      "complete_regular_package_files_bytes_modes": 1446,
+      "native_unchanged_local_refs": 88,
+      "native_unchanged_exact_Git_refs": 60,
+      "moving_Git_ref_hold": {
+        "name": "manage-skills",
+        "selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
+        "observed_main_revision": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+        "source_content_unchanged": true,
+        "new_stable_candidate": "v1.40.2, 9e7f2cb7a84aca1af3473e2b3c5a947d807ade04; original no-force same-ID preview/apply/repeat passed in fixture only, not a live pin change"
+      },
+      "builtin_target_keys": 14,
+      "native_exact_restored_links": 696,
+      "current_live_links_preserved": 710,
+      "custom_original_GUI_pairs_unproved": 14,
+      "complete_native_source_file_reads": {
+        "Codex": 1358,
+        "Claude": 1236,
+        "Hermes_CLI_Dashboard": 1233
+      },
+      "full710_recovery_complete": false,
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/current149-recovery-acceptance.json",
+      "evidence_sha256": "cb9d8f57809863c4782531f1b6b5506eb1d7e589b18c222628506b8775657c7f",
+      "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/housekeeping-acceptance.json",
+      "scope": "Original native same-Mac source/link/read/withdraw/restore qualification; runtime dependencies, original GUI custom setup, live consumer settings, model tasks and independent-host recovery remain separate."
+    },
+    "parent_resource_recovery": {
+      "purpose": "Complete original resources currently outside the library Git root; exact source dependency metadata, not a second source runtime or installer",
+      "full_original_files": [
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/accessibility-checklist.md",
+          "relative_to_library_parent": "references/accessibility-checklist.md",
+          "git_blob": "c8c61e5f3d5a010a0d0ecb918bfaffe6c76fca78",
+          "sha256": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/definition-of-done.md",
+          "relative_to_library_parent": "references/definition-of-done.md",
+          "git_blob": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a",
+          "sha256": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/observability-checklist.md",
+          "relative_to_library_parent": "references/observability-checklist.md",
+          "git_blob": "ad40d7aa3fca5d2091fa45be234c14aee22c3588",
+          "sha256": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/orchestration-patterns.md",
+          "relative_to_library_parent": "references/orchestration-patterns.md",
+          "git_blob": "09cddd31d52a95be1d9bca814547d184b9945e44",
+          "sha256": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/performance-checklist.md",
+          "relative_to_library_parent": "references/performance-checklist.md",
+          "git_blob": "ba9744fe60dbe4f04f3f907029638d923158d7a2",
+          "sha256": "40f564d1e62341e277c01ba42c42d95264b9ef3b8e5a23249dc6e121a7e70067",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/security-checklist.md",
+          "relative_to_library_parent": "references/security-checklist.md",
+          "git_blob": "fc5e29b92c183fa69e0952b61a99761dc48b4c0b",
+          "sha256": "37774056502fe8970dcd2fd27dca5fa31f2a55232649fc3056c89c3af7d62755",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "source_path": "references/testing-patterns.md",
+          "relative_to_library_parent": "references/testing-patterns.md",
+          "git_blob": "bc96e271ad241ca567f06d21c6ecc001455b80f1",
+          "sha256": "f0bf05acd0edcadc27297ad5b74f104c8103ccfedba1a05cd6d6ae4af8364c56",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "docs/recipes.md",
+          "relative_to_library_parent": "docs/recipes.md",
+          "git_blob": "5cca1cc5bab91b1472deb1bae5b27951536cbfe8",
+          "sha256": "f7c732c49c698c103035fb0450a15385170a2db2c23075180890757524b5ee2c",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "docs/study-examples.md",
+          "relative_to_library_parent": "docs/study-examples.md",
+          "git_blob": "491477482ce3c3be695f7602484bd1603a1ddc21",
+          "sha256": "3cbbbc1e1515114e0e1cee6eb8534793539342f33ed074b0917ff378aac91616",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/css/tokens.css",
+          "relative_to_library_parent": "site/css/tokens.css",
+          "git_blob": "31c00b0b2dbd2763b4ed2ab7c26354a01ea0a5a1",
+          "sha256": "5418e4ee538f456af5112aaa59baa662f6c4209c5ff82161443683f0f848e0c7",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/03-maple-bakery/brief.md",
+          "relative_to_library_parent": "site/_tests/03-maple-bakery/brief.md",
+          "git_blob": "3cf9b86c216253d70d3fdc25b54bfc788d9c9a26",
+          "sha256": "bc7419a83a03f43a034becf8a00fa713d557ed128d1822ff117f9fd24aaf4359",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/03-maple-bakery/index.html",
+          "relative_to_library_parent": "site/_tests/03-maple-bakery/index.html",
+          "git_blob": "c66af06551ecb6aeeeb4aad8193e8b950418c4bb",
+          "sha256": "8217a9261f82152eb66a4b928c210e3c6c9cc024a3011d2d14fc6087a5b8048a",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/03-maple-bakery/style.css",
+          "relative_to_library_parent": "site/_tests/03-maple-bakery/style.css",
+          "git_blob": "ce166890614d6ef3f19f8012e0b321cfe3caa07e",
+          "sha256": "c199958f4da082c98537e69982f463b100a249780a3be16831f90785903a6c1a",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/05-tracejam-saas/brief.md",
+          "relative_to_library_parent": "site/_tests/05-tracejam-saas/brief.md",
+          "git_blob": "26481684f6245d14366c04086aef49db165b20af",
+          "sha256": "bf0f654597d56be4e9a7d0b58b5d448a598b1c35bd65ae7462f9b7a51111a2d7",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/05-tracejam-saas/index.html",
+          "relative_to_library_parent": "site/_tests/05-tracejam-saas/index.html",
+          "git_blob": "59e35b0874e72be27a4e038e50d7255d0d75df1f",
+          "sha256": "80780dd4c99e9f1edf46d74ba6a2a42fe663ccf267d9875d2ab2f1d077ba4ffa",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/_tests/05-tracejam-saas/style.css",
+          "relative_to_library_parent": "site/_tests/05-tracejam-saas/style.css",
+          "git_blob": "7c9cfe42d208cd677e3390ac6ab68b92e8b20584",
+          "sha256": "74a0afe80b022cb4499eb76aac1f00401b822cba02ecaee43c444a4d9b4ebcb3",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/examples/cobalt-01/index.html",
+          "relative_to_library_parent": "site/examples/cobalt-01/index.html",
+          "git_blob": "21f4fa6b636b0b86f9654199919d06fe868bba3b",
+          "sha256": "af706ef5367a88fc88965551aa82c7a6c0ed849eb03294b827a57a02c8c2422f",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/examples/cobalt-01/script.js",
+          "relative_to_library_parent": "site/examples/cobalt-01/script.js",
+          "git_blob": "066a027a55b201d2e6a1f0c76f59878aee2d70c8",
+          "sha256": "0c94ec7d54d41ff8fd680d5d6404956e74703d4e2f9fe21e2e97a273ca6e7432",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/examples/cobalt-01/styles.css",
+          "relative_to_library_parent": "site/examples/cobalt-01/styles.css",
+          "git_blob": "4d03d6dfccdedd593608d8a920014d663b3ed8c5",
+          "sha256": "2a4d262f234839ca9799831ca2fee999f3df4cdf23304cddbddbb7f1a2c2e582",
+          "mode": "0o644"
+        },
+        {
+          "publisher": "Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "source_path": "site/examples/cobalt-01/tokens.css",
+          "relative_to_library_parent": "site/examples/cobalt-01/tokens.css",
+          "git_blob": "d7e3dd28523277622ae8ae07924e746cf8786fb7",
+          "sha256": "81ac69a84d5d9975e4651648bbc014e087f3f63c7ccec9b0f7d4e01012b6645a",
+          "mode": "0o644"
+        }
+      ],
+      "package_only_clone_missing_relative_links": 13,
+      "actual_source_kind": "Regular files/directories; not linked to an audit fixture",
+      "existing_installation_owner": "Separately authorized original source installation; no file relocation/update/withdraw in this metadata batch",
+      "live_portable_distribution_owner_complete": false,
+      "recovery": "Acquire full fixed original publisher source/notice; restore exact declared parent paths only after destination inventory, no unknown overwrite and dry-run. Verify every blob/hash/mode and relative link. Package-only clone does not restore these 20 files. Do not rewrite/shorten Skill or invent a source updater."
+    },
+    "publisher_notice_recovery": {
+      "original_notice_files": [
+        {
+          "publisher": "https://github.com/emilkowalski/skills",
+          "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+          "affected_packages": [
+            "animate",
+            "animate-expo",
+            "animation-vocabulary",
+            "apple-design",
+            "ask-sonner",
+            "emil-design-eng",
+            "find-animation-opportunities",
+            "improve-animations",
+            "mobile-native",
+            "pick-ui-library",
+            "prototype",
+            "write-swift"
+          ],
+          "original_root_notice_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "original_notice_retained": true,
+          "runtime_distribution_notice_complete": false,
+          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+        },
+        {
+          "publisher": "https://github.com/addyosmani/agent-skills",
+          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "affected_packages": [
+            "api-and-interface-design",
+            "browser-testing-with-devtools",
+            "ci-cd-and-automation",
+            "code-review-and-quality",
+            "code-simplification",
+            "constraint-driven-development",
+            "context-engineering",
+            "debugging-and-error-recovery",
+            "deprecation-and-migration",
+            "documentation-and-adrs",
+            "doubt-driven-development",
+            "frontend-ui-engineering",
+            "git-workflow-and-versioning",
+            "idea-refine",
+            "incremental-implementation",
+            "interview-me",
+            "observability-and-instrumentation",
+            "performance-optimization",
+            "planning-and-task-breakdown",
+            "security-and-hardening",
+            "shipping-and-launch",
+            "source-driven-development",
+            "spec-driven-development",
+            "test-driven-development",
+            "using-agent-skills"
+          ],
+          "original_root_notice_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "original_notice_retained": true,
+          "runtime_distribution_notice_complete": false,
+          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+        },
+        {
+          "publisher": "https://github.com/Nutlope/hallmark",
+          "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+          "affected_packages": [
+            "hallmark"
+          ],
+          "original_root_notice_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+          "original_notice_retained": true,
+          "runtime_distribution_notice_complete": false,
+          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+        },
+        {
+          "publisher": "https://github.com/freestylefly/awesome-gpt-image-2",
+          "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4",
+          "affected_packages": [
+            "gpt-image-2-style-library"
+          ],
+          "original_root_notice_sha256": "27a75c48bac29eb78f43c19f75c4e175974c8f1046d848d5562eae1ead2f1176",
+          "original_notice_retained": true,
+          "runtime_distribution_notice_complete": false,
+          "recovery": "Retain/include the exact original notice with any portable full source distribution; no broad legal/commercial clearance follows from declaration alone."
+        }
+      ],
+      "packages_without_notice_in_distribution": 39,
+      "live_packages_modified": false,
+      "distribution_owner_repaired": false
+    },
+    "native_reader_contract": "Original native Hermes writer accepts the complete raw destination state, not a partial mapping; preserve unrelated values/comments/disabled/platform choice/modes. Match native Codex full canonical entry path and namespace; original JSONL fs/readFile can read the complete source even when a third-party parser cap rejects it. These are finite diagnostic constraints, not new runtime tools.",
+    "native_reference_current_gap": {
+      "consumer": "Hermes CLI and Desktop",
+      "existing_native_selected_reference_packages": 87,
+      "current_selected_Manager_packages": 128,
+      "missing_from_current_native_Dashboard": 41,
+      "native_setting_modified": false,
+      "recovery_intent": "After explicit owning-task handoff, merge exact current selected canonical package references into the full raw destination config through original native writer, preserve native extra roots/disabled/settings/comments/modes, then test CLI and Dashboard. Do not infer current live refs from this target snapshot."
+    }
   },
   "package_mode_recovery": [
     {
@@ -2697,7 +3881,7 @@
         "skill_ids": []
       }
     ],
-    "selection_boundary": "Current original Default is the only preset and has no memberships. All 382 explicit deployment pairs are independent and recovered by skills[].agents; never add them to Default or invoke legacy apply to rebuild them.",
+    "selection_boundary": "Current original Default is the only preset and has no memberships. All 710 explicit deployment pairs remain independent and are recovered by skills[].agents; do not add them to Default or use legacy exclusive apply.",
     "empty_membership_directory": ".skills-manager/scenario-skills",
     "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
     "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",
