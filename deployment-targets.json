@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T12:11:50.431750+00:00",
-  "library_head_before_snapshot": "90bc76508da491fb42d4eb4be7f43c42babe4626",
+  "captured_at_utc": "2026-10-01T15:45:50.866590+00:00",
+  "library_head_before_snapshot": "ebb35ed241f1bf503da7d6ed357208b60077d4a9",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1392,6 +1392,18 @@
       }
     },
     {
+      "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
+      "name": "show-me",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "local",
+        "source_relative_path": "skills/show-me"
+      }
+    },
+    {
       "id": "f13af336-95bf-4127-8916-5085b9a4e086",
       "name": "skill-stack-doctor",
       "agents": [
@@ -2564,7 +2576,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "107 central full packages and 380 explicit Manager links across 16 target keys; 1,099 package-source files after the full handoff workflow repair. Original GUI-selected manage-skills remains Hermes-only. Reader/runtime/natural task and native exception claims stay separate.",
+  "count_boundary": "108 central full packages and 382 explicit Manager links across 16 target keys; historical full107 recovery plus accepted source/install deltas is not a fresh full108 recovery or natural-task/UI claim.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -2627,7 +2639,28 @@
         "hermes"
       ],
       "natural_trigger_running_UI_or_independent_superiority": false
-    }
+    },
+    "current_package_deltas": [
+      {
+        "package": "data-cleaner",
+        "id": "5409f299-676f-40d7-a803-b8abf036e44b",
+        "source_relative_path": "skills/data-cleaner",
+        "full_source_task_native_rollback": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/inline-independent-task/installed-native-reader-acceptance.json"
+      },
+      {
+        "package": "show-me",
+        "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
+        "source_relative_path": "skills/show-me",
+        "original_procedure_and_explicit_only_policy": true,
+        "selected_agents": [
+          "claude_code",
+          "codex"
+        ],
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/installed-reader-acceptance.json"
+      }
+    ],
+    "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment."
   },
   "package_mode_recovery": [
     {
@@ -2653,7 +2686,7 @@
         "skill_ids": []
       }
     ],
-    "selection_boundary": "Current original Default is the only preset and has no memberships. All380 explicit deployment pairs are independent and recovered by skills[].agents; never add them to Default or invoke legacy apply to rebuild them.",
+    "selection_boundary": "Current original Default is the only preset and has no memberships. All 382 explicit deployment pairs are independent and recovered by skills[].agents; never add them to Default or invoke legacy apply to rebuild them.",
     "empty_membership_directory": ".skills-manager/scenario-skills",
     "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
     "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",
