@@ -4523,7 +4523,8 @@
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
       "evidence_sha256": "eef8c45bfc648e32e58c017ec854aafef49837bce7ac39b30ecb55a53edc1bb4",
       "consumer_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
-      "complete_crosshost_offsite_runtime_recovery": false
+      "complete_crosshost_offsite_runtime_recovery": false,
+      "signed_review_at_utc": "2026-10-02T00:24:32.954592+00:00"
     }
   },
   "package_mode_recovery": [
