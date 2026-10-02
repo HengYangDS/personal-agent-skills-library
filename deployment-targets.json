@@ -5946,6 +5946,16 @@
         "Independentphysicalhost/offsite"
       ],
       "whole_goal_complete": false
+    },
+    "manual_record_publication_identity": {
+      "purpose": "Human-authored maintenance records use the existing source maintainer identity per invocation; native automatic-backup identity and selected signing key remain unchanged.",
+      "existing_native_backup_identity_preserved": true,
+      "maintainer_identity_owner": "Current Git user.name/user.email of the versioned source repository, resolved before publication; not portable credential data.",
+      "prior_manual_commit": "5341faae36fb9ad68800652879d055437efb1bd8",
+      "prior_native_signature_valid": true,
+      "prior_forge_verification": "no_user because the device-local backup email has no forge user",
+      "forward_only_repair": "Normal subsequent signed maintainer commit; no history amend, force push, global/repository identity rewrite or private-key read.",
+      "current_forge_verification_required": "Verify the exact normal published maintainer commit and full tree/changed blobs before completion."
     }
   },
   "package_mode_recovery": [
