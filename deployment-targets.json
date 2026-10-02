@@ -1894,7 +1894,10 @@
           "entry_origin": "Toolkit-generated local discovery entry, not a publisher-original self-contained Skill",
           "recovery_boundary": "Resolve destination native toolkit through its existing installation owner and verify pinned full runtime/source plus current entry. The tracked entry can be retained before runtime recovery, but a standalone entry clone does not recreate the renderer/pipeline/provider/budget/settings.",
           "source_archive_sha256": "d38f9507d7fd6f46ef23630539cbd4bbf3324a9e30f7fa30bcafb894b56dfc3a",
-          "original_source_manifest_scope": "Complete fixed official toolkit source inventory retained by its installation owner; this map is only Skill-entry/source-recovery metadata."
+          "original_source_manifest_scope": "Complete fixed official toolkit source inventory retained by its installation owner; this map is only Skill-entry/source-recovery metadata.",
+          "runtime_recovery_record": "provenance/openmontage/lineage.json",
+          "runtime_recovery_boundary": "Original fixed-source/dependency/native render recovery now qualified together in an owned same-Mac destination; current native installation untouched. Providers, budget/credential transfer, creative pipeline/audio/commercialvoice, running UI/model/natural-trigger and independent-host remain unproved.",
+          "runtime_recovery_source_commit": "a85163ebfeb6578e3eafccc98d6bcd5b4ff06b3a"
         }
       }
     },
@@ -4645,6 +4648,72 @@
           "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/birdview-native-dependency-recovery-20261002/exact-native-runtime-fixture-housekeeping-acceptance.json"
         },
         "native_checks_evidence_sha256": "df79407572b0ec44be2a910040f30ccc28091d31c2a9429c48475c170c3db16b"
+      },
+      {
+        "observed_at_utc": "2026-10-02T02:47:56.005177+00:00",
+        "package_ID": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+        "package_name": "openmontage",
+        "source_repository": "https://github.com/calesthio/OpenMontage",
+        "fixed_commit": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+        "destination_relative_runtime_dir": ".local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7",
+        "provenance_repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "provenance_record": "provenance/openmontage/lineage.json",
+        "runtime_materials": {
+          "provenance/openmontage/runtime-08e2151f/python-core.lock": {
+            "sha256": "7e65e67cb790beca198be81177384a186590482e179632fe8642b5ca331690eb",
+            "bytes": 100400,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          },
+          "provenance/openmontage/runtime-08e2151f/python-piper.lock": {
+            "sha256": "0c3365ae1068bca776026cd5164f165cf33294f037e7350c2d5d2411b4739e65",
+            "bytes": 9990,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          },
+          "provenance/openmontage/runtime-08e2151f/remotion-package-lock.json": {
+            "sha256": "16ce49060a4de2ff94e491b4ba7fdabd123a5569b3adead69aec36edd3112e1d",
+            "bytes": 112111,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          },
+          "provenance/openmontage/runtime-08e2151f/hyperframes-package.json": {
+            "sha256": "fe6b1ff6f97176dff8595a64975a1af5f9988157cd815247526906c566d1d6e1",
+            "bytes": 100,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          },
+          "provenance/openmontage/runtime-08e2151f/hyperframes-package-lock.json": {
+            "sha256": "dbdf7831b6930067814dc6a5d7b5de1e25d8d7c300fe6346ed59c23ed776d70a",
+            "bytes": 62083,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          },
+          "provenance/openmontage/runtime-08e2151f/native-mise-tasks.toml": {
+            "sha256": "cc5ece0d99eb690ab33da5ea464814d251dec4df3d46938a8d2501d68e78bb6f",
+            "bytes": 1940,
+            "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+          }
+        },
+        "restore_owner": "Original installed UV/Python3.12 and npm runtimes; exact original manifests/locks, no scripts/browser downloads, no vendor patches or database copy. Read complete per-package lineage before effects.",
+        "current_source_versions_settings_andallselectedlinks_unchanged": true,
+        "qualification": "Same Mac fixed original source/exact dependency payload/native real-render and derived-reference withdrawal/restore. Not user pipeline/model/natural-trigger/UI/commercialvoice/independent-host proof.",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/native-runtime-recovery-acceptance.json",
+        "voice_license_hold": "Chinese original model card declares dataset License: Unknown; English card links a third-party dataset license whose read timed out. Root MIT does not supersede dataset requirements; model bytes/config match, no commercial clearance or download/inference claimed.",
+        "source_native_exceptions": [
+          {
+            "path": "config.yaml",
+            "owner": "Exact native link to separately owned current host config; unchanged; only full public original copied to owned fixture, not live values."
+          },
+          {
+            "path": "scripts/wan_disk_cleanup.sh",
+            "state": "Official content bytes match, live mode0644 differs from official0755; preserve foreign live choice, restore official mode only in unexposed fixture; script never executed."
+          }
+        ],
+        "housekeeping_pending": false,
+        "housekeeping": {
+          "removed_owned_files": 37149,
+          "removed_owned_bytes": 1092952041,
+          "removed_unfollowed_links": 136,
+          "exact_roots_absent": true,
+          "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/exact-native-fixture-housekeeping-acceptance.json"
+        },
+        "provenance_source_commit": "a85163ebfeb6578e3eafccc98d6bcd5b4ff06b3a"
       }
     ]
   },
