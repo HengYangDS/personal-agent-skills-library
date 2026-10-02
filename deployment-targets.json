@@ -4073,7 +4073,7 @@
     ],
     "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
     "native_toolkit_entry_packages": 1,
-    "native_toolkit_restore": "For a native_toolkit local entry, resolve the destination runtime installation owner and immutable source. Only after complete source/runtime and entry hashes agree, rebind through native install --local <runtime>/<entry_relative_path> without --sync; do not copy host absolute paths, install another copy, or treat the entry as runtime recovery.",
+    "native_toolkit_restore": "For a native_toolkit local entry, resolve the destination runtime installation owner and immutable source. Only after complete source/runtime and entry hashes agree, rebind through native install --local <runtime>/<entry_relative_path> without --sync; do not copy host absolute paths, install another copy, or treat the entry as runtime recovery. The current full-source rehearsal verified all 2,115 files/88,629,832 bytes against fixed official Git blobs and modes after a changed codeload transport archive digest; preserve historical wire digest and use immutable full-source equality, not a rejected digest overwrite or blind re-download.",
     "current149_original_native_recovery": {
       "source_commit": "5cf07610fe4c0880d8c7777e01453a574a0b4ce4",
       "library_commit": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
@@ -4525,6 +4525,78 @@
       "consumer_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
       "complete_crosshost_offsite_runtime_recovery": false,
       "signed_review_at_utc": "2026-10-02T00:24:32.954592+00:00"
+    },
+    "current_full149_source_settings_recovery": {
+      "observed_at_utc": "2026-10-02T01:23:14.980918+00:00",
+      "source_snapshot": "15e577a3c5b63e2b1c9efe6c931aeb8a384b931f",
+      "library_snapshot": "cfa8864b52fddde762ab7099463a989d10efe489",
+      "original_native_manager_candidate": "1.40.3, def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "remote_source_paths_complete": 1455,
+      "remote_library_paths_complete": 1667,
+      "native_package_IDs_recovered": 149,
+      "exact_local_bindings": 88,
+      "exact_fixed_Git_bindings": 61,
+      "original_supported_custom_registrations": 2,
+      "native_sourcebound_selected_links": 710,
+      "native_sourcebound_target_keys": 16,
+      "full710_original_withdrawrestore_passed": true,
+      "source_binding_matches_whole_original149_selection": true,
+      "Git_added_license_handling": "Only exact publisher-added LICENSE temporarily removed in unexposed destination during original no-force preview/apply, immediately fully restored. No live removal, force, source metadata edit or duplicate reimport.",
+      "all39_original_notices20sharedfiles2sharednotices3relativeparents_restored": true,
+      "source_modes_restored": "14 versioned-source restrictive modes plus one central package mode, exact bytes/Git blobs first.",
+      "original_native_Skill_settings_restored": [
+        "Hermes original full-state atomic_config_write, 128 selected references plus destination extras; comments/models/disabled/platform restrictions and exact rollback/malformed refusal preserved",
+        "OpenCode original native config/agent allow-deny rules plus complete full-body catalog; same destination model and unrelated restrictions retained",
+        "Kilo original native skills.paths and full source catalog, same destination extras/models/comments retained",
+        "Prime original installed 0.9.8 metadata-only RPC discovers three canonical references from recovered destination settings; no prompt/model/kernel download"
+      ],
+      "original_primary_complete_native_read_counts": {
+        "Codex142_packages_regular_andshared_files": 1423,
+        "Claude129_packages_regular_andshared_files": 1301,
+        "Hermes128_packages_CLI_Dashboard_file_pairs": 1276,
+        "Hermes_shared_originals_notices": 22
+      },
+      "all_current710literal_links_full_original_sources_andlive_IDs_versions_settings_preserved": true,
+      "OpenMontage_complete_source_entry": {
+        "fixed_commit": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+        "files": 2115,
+        "source_bytes": 88629832,
+        "historical_wire_archive_sha256": "d38f9507d7fd6f46ef23630539cbd4bbf3324a9e30f7fa30bcafb894b56dfc3a",
+        "current_wire_archive_sha256": "18be7510a8cb12e8bdb8ef756d2a6f9c1eceac3e4a3a040e497d702da4f4d194",
+        "all_original_file_hashes_fixedGitblobs_andmodes_equal": true,
+        "entry_bind_destinationresolved": true,
+        "runtime_dependencies_providers_budget_notrecovered": true,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/full149-portable-source-settings-recovery-20261002/OpenMontage-full-original-wire-digest-correction-acceptance.json"
+      },
+      "native_reader_corrections": "Original OpenCode debug skill goes to a regular file; location resolves its own deployment link and full parsed body remains separate from frontmatter. Prime original daemon/worker requires exact owned Unix sockets and short native TMPDIR; preserve network/private-store denial and never use another live daemon.",
+      "runtime_symlink_boundary": "birdview/node_modules remains one original foreign runtime link, unfollowed and unrecovered; source/projection success is not its dependency acceptance.",
+      "known_limits": [
+        "Same physical Mac and original installed reader runtimes, not independent-host/offsite recovery",
+        "Original stable1.40.3 candidate not globallyinstalled;current Homebrew App/bridge1.40.2 preserved",
+        "Native runtime/services/dependencies, plugins and memoryhooks separately owned",
+        "No realmodeltask, naturaltrigger orrunningUI acceptance"
+      ],
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/full149-portable-source-settings-recovery-20261002/full-current149-native-source-settings-recovery-acceptance.json",
+      "evidence_sha256": "6a2ab1a8b4c34ca038cfebfb1b29dee35a4fd3146cd2fc1b9d95a90d8324ad6b",
+      "housekeeping": {
+        "exact_fixture": "/private/tmp/skills-full149-recovery-20261002-jgrnyd5g",
+        "fixture_absent": true,
+        "normal_image_detach": "/dev/disk5",
+        "regular_files_removed": 7110,
+        "regular_bytes_metadata_removed": 334119854,
+        "links_removed_unfollowed": 714,
+        "native_generated_private_stores_metadata_only": 7,
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/full149-portable-source-settings-recovery-20261002/exact-full149-fixture-housekeeping-acceptance.json"
+      },
+      "full_sameMac_source_Skillsettings_projection_recovery_accepted": true,
+      "whole_goal_complete": false,
+      "original_native_consumer_versions": {
+        "OpenCode": "1.18.34 package metadata at closeout; original native reader path accepted, no pre-execution digest/version-wide claim",
+        "Kilo": "7.5.15",
+        "Prime": "0.9.8",
+        "Claude_SDK": "0.3.285",
+        "Codex": "0.159.3"
+      }
     }
   },
   "package_mode_recovery": [
