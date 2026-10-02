@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T13:56:25.486629+00:00",
-  "library_head_before_snapshot": "ad7941885e2bd2821a154d634c8d48a6b9367707",
+  "captured_at_utc": "2026-10-02T14:43:56.221918+00:00",
+  "library_head_before_snapshot": "398731f7b5c0e4c6494913a93aa7d364e4ac8917",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2973,9 +2973,10 @@
       "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
       "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
       "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
-      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart.",
+      "live_installation_boundary": "Current original Homebrew App and self-published stamped bridge both 1.40.3. Original agents help exposes add-custom; prior complete registration/preset effect acceptance retains its dated scope. Do not replay registration over an existing definition or nonempty preset.",
       "historical_live_installed_CLI_registration_available": false,
-      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2."
+      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "historical_live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
     },
     {
       "key": "muse_code",
@@ -2993,9 +2994,10 @@
       "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
       "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
       "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
-      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart.",
+      "live_installation_boundary": "Current original Homebrew App and self-published stamped bridge both 1.40.3. Original agents help exposes add-custom; prior complete registration/preset effect acceptance retains its dated scope. Do not replay registration over an existing definition or nonempty preset.",
       "historical_live_installed_CLI_registration_available": false,
-      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2."
+      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "historical_live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
     }
   ],
   "native_reference_recovery": [
@@ -3460,15 +3462,56 @@
       },
       "projected_package_ids": [
         "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "287f93b2-754f-43e0-8fe8-a895d95efa32",
+        "366d4046-b986-4fec-8bb2-bbc1871ce25b",
+        "7d80cd7b-0e68-4d6c-9c67-7221f7b7c965",
+        "5fbca808-7b15-4320-aa40-b93ca4530bf0",
+        "6c653449-4a8f-46d4-a0f9-b41b5b3de3db",
         "8e457245-adb8-46fc-9d1a-7f32136804dc",
+        "ec2494b1-8b8c-4b7f-8652-1acbb3a4c167",
+        "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+        "5eca554b-dcc7-47a3-a96f-d329766d23dc",
+        "fc8caecf-682a-48ba-934a-9934d163c081",
+        "c93d5026-175a-4371-88e6-9721ad2968a7",
+        "e77d5c8a-8c67-4099-861a-5c62ea929f62",
         "654e9c47-19fb-471f-b819-3400d5bec4e4",
+        "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+        "3580596c-84bd-46a0-a7e4-23d16e5fa500",
+        "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+        "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
+        "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
         "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
+        "c4ff7cca-991c-4d9b-9b11-73b525e42279",
+        "34cc7d7a-c162-4924-935c-8398ba00671a",
         "c8187960-7577-494e-b4b8-58902ae67968",
+        "f0dc115c-e04b-405a-ace8-1826a4f08112",
+        "63a2d1be-c2dd-473e-a271-873bd48f49ed",
+        "a5c6f257-cb4d-4846-99ee-c144db3ad086",
         "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+        "e18e621f-13e3-400e-96b2-6a5b69b0459e",
         "0484b15d-7b3f-4837-9606-0dfa358cc806",
         "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+        "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+        "1373fef8-317e-4130-835b-b317a06b5f23",
+        "ff0b4950-c7b3-4535-98af-19425727f6c4",
+        "a982f30d-38bd-4473-8d46-797c36cc3320",
+        "fae0be56-0fe2-4239-871c-6f2152391432",
+        "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
         "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
-        "36f8c297-51ff-4e0b-84a7-f443dbacdfff"
+        "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+        "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+        "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+        "1bbb083e-06f6-4435-9464-9091d431a3ad",
+        "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
+        "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
+        "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+        "abace1d4-0732-49eb-b99d-101d87dc9441",
+        "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
+        "8c782234-1c0c-412d-ad92-c20217d78929",
+        "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
+        "cda30d3f-86df-49a8-88a8-406959608fd7",
+        "c2903797-af14-4c1c-a1b0-07b8aebfcd57"
       ],
       "allowed_projected_package_names": [
         "agent-reach",
@@ -3479,10 +3522,51 @@
         "grill-me"
       ],
       "denied_projected_package_names": [
+        "animate",
+        "animate-expo",
+        "animation-vocabulary",
+        "api-and-interface-design",
+        "apple-design",
+        "ask-sonner",
+        "birdview",
+        "browser-testing-with-devtools",
+        "ci-cd-and-automation",
+        "code-review-and-quality",
+        "code-simplification",
+        "constraint-driven-development",
+        "context-engineering",
+        "debugging-and-error-recovery",
+        "deprecation-and-migration",
+        "documentation-and-adrs",
+        "doubt-driven-development",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "frontend-ui-engineering",
+        "git-workflow-and-versioning",
+        "gpt-image-2-style-library",
+        "hallmark",
         "hindsight-coding-agent",
         "i-have-adhd",
+        "idea-refine",
+        "improve-animations",
+        "incremental-implementation",
+        "interview-me",
+        "mobile-native",
+        "observability-and-instrumentation",
         "open-code-review",
-        "open-code-review-delegate"
+        "open-code-review-delegate",
+        "openmontage",
+        "performance-optimization",
+        "pick-ui-library",
+        "planning-and-task-breakdown",
+        "prototype",
+        "security-and-hardening",
+        "shipping-and-launch",
+        "source-driven-development",
+        "spec-driven-development",
+        "test-driven-development",
+        "using-agent-skills",
+        "write-swift"
       ],
       "native_builtin_allowed_names": [
         "customize-opencode"
@@ -3507,7 +3591,44 @@
         "scope": "Original native effective configuration and ordered permission/tool exposure, not repeated actual Skill-tool calls, natural triggering or comparative task benefit."
       },
       "alternative_existing_setting_file": "~/.config/opencode/opencode.jsonc",
-      "config_selection_boundary": "The first path is the captured source owner. On a destination, resolve its actual selected native JSON/JSONC path before recovery and edit only that existing file. Do not create both filenames or alter project-native overrides."
+      "config_selection_boundary": "The first path is the captured source owner. On a destination, resolve its actual selected native JSON/JSONC path before recovery and edit only that existing file. Do not create both filenames or alter project-native overrides.",
+      "historical_projected_package_ids_at_settings_recovery": [
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "8e457245-adb8-46fc-9d1a-7f32136804dc",
+        "654e9c47-19fb-471f-b819-3400d5bec4e4",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "c8187960-7577-494e-b4b8-58902ae67968",
+        "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+        "0484b15d-7b3f-4837-9606-0dfa358cc806",
+        "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+        "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+        "36f8c297-51ff-4e0b-84a7-f443dbacdfff"
+      ],
+      "historical_denied_projected_package_names_at_settings_recovery": [
+        "hindsight-coding-agent",
+        "i-have-adhd",
+        "open-code-review",
+        "open-code-review-delegate"
+      ],
+      "current_selected_package_count": 51,
+      "current_explicit_central_allow_count": 6,
+      "current_denied_central_count": 45,
+      "current_original_native_SkillTool_acceptance": {
+        "version": "1.18.34",
+        "fullbody_allow": [
+          "codebase-design",
+          "find-skills"
+        ],
+        "native_deny": [
+          "hindsight-coding-agent",
+          "i-have-adhd"
+        ],
+        "actual_live_policy_preserved": true,
+        "native_current_fullbody_allow_deny": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/OpenCode-current-native-Skill-allow-deny-acceptance.json",
+        "original_Manager_SkillTool_read_withdraw_restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/OpenCode-original-Manager-Skill-read-withdraw-restore-acceptance.json",
+        "native_ask_approval_boundary": "Debug caller enforces explicit deny only; ask does not prompt. No full interactive approval, model task, actual-home App/IDE or reliable-trigger acceptance.",
+        "all10exact_owned_debug_sessions_exported_deleted": true
+      }
     }
   ],
   "default_library_recovery": {
@@ -3519,7 +3640,7 @@
     "namespace_alias": "~/.skills-manager/external/skills-f329e13aba",
     "namespace_alias_target": "~/.skills-manager/external/library-0e7f75ac1f",
     "credentials": "Keep existing native secret store; no credential migration or export.",
-    "native_cli": "Original Skills Manager Homebrew App-published verified 1.40.2 bridge at ~/.skills-manager/bin/skills-manager-cli, gated by its native .version stamp. The sole PATH link resolves relatively to that bridge; standalone 1.40.1/1.40.2 installation owners are retired. Stop after BRIDGE_BROKEN, never install/use another fallback.",
+    "native_cli": "Original Skills Manager Homebrew App-published verified 1.40.3 bridge at ~/.skills-manager/bin/skills-manager-cli, gated by its native .version stamp. Resolve the current original installed version and physical root on destination. The sole PATH link resolves relatively to this bridge; preserve one owner and stop after BRIDGE_BROKEN.",
     "old_library_path": "The partial old-root recreation was later removed by a foreign/user operation and is currently absent. That deletion is not this task acceptance; never restore or choose the old root automatically."
   },
   "native_export_recovery": [
@@ -5401,7 +5522,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
@@ -5680,7 +5801,66 @@
         },
         "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
       }
-    ]
+    ],
+    "current_original_native_tool_acceptance": {
+      "observed_at_utc": "2026-10-02T14:43:56.221918+00:00",
+      "source_pre_record_HEAD": "13dc53c93973b0e13ed71e0d0c1436f43fe96811",
+      "library_pre_record_HEAD": "398731f7b5c0e4c6494913a93aa7d364e4ac8917",
+      "native_Manager": "1.40.3 original Homebrew App and stamped bridge",
+      "original_OMP": {
+        "version": "18.4.9",
+        "installation_owner": "Original Homebrew formula",
+        "binary": "/opt/homebrew/Cellar/omp/18.4.9/bin/omp",
+        "binary_sha256": "88c8ff6734bd62b9fe65004f265218eed8e5b8695e64da1172587f5aeb468681",
+        "actual_HOME": "/Users/yheng",
+        "native_selected_root": "/Users/yheng/.omp/agent/skills",
+        "selected_packages": 9,
+        "complete_source_files": 30,
+        "complete_source_bytes": 366839,
+        "actual_native_full_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/actual-current9-original-native-complete-read-acceptance.json",
+        "original_Manager_read_withdraw_refusal_restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-native9-complete-read-withdraw-restore-acceptance.json",
+        "existing_target_containment": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/existing-target-URI-containment-acceptance.json",
+        "containment_boundary": "An encoded parent segment can normalize to an inside-package path before validation; existing sentinels prove no outside read. Missing resource/unknown skill/absolute path and encoded-slash escape refuse. Do not claim blanket dot-segment rejection.",
+        "full_transport_boundary": "Complete raw source returned; native transport can add one terminal newline.",
+        "model_task_orGUI_acceptance": false
+      },
+      "original_OpenCode": {
+        "version": "1.18.34",
+        "installation_owner": "Existing npm opencode-ai original native binary",
+        "binary": "/opt/homebrew/lib/node_modules/opencode-ai/bin/opencode.exe",
+        "actual_current_selected_links": 51,
+        "actual_current_allowed_central_skills": 6,
+        "actual_current_denied_central_skills": 45,
+        "native_builtin_allowed_skills": 1,
+        "explicit_native_policy_unchanged": true,
+        "original_SkillTool_fullbody_allow": [
+          "codebase-design",
+          "find-skills"
+        ],
+        "original_SkillTool_deny": [
+          "hindsight-coding-agent",
+          "i-have-adhd"
+        ],
+        "native_fullbody_allow_deny": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/OpenCode-current-native-Skill-allow-deny-acceptance.json",
+        "native_Manager_SkillTool_read_withdraw_refusal_restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/OpenCode-original-Manager-Skill-read-withdraw-restore-acceptance.json",
+        "native_lifecycle_packages": 2,
+        "full_lifecycle_files": 7,
+        "full_lifecycle_bytes": 21973,
+        "native_debug_boundary": "Original caller evaluates deny; ask does not prompt. Synthetic zero-token native debug messages do not prove model use or full interactive approval policy.",
+        "live_HOME_native_call_orGUI_acceptance": false
+      },
+      "all151native_rows_718literal_links_sources_modes_preserved": true,
+      "native_current_source_link_preimage": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/current-native-all-source-andlink-preimage.json",
+      "native10owned_debug_sessions_exported_deleted": true,
+      "exact_fixture_housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/exact-native-fixture-housekeeping-acceptance.json",
+      "native_test_removed_regular_files": 74,
+      "native_test_removed_regular_bytes": 351459943,
+      "native_test_removed_symlinks": 24,
+      "native_test_removed_empty_directories": 83,
+      "private_fixture_native_key_never_read_hash_orcopied": true,
+      "live_models_permissions_config_sources_credentials_GUI_vendor_changes": 0,
+      "limits": "Exact no-inference native-tool/content/lifecycle acceptance. Current model task usefulness, reliable natural triggering, running user App/IDE, native hooks/services, independent-host/offsite and professional MCP acceptance remain separate."
+    }
   },
   "package_mode_recovery": [
     {
