@@ -3313,7 +3313,7 @@
     "namespace_alias": "~/.skills-manager/external/skills-f329e13aba",
     "namespace_alias_target": "~/.skills-manager/external/library-0e7f75ac1f",
     "credentials": "Keep existing native secret store; no credential migration or export.",
-    "native_cli": "Original Skills Manager GUI-published verified 1.40.2 bridge at ~/.skills-manager/bin/skills-manager-cli, identified by its .version stamp; existing standalone fallback is separately owned and not default after a bridge failure.",
+    "native_cli": "Original Skills Manager Homebrew App-published verified 1.40.2 bridge at ~/.skills-manager/bin/skills-manager-cli, gated by its native .version stamp. The sole PATH link resolves relatively to that bridge; standalone 1.40.1/1.40.2 installation owners are retired. Stop after BRIDGE_BROKEN, never install/use another fallback.",
     "old_library_path": "The partial old-root recreation was later removed by a foreign/user operation and is currently absent. That deletion is not this task acceptance; never restore or choose the old root automatically."
   },
   "native_export_recovery": [
@@ -4622,6 +4622,27 @@
       "next_install_owner_action": "Upgrade only through the existing official Homebrew owner when it offers the qualified stable version and quiet active-App cutover is admitted; verify original bridge/native data/settings/rollback before restart. Do not add a parallel CLI owner or launch a second GUI instance.",
       "GUI_now": "Original running App persists. CUA app read twice timed out; native AX main-window geometry match refused. No GUI or source-content UI acceptance from those attempts.",
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/official1403-original-bundledCLI-trust-acceptance.json"
+    },
+    "native_cli_installation_owner": {
+      "purpose": "One original App installation owner and native bridge; destination HOME and installation version must be resolved independently. Not another manager or deployer.",
+      "PATH_link": "~/.local/bin/skills-manager-cli",
+      "relative_target": "../../.skills-manager/bin/skills-manager-cli",
+      "source": "~/.skills-manager/bin/skills-manager-cli",
+      "stamp": "~/.skills-manager/bin/.version",
+      "preconditions": "Original installed App and published bridge version/signature/trust match; canonical physical library resolves to existing native state. Inspect PATH parent, current target, exact collisions and consumers before an atomic link-only cutover.",
+      "restoration": "Only recreate the destination-relative native PATH link after preview and complete original bridge verification. Preserve all unrelated files, settings, secrets and Agent choices. If this is a CLI-only destination with no App, verify its separate native installation owner instead. Never transplant the host database or reinstall the retired standalone copies.",
+      "broken_bridge": "Follow original manage-skills BRIDGE_BROKEN stop; do not invoke a standalone fallback or manually replace bridge bytes.",
+      "accepted_live_version": "1.40.2",
+      "retired_versions": [
+        "1.40.1",
+        "1.40.2"
+      ],
+      "retired_regular_bytes": 31153840,
+      "original_current149710_state_andfullsource_preserved": true,
+      "live_exact_original_link_rollback": true,
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/path-link-cutover-acceptance.json",
+      "preservation_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/post-cutover-full-preservation-acceptance.json",
+      "known_boundary": "Qualified 1.40.3 candidate still not a Homebrew/liveApp upgrade; no current GUI/model/natural-trigger or independent-host recovery claim."
     }
   }
 }
