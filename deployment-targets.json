@@ -5904,6 +5904,48 @@
       "native_Hermes_reference_reconciliation": "Still exact consumer transaction required, original Manager does not implement it automatically",
       "decision": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-Manager-consumer-automation-root-decision.json",
       "no_global_setting_vendor_patch_controller": true
+    },
+    "macOS_guest_source_binding_recovery": {
+      "at_utc": "2026-10-02T21:40:03.397773+00:00",
+      "scope": "Original1.40.3source-andnative-bindingrecoveryinaseparatemacOS27ARM64ParallelsOS; samephysicalMac,notindependentphysicalhost/offsite",
+      "fixed_source_HEAD": "841b5bcfc31b6d0fed1599b7667cc60e28d2d198",
+      "fixed_library_HEAD": "6d97016a7cbce811da9887973a75fbfdd0830eb4",
+      "source_paths": 1741,
+      "library_paths": 1800,
+      "original_full_App_verified": true,
+      "original_IDs_preserved": 151,
+      "versioned_local_bindings_recovered": 86,
+      "exact_selected_Git_bindings_recovered": 26,
+      "moved_ref_Git_binding_holds": 37,
+      "native_local_source_holds": [
+        "hindsight-coding-agent",
+        "openmontage"
+      ],
+      "native_complete_entry_reads": 151,
+      "native_entry_bytes": 1416468,
+      "all_full_bytes_modes_and39notices_preserved": true,
+      "original_empty_Default_preserved": true,
+      "no_dummy_Agent_homes_links_install_orcredentials": true,
+      "native_caller_corrections": {
+        "signal_mask": "prlctl blocks ALRM/TERM/INT; original POSIX unmask plus owned-group deadlines qualified",
+        "umask": "Nativeexec000creates666metadata; blanket077changes755executablesandhash; publicGit022 with0700fixtureparentqualified",
+        "source_cache": "Exact8execfilesrecreatedthroughoriginalGit022atfixedblobs;no source patch",
+        "DNS": "ExactexistingnativeDNSUnixsocketpluspublic443/DNS;offlinewrite/networkcontrolsremainqualified"
+      },
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/independent-macos-guest-recovery-20261003/retained-original-guest-results/full-macos-guest-recovery-acceptance.json",
+      "caller_deadline_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/independent-macos-guest-recovery-20261003/original-native-process-group-deadline-acceptance.json",
+      "mode_correction_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/independent-macos-guest-recovery-20261003/native-cache-original-git-022-recreation.stdout.json",
+      "cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/independent-macos-guest-recovery-20261003/exact-guest-cleanup-acceptance.json",
+      "removed_guest_regular_files": 5832,
+      "removed_guest_links": 5,
+      "removed_guest_directories": 1745,
+      "remaining": [
+        "37movingGitrefs need supported exact-version selection or a reviewed update,not --branch SHA guessing",
+        "2native local sourceowners require destination installation qualification",
+        "Destination Agent/runtime/plugin/hook/settings/model/task/GUI",
+        "Independentphysicalhost/offsite"
+      ],
+      "whole_goal_complete": false
     }
   },
   "package_mode_recovery": [
