@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T00:21:38.568334+00:00",
+  "captured_at_utc": "2026-10-02T10:22:07.801980+00:00",
   "library_head_before_snapshot": "04f69fe275d90a0a59f3e1ec6d222473f48a33a4",
   "skills": [
     {
@@ -670,6 +670,86 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/convergence-engine"
+      }
+    },
+    {
+      "id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+      "name": "cua-driver",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes",
+        "omp_agent"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/trycua/cua.git",
+        "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+        "branch": "cua-driver-rs-v0.32.0",
+        "selected_revision": "58aba84b5b83d77e7e2b0f006547699eb594e50d"
+      },
+      "native_owner_observation": {
+        "owner": "independent authorized installer; content/version/selection unchanged",
+        "observed_at_utc": "2026-10-02T10:22:07.801607+00:00",
+        "native_source_metadata_only": true,
+        "current_files": {
+          "BROWSER.md": {
+            "sha256": "5359fee4550e9f8f605608a8e228fd2ad85fee54bb9ef03c7669ec550ff55dfe",
+            "bytes": 25843,
+            "mode": "0o644"
+          },
+          "EMBEDDING.md": {
+            "sha256": "0cef916d28dfccf0f3b1a40fb8a56dcb3b0f88677072b6187c2d231ce9f8d3c3",
+            "bytes": 32184,
+            "mode": "0o644"
+          },
+          "LINUX.md": {
+            "sha256": "98535c92944e753a5d2b3d98fe772d0ef44af4c2aae136de39f5f4d7ad38a1fe",
+            "bytes": 27340,
+            "mode": "0o644"
+          },
+          "MACOS.md": {
+            "sha256": "cb1f25a4e581e28b4aa86010a091d21dab99047e5161bcc562077cd087ce3e8b",
+            "bytes": 31851,
+            "mode": "0o644"
+          },
+          "README.md": {
+            "sha256": "3e6e3266a0a8a7249ac57f9be6eaaeeee68336789c7c4556d14889d0e8a0ca65",
+            "bytes": 4695,
+            "mode": "0o644"
+          },
+          "RECORDING.md": {
+            "sha256": "6d1d5f8ff192f37bd9c67efcda59154f3242b0fae72e86ba7e2ba5a4899fd248",
+            "bytes": 7260,
+            "mode": "0o644"
+          },
+          "RUNTIME.md": {
+            "sha256": "ad032aecfbee63812a2fda201aeb3c8b0ebc56dc8418690c71d2fc2c7850fe20",
+            "bytes": 9542,
+            "mode": "0o644"
+          },
+          "SKILL.md": {
+            "sha256": "ff3488a506d3024c24f3729e35ed2301eadcb21e7fb51eff6831ba739f81d5cc",
+            "bytes": 8922,
+            "mode": "0o644"
+          },
+          "VISUAL.md": {
+            "sha256": "66aa0fadd643ee4cd0deda751af1f3ebc2cec0b77607eec61c9b2a4ee7d4a256",
+            "bytes": 6225,
+            "mode": "0o644"
+          },
+          "WINDOWS.md": {
+            "sha256": "c324a52d18cde6349c9f0cd2a2798130cfb34367cf70479ddff92fbb5814d6a7",
+            "bytes": 47903,
+            "mode": "0o644"
+          },
+          "WORKFLOW.md": {
+            "sha256": "22fe5410dc4308c73d30800a0083a7b15161e42a5795e33a520a9cb6a6907f83",
+            "bytes": 14964,
+            "mode": "0o644"
+          }
+        },
+        "full_upstream_license_andruntime_acceptance": "not expanded by this record-only inventory"
       }
     },
     {
@@ -2118,7 +2198,16 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/prompt-red-team"
+        "source_relative_path": "skills/prompt-red-team",
+        "full_publisher_reference": {
+          "repository": "promptfoo/promptfoo",
+          "stable_release": "0.123.1",
+          "selected_commit": "34f74d34e140b5e17d23770dfb2340057b1936b8",
+          "complete_original_skilltree": "plugins/promptfoo/skills",
+          "host_lineage": "provenance/prompt-red-team/lineage.json",
+          "full_installed_files": 24,
+          "historical_ancestry": "unproved; same-task forward source"
+        }
       }
     },
     {
@@ -2540,7 +2629,16 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/source-grounded-research"
+        "source_relative_path": "skills/source-grounded-research",
+        "full_publisher_reference": {
+          "repository": "EgoistDeveloper/codex-skills-foundation",
+          "stable_release": "v0.2.1",
+          "selected_commit": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
+          "complete_original_package": "plugins/engineering-foundation-core/skills/source-grounded-research",
+          "host_lineage": "provenance/source-grounded-research/lineage.json",
+          "full_installed_files": 4,
+          "historical_ancestry": "unproved; same-task forward source"
+        }
       }
     },
     {
@@ -4135,7 +4233,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "149 complete central packages and 710 individually verified explicit native Manager links across 16 target keys. Original stable 1.40.3 candidate now qualifies all 710 link pairs, including supported registration of 14 formerly GUI-only custom pairs, with exact deploy/withdraw/restore and source preservation. The running Homebrew App/bridge remains 1.40.2. Source rebind, native settings/hooks/exports, dependent runtime, model/natural-trigger, running UI and independent-host/offsite recovery remain separate.",
+  "count_boundary": "Current observed native source selection has 150 packages, 88 local/62 Git bindings and 714 actual literal managed links across the same16targets. The150th cua-driver package/fourlinks was installed by an independent authorized task and is recorded without mutation or source/runtime admission claim. Rows are source/deployment recovery data, not150proved Agent tasks. App/cask1.40.3 and stamped bridge1.40.2 are distinct current identities; actual startup/bridge acceptance remains separate. Native source, policy, tool/model tasks, natural triggering, running UI and independent-host/offsite recovery retain their exact tested scopes.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4770,7 +4868,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
