@@ -4892,6 +4892,50 @@
         "batch_closure": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/closure-acceptance.json",
         "provenance_source_commit": "dd71f1fcc4b9208ab54a9d1793a550dcee434be4"
       }
+    ],
+    "native_plugin_recovery": [
+      {
+        "native_id": "superpowers@superpowers-marketplace",
+        "owner": "Original Codex native plugin lifecycle, not Skills Manager or copied Skill projection",
+        "version": "6.4.2",
+        "source_repository": "https://github.com/obra/superpowers.git",
+        "fixed_source_commit": "8ca22dba9a94f28898bbce59f2537ff4d87c747d",
+        "marketplace_repository": "https://github.com/obra/superpowers-marketplace.git",
+        "fixed_marketplace_commit": "ff9fa8a51f422d81414fa355587620d4ad2df81c",
+        "destination_relative_native_cache": ".codex/plugins/cache/superpowers-marketplace/superpowers/6.4.2",
+        "native_recovery": "Use destination-owned original Codex marketplace add with exact marketplace ref, then native plugin add same identity. Require full fixed commit/file/mode match before exposure; no live config copying, standalone projection or vendor modification.",
+        "Git_source_ref_boundary": "Original fixed marketplace has unpinned plugin Git source. Native install selected the exact current v6.4.2 commit; subsequent recovery must verify that exact identity before exposure and hold divergence. This is not offline or arbitrary historic-pin restoration.",
+        "source_files": 229,
+        "source_bytes": 1974678,
+        "source_Skills": 15,
+        "external_dependencies": 0,
+        "native_full_read_requests": 229,
+        "original_Codex_hooks": {},
+        "original_hook_preservation": "Intentional explicit empty inline object suppresses Claude hooks/hooks.json default discovery. Preserve publisher contract, do not add a hook to manufacture triggering.",
+        "native_fixture_withdraw_restore_verified": true,
+        "source_read_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-superpowers-source-recovery-20261002/restored-native-complete-read-acceptance.json",
+        "full_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-superpowers-source-recovery-20261002/original-native-fixed-source-acceptance.json",
+        "withdraw_restore_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-superpowers-source-recovery-20261002/native-exact-withdraw-andsource-restoration-acceptance.json",
+        "native_ownership_and_user_settings_preserved": true,
+        "model_task_trigger_UI_independent_host_acceptance": false,
+        "fixture_housekeeping": {
+          "at_utc": "2026-10-02T04:07:31.244330+00:00",
+          "exact_fixture": "/private/tmp/skills-superpowers-native-recovery-20261002-819be56b",
+          "fixture_absent": true,
+          "removed_regular_files": 830,
+          "removed_regular_bytes": 22743437,
+          "removed_unfollowed_links": 0,
+          "owned_native_processes_terminal": [
+            46933,
+            76667,
+            84685
+          ],
+          "empty_holder_scan": true,
+          "original_sources_and_native_failure_evidence_preserved": true,
+          "live_native_cache_Manager_Brew_prepared_download_untouched": true,
+          "no_models_credential_store_or_foreground_actions": true
+        }
+      }
     ]
   },
   "package_mode_recovery": [
