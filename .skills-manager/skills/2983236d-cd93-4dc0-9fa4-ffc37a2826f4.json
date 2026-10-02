@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
+  "path": "ai-sdk",
+  "path_key": "ai-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vercel/ai.git",
+    "subpath": "skills/use-ai-sdk",
+    "branch": "ai@7.0.127"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+  "path": "cua-driver",
+  "path_key": "cua-driver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/trycua/cua.git",
+    "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+    "branch": "cua-driver-rs-v0.32.0"
+  }
+}

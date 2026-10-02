@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T10:22:07.801980+00:00",
+  "captured_at_utc": "2026-10-02T10:41:53.369976+00:00",
   "library_head_before_snapshot": "04f69fe275d90a0a59f3e1ec6d222473f48a33a4",
   "skills": [
     {
@@ -69,6 +69,35 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/agent-workstation-status"
+      }
+    },
+    {
+      "id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
+      "name": "ai-sdk",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes",
+        "omp_agent"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/vercel/ai.git",
+        "subpath": "skills/use-ai-sdk",
+        "branch": "ai@7.0.127",
+        "selected_revision": "eb77f09e3c06c28e860d92e0de941b143c2eecec"
+      },
+      "native_owner_observation": {
+        "owner": "independent authorized installer; no content/source/selection change by this goal",
+        "observed_at_utc": "2026-10-02T10:41:53.369596+00:00",
+        "current_files": {
+          "SKILL.md": {
+            "sha256": "6bc642319c4ecbf9fbd59cef783b02174d4bd663c010703a6a6b80bda855b32d",
+            "bytes": 5839,
+            "mode": "0o644"
+          }
+        },
+        "full_upstream_andruntimeacceptance": "not expanded by this record-only inventory"
       }
     },
     {
@@ -398,7 +427,13 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/capability-admission"
+        "source_relative_path": "skills/capability-admission",
+        "host_instruction_repair": {
+          "lineage": "provenance/capability-admission/lineage.json",
+          "entry_sha256": "553cb7bb1f4bab5ee9b44d4128ad563838dcc489702f1a1d6e1cf8861e0060e4",
+          "reason": "proportionate source repair vs model comparison; original source/resources retained",
+          "native_reader_acceptance": "2October2026 exact original consumers"
+        }
       }
     },
     {
@@ -1434,7 +1469,13 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/improve-skill"
+        "source_relative_path": "skills/improve-skill",
+        "host_instruction_repair": {
+          "lineage": "provenance/improve-skill/lineage.json",
+          "entry_sha256": "5bb72939e231235cf7f02a422a74035a129e214723e6dc568ed371e3a4771b15",
+          "reason": "proportionate source repair vs model comparison; original source/resources retained",
+          "native_reader_acceptance": "2October2026 exact original consumers"
+        }
       }
     },
     {
@@ -1889,7 +1930,16 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/onboarding-map"
+        "source_relative_path": "skills/onboarding-map",
+        "full_publisher_reference": {
+          "repository": "alirezarezvani/claude-skills",
+          "stable_release": "v2.12.0",
+          "selected_commit": "437f321c8cadf9f68ba0d8440ef02dc21ebb3d72",
+          "complete_original_package": "engineering/skills/codebase-onboarding",
+          "host_lineage": "provenance/onboarding-map/lineage.json",
+          "full_installed_files": 6,
+          "historical_ancestry": "unproved; same-task forward source"
+        }
       }
     },
     {
@@ -2586,7 +2636,13 @@
       ],
       "source": {
         "type": "local",
-        "source_relative_path": "skills/skill-stack-doctor"
+        "source_relative_path": "skills/skill-stack-doctor",
+        "host_instruction_repair": {
+          "lineage": "provenance/skill-stack-doctor/lineage.json",
+          "entry_sha256": "6f45129aa09202cfdb34496240f516b220240cd5e619da6ed8ae40fc4a51f030",
+          "reason": "proportionate source repair vs model comparison; original source/resources retained",
+          "native_reader_acceptance": "2October2026 exact original consumers"
+        }
       }
     },
     {
@@ -4233,7 +4289,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "Current observed native source selection has 150 packages, 88 local/62 Git bindings and 714 actual literal managed links across the same16targets. The150th cua-driver package/fourlinks was installed by an independent authorized task and is recorded without mutation or source/runtime admission claim. Rows are source/deployment recovery data, not150proved Agent tasks. App/cask1.40.3 and stamped bridge1.40.2 are distinct current identities; actual startup/bridge acceptance remains separate. Native source, policy, tool/model tasks, natural triggering, running UI and independent-host/offsite recovery retain their exact tested scopes.",
+  "count_boundary": "Current observed native source selection: 151 packages, 88 local maintenance and 63 Git bindings; 718 literal managed links across the same 16 target keys. Concurrent cua-driver and ai-sdk content/versions/selections keep their independent owners. Counts do not prove originality, every model task, natural triggering or running UI acceptance. Original Homebrew App and self-published stamped bridge both match stable 1.40.3, with hidden startup and foreground preservation. Native source/policy/tool/model, dependency, all-session and independent-host/offsite recovery remain separately scoped.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -5275,6 +5331,13 @@
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/path-link-cutover-acceptance.json",
       "preservation_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/post-cutover-full-preservation-acceptance.json",
       "known_boundary": "Qualified 1.40.3 candidate still not a Homebrew/liveApp upgrade; no current GUI/model/natural-trigger or independent-host recovery claim."
+    },
+    "current_stable_owner": {
+      "version": "1.40.3",
+      "installation_owner": "original Homebrew cask",
+      "bridge": "original App-published stamped1.40.3",
+      "evidence": "provenance/agents-installed-2026-09-30.md#complete-official-promptfoo-redteam-capability-and-evidence-proportional-repair",
+      "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX"
     }
   }
 }
