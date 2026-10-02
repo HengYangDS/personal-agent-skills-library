@@ -1,0 +1,10 @@
+interface:
+  display_name: "Memory Curator"
+  short_description: "Reviews memory and prepares authorized update notes"
+  icon_small: "./assets/openai-icon.png"
+  icon_large: "./assets/openai-icon.png"
+  default_prompt: "Use $memory-curator to review the explicitly requested memory scope, revalidate material claims against the current source, and propose an update through its original owner. Do not write memory without an explicit request."
+policy:
+  products:
+    - CODEX
+  allow_implicit_invocation: true

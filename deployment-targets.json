@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T11:06:05.732080+00:00",
-  "library_head_before_snapshot": "04f69fe275d90a0a59f3e1ec6d222473f48a33a4",
+  "captured_at_utc": "2026-10-02T12:34:42.342125+00:00",
+  "library_head_before_snapshot": "fccf6342b753d2d7a17a4e1f5b3c115bdc522aea",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4527,6 +4527,118 @@
           "codex",
           "hermes"
         ]
+      },
+      {
+        "package": "memory-curator",
+        "id": "1b599790-7325-42fa-9054-ac2be8b0057a",
+        "source_relative_path": "skills/memory-curator",
+        "fixed_publisher": "stark-ai-de/agent-skills v0.25.1 f186e5ab3c43cc13f70af2adc1dc70bb1bf3ed3b",
+        "complete_files": 19,
+        "full_source_manifest": {
+          "LICENSE": {
+            "sha256": "a7b36ca6da256a4e1822ebef076e6bea349f8fd217cd5b879f343ab3b6c39079",
+            "bytes": 10271,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "bc70281785febdcbacf5477fa97cef711c0dc02c822c8767964e755e154dd007",
+            "bytes": 21391,
+            "mode": 420
+          },
+          "references/plan-lifecycle.md": {
+            "sha256": "f08e75ffee590651c84b96c229035767c2713c9da9315dac2ea41dec213cbc0e",
+            "bytes": 1875,
+            "mode": 420
+          },
+          "references/config-modes.md": {
+            "sha256": "9e0631b94fcb3e02a1da76dea9d0580f72d2b2397e254f2c59346f2ca4cc71c5",
+            "bytes": 6828,
+            "mode": 420
+          },
+          "references/memory-store-anatomy.md": {
+            "sha256": "4551aecfcc80d700e9fdaeb1f0a09eb582b3b1aca6666c7b227b1f026634cbf5",
+            "bytes": 2253,
+            "mode": 420
+          },
+          "references/conflict-resolution.md": {
+            "sha256": "4b20b564e33dc67443c3df352fdbd2fe9dd4fd2052de792e3914e64707fbf500",
+            "bytes": 1628,
+            "mode": 420
+          },
+          "references/upstream-SKILL.md": {
+            "sha256": "d8dc9aa303771420601d2db26f8993429899bc11c48cbe03f1e41830b43ce77a",
+            "bytes": 17018,
+            "mode": 420
+          },
+          "references/upstream-openai.yaml": {
+            "sha256": "ca43774bf56b10d50cd4f842bfda8ca3fbfd1b0444eaddec240debd85fd8af01",
+            "bytes": 575,
+            "mode": 420
+          },
+          "references/classification-rubric.md": {
+            "sha256": "4c02b82b17b99e4133a3d34b9916b4e924f347093d449a3ffefdd0a2c77b3cd0",
+            "bytes": 8141,
+            "mode": 420
+          },
+          "references/example-review-report.md": {
+            "sha256": "892bcefe16bf1c9d6045a3b355e738a6a0fb44288b6b931580db60c1d6244d19",
+            "bytes": 4078,
+            "mode": 420
+          },
+          "references/safe-editing-procedure.md": {
+            "sha256": "8a5eda0c49fb6d340c5c4e8dfb3d49d012f4fc7325941776511da4364b5755b3",
+            "bytes": 5470,
+            "mode": 420
+          },
+          "agents/openai.yaml": {
+            "sha256": "00136110252aab9fe0136ebec013d84f6e020bb03bbfa591da95f379c1a0a488",
+            "bytes": 510,
+            "mode": 420
+          },
+          "scripts/scan-memory-risks.mjs": {
+            "sha256": "7751f4fe095618cd1ffed693325b4a04095fc7e18346e6699ff108c0d4cefcd3",
+            "bytes": 8800,
+            "mode": 420
+          },
+          "scripts/locate-memory-config.mjs": {
+            "sha256": "5da766626cea162bd2309da6bd5e9fb85f4ba869bfe86830a9399b1c75b041ec",
+            "bytes": 2729,
+            "mode": 420
+          },
+          "scripts/inventory-memories.mjs": {
+            "sha256": "6133c7cf8df3ff3f058fa8973dac02447222d8e0b0fc1603eb485363c68bd01a",
+            "bytes": 4660,
+            "mode": 420
+          },
+          "scripts/backup-memories.mjs": {
+            "sha256": "8bd850aa2033b2b8c4eb188bf23f818253144fd0ea13c249043bf79d523c39e8",
+            "bytes": 40317,
+            "mode": 420
+          },
+          "assets/review-report-template.md": {
+            "sha256": "cd52f1806d21a30af83df99106a4d7d2404c9a67ea1c3d15dc607394e6a8fd62",
+            "bytes": 2159,
+            "mode": 420
+          },
+          "assets/cleanup-plan-template.md": {
+            "sha256": "7deae18d80c23b1d17a9488a01a6d40b5cd64e8c4b389e022e86427d88394eab",
+            "bytes": 2246,
+            "mode": 420
+          },
+          "assets/openai-icon.png": {
+            "sha256": "5408d634debafdbf3ff363429df858cfc179ff0d7c1288f8c18622cd60ef6b24",
+            "bytes": 93893,
+            "mode": 420
+          }
+        },
+        "all17_original_bytes_modes_andnotice_preserved": true,
+        "original_sameID_update_withdraw_restore_rollback_andcurrentread": true,
+        "selected_agents": [
+          "codex"
+        ],
+        "host_memory_write_contract": "Explicit human request plus one small extension note only; original cleanup/config/backup examples are not action authority.",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/memory-curator-source-task-review-2026-09-27/current-full-source-fit-20261002/installed19-fullsource-Codex-native-acceptance.json",
+        "model_naturaltrigger_orUI_gain": false
       }
     ],
     "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
@@ -5486,6 +5598,15 @@
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/native-currentAPI-upgrade-candidate-acceptance.json",
         "download_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/original-owner-stable-download-acceptance.json"
       }
+    },
+    "current_background_content_read": {
+      "state": "hold",
+      "native_driver": "CuaDriver0.32.0 original signed installed",
+      "native_result": "ax_window_unresolved",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/current-installed-native-GUI-read-20261002/native-background-GUI-read-verdict.json",
+      "foreground_input_restart_geometry_permissions_changed": false,
+      "named_session_ended": true,
+      "unchanged_retry_or_bypass": false
     }
   }
 }
