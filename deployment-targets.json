@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T15:33:50.723975+00:00",
-  "library_head_before_snapshot": "0245970ebe87aa9922a1497f70dd9826f81e5aa0",
+  "captured_at_utc": "2026-10-02T16:49:18.407223+00:00",
+  "library_head_before_snapshot": "232fa42da9b9052616bbfc668fafbd214dad4665",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2659,9 +2659,16 @@
         "source_relative_path": "skills/skill-stack-doctor",
         "host_instruction_repair": {
           "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "6f45129aa09202cfdb34496240f516b220240cd5e619da6ed8ae40fc4a51f030",
-          "reason": "proportionate source repair vs model comparison; original source/resources retained",
-          "native_reader_acceptance": "2October2026 exact original consumers"
+          "entry_sha256": "225aa289178f1abde9b483d50d6560f192554507dc49eca3be2070f8c40b77c0",
+          "complete_entry_bytes": 9472,
+          "reason": "Native task path, merged-permission, alias-reference and structured-error classification correction; full prior source retained.",
+          "native_reader_acceptance": "Current original Codex/Claude complete no-model read and actual-home Hermes CLI/Dashboard/owned HTTP handler; no running GUI or future behavior claim.",
+          "native_same_ID_update_withdraw_restore_rollback": true,
+          "same_selected_agents": [
+            "claude_code",
+            "codex",
+            "hermes"
+          ]
         }
       }
     },
