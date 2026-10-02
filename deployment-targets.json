@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T12:34:42.342125+00:00",
-  "library_head_before_snapshot": "fccf6342b753d2d7a17a4e1f5b3c115bdc522aea",
+  "captured_at_utc": "2026-10-02T12:53:45.940912+00:00",
+  "library_head_before_snapshot": "b5d8b1d8b4051e920b2354d502cde831cff715e5",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4638,6 +4638,123 @@
         ],
         "host_memory_write_contract": "Explicit human request plus one small extension note only; original cleanup/config/backup examples are not action authority.",
         "evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/memory-curator-source-task-review-2026-09-27/current-full-source-fit-20261002/installed19-fullsource-Codex-native-acceptance.json",
+        "model_naturaltrigger_orUI_gain": false
+      },
+      {
+        "package": "migrate-to-codex",
+        "id": "a179dfbe-902e-4e66-b5ec-761caa198855",
+        "source_relative_path": "skills/migrate-to-codex",
+        "fixed_publisher": "openai/skills49f948faa9258a0c61caceaf225e179651397431",
+        "complete_files": 20,
+        "full_source_manifest": {
+          "LICENSE.txt": {
+            "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+            "bytes": 11357,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "17c92da867207dd734fe26f19db918548df65c1a8848188f0861497c5633d8e1",
+            "bytes": 13610,
+            "mode": 420
+          },
+          "agents/openai.yaml": {
+            "sha256": "d59cec74a85ea881e5ddf8517302026242af004f1d2a7667e1efc433b51295c2",
+            "bytes": 144,
+            "mode": 420
+          },
+          "references/differences.md": {
+            "sha256": "6e32f5b3140863863ba89b1736b92e4a378f6ccc4785b9f427fc1f13a625916c",
+            "bytes": 13735,
+            "mode": 420
+          },
+          "references/upstream-SKILL.md": {
+            "sha256": "145b7fe48360642cb7a42bad3a817f10833fa8a387ffcb4c2df8a47c01a832e2",
+            "bytes": 7939,
+            "mode": 420
+          },
+          "scripts/cli.py": {
+            "sha256": "b392ec310e683d6a42eae00b88e7b9851ed42b3d4aa99bd6aa327e5a8d5545c8",
+            "bytes": 30124,
+            "mode": 420
+          },
+          "scripts/migrate/__init__.py": {
+            "sha256": "45c26b88f1b130dfd4294b1ff1c18eb7f8ab9cf14508589292d7f5a7c6133ac9",
+            "bytes": 285,
+            "mode": 420
+          },
+          "scripts/migrate/agents.py": {
+            "sha256": "7859242aaaa9efcaf05ed03564610a96d371e085d90f77babac93d437a645bd5",
+            "bytes": 9991,
+            "mode": 420
+          },
+          "scripts/migrate/codex_config.py": {
+            "sha256": "5b092657150e24a938a55f2f17602aa8a6f4dfb6548f77613f8c7f9ed142c25d",
+            "bytes": 4031,
+            "mode": 420
+          },
+          "scripts/migrate/common.py": {
+            "sha256": "c12107cca109dcc171b3dd48e93e5ee56d7e805e7a86c3341d0cc72c1a33845c",
+            "bytes": 11492,
+            "mode": 420
+          },
+          "scripts/migrate/hooks.py": {
+            "sha256": "4465c0537a3750a6e7095db0f2a41f087eb3e63053482dc33f876967e87d8616",
+            "bytes": 8194,
+            "mode": 420
+          },
+          "scripts/migrate/instructions.py": {
+            "sha256": "321284ce5b0b17b5691b7a4f4020d813e28e336578e8c6764f34626f2b449ea1",
+            "bytes": 2434,
+            "mode": 420
+          },
+          "scripts/migrate/mcps.py": {
+            "sha256": "3e5903a3d0a7e09d1a6d8f6d702107b81e661486eef7cdc10012014dc734e4e5",
+            "bytes": 7078,
+            "mode": 420
+          },
+          "scripts/migrate/plugins.py": {
+            "sha256": "fec8ca75b4e9467aadc5dc822aa24c8c7f44415debde77ce8761d1d8014eaf26",
+            "bytes": 660,
+            "mode": 420
+          },
+          "scripts/migrate/settings.py": {
+            "sha256": "13a659e2dbba2895b6d4289b1eb62c33924f95bf45d5e4f2fbdd07fe4f35639a",
+            "bytes": 1027,
+            "mode": 420
+          },
+          "scripts/migrate/skills.py": {
+            "sha256": "738f25b09345d84f79cc517e3d0862e4c154b612cf459ab6db00099b827e6eea",
+            "bytes": 12605,
+            "mode": 420
+          },
+          "scripts/migrate-to-codex.py": {
+            "sha256": "6c0b8cd8c0ea610ebe1c4c9184fad3dd5f71520f6341e7a605976544417d12ea",
+            "bytes": 208,
+            "mode": 420
+          },
+          "scripts/utils/__init__.py": {
+            "sha256": "884b593e41718aed59d3fd46ff77ddafccf422554f0ca0e39a37722ad4b148b4",
+            "bytes": 35,
+            "mode": 420
+          },
+          "scripts/utils/scan.py": {
+            "sha256": "d7fcce39222a732cc91eff58c23e4319e3bd437e10eaf4e2084193c245a21ab0",
+            "bytes": 4370,
+            "mode": 420
+          },
+          "scripts/utils/util.py": {
+            "sha256": "d8eb5a1e99d60bbef3b17b118fc6a082edd6c39edacadab5d9c89a11311a5c0c",
+            "bytes": 9441,
+            "mode": 420
+          }
+        },
+        "all19originals_bytes_modes_notice_UI_helpers_preserved": true,
+        "original_sameID_update_withdraw_restore_rollback_andcurrentread": true,
+        "native_import_default_and_effect_boundary": "Use current original product import; legacy selectors/overwrites/omissions are not safe source/config/policy migration. No actual import is accepted.",
+        "selected_agents": [
+          "codex"
+        ],
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/installed20-fullsource-Codex-native-acceptance.json",
         "model_naturaltrigger_orUI_gain": false
       }
     ],
