@@ -4891,6 +4891,60 @@
         "lineage_boundaries": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/normal-original-recovery-andlive-cache-evidence-boundary.json",
         "batch_closure": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/closure-acceptance.json",
         "provenance_source_commit": "dd71f1fcc4b9208ab54a9d1793a550dcee434be4"
+      },
+      {
+        "observed_at_utc": "2026-10-02T05:12:48.095591+00:00",
+        "owner": "Original npm runtime, outside central Manager packages",
+        "native_identity": "oh-my-codex@oh-my-codex-local",
+        "package_name": "oh-my-codex",
+        "version": "0.21.7",
+        "source_repository": "https://github.com/Yeachan-Heo/oh-my-codex.git",
+        "fixed_npm_gitHead": "1dcf51359f3caeeebfed0bcbeea867ff0838d533",
+        "provenance_repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "provenance_record": "provenance/oh-my-codex/lineage.json",
+        "runtime_lock": "provenance/oh-my-codex/runtime-0.21.7/package-lock.json",
+        "runtime_lock_sha256": "6066aa0fcf3a71cabdb7de55d4ba81493d0fa3038f2e70141454570444dd68bb",
+        "restore": "Resolve destination native npm prefix/runtime owner; verify complete exact original archive/root MIT and retained lock, native npm ci --ignore-scripts --omit=dev --no-audit --no-fund --global=false --location=project in an owned unexposed destination. All original files/modes/links and exact native withdrawal/restore must match before separate live cutover. Read complete lineage before effects.",
+        "full_source_files": 3690,
+        "complete_runtime_paths": 7530,
+        "production_packages": 111,
+        "locked_integrities_complete": true,
+        "111public_registry_exact_version_lookups_required": true,
+        "offline_recovery": false,
+        "known_advisories_at_test": 0,
+        "native_sidecar_recovered": false,
+        "original_namespace_andfullsource_preserved": true,
+        "live_settings_versions_model_and710links_unchanged": true,
+        "housekeeping_pending": false,
+        "housekeeping": {
+          "at_utc": "2026-10-02T05:10:34.828228+00:00",
+          "exact_fixture": "/private/tmp/skills-OMX-native-recovery-20261002-de7d1680",
+          "fixture_absent": true,
+          "removed_regular_files": 20382,
+          "removed_regular_bytes": 254796529,
+          "removed_unfollowed_links": 2,
+          "removed_directories": 3196,
+          "complete_manifest_repeated_before_removal": true,
+          "empty_fresh_deadline_bounded_holder_scan": true,
+          "original_native_reader_PIDs_terminal": [
+            45781,
+            53592,
+            57010
+          ],
+          "retained_complete_public_archive": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/original-public-oh-my-codex-0.21.7.tgz",
+          "retained_qualified_native_lock_sha256": "6066aa0fcf3a71cabdb7de55d4ba81493d0fa3038f2e70141454570444dd68bb",
+          "complete_finite_outputs_preserved": 45,
+          "caller_owned_npm_debug_log_absent": true,
+          "live_older_sidecar_andunknown_foreign_caches_preserved": true,
+          "no_credential_models_orforeground_actions": true
+        },
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/fresh-full-source-dependency-byte-mode-acceptance.json",
+        "unverified_limits": [
+          "0.21.7 native Rust sidecar",
+          "Real configured OMX task, hook trust/use and natural triggering",
+          "Running userApp/UI or already-open session reload",
+          "Independent-host/offsite and offline dependency recovery"
+        ]
       }
     ],
     "native_plugin_recovery": [
@@ -4934,6 +4988,63 @@
           "original_sources_and_native_failure_evidence_preserved": true,
           "live_native_cache_Manager_Brew_prepared_download_untouched": true,
           "no_models_credential_store_or_foreground_actions": true
+        }
+      },
+      {
+        "native_id": "oh-my-codex@oh-my-codex-local",
+        "owner": "Original Codex native plugin lifecycle and complete npm runtime distribution; not Skills Manager or copied standalone projection",
+        "version": "0.21.7",
+        "source_repository": "https://github.com/Yeachan-Heo/oh-my-codex.git",
+        "fixed_npm_gitHead": "1dcf51359f3caeeebfed0bcbeea867ff0838d533",
+        "destination_relative_native_cache": ".codex/plugins/cache/oh-my-codex-local/oh-my-codex/0.21.7",
+        "marketplace_name": "oh-my-codex-local",
+        "marketplace_relative_to_original_runtime": ".agents/plugins/marketplace.json",
+        "plugin_relative_to_original_runtime": "plugins/oh-my-codex",
+        "native_recovery": "Use the resolved complete original npm runtime marketplace through destination-owned Codex marketplace add, then plugin add oh-my-codex@oh-my-codex-local. Preserve original identity/settings and hold divergence before exposure; never copy this host cache or create a standalone central projection.",
+        "complete_original_plugin_files": 30,
+        "complete_original_plugin_bytes": 204858,
+        "complete_original_Skills": 24,
+        "native_full_file_reads": 30,
+        "original_hooks": {
+          "definitions": 7,
+          "default_fixture_trust": "untrusted",
+          "errors": 0,
+          "executions": 0,
+          "trust_calls": 0
+        },
+        "original_MCP_companions": {
+          "definitions": 6,
+          "enabled": false
+        },
+        "license_boundary": "Complete original npm root MIT notice is retained with the runtime distribution. The unchanged30-file plugin subdirectory has no own LICENSE. This is not an independently notice-compliant standalone redistributed bundle; do not add vendor files or infer compliance from declared MIT.",
+        "native_fixture_withdraw_restore_verified": true,
+        "source_read_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/restored-native-complete-read-acceptance.json",
+        "withdraw_restore_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/original-native-plugin-withdrawrestore-acceptance.json",
+        "provenance_record": "provenance/oh-my-codex/lineage.json",
+        "native_source_runtime_versions_anduser_settings_preserved": true,
+        "task_trigger_UI_hook_use_independent_host_acceptance": false,
+        "native_sidecar_recovery": false,
+        "fixture_housekeeping": {
+          "at_utc": "2026-10-02T05:10:34.828228+00:00",
+          "exact_fixture": "/private/tmp/skills-OMX-native-recovery-20261002-de7d1680",
+          "fixture_absent": true,
+          "removed_regular_files": 20382,
+          "removed_regular_bytes": 254796529,
+          "removed_unfollowed_links": 2,
+          "removed_directories": 3196,
+          "complete_manifest_repeated_before_removal": true,
+          "empty_fresh_deadline_bounded_holder_scan": true,
+          "original_native_reader_PIDs_terminal": [
+            45781,
+            53592,
+            57010
+          ],
+          "retained_complete_public_archive": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/original-public-oh-my-codex-0.21.7.tgz",
+          "retained_qualified_native_lock_sha256": "6066aa0fcf3a71cabdb7de55d4ba81493d0fa3038f2e70141454570444dd68bb",
+          "complete_finite_outputs_preserved": 45,
+          "caller_owned_npm_debug_log_absent": true,
+          "live_older_sidecar_andunknown_foreign_caches_preserved": true,
+          "no_credential_models_orforeground_actions": true
         }
       }
     ]
