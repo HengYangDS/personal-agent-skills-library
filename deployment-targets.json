@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-01T23:50:55.270855+00:00",
-  "library_head_before_snapshot": "8cd78582a69cf1593041f862cb288d005f19f4e6",
+  "captured_at_utc": "2026-10-02T00:21:38.568334+00:00",
+  "library_head_before_snapshot": "04f69fe275d90a0a59f3e1ec6d222473f48a33a4",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2786,10 +2786,17 @@
       "skills_dir": "~/Library/Application Support/JetBrains/Codex/skills",
       "project_relative_skills_dir": ".codex/skills",
       "category": "coding",
-      "registration_method": "Original Skills Manager GUI Settings -> custom tools; resolve destination HOME and native target directories, preview and register only through the supported UI",
-      "CLI_registration_available": false,
-      "recovery_acceptance": "Current CLI deploy dry-run refuses absent custom definition without writes. Earlier direct custom_tools DB fixture is downstream-deploy evidence only, not original registration acceptance. Live target remains preserved; isolated GUI setup unproved.",
-      "recovery_effect_boundary": "No direct SQLite inserts, host DB transplant, arbitrary adapter or foreground seizure. Preserve any current destination definition and unrelated paths; hold when supported GUI cannot be exercised."
+      "registration_method": "Original Skills Manager CLI 1.40.3+ agents add-custom <key> --name <display_name> --path <resolved destination skills_dir> --project-path <project_relative_skills_dir>. Resolve destination HOME and installed native version first. Original 1.40.2 supports GUI Settings only; never inject database rows.",
+      "CLI_registration_available": true,
+      "recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "recovery_effect_boundary": "Original add-custom has no dry-run flag and can synchronize an active preset. Before registration, inspect exact source, destination HOME, library, key collision, preset membership and target preimage. This accepted test uses the unchanged empty Default; nonempty presets need their own exact effect preview. Preserve existing definitions, foreign siblings, native settings and user foreground; no DB transplant, vendor patch or second manager.",
+      "CLI_registration_minimum_qualified_version": "1.40.3",
+      "live_installed_CLI_registration_available": false,
+      "native_registration_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-custom-registration-acceptance.json",
+      "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
+      "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
+      "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
     },
     {
       "key": "muse_code",
@@ -2797,10 +2804,17 @@
       "skills_dir": "~/.config/muse/skills",
       "project_relative_skills_dir": ".agents/skills",
       "category": "coding",
-      "registration_method": "Original Skills Manager GUI Settings -> custom tools; resolve destination HOME and native target directories, preview and register only through the supported UI",
-      "CLI_registration_available": false,
-      "recovery_acceptance": "Current CLI deploy dry-run refuses absent custom definition without writes. Earlier direct custom_tools DB fixture is downstream-deploy evidence only, not original registration acceptance. Live target remains preserved; isolated GUI setup unproved.",
-      "recovery_effect_boundary": "No direct SQLite inserts, host DB transplant, arbitrary adapter or foreground seizure. Preserve any current destination definition and unrelated paths; hold when supported GUI cannot be exercised."
+      "registration_method": "Original Skills Manager CLI 1.40.3+ agents add-custom <key> --name <display_name> --path <resolved destination skills_dir> --project-path <project_relative_skills_dir>. Resolve destination HOME and installed native version first. Original 1.40.2 supports GUI Settings only; never inject database rows.",
+      "CLI_registration_available": true,
+      "recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "recovery_effect_boundary": "Original add-custom has no dry-run flag and can synchronize an active preset. Before registration, inspect exact source, destination HOME, library, key collision, preset membership and target preimage. This accepted test uses the unchanged empty Default; nonempty presets need their own exact effect preview. Preserve existing definitions, foreign siblings, native settings and user foreground; no DB transplant, vendor patch or second manager.",
+      "CLI_registration_minimum_qualified_version": "1.40.3",
+      "live_installed_CLI_registration_available": false,
+      "native_registration_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-custom-registration-acceptance.json",
+      "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
+      "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
+      "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
     }
   ],
   "native_reference_recovery": [
@@ -3962,7 +3976,7 @@
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
     }
   ],
-  "count_boundary": "149 complete central packages and 710 individually verified explicit native Manager links across 16 target keys. Original same-package recovery qualifies 696 built-in links; 14 supported custom-GUI registration pairs remain unproved. The approved 39-notice/20-file portable-source closure is accepted locally with complete original native reads, exports, rollback and source-rebind constraints. Native settings/hooks/exports, real model tasks, natural triggering, running UI and independent-host/offsite recovery remain separate.",
+  "count_boundary": "149 complete central packages and 710 individually verified explicit native Manager links across 16 target keys. Original stable 1.40.3 candidate now qualifies all 710 link pairs, including supported registration of 14 formerly GUI-only custom pairs, with exact deploy/withdraw/restore and source preservation. The running Homebrew App/bridge remains 1.40.2. Source rebind, native settings/hooks/exports, dependent runtime, model/natural-trigger, running UI and independent-host/offsite recovery remain separate.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4089,7 +4103,8 @@
       "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/housekeeping-acceptance.json",
       "scope": "Original native same-Mac source/link/read/withdraw/restore qualification; runtime dependencies, original GUI custom setup, live consumer settings, model tasks and independent-host recovery remain separate.",
       "historical_snapshot_only": true,
-      "later_current_stable_source_transition": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json"
+      "later_current_stable_source_transition": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json",
+      "later_supported_current710_registration_projection": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json"
     },
     "parent_resource_recovery": {
       "purpose": "Complete fixed original shared resources retained inside the versioned central library, with exact original relative references and publisher notices",
@@ -4471,6 +4486,44 @@
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/publisher-license-and-shared-source-closure-20261002/live-original-native-maintenance-acceptance.json",
       "runningUI_model_task_natural_trigger_crosshost_recovery": false,
       "native_source_backup_commit": "8cd78582a69cf1593041f862cb288d005f19f4e6"
+    },
+    "current_supported_custom_registration_projection_recovery": {
+      "at_utc": "2026-10-02T00:21:38.568334+00:00",
+      "minimum_qualified_original_version": "1.40.3",
+      "fixed_official_stable_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "source_library_snapshot": "04f69fe275d90a0a59f3e1ec6d222473f48a33a4",
+      "package_IDs": 149,
+      "complete_tracked_source_paths_bytes_modes": 1667,
+      "complete_regular_source_files": 1666,
+      "preserved_native_external_runtime_links": 1,
+      "exact_native_target_keys": 16,
+      "exact_builtin_projection_pairs": 696,
+      "exact_original_custom_projection_pairs": 14,
+      "total_native_projection_pairs": 710,
+      "all710native_deploy_withdraw_restore_and_exactforeignpreservation_pass": true,
+      "original_two_custom_registrations_withoutGUI_orDBinjection": true,
+      "native_consumers": {
+        "JetBrains_ACP_Codex": {
+          "version": "0.144.6",
+          "native_packages": 7,
+          "complete_file_reads": 18,
+          "commandexec_and_missing_negative": true
+        },
+        "Muse_Code": {
+          "version": "1.4.2-R4684.1",
+          "native_custom_packages": 7,
+          "original_catalog_and_inspects": true,
+          "ADHD_user_invocable_only": true
+        }
+      },
+      "candidate_bundledCLI_sha256": "999dabd56326a0217ff68e70ff08ad5ecea03f9fb4fac7618a64a767777efdb8",
+      "current_live_owner_version": "1.40.2",
+      "live_owner_changed": false,
+      "source_bindings_and_Agentsettings_recovery": "Separate established original rebind/policy procedures; this is projection/registration recovery only, not all-native runtime, model, GUI or independent-host recovery.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
+      "evidence_sha256": "eef8c45bfc648e32e58c017ec854aafef49837bce7ac39b30ecb55a53edc1bb4",
+      "consumer_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
+      "complete_crosshost_offsite_runtime_recovery": false
     }
   },
   "package_mode_recovery": [
@@ -4557,6 +4610,17 @@
     "native_bridge_version": "~/.skills-manager/bin/.version",
     "user_selected_auto_backup": "on",
     "automatic_setting_boundary": "The user/another operation re-enabled native automatic backup after this task turned it off. Preserve current on choice; not a new scheduler, and do not export/replicate credentials.",
-    "restoration": "Resolve destination HOME/install owner, native repo config, current library and selected sources/targets separately; do not copy this host DB or secrets."
+    "restoration": "Resolve destination HOME/install owner, native repo config, current library and selected sources/targets separately; do not copy this host DB or secrets.",
+    "current_native_stable_candidate": {
+      "version": "1.40.3",
+      "fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "original_readonly_image_and_bundledCLI_qualified": true,
+      "source": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.40.3",
+      "official_Homebrew_api_observed": "1.40.2",
+      "candidate_only_no_global_upgrade": true,
+      "next_install_owner_action": "Upgrade only through the existing official Homebrew owner when it offers the qualified stable version and quiet active-App cutover is admitted; verify original bridge/native data/settings/rollback before restart. Do not add a parallel CLI owner or launch a second GUI instance.",
+      "GUI_now": "Original running App persists. CUA app read twice timed out; native AX main-window geometry match refused. No GUI or source-content UI acceptance from those attempts.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/official1403-original-bundledCLI-trust-acceptance.json"
+    }
   }
 }
