@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T16:49:18.407223+00:00",
+  "captured_at_utc": "2026-10-02T18:30:26.409573+00:00",
   "library_head_before_snapshot": "232fa42da9b9052616bbfc668fafbd214dad4665",
   "skills": [
     {
@@ -3636,6 +3636,32 @@
         "native_ask_approval_boundary": "Debug caller enforces explicit deny only; ask does not prompt. No full interactive approval, model task, actual-home App/IDE or reliable-trigger acceptance.",
         "all10exact_owned_debug_sessions_exported_deleted": true
       }
+    },
+    {
+      "consumer": "Qwen Code original native content refresh",
+      "setting_file": "~/.qwen/settings.json and active workspace .qwen/settings.json",
+      "key": "Native skills selection/disabled state preserved; no new setting",
+      "selected_package_ids": [
+        "654e9c47-19fb-471f-b819-3400d5bec4e4",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "c8187960-7577-494e-b4b8-58902ae67968",
+        "0484b15d-7b3f-4837-9606-0dfa358cc806",
+        "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+        "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+        "36f8c297-51ff-4e0b-84a7-f443dbacdfff"
+      ],
+      "source_owner": "Original Homebrew qwen-code0.24.7",
+      "native_writer": "Existing Qwen ACP qwen/control/workspace/skills/refresh, reason=content; no settings or DB mutation",
+      "scope_control": "Use only an already authorized exact native connection after Manager deployment and verify qwen/status/workspace/skills; preserve stricter disabled/manual-only choices and native extras.",
+      "automatic_integration": "Original Manager does not call this automatically; link watching did not refresh in the qualified finite native test.",
+      "acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-ACP-public-content-refresh-transaction-acceptance.json",
+      "complete_source_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-original-complete-bundled-andtool-fidelity-acceptance.json",
+      "actual_home_reader": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-actual-home-source-read-acceptance.json",
+      "rollback_policy": "Original same-ID native Manager restore plus original content refresh and full source/path/mode readback; no cache reset or restart",
+      "preserve_existing_settings": "All actual settings, model/auth, hooks/MCP, foreign roots, original consumer permissions and files unchanged.",
+      "limits": "Bootstrap protocol transaction, not actual open-user-session/model/GUI or clean native EOF exit acceptance.",
+      "exact_fixture_housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-exact-housekeeping-acceptance.json",
+      "fixture_absent": true
     }
   ],
   "default_library_recovery": {
