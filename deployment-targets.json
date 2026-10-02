@@ -4444,6 +4444,89 @@
         ],
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/proportional-installed-fullsource-current-consumer-acceptance.json",
         "historical_ancestry_model_gain_andrunning_UI_unproved": true
+      },
+      {
+        "package": "config-doctor",
+        "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
+        "source_relative_path": "skills/config-doctor",
+        "fixed_publisher": "aj-geddes/useful-ai-prompts 3f5182cfd739fc113f4af5244a1cf342ad7f7911",
+        "complete_files": 13,
+        "full_source_manifest": {
+          "LICENSE": {
+            "sha256": "440b82910046e9b5558f3088d2bd65df46e695d16ded92a9282146d7fff2ac3a",
+            "bytes": 1065,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "3f24bee1f2d671bdb7d3eab7f0e8538411147116fcf1b75b7420171c74a93cf5",
+            "bytes": 7467,
+            "mode": 420
+          },
+          "references/configuration-validation.md": {
+            "sha256": "6c67a197c2be24e71a90fe9495257fcdf3654f126a5d22520e143a84b5637e85",
+            "bytes": 1041,
+            "mode": 420
+          },
+          "references/environment-variables.md": {
+            "sha256": "6c7cdccf2c5c2747a7d541b76bd69292e70266503a19e0484d9f7b7aeca5b9b7",
+            "bytes": 2915,
+            "mode": 420
+          },
+          "references/12-factor-app-configuration.md": {
+            "sha256": "a3796473d2ed4b7964311c137c7074dfe4bb9ab63809cd3b4cce58d852cd46ac",
+            "bytes": 1936,
+            "mode": 420
+          },
+          "references/feature-flags.md": {
+            "sha256": "57554f99c2614e32f16ea053fa506b94b4cc08089703dc632051c47c3c30bf0d",
+            "bytes": 3401,
+            "mode": 420
+          },
+          "references/native-config-validation.md": {
+            "sha256": "68510c36c6595545b970d2096d4f590ce1863acb61f54891455d456541de3589",
+            "bytes": 3138,
+            "mode": 420
+          },
+          "references/configuration-hierarchies.md": {
+            "sha256": "a1f49a8a1db0859b2b6eec624b47749ea770d59b4a2970a7883cae8aab13e054",
+            "bytes": 2301,
+            "mode": 420
+          },
+          "references/dynamic-configuration-remote-config.md": {
+            "sha256": "8dff3a7da65ca1c61dc3df15084db6a4273ceaf2d08299a112b0e5104ba2deb8",
+            "bytes": 1591,
+            "mode": 420
+          },
+          "references/upstream-SKILL.md": {
+            "sha256": "1fe131c07830ef4c321c425ea01eb30c4800359e1f6417b1741a3a5252363161",
+            "bytes": 3332,
+            "mode": 420
+          },
+          "references/secret-management.md": {
+            "sha256": "7908ebab93f9b97acd3ff05ba2d616531ce6f19841dbcc162aad81cc01ba66da",
+            "bytes": 4022,
+            "mode": 420
+          },
+          "scripts/validate-schema.sh": {
+            "sha256": "df4a785e3b4a890051c6095dd2238f29c149a91cf555c7cedffc0edc52b322bc",
+            "bytes": 426,
+            "mode": 493
+          },
+          "templates/migration-template.sql": {
+            "sha256": "f339b5b9269e9c6311faf330bf50143d2e10457b1126c3ba80df01d1d0c5b641",
+            "bytes": 302,
+            "mode": 420
+          }
+        },
+        "all_original11files_andmodes_preserved": true,
+        "original_sameID_update_withdraw_restore_rollback_andcurrentread": true,
+        "native_real_metadata_task_not_model_gain": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/configuration-native-completion-20261002/native-config-metadata-task.stdout.json",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/configuration-native-completion-20261002/installed-native-complete-config-source-acceptance.json",
+        "selected_agents": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
       }
     ],
     "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
