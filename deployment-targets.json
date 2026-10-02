@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T14:43:56.221918+00:00",
-  "library_head_before_snapshot": "398731f7b5c0e4c6494913a93aa7d364e4ac8917",
+  "captured_at_utc": "2026-10-02T15:33:50.723975+00:00",
+  "library_head_before_snapshot": "0245970ebe87aa9922a1497f70dd9826f81e5aa0",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1663,10 +1663,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.2/skills/manage-skills",
+        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.3/skills/manage-skills",
         "subpath": "skills/manage-skills",
-        "branch": "v1.40.2",
-        "selected_revision": "9e7f2cb7a84aca1af3473e2b3c5a947d807ade04"
+        "branch": "v1.40.3",
+        "selected_revision": "def946d78ef4c739b0ba429e38ac509b8660ec34"
       }
     },
     {
@@ -5370,15 +5370,17 @@
       "running_ui_model_and_natural_trigger_unproved": true
     },
     "manage_skills_stable_source_transition": {
-      "version": "v1.40.2",
-      "selected_revision": "9e7f2cb7a84aca1af3473e2b3c5a947d807ade04",
+      "version": "v1.40.3",
+      "selected_revision": "def946d78ef4c739b0ba429e38ac509b8660ec34",
       "previous_main_selected_revision": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
       "native_ID": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
       "full_source_content_unchanged": true,
       "original_sameID_preview_apply_repeat_and_exact_native_revision_readback": true,
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json",
-      "boundary": "Forward no-content-change live maintenance source; historical selected-main recovery remains distinct",
-      "complete_current149_recovery_rerun": false
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/manage-skills-latest-stable1403-live-source-acceptance.json",
+      "boundary": "Latest stable same-full-blob native maintenance-source binding; previous1.40.2main-transition evidence remains historical, no Skill content change",
+      "complete_current149_recovery_rerun": false,
+      "historical_previous_stable_version": "v1.40.2",
+      "historical_previous_stable_revision": "9e7f2cb7a84aca1af3473e2b3c5a947d807ade04"
     },
     "publisher_notice_and_shared_source_repair": {
       "at_utc": "2026-10-01T23:50:55.270855+00:00",
@@ -5860,6 +5862,15 @@
       "private_fixture_native_key_never_read_hash_orcopied": true,
       "live_models_permissions_config_sources_credentials_GUI_vendor_changes": 0,
       "limits": "Exact no-inference native-tool/content/lifecycle acceptance. Current model task usefulness, reliable natural triggering, running user App/IDE, native hooks/services, independent-host/offsite and professional MCP acceptance remain separate."
+    },
+    "current_original_consumer_automation_boundary": {
+      "fixed_official_version": "v1.40.3",
+      "original_global_copy_mode": true,
+      "original_per_agent_copy_setting": false,
+      "native_Birdview_copy_negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-Manager-native-copy-mode-incompatibility-acceptance.json",
+      "native_Hermes_reference_reconciliation": "Still exact consumer transaction required, original Manager does not implement it automatically",
+      "decision": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-Manager-consumer-automation-root-decision.json",
+      "no_global_setting_vendor_patch_controller": true
     }
   },
   "package_mode_recovery": [
