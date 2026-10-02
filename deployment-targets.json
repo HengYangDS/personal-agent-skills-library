@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T12:53:45.940912+00:00",
-  "library_head_before_snapshot": "b5d8b1d8b4051e920b2354d502cde831cff715e5",
+  "captured_at_utc": "2026-10-02T13:23:19.169040+00:00",
+  "library_head_before_snapshot": "6672dadf857f3e73b9d6dcf3e33ce5eb1d1f5b7b",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4755,6 +4755,84 @@
           "codex"
         ],
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/installed20-fullsource-Codex-native-acceptance.json",
+        "model_naturaltrigger_orUI_gain": false
+      },
+      {
+        "package": "manual-csv-lane",
+        "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
+        "source_relative_path": "skills/manual-csv-lane",
+        "fixed_publisher": "duckdb/duckdb-skills 7feda8e01e22bc0886c86123f3884947e36d8c69 / convert-file",
+        "complete_files": 4,
+        "full_source_manifest": {
+          "LICENSE": {
+            "sha256": "7e17fd31249fa875cb3b1c5e05c6c3e99b75509f6a2804ca176c217834de1dcb",
+            "bytes": 1072,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "ebac2f7f27ca726fabbebc02ea4a36472554ce2cf5008d7bcbec0652aaa23463",
+            "bytes": 6852,
+            "mode": 420
+          },
+          "references/native-csv-conversion.md": {
+            "sha256": "ce99ee068dd5d60d1f20621342af021ce258c428002b4d2f2ccc918eefb5cf12",
+            "bytes": 2793,
+            "mode": 420
+          },
+          "references/upstream-convert-file.md": {
+            "sha256": "f60b4b0c136e71047d3b956b4359cf45eb716b6a0ef0f381b94a4eba1a3a738b",
+            "bytes": 2900,
+            "mode": 420
+          }
+        },
+        "all_full_original_body_entry_andnoticepreserved": true,
+        "original_sameID_update_withdraw_restore_rollback_andcurrent_three_reads": true,
+        "native_useful_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/data-quant-complete-source-fit-20261002/native-original-DuckDB-useful-task-acceptance.json",
+        "selected_agents": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ],
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/data-quant-complete-source-fit-20261002/installed-complete8-three-original-native-read-acceptance.json",
+        "model_naturaltrigger_orUI_gain": false
+      },
+      {
+        "package": "market-data-contract-test",
+        "id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
+        "source_relative_path": "skills/market-data-contract-test",
+        "fixed_publisher": "duckdb/duckdb-skills 7feda8e01e22bc0886c86123f3884947e36d8c69 / query",
+        "complete_files": 4,
+        "full_source_manifest": {
+          "LICENSE": {
+            "sha256": "7e17fd31249fa875cb3b1c5e05c6c3e99b75509f6a2804ca176c217834de1dcb",
+            "bytes": 1072,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "e600e6e8f32d2440fe3f8453d9bedcfdfa781fb5f4615e0802629afe69469484",
+            "bytes": 13627,
+            "mode": 420
+          },
+          "references/native-market-contracts.md": {
+            "sha256": "ed39f0e91ced311b2d03b356db9923552878d8db50845b1ef8cd909ab45933c3",
+            "bytes": 3164,
+            "mode": 420
+          },
+          "references/upstream-query.md": {
+            "sha256": "c66aedb3a0c6efe45cbc1fdd6b819002da91b5831e13c087552c2f8eeac8ec99",
+            "bytes": 7955,
+            "mode": 420
+          }
+        },
+        "all_full_original_body_entry_andnoticepreserved": true,
+        "original_sameID_update_withdraw_restore_rollback_andcurrent_three_reads": true,
+        "native_useful_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/data-quant-complete-source-fit-20261002/native-original-DuckDB-useful-task-acceptance.json",
+        "selected_agents": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ],
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/data-quant-complete-source-fit-20261002/installed-complete8-three-original-native-read-acceptance.json",
         "model_naturaltrigger_orUI_gain": false
       }
     ],
