@@ -4944,7 +4944,8 @@
           "Real configured OMX task, hook trust/use and natural triggering",
           "Running userApp/UI or already-open session reload",
           "Independent-host/offsite and offline dependency recovery"
-        ]
+        ],
+        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
       }
     ],
     "native_plugin_recovery": [
@@ -5045,7 +5046,8 @@
           "caller_owned_npm_debug_log_absent": true,
           "live_older_sidecar_andunknown_foreign_caches_preserved": true,
           "no_credential_models_orforeground_actions": true
-        }
+        },
+        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
       }
     ]
   },
