@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.2/skills/manage-skills",
+    "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.3/skills/manage-skills",
     "subpath": "skills/manage-skills",
-    "branch": "v1.40.2"
+    "branch": "v1.40.3"
   }
 }
