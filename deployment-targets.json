@@ -2965,15 +2965,17 @@
       "category": "coding",
       "registration_method": "Original Skills Manager CLI 1.40.3+ agents add-custom <key> --name <display_name> --path <resolved destination skills_dir> --project-path <project_relative_skills_dir>. Resolve destination HOME and installed native version first. Original 1.40.2 supports GUI Settings only; never inject database rows.",
       "CLI_registration_available": true,
-      "recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "recovery_acceptance": "Original notarized 1.40.3 candidate qualified exact custom registration and full current149/710-pair source/settings recovery. Current original installed App/CLI now both 1.40.3 and native add-custom command is available. That command availability is not a new live re-registration, all-Agent task or GUI acceptance.",
       "recovery_effect_boundary": "Original add-custom has no dry-run flag and can synchronize an active preset. Before registration, inspect exact source, destination HOME, library, key collision, preset membership and target preimage. This accepted test uses the unchanged empty Default; nonempty presets need their own exact effect preview. Preserve existing definitions, foreign siblings, native settings and user foreground; no DB transplant, vendor patch or second manager.",
       "CLI_registration_minimum_qualified_version": "1.40.3",
-      "live_installed_CLI_registration_available": false,
+      "live_installed_CLI_registration_available": true,
       "native_registration_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-custom-registration-acceptance.json",
       "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
       "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
       "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
-      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
+      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart.",
+      "historical_live_installed_CLI_registration_available": false,
+      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2."
     },
     {
       "key": "muse_code",
@@ -2983,15 +2985,17 @@
       "category": "coding",
       "registration_method": "Original Skills Manager CLI 1.40.3+ agents add-custom <key> --name <display_name> --path <resolved destination skills_dir> --project-path <project_relative_skills_dir>. Resolve destination HOME and installed native version first. Original 1.40.2 supports GUI Settings only; never inject database rows.",
       "CLI_registration_available": true,
-      "recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2.",
+      "recovery_acceptance": "Original notarized 1.40.3 candidate qualified exact custom registration and full current149/710-pair source/settings recovery. Current original installed App/CLI now both 1.40.3 and native add-custom command is available. That command availability is not a new live re-registration, all-Agent task or GUI acceptance.",
       "recovery_effect_boundary": "Original add-custom has no dry-run flag and can synchronize an active preset. Before registration, inspect exact source, destination HOME, library, key collision, preset membership and target preimage. This accepted test uses the unchanged empty Default; nonempty presets need their own exact effect preview. Preserve existing definitions, foreign siblings, native settings and user foreground; no DB transplant, vendor patch or second manager.",
       "CLI_registration_minimum_qualified_version": "1.40.3",
-      "live_installed_CLI_registration_available": false,
+      "live_installed_CLI_registration_available": true,
       "native_registration_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-custom-registration-acceptance.json",
       "native_current710_projection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
       "native_consumer_source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native-custom-consumer-source-acceptance.json",
       "source_fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
-      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart."
+      "live_installation_boundary": "Existing Homebrew Skills Manager 1.40.2 App and GUI-published CLI bridge preserved. Official Homebrew API still 1.40.2 at this observation; only disposable stable 1.40.3 image tested. No global executable replacement or live GUI restart.",
+      "historical_live_installed_CLI_registration_available": false,
+      "historical_recovery_acceptance": "Original notarized stable 1.40.3 App-bundled CLI registers this exact custom definition without GUI or database injection. Full current 710-pair native dry-run/deploy/withdraw/restore preserves 149 IDs, complete source bytes/modes and all unrelated roots. Candidate-only proof; live Homebrew/GUI remains 1.40.2."
     }
   ],
   "native_reference_recovery": [
@@ -4402,6 +4406,44 @@
         "original_same-ID_update_withdraw_restore_rollback_and_fresh_native_read": true,
         "native_echo_reference_task_not_model_gain": true,
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-role-source-review-20261002/prompt-harness-native-full/installed-original-native-reader-acceptance.json"
+      },
+      {
+        "package": "api-stitcher",
+        "id": "44e1ad84-764c-410f-8e61-a701657be9fb",
+        "source_relative_path": "skills/api-stitcher",
+        "fixed_publisher": "davila7/claude-code-templates v1.29.6 c02f0e3e5e128aa52ba43bcde4cccd377d35ec46",
+        "complete_original_entry_notice_UI_andhost_adaptation": true,
+        "complete_source_files": 4,
+        "full_source_manifest": {
+          "LICENSE": {
+            "sha256": "15cc073ffa3a01bb7da145aeae2a842b473860d142c92485536ee9c91195a705",
+            "bytes": 1075,
+            "mode": 420
+          },
+          "SKILL.md": {
+            "sha256": "27b79eebff5efe6d2ad4ab95895f2d0774f1dd9a6c5dec185a08316cf2656e92",
+            "bytes": 15864,
+            "mode": 420
+          },
+          "references/upstream-SKILL.md": {
+            "sha256": "b6ae66805cf63e1bd7eabee6acdaf32ecfdb43c94596656ad52a68a6da526062",
+            "bytes": 8925,
+            "mode": 420
+          },
+          "agents/openai.yaml": {
+            "sha256": "9dbf90529b7c98dba31d9e0e0a23633ce9aa17abae5a68123a27b9080b914244",
+            "bytes": 155,
+            "mode": 420
+          }
+        },
+        "original_sameID_update_withdraw_restore_rollback_and_current_native_full_read": true,
+        "selected_agents": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ],
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/proportional-installed-fullsource-current-consumer-acceptance.json",
+        "historical_ancestry_model_gain_andrunning_UI_unproved": true
       }
     ],
     "show_me_policy_boundary": "Complete original HumanLayer show-me is explicit-only for native Codex/Claude. No Hermes/shared projection until original consumer support is proved; do not rewrite policy or force a universal deployment.",
@@ -5303,34 +5345,13 @@
     }
   ],
   "native_GUI_recovery": {
-    "owner": "Original Homebrew Skills Manager GUI1.40.2 and native CLI bridge",
+    "owner": "Original Homebrew Skills Manager App 1.40.3 with matching App-published native CLI bridge",
     "app": "/Applications/skills-manager.app",
     "native_bridge": "~/.skills-manager/bin/skills-manager-cli",
     "native_bridge_version": "~/.skills-manager/bin/.version",
     "user_selected_auto_backup": "on",
     "automatic_setting_boundary": "The user/another operation re-enabled native automatic backup after this task turned it off. Preserve current on choice; not a new scheduler, and do not export/replicate credentials.",
     "restoration": "Resolve destination HOME/install owner, native repo config, current library and selected sources/targets separately; do not copy this host DB or secrets.",
-    "current_native_stable_candidate": {
-      "version": "1.40.3",
-      "fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
-      "original_readonly_image_and_bundledCLI_qualified": true,
-      "source": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.40.3",
-      "official_Homebrew_api_observed": "1.40.3",
-      "candidate_only_no_global_upgrade": true,
-      "next_install_owner_action": "Original Homebrew now offers the exact qualified stable 1.40.3 and native installer is fetched. Apply only after the one exact quiet active-App restart authorization, then original native bridge/data/selection acceptance. No parallel CLI owner, second GUI, manual bridge swap or foreground takeover.",
-      "GUI_now": "Original running App persists. CUA app read twice timed out; native AX main-window geometry match refused. No GUI or source-content UI acceptance from those attempts.",
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/official1403-original-bundledCLI-trust-acceptance.json",
-      "previous_official_Homebrew_api_observed": "1.40.2",
-      "current_original_owner_preflight": {
-        "observed_at_utc": "2026-10-02T03:20:23.144685+00:00",
-        "native_exact_dryrun": "skills-manager 1.40.2 -> 1.40.3 only",
-        "native_official_download_sha256": "8fd4194fd1998732a67263917c97600b2e5b4a07df01978463d694a32194d326",
-        "current_installed_App_bridge": "1.40.2",
-        "current_background_restart_authorization": "One exact optional user question pending; no restart or install performed.",
-        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/native-currentAPI-upgrade-candidate-acceptance.json",
-        "download_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/original-owner-stable-download-acceptance.json"
-      }
-    },
     "native_cli_installation_owner": {
       "purpose": "One original App installation owner and native bridge; destination HOME and installation version must be resolved independently. Not another manager or deployer.",
       "PATH_link": "~/.local/bin/skills-manager-cli",
@@ -5357,7 +5378,31 @@
       "installation_owner": "original Homebrew cask",
       "bridge": "original App-published stamped1.40.3",
       "evidence": "provenance/agents-installed-2026-09-30.md#complete-official-promptfoo-redteam-capability-and-evidence-proportional-repair",
-      "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX"
+      "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX",
+      "current_native_add_custom_command_available": true,
+      "no_live_registration_operation": true
+    },
+    "historical_owner_at_prior_recovery": "Original Homebrew Skills Manager GUI1.40.2 and native CLI bridge",
+    "historical_native_stable_candidate_pre_cutover": {
+      "version": "1.40.3",
+      "fixed_commit": "def946d78ef4c739b0ba429e38ac509b8660ec34",
+      "original_readonly_image_and_bundledCLI_qualified": true,
+      "source": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.40.3",
+      "official_Homebrew_api_observed": "1.40.3",
+      "candidate_only_no_global_upgrade": true,
+      "next_install_owner_action": "Original Homebrew now offers the exact qualified stable 1.40.3 and native installer is fetched. Apply only after the one exact quiet active-App restart authorization, then original native bridge/data/selection acceptance. No parallel CLI owner, second GUI, manual bridge swap or foreground takeover.",
+      "GUI_now": "Original running App persists. CUA app read twice timed out; native AX main-window geometry match refused. No GUI or source-content UI acceptance from those attempts.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/official1403-original-bundledCLI-trust-acceptance.json",
+      "previous_official_Homebrew_api_observed": "1.40.2",
+      "current_original_owner_preflight": {
+        "observed_at_utc": "2026-10-02T03:20:23.144685+00:00",
+        "native_exact_dryrun": "skills-manager 1.40.2 -> 1.40.3 only",
+        "native_official_download_sha256": "8fd4194fd1998732a67263917c97600b2e5b4a07df01978463d694a32194d326",
+        "current_installed_App_bridge": "1.40.2",
+        "current_background_restart_authorization": "One exact optional user question pending; no restart or install performed.",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/native-currentAPI-upgrade-candidate-acceptance.json",
+        "download_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-original-homebrew1403-cutover-20261002/original-owner-stable-download-acceptance.json"
+      }
     }
   }
 }
