@@ -2659,17 +2659,18 @@
         "source_relative_path": "skills/skill-stack-doctor",
         "host_instruction_repair": {
           "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
-          "complete_entry_bytes": 10103,
-          "reason": "Require same actualcwd/HOME/globaldiscovery/orderedpermissions for native requiredread/refusal preflight and inference; preserve complete prior source.",
-          "native_reader_acceptance": "Current original Codex0.160.0/Claude2.1.287 SDK0.3.285 full10103byte catalog/read and actualHOME Hermes CLI/Dashboard/SkillTool; no model/UI claim.",
+          "entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
+          "complete_entry_bytes": 11585,
+          "reason": "Add exact original Qwen content-refresh/current-loaded-body transaction to the existing complete local maintenance procedure; preserve all prior content and source choices.",
+          "native_reader_acceptance": "Original Codex0.160.0/Claude2.1.288 SDK0.3.285 complete11,585byte catalog/read; actualHOME Hermes CLI/Dashboard/SkillTool and original warmHTTP200404 refusal/restoration. No model/UI/automaticintegration claim.",
           "native_same_ID_update_withdraw_restore_rollback": true,
           "same_selected_agents": [
             "claude_code",
             "codex",
             "hermes"
           ],
-          "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-live-native-sameID-update-acceptance.json"
+          "native_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/live-doctor-native-sameID-update-acceptance.json",
+          "source_patch": "provenance/skill-stack-doctor/qwen-native-reference.patch"
         },
         "historical_host_instruction_repair_before_samecwd": {
           "lineage": "provenance/skill-stack-doctor/lineage.json",
@@ -2683,6 +2684,20 @@
             "codex",
             "hermes"
           ]
+        },
+        "historical_host_instruction_repair_before_Qwen_reference": {
+          "lineage": "provenance/skill-stack-doctor/lineage.json",
+          "entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
+          "complete_entry_bytes": 10103,
+          "reason": "Require same actualcwd/HOME/globaldiscovery/orderedpermissions for native requiredread/refusal preflight and inference; preserve complete prior source.",
+          "native_reader_acceptance": "Current original Codex0.160.0/Claude2.1.287 SDK0.3.285 full10103byte catalog/read and actualHOME Hermes CLI/Dashboard/SkillTool; no model/UI claim.",
+          "native_same_ID_update_withdraw_restore_rollback": true,
+          "same_selected_agents": [
+            "claude_code",
+            "codex",
+            "hermes"
+          ],
+          "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-live-native-sameID-update-acceptance.json"
         }
       }
     },
@@ -3740,7 +3755,8 @@
         "caller": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/native-loaded-body.test.mjs"
       },
       "historical_limits_before_original_CLI_EOF_acceptance": "Bootstrap protocol transaction, not actual open-user-session/model/GUI or clean native EOF exit acceptance.",
-      "original_CLI_EOF_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-state-split-20261003/original-Qwen-CLI-private-config-mode-full-result.json"
+      "original_CLI_EOF_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-state-split-20261003/original-Qwen-CLI-private-config-mode-full-result.json",
+      "complete_maintenance_recipe": "skill-stack-doctor complete Qwen deployment and body refresh section; same originalID/CodexClaudeHermes choices,no new Qwen projection"
     }
   ],
   "default_library_recovery": {
@@ -6672,6 +6688,38 @@
       "whole_goal_complete": false,
       "portable_runtime_metadata_only": true,
       "scratch_cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/exact-native-provider-scratch-housekeeping-acceptance.json"
+    },
+    "qwen_native_doctor_reference_repair_2026_10_03": {
+      "observed_at_utc": "2026-10-03T14:41:17.880758+00:00",
+      "reason": "The full existing maintenance recipe lacked Qwen exact native refresh and already-loaded-body invalidation/rollback acceptance despite the original supported interfaces and measured watcher omission. Add only that supported consumer transaction reference.",
+      "entry_bytes": 11585,
+      "entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
+      "prior_complete_entry_bytes": 10103,
+      "prior_complete_entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
+      "preimage": "provenance/skill-stack-doctor/before-qwen-native-reference-20261003/SKILL.md",
+      "patch": "provenance/skill-stack-doctor/qwen-native-reference.patch",
+      "same_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+      "same_selected_agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "complete_prior_content_retained": true,
+      "new_Qwen_deployment_orglobal_policy": false,
+      "native_current_Codex01600_Claude21288_Hermes_full_entry_reads": true,
+      "fixture_sameID_update_withdraw_refusal_restore_fullrollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/doctor-native-sameID-fixture-lifecycle-acceptance.json",
+      "Codex_Claude_native_withdraw_refusal_restore": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/original-Codex-Claude-native-withdrawrestore-acceptance.json",
+      "Hermes_original_complete_state_writer_warm_HTTP200404": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/original-Hermes-full-candidate-transaction.stdout",
+      "native_live_sameID_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/live-doctor-native-sameID-update-acceptance.json",
+      "current_Codex_fullread": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/Codex-live-current-full-read.json",
+      "current_Claude_fullread": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/Claude-live-current-full-read.json",
+      "actualHOME_Hermes_fullread": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/actual-Hermes-current-full-doctor-read.json",
+      "native_format": "Existing original quick_validate.py through already owned YAML-capable Hermes venv; original Python3.12 lacksPyYAML,not a source error,no dependency installed",
+      "public_interface": "qwen/control/workspace/skills/refresh reason content; exact already-authorized native connection,status/fullrefusal/restoration. Directnative-tooltest is not ACP/model/approval/GUI acceptance.",
+      "original_loaded_body_runtime_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/outputs/original-Qwen-loaded-body-lifecycle-acceptance.json",
+      "models_config_credentials_sessions_orvendorpatch_change": false,
+      "natural_trigger_automatic_integration_GUI_orwhole_goal_complete": false,
+      "housekeeping": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/owned-fixture-housekeeping-acceptance.json"
     }
   },
   "package_mode_recovery": [

@@ -39,6 +39,12 @@ For Hermes, `skills.external_dirs` can point to profile-relative `skills/<select
 
 The original Manager does not perform this Hermes reference transaction automatically. A fresh native configuration write proved immediate reader refusal/restoration without test cache resets; a running App or historical conversation still requires its own acceptance. Keep these limits visible rather than claiming automatic integration or future-install reliability from this repair.
 
+## Qwen deployment and body refresh
+
+After an authorized Manager update, deploy or undeploy affecting Qwen, call the original `qwen/control/workspace/skills/refresh` with `reason: "content"` on the exact already-authorized consumer connection. Verify the selected names and canonical paths through `qwen/status/workspace/skills`, actual refusal after withdrawal and complete restoration on that same connection. Preserve native disabled and manual-only choices. Directory-link watching can omit Manager changes; do not use a dummy file event, cache-reset hook, whole-library root, new synchronizer or user-session restart as a substitute. If the required connection is unavailable, hold that dependent live refresh instead of reporting link creation as runtime acceptance.
+
+For a changed entry already loaded by the consumer, verify that its next native Skill invocation returns the complete new body after content refresh. Unchanged refresh should retain deduplication; rollback and restoration must return the exact corresponding full source. Historical emitted bodies can remain in conversation history after withdrawal and do not prove current availability. Direct no-model Config/SkillTool checks qualify only that reader/runtime boundary, not approval enforcement, natural triggering or a running user session. Revalidate the original stable consumer implementation before reopening a failed automatic transaction; preserve closed task budgets and existing source ownership.
+
 ## Native task preflight reference
 
 Use only the current client's original configuration, tools and source paths. A failed caller assertion is not a native product failure.
