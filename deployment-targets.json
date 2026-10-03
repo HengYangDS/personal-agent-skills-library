@@ -3497,6 +3497,19 @@
         "whole_goal_complete": false,
         "portable_runtime_metadata_only": true,
         "scratch_cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/exact-native-provider-scratch-housekeeping-acceptance.json"
+      },
+      "current_source_andfull_read_2026_10_03": {
+        "runtime_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
+        "packages": 130,
+        "CLI_full_locators": 130,
+        "Dashboard_full_locators": 130,
+        "complete_regular_files": 1473,
+        "bytes": 30284253,
+        "active_names": 193,
+        "no_config_cache_model_orGUI_write": true,
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/outputs/current-Hermes-original-full-read.json",
+        "reader_modules_unchanged": true,
+        "unrelated_runtime_changes_preserved": true
       }
     },
     {
@@ -3705,9 +3718,29 @@
       "actual_home_reader": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-actual-home-source-read-acceptance.json",
       "rollback_policy": "Original same-ID native Manager restore plus original content refresh and full source/path/mode readback; no cache reset or restart",
       "preserve_existing_settings": "All actual settings, model/auth, hooks/MCP, foreign roots, original consumer permissions and files unchanged.",
-      "limits": "Bootstrap protocol transaction, not actual open-user-session/model/GUI or clean native EOF exit acceptance.",
+      "limits": "The original bootstrap ACP transaction and separate native Config/SkillTool body lifecycle are qualified; original CLI state-split clean EOF is separately accepted. Actual open-user-session/model/approval/GUI, automatic Manager integration and symlink watching remain unproved.",
       "exact_fixture_housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-Qwen0247-exact-housekeeping-acceptance.json",
-      "fixture_absent": true
+      "fixture_absent": true,
+      "current_loaded_body_update_rollback_acceptance": {
+        "status": "passed",
+        "Node_tests": 1,
+        "Node_pass": 1,
+        "Node_fail": 0,
+        "seconds": 0.604,
+        "same_native_Config_SkillManager_SkillTool": true,
+        "same_fixture_Manager_ID": "897e6c2d-9d86-4bde-a776-d5675dee9fd8",
+        "full_maintained_entry_A_bytes": 8071,
+        "full_publisher_entry_B_bytes": 5472,
+        "same_notice_no_added_removed_paths": true,
+        "complete_update_unchanged_dedup_withdraw_refusal_restore_rollback": true,
+        "disabled_manualOnly_unselected_choices_preserved": true,
+        "historical_bodies_not_erased": true,
+        "refresh_route": "Original SkillManager.refreshCache direct no-model tool test; not an ACP connection or automatic Manager operation",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/outputs/original-Qwen-loaded-body-lifecycle-acceptance.json",
+        "caller": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/native-loaded-body.test.mjs"
+      },
+      "historical_limits_before_original_CLI_EOF_acceptance": "Bootstrap protocol transaction, not actual open-user-session/model/GUI or clean native EOF exit acceptance.",
+      "original_CLI_EOF_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Qwen-current0247-native-consumer-20261003/native-state-split-20261003/original-Qwen-CLI-private-config-mode-full-result.json"
     }
   ],
   "default_library_recovery": {
@@ -6209,7 +6242,18 @@
       "native_Birdview_copy_negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-Manager-native-copy-mode-incompatibility-acceptance.json",
       "native_Hermes_reference_reconciliation": "Still exact consumer transaction required, original Manager does not implement it automatically",
       "decision": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/original-Manager-consumer-automation-root-decision.json",
-      "no_global_setting_vendor_patch_controller": true
+      "no_global_setting_vendor_patch_controller": true,
+      "original_stable_recheck_2026_10_03": {
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/original-stable-consumer-integration-research-20261003",
+        "original_Manager_latest_andinstalled": "1.40.3",
+        "original_Qwen_latest_CLI_andinstalled": "0.24.7",
+        "current_Hermes_source_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
+        "open_Hermes_profile_PR": "https://github.com/xingkongliang/skills-manager/pull/389",
+        "open_Hermes_finder_PR": "https://github.com/NousResearch/hermes-agent/pull/75225",
+        "finder_profile_changes_not_automatic_reconciliation": true,
+        "native_Qwen_complete_body_update_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-135621-original-qwen-body-refresh/qualified-public/outputs/original-Qwen-loaded-body-lifecycle-acceptance.json",
+        "model_UI_credential_orautomatic_integration": false
+      }
     },
     "macOS_guest_source_binding_recovery": {
       "at_utc": "2026-10-02T21:40:03.397773+00:00",
