@@ -5904,7 +5904,7 @@
         "111public_registry_exact_version_lookups_required": true,
         "offline_recovery": false,
         "known_advisories_at_test": 0,
-        "native_sidecar_recovered": false,
+        "native_sidecar_recovered": true,
         "original_namespace_andfullsource_preserved": true,
         "live_settings_versions_model_and710links_unchanged": true,
         "housekeeping_pending": false,
@@ -5932,12 +5932,31 @@
         },
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-OMX-plugin-runtime-recovery-20261002/fresh-full-source-dependency-byte-mode-acceptance.json",
         "unverified_limits": [
-          "0.21.7 native Rust sidecar",
           "Real configured OMX task, hook trust/use and natural triggering",
           "Running userApp/UI or already-open session reload",
           "Independent-host/offsite and offline dependency recovery"
         ],
-        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
+        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c",
+        "historical_native_sidecar_recovered": false,
+        "current_native_runtime_recovery": {
+          "observed_at_utc": "2026-10-03T15:38:17.086919+00:00",
+          "native_product": "omx-runtime",
+          "version": "0.21.7",
+          "platform": "darwin-arm64",
+          "destination_relative_native_binary": ".cache/oh-my-codex/native/0.21.7/darwin-arm64/omx-runtime/omx-runtime",
+          "binary_sha256": "f6768bff1f71b93f77a72bf096c9614c932a539fda0a9e4643d3595c15e440a4",
+          "binary_bytes": 1188384,
+          "binary_mode": "0755",
+          "checksum_mode": "0600",
+          "original_default_resolver_accepted": true,
+          "original_own_process_readiness": "pass; exact current process identity from the native runtime, not another process or a whole-host health verdict",
+          "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/current-original-native-runtime-acceptance.json",
+          "whole_goal_complete": false,
+          "owner": "Existing official npm runtime and unchanged component hydrator; not Skills Manager or a new installer",
+          "provenance_record": "provenance/oh-my-codex/lineage.json",
+          "provenance_entry": "current_original_native_runtime_recovery_2026_10_03",
+          "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery."
+        }
       },
       {
         "package_ID": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
@@ -6029,7 +6048,7 @@
         "provenance_record": "provenance/oh-my-codex/lineage.json",
         "native_source_runtime_versions_anduser_settings_preserved": true,
         "task_trigger_UI_hook_use_independent_host_acceptance": false,
-        "native_sidecar_recovery": false,
+        "native_sidecar_recovery": true,
         "fixture_housekeeping": {
           "at_utc": "2026-10-02T05:10:34.828228+00:00",
           "exact_fixture": "/private/tmp/skills-OMX-native-recovery-20261002-de7d1680",
@@ -6052,7 +6071,9 @@
           "live_older_sidecar_andunknown_foreign_caches_preserved": true,
           "no_credential_models_orforeground_actions": true
         },
-        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
+        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c",
+        "historical_native_sidecar_recovery": false,
+        "current_native_runtime_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/current-original-native-runtime-acceptance.json"
       },
       {
         "at_utc": "2026-10-03T03:17:17.983200+00:00",
@@ -6916,6 +6937,25 @@
         "observed_at_utc": "2026-10-03T15:14:41.984905+00:00",
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-current-Hermes-full-native-read.json"
       }
+    },
+    "current_original_OMX_native_runtime_repair_2026_10_03": {
+      "observed_at_utc": "2026-10-03T15:38:17.086919+00:00",
+      "native_product": "omx-runtime",
+      "version": "0.21.7",
+      "platform": "darwin-arm64",
+      "destination_relative_native_binary": ".cache/oh-my-codex/native/0.21.7/darwin-arm64/omx-runtime/omx-runtime",
+      "binary_sha256": "f6768bff1f71b93f77a72bf096c9614c932a539fda0a9e4643d3595c15e440a4",
+      "binary_bytes": 1188384,
+      "binary_mode": "0755",
+      "checksum_mode": "0600",
+      "original_default_resolver_accepted": true,
+      "original_own_process_readiness": "pass; exact current process identity from the native runtime, not another process or a whole-host health verdict",
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/current-original-native-runtime-acceptance.json",
+      "whole_goal_complete": false,
+      "owner": "Existing official npm runtime and unchanged component hydrator; not Skills Manager or a new installer",
+      "provenance_record": "provenance/oh-my-codex/lineage.json",
+      "provenance_entry": "current_original_native_runtime_recovery_2026_10_03",
+      "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery."
     }
   },
   "package_mode_recovery": [
