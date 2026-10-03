@@ -4739,7 +4739,7 @@
     }
   ],
   "source_recovery": {
-    "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
+    "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
     "source_snapshot_commit": "57e61887641284b1869448b9f2e252bee4b3a971",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
@@ -7075,8 +7075,7 @@
         "original privateGit authentication and historical source-type binding if required by destination",
         "full original preset IDs with complete snapshot inputs",
         "2native local source installation owners",
-        "native Agent/runtime/plugin/hook/settings/useful task/GUI",
-        "independentphysicalhost/offsite"
+        "native Agent/runtime/plugin/hook/settings/useful task/GUI"
       ]
     }
   },
