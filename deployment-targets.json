@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T09:37:48.570966+00:00",
-  "library_head_before_snapshot": "15f4809f3fbec8bb96f2a2bd8f1778b5e0ab950f",
+  "captured_at_utc": "2026-10-03T12:15:39.308632+00:00",
+  "library_head_before_snapshot": "c9934c0d14faf1e8d8da534276656406d4f6cf56",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -3437,7 +3437,7 @@
         "native_relative_selected_refs": 130,
         "preserved_native_extra_roots": 2,
         "native_ref_total": 132,
-        "full_source_files": 1370,
+        "full_source_files": 1473,
         "active_names": 193,
         "missing_Dashboard_names_fixed": [
           "ai-sdk",
@@ -3450,7 +3450,11 @@
         "complete130_reader_andprivate_live_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Hermes-current128-live-reference-repair-20261002/current130-delta/live-reference-acceptance.json",
         "writer": "hermes_cli.config.atomic_config_write with complete readable destination state",
         "automatic_deployment_hook_exists": false,
-        "limits": "Every affected deployment change requires native reference reconciliation; running UI/session/model and independent-host/offsite acceptance remain unproved."
+        "limits": "Every affected deployment change requires native reference reconciliation; running UI/session/model and independent-host/offsite acceptance remain unproved.",
+        "historical_full_source_files_before_final_repairs": 1370,
+        "full_source_bytes": 30283622,
+        "current_full_source_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/closeout-current-Hermes-full130-native-read.json",
+        "current_read_boundary": "ActualHOME originalCLI/Dashboard, no writes/cache reset/model; runningGUI not accepted."
       }
     },
     {
@@ -4490,9 +4494,20 @@
       "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
       "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
       "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
+    },
+    {
+      "name": "OpenCode original global instruction alias",
+      "path": "~/.config/opencode/AGENTS.md",
+      "owner": "Existing shared task-selected rule source and original OpenCode instruction discovery; not aManager package deployment",
+      "source": "~/.codex/AGENTS.md",
+      "relative_target": "../../.codex/AGENTS.md",
+      "disposition": "Preserve one source and exactly one absent-target relative link; no rule copy/model/config/policy change.",
+      "recovery": "Resolve destinationHOME and its existing original sharedAGENTS source; preview target parent/siblings and exact collision. Only recreate this relative link if absent and source authority is verified. Preserve all existing target content and foreign siblings. Verify complete native read/withdraw/refusal/restore; remove only exact owned link for rollback.",
+      "native_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-global-rule-alias-acceptance.json",
+      "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current observed native source selection: 151 packages, 88 local maintenance and 63 Git bindings; 718 literal managed links across the same 16 target keys. Concurrent cua-driver and ai-sdk content/versions/selections keep their independent owners. Counts do not prove originality, every model task, natural triggering or running UI acceptance. Original Homebrew App and self-published stamped bridge both match stable 1.40.3, with hidden startup and foreground preservation. Native source/policy/tool/model, dependency, all-session and independent-host/offsite recovery remain separately scoped.",
+  "count_boundary": "Current observed native selection:151packages/88local maintenance and63Gitbindings/718literal links across16targetkeys. Current local-source790files andHermes130full1473regularfiles readback accepted. Zero resource-free short cards. Native globalOpenCode rulealias is a separate original instruction projection, not a719thManagerlink. OriginalHomebrewApp/bridge1.40.3, user-selectedbackup and native automaticidentity retained. Task/routing/UI/MCP/runtime/independent-host gates remain separately scoped.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4510,8 +4525,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "03b05df85b4e5edf9c86e7b9a9bbeaa1f2c7a22a",
-    "library_snapshot_before_this_map": "15f4809f3fbec8bb96f2a2bd8f1778b5e0ab950f",
+    "source_snapshot_commit": "81a93c60b092f5bec47f995fe9ca460e7bbc6c21",
+    "library_snapshot_before_this_map": "c9934c0d14faf1e8d8da534276656406d4f6cf56",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
@@ -6502,6 +6517,23 @@
       "full_originals_preimages_andpatches": "Existing per-package provenance; complete fixed source bytes/modes and exact native update/withdraw/refusal/restore/rollback, no custom controller or credentials",
       "source_commit": "03b05df85b4e5edf9c86e7b9a9bbeaa1f2c7a22a",
       "full_model_GUI_orindependenthost_recovery": false
+    },
+    "bounded_native_task_rule_entry_closeout_2026_10_03": {
+      "at_utc": "2026-10-03T12:15:39.308632+00:00",
+      "packages": 151,
+      "links": 718,
+      "local_source_files_bytes_modes_verified": 790,
+      "resource_free_short_cards": 0,
+      "sole_under25_entry": "gh-address-comments22lines/6files/340linehelper",
+      "Hermes_selected_full_source_files": 1473,
+      "Hermes_task": "native key_cmd exit1 beforeinference; exact causeunproved; no unchangedretry",
+      "OpenCode_task": "native readrefusal under process-only inputdirgrant/cwd mismatch; noSkill, no source/routingbenefitclaim",
+      "no_global_permission_or_model_change": true,
+      "all_exact_owned_native_sessions_export_delete_refusal": true,
+      "scratch_absent": true,
+      "whole_goal_complete": false,
+      "inventory": "provenance/agents-installed-2026-09-30.md#bounded-native-task-rule-entry-and-closeout",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/closed-local-model-source-task-result.json"
     }
   },
   "package_mode_recovery": [
@@ -6598,7 +6630,7 @@
       "preconditions": "Original installed App and published bridge version/signature/trust match; canonical physical library resolves to existing native state. Inspect PATH parent, current target, exact collisions and consumers before an atomic link-only cutover.",
       "restoration": "Only recreate the destination-relative native PATH link after preview and complete original bridge verification. Preserve all unrelated files, settings, secrets and Agent choices. If this is a CLI-only destination with no App, verify its separate native installation owner instead. Never transplant the host database or reinstall the retired standalone copies.",
       "broken_bridge": "Follow original manage-skills BRIDGE_BROKEN stop; do not invoke a standalone fallback or manually replace bridge bytes.",
-      "accepted_live_version": "1.40.2",
+      "accepted_live_version": "1.40.3",
       "retired_versions": [
         "1.40.1",
         "1.40.2"
@@ -6608,7 +6640,7 @@
       "live_exact_original_link_rollback": true,
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/path-link-cutover-acceptance.json",
       "preservation_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/post-cutover-full-preservation-acceptance.json",
-      "known_boundary": "Qualified 1.40.3 candidate still not a Homebrew/liveApp upgrade; no current GUI/model/natural-trigger or independent-host recovery claim."
+      "known_boundary": "Current originalHomebrewApp andstamped bridge both1.40.3. DatedPATHcutover wasqualified at1.40.2; exactrelativePATHowner retained. FullGUI/model/naturaltrigger/independent-host acceptance separate."
     },
     "current_stable_owner": {
       "version": "1.40.3",
