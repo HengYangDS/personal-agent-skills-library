@@ -4715,7 +4715,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
+    "source_snapshot_commit": "c1356b32a1721d2edc6d30a7487f21153065cd52",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
@@ -6072,7 +6072,7 @@
           "live_older_sidecar_andunknown_foreign_caches_preserved": true,
           "no_credential_models_orforeground_actions": true
         },
-        "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
+        "provenance_source_commit": "c1356b32a1721d2edc6d30a7487f21153065cd52",
         "historical_native_sidecar_recovery": false,
         "current_native_runtime_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/current-original-native-runtime-acceptance.json"
       },
@@ -6957,8 +6957,26 @@
       "provenance_record": "provenance/oh-my-codex/lineage.json",
       "provenance_entry": "current_original_native_runtime_recovery_2026_10_03",
       "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery.",
-      "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
+      "provenance_source_commit": "c1356b32a1721d2edc6d30a7487f21153065cd52",
       "housekeeping_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/owned-fixture-housekeeping-acceptance.json"
+    },
+    "current_original_OMX_hook_metadata_boundary_2026_10_04": {
+      "observed_at_utc": "2026-10-03T16:18:08.886476+00:00",
+      "native_codex": "0.160.0",
+      "native_OMX": "0.21.7",
+      "owner": "Original installed Codex 0.160.0 native app-server protocol and unchanged original npm OMX 0.21.7 hooks; not a new Manager/controller or a vendor patch.",
+      "metadata_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1554-original-native-hook-lifecycle/qualified-public/metadata-withdrawrestore-acceptance.json",
+      "metadata_controls": 7,
+      "original_complete_handlers": 7,
+      "scope": "Current macOS native metadata/hash-trust and source withdrawal/restoration only. Original commands resolve the complete original launcher at an owned fixture; no claim that an active plugin or genuine OMX workflow executed.",
+      "lifecycle_execution": "Unqualified: two ephemeral no-turn native threads emitted no hook lifecycle events. Native prewarm was denied; no model request submitted. Do not fabricate correlation or alter user trust.",
+      "lifecycle_limit": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1554-original-native-hook-lifecycle/no-model-native-lifecycle-limit.json",
+      "provenance_record": "provenance/oh-my-codex/lineage.json",
+      "provenance_entry": "current_original_native_hook_metadata_boundary_2026_10_04",
+      "provenance_source_commit": "c1356b32a1721d2edc6d30a7487f21153065cd52",
+      "housekeeping_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1554-original-native-hook-lifecycle/exact-fixture-housekeeping-acceptance.json",
+      "fixture_absent": true,
+      "whole_goal_complete": false
     }
   },
   "package_mode_recovery": [
