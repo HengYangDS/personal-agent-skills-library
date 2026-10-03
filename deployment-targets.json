@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T12:15:39.308632+00:00",
+  "captured_at_utc": "2026-10-03T12:48:17.190401+00:00",
   "library_head_before_snapshot": "c9934c0d14faf1e8d8da534276656406d4f6cf56",
   "skills": [
     {
@@ -2658,6 +2658,20 @@
         "type": "local",
         "source_relative_path": "skills/skill-stack-doctor",
         "host_instruction_repair": {
+          "lineage": "provenance/skill-stack-doctor/lineage.json",
+          "entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
+          "complete_entry_bytes": 10103,
+          "reason": "Require same actualcwd/HOME/globaldiscovery/orderedpermissions for native requiredread/refusal preflight and inference; preserve complete prior source.",
+          "native_reader_acceptance": "Current original Codex0.160.0/Claude2.1.287 SDK0.3.285 full10103byte catalog/read and actualHOME Hermes CLI/Dashboard/SkillTool; no model/UI claim.",
+          "native_same_ID_update_withdraw_restore_rollback": true,
+          "same_selected_agents": [
+            "claude_code",
+            "codex",
+            "hermes"
+          ],
+          "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-live-native-sameID-update-acceptance.json"
+        },
+        "historical_host_instruction_repair_before_samecwd": {
           "lineage": "provenance/skill-stack-doctor/lineage.json",
           "entry_sha256": "225aa289178f1abde9b483d50d6560f192554507dc49eca3be2070f8c40b77c0",
           "complete_entry_bytes": 9472,
@@ -6534,6 +6548,28 @@
       "whole_goal_complete": false,
       "inventory": "provenance/agents-installed-2026-09-30.md#bounded-native-task-rule-entry-and-closeout",
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/closed-local-model-source-task-result.json"
+    },
+    "same_cwd_native_task_preflight_reference_2026_10_03": {
+      "at_utc": "2026-10-03T12:48:17.190401+00:00",
+      "package": "skill-stack-doctor",
+      "same_original_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+      "same_targets": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
+      "entry_bytes": 10103,
+      "fullprior_source_preserved": true,
+      "sameID_fixture_update_withdraw_refusal_restore_fullrollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-sameID-native-fixture-lifecycle-acceptance.json",
+      "original_live_sameID_update": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-live-native-sameID-update-acceptance.json",
+      "native_current_source_reads": "Original Codex/Claude catalog/fullread and actualHOME Hermes CLI/Dashboard/SkillTool all10103bytes",
+      "actual_positive_task": "Complete318lineinput read; noSkill;240.025secondstimeout; budgetclosed",
+      "actual_near_miss": "Complete318lineinput and correctexistingbehavior;108.169seconds; noSkill; lineanchorsinexact",
+      "model_naturaltrigger_GUI_accepted": false,
+      "automaticconsumerdeployment": false,
+      "purpose": "Portable nativecaller precondition, not anothercontroller/evaluator/model",
+      "inventory": "provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair"
     }
   },
   "package_mode_recovery": [
