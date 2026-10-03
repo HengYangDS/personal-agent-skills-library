@@ -7039,6 +7039,45 @@
       "new_Qwen_selection_controller_model_orvendorpatch": false,
       "whole_goal_complete": false,
       "provenance_source_commit": "57e61887641284b1869448b9f2e252bee4b3a971"
+    },
+    "credential_free_fixed_distribution_guest_recovery_2026_10_04": {
+      "observed_at_utc": "2026-10-03T18:35:17.489234+00:00",
+      "owner": "Original Skills Manager1.40.3, full unchanged App CLI in separate macOS27ARM64 guest; no global installation",
+      "kind": "Credential-free alternate fixed versioned local maintenance binding; not original private-Git authentication or source-type restoration",
+      "current_complete_source_commit": "80a95bbc7cba51e7aedf13a82fbac2198eea518b",
+      "signed_fixed_distribution_tag": "skills-source-2026-10-03",
+      "signed_fixed_distribution_commit": "264a1baba1d77c10dd5ace75b58a0ca038149885",
+      "original_ID_count": 37,
+      "full_package_files": 86,
+      "full_package_bytes": 677075,
+      "publisher_sources_notices_andmodes_preserved": true,
+      "native_full_entry_reads": 37,
+      "native_update_reports_noerror_orheld": 37,
+      "native_update_seconds": 20.601921124994988,
+      "source_reference_files_plus_notice": 8,
+      "canonical_library_parent_reference_occurrences": 19,
+      "native_sameID_rebind_repeat": true,
+      "recovery_method": "After complete signed/source/notice/mode verification, use original manage-skills resolver and actual physical library. Bind each exact destination versioned-source skills/<name> package through original skills install --local without --sync. Verify same original ID, local source path, complete read, unchanged update, references and preserved consumer choices. local does not imply original authorship. Keep upstream release/version review explicit.",
+      "source_missing_credentials": "No remote Git credential needed for this admitted offline path. Original Manager refuses local Git schemes; do not add server,fake remote,controller orcredential copy. Private-Git and upstream selected revision are not restored.",
+      "empty_preset_input_miss": "Scoped package archive omitted .skills-manager/scenario-skills/.gitkeep, so original snapshot predicate ignores the scenario file and creates a new empty Default ID. Same empty Default stays preserved; original ID is not recovered. Include full original membership-directory marker before native initialization, not protocol-only metadata.",
+      "caller_corrections": "Original archive header modes restored only after complete source validation; use native destination CLT Python directly. Generic12s update deadline was short and child signal refused; exact group absence/full bytes verified, direct original update passes within native outer90s group deadline.",
+      "acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/separate-macos37-complete-binding-andupdate-acceptance.json",
+      "correct_original_preset_contract": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/native-complete-empty-preset-source-contract-correction.json",
+      "original_public_results": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/retained-original-guest-results",
+      "guest_cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/exact-guest37-cleanup-acceptance.json",
+      "host_stage_cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/exact-host37-stage-cleanup-acceptance.json",
+      "135public_results_returned_fullhash_mode": true,
+      "live_host_source_choices_deployments_orconfig_changed": false,
+      "prior_full151_guest_result_scope_unchanged": true,
+      "no_model_GUI_MCP_newcontroller_orcredentials": true,
+      "independent_physicalhost_offsite_orfull_goal_accepted": false,
+      "remaining": [
+        "original privateGit authentication and historical source-type binding if required by destination",
+        "full original preset IDs with complete snapshot inputs",
+        "2native local source installation owners",
+        "native Agent/runtime/plugin/hook/settings/useful task/GUI",
+        "independentphysicalhost/offsite"
+      ]
     }
   },
   "package_mode_recovery": [
@@ -7065,13 +7104,21 @@
         "skill_ids": []
       }
     ],
-    "selection_boundary": "Current original Default is the only preset and has no memberships. All 710 explicit deployment pairs remain independent and are recovered by skills[].agents; do not add them to Default or use legacy exclusive apply.",
+    "selection_boundary": "Original Default remains the sole empty preset. Explicit deployment selections are independent in skills[].agents; resolve current native pairs from those records, not the dated710 snapshot. Do not add selections to Default or use legacy exclusive apply.",
     "empty_membership_directory": ".skills-manager/scenario-skills",
     "git_empty_directory_marker": ".skills-manager/scenario-skills/.gitkeep",
     "native_recovery": "Clone the exact library before native initialization. Original importer requires schema.json plus scenarios/ plus scenario-skills/. The empty marker retains that directory and is ignored by the JSON-only membership reader. Verify presets list/current/show return exact recorded IDs, names, metadata and membership before restoring deployments.",
     "multiple_preset_boundary": "If several presets later exist, this record is selection intent, not automatic activation. Preview the recorded preset and all deployment effects before native selection. Never use exclusive apply blindly or write active_scenario/source rows directly.",
     "source_fidelity": "Validate the complete clone bytes and actual file modes, including restrictive mode records; Git archive modes are not this host source modes. Do not reset or patch a publisher package to turn a mode verifier green.",
-    "recovery_scope": "Original current same-Mac preset ID/empty membership was restored in original native isolation. Cross-host/offsite credentials, native Agent settings, running UI and task benefit remain separate unproved requirements."
+    "recovery_scope": "Original current same-Mac preset ID/empty membership was restored in original native isolation. Cross-host/offsite credentials, native Agent settings, running UI and task benefit remain separate unproved requirements.",
+    "historical710_pair_selection_boundary": "Current original Default is the only preset and has no memberships. All 710 explicit deployment pairs remain independent and are recovered by skills[].agents; do not add them to Default or use legacy exclusive apply.",
+    "latest_native_scoped_input_miss": {
+      "original_Default_ID_recovered": false,
+      "cause": "Missing empty scenario-skills/ directory in37scoped input; original metadata_has_complete_scenario_snapshot ignores scenarios without it. Not a merge-protocol requirement.",
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/native-complete-empty-preset-source-contract-correction.json",
+      "prior_complete_metadata_recovery_unchanged": true,
+      "live_preset_unchanged": true
+    }
   },
   "retired_native_reference_recovery": [
     {
