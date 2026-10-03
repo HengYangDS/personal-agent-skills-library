@@ -6480,6 +6480,28 @@
       "full_originals_preimages_andpatches": "Existing per-package provenance; replay original Manager no-force source/lifecycle, no controller or credentials",
       "source_commit": "84087d9beac9d62f9b43b94a1f36bfc83ec649e3",
       "full_model_GUI_orhost_recovery": false
+    },
+    "remaining_seven_complete_procedures_2026_10_03": {
+      "packages": [
+        "local-provenance-index",
+        "marketplace-inventory-router",
+        "public-market-data-ingestion",
+        "quant-data-lineage",
+        "quant-experiment-admission",
+        "router-benchmark-curator",
+        "weekly-local-ops-sweep"
+      ],
+      "complete_full_files": 75,
+      "same_ID_local_sources_selectedconsumers_UI_modes": true,
+      "full_current_native_reads": {
+        "Codex": 75,
+        "Claude": 69,
+        "Hermes": 69
+      },
+      "current_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/current-seven-complete-source-repair-acceptance.json",
+      "full_originals_preimages_andpatches": "Existing per-package provenance; complete fixed source bytes/modes and exact native update/withdraw/refusal/restore/rollback, no custom controller or credentials",
+      "source_commit": "Pending actual signed source content publication",
+      "full_model_GUI_orindependenthost_recovery": false
     }
   },
   "package_mode_recovery": [
