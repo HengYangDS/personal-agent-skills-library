@@ -5835,6 +5835,104 @@
           "no_credential_models_orforeground_actions": true
         },
         "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
+      },
+      {
+        "at_utc": "2026-10-03T03:17:17.983200+00:00",
+        "owner": "Original Codex native primary runtime/plugin lifecycle; not Skills Manager or a copied standalone Skill pack",
+        "bundle_version": "26.930.11008",
+        "native_runtime_owner": "Original load_workspace_dependencies and destination platform/HOME cache resolver; dependencies are separate",
+        "marketplace_name": "openai-primary-runtime",
+        "macOS_destination_relative_root": ".cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime",
+        "complete_original_source_files": 201,
+        "complete_original_source_bytes": 1719272,
+        "complete_original_Skill_entries": 6,
+        "packages": [
+          {
+            "native_id": "documents@openai-primary-runtime",
+            "version": "26.930.11008",
+            "source_relative_path": "plugins/documents",
+            "cache_relative_path": "plugins/cache/openai-primary-runtime/documents/26.930.11008",
+            "license_declaration": "MIT",
+            "full_files": 84,
+            "bytes": 497953,
+            "file_manifest_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/qualified-five-plugin-input.json",
+            "apps": null,
+            "no_hooks_orMCP": true
+          },
+          {
+            "native_id": "pdf@openai-primary-runtime",
+            "version": "26.930.11008",
+            "source_relative_path": "plugins/pdf",
+            "cache_relative_path": "plugins/cache/openai-primary-runtime/pdf/26.930.11008",
+            "license_declaration": "MIT",
+            "full_files": 8,
+            "bytes": 90421,
+            "file_manifest_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/qualified-five-plugin-input.json",
+            "apps": null,
+            "no_hooks_orMCP": true
+          },
+          {
+            "native_id": "spreadsheets@openai-primary-runtime",
+            "version": "26.930.11008",
+            "source_relative_path": "plugins/spreadsheets",
+            "cache_relative_path": "plugins/cache/openai-primary-runtime/spreadsheets/26.930.11008",
+            "license_declaration": "MIT",
+            "full_files": 37,
+            "bytes": 357198,
+            "file_manifest_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/qualified-five-plugin-input.json",
+            "apps": "./.app.json",
+            "no_hooks_orMCP": true
+          },
+          {
+            "native_id": "presentations@openai-primary-runtime",
+            "version": "26.930.11008",
+            "source_relative_path": "plugins/presentations",
+            "cache_relative_path": "plugins/cache/openai-primary-runtime/presentations/26.930.11008",
+            "license_declaration": "MIT",
+            "full_files": 63,
+            "bytes": 691437,
+            "file_manifest_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/qualified-five-plugin-input.json",
+            "apps": null,
+            "no_hooks_orMCP": true
+          },
+          {
+            "native_id": "template-creator@openai-primary-runtime",
+            "version": "26.930.11008",
+            "source_relative_path": "plugins/template-creator",
+            "cache_relative_path": "plugins/cache/openai-primary-runtime/template-creator/26.930.11008",
+            "license_declaration": "Proprietary",
+            "full_files": 9,
+            "bytes": 82263,
+            "file_manifest_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/qualified-five-plugin-input.json",
+            "apps": null,
+            "no_hooks_orMCP": true
+          }
+        ],
+        "native_cli": "Original independently installed stable Codex0.160.0; current App payload identity is separately recorded, not replaced or restarted",
+        "native_recovery": "Resolve destination HOME/cache and original bundled runtime first. For macOS use exactly <destination HOME>/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime; restore complete original approved bundle package sources and untouched marketplace there. Original plugin marketplace add that exact canonical path accepts the reserved name; arbitrary copies are refused. Install exact selected IDs with original plugin add; verify complete source files/modes, native Skills catalog and original file reads before exposure. Do not rename the reserved marketplace, edit native registration rows or import these packages into central Skills. Runtime dependencies/licenses/auth are separate and must be restored by their original owners.",
+        "native_lifecycle": "Original plugin remove each of five exact identities, native catalog absence and actual201fs/readFile notfound; original same-identity add then complete201file equality and six selected entries restored. Unrelated sentinel remains. No model/thread/hook/app execution.",
+        "native_source_cache_bytes_modes_preserved": true,
+        "native_full_reads_initial_andrestore": true,
+        "native_file_refusals_while_withdrawn": 201,
+        "source_scripts_orhooks_run": false,
+        "account_apps_orcredentials_used": false,
+        "live_sources_andconsumer_choices_unchanged": true,
+        "native_marketplace_guard": "Reserved source rejected at arbitrary fixture path; unchanged full source moved to exact destination-HOME canonical cache. No policy relaxation or vendor change.",
+        "caller_output_contract": "Native Node runtime inspects stdout/stderr metadata; use permitted owned output files, then copy checked public native results to evidence. Preserve failed initial134; do not change Node or relax live policy.",
+        "scope": "Same-Mac source and native lifecycle recovery only; original bundle/license declaration is not independent publisher ancestry or full distribution entitlement, dependency install/renderer/account/model/natural-trigger/runningGUI/independent-host recovery.",
+        "evidence": {
+          "source_andruntime_preview": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/read-only-native-five-plugin-recovery-preview.json",
+          "native_reserved_root_source": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/original-marketplace-policy.rs",
+          "full_reads_andlifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/native-five-plugin-source-lifecycle-acceptance.json",
+          "cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-five-plugin-recovery-20261003/native-five-plugin-exact-housekeeping-acceptance.json"
+        },
+        "housekeeping": {
+          "exact_owned_fixture_absent": true,
+          "regular_files": 507,
+          "regular_metadata_bytes": 11216508,
+          "directories": 197,
+          "links": 0
+        }
       }
     ],
     "current_original_native_tool_acceptance": {
