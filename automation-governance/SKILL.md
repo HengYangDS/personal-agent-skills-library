@@ -5,7 +5,7 @@ description: Use when creating, auditing, updating, or retiring reminders, monit
 
 # Automation Governance
 
-Use the current platform owner to review or manage an explicitly requested automation. The full same-name Apache-2.0 source from `monoes/monomind` at `9332d4db922f1db0e13afa7c93f08834b23e9464` is retained unchanged in [references/automation-governance.md](references/automation-governance.md), with its complete notice. This is a qualified same-task forward adaptation, not proof that the former short card descended from this publisher.
+Use the current platform owner to review or manage an explicitly requested automation. The full same-name Apache-2.0 source from `monoes/monomind` stable `v2.22.0` at `9332d4db922f1db0e13afa7c93f08834b23e9464` is retained unchanged in [references/automation-governance.md](references/automation-governance.md), with its complete notice. This is a qualified same-task forward adaptation, not proof that the former short card descended from this publisher.
 
 ## Review intent before effects
 

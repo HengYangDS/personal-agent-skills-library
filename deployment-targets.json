@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T08:59:31.202386+00:00",
-  "library_head_before_snapshot": "21b76616bc89afa349aa76505ecb2e9043c5356a",
+  "captured_at_utc": "2026-10-03T09:37:48.570966+00:00",
+  "library_head_before_snapshot": "15f4809f3fbec8bb96f2a2bd8f1778b5e0ab950f",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4510,8 +4510,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "e14a20452f34a2a09de76a8b78af46e0ae8640db",
-    "library_snapshot_before_this_map": "21b76616bc89afa349aa76505ecb2e9043c5356a",
+    "source_snapshot_commit": "84087d9beac9d62f9b43b94a1f36bfc83ec649e3",
+    "library_snapshot_before_this_map": "15f4809f3fbec8bb96f2a2bd8f1778b5e0ab950f",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
@@ -6465,6 +6465,21 @@
       "original_preimages_andreversiblepatches": "Existing per-package provenance; runtime recovery follows exact frozen declaration, not fixture binaries",
       "source_commit": "e14a20452f34a2a09de76a8b78af46e0ae8640db",
       "whole_host_recovery": false
+    },
+    "complete_governance_security_closeout_2026_10_03": {
+      "packages": [
+        "automation-governance",
+        "capability-admission",
+        "security-threat-model",
+        "ship-checklist",
+        "nightly-runner"
+      ],
+      "complete_full_files": 27,
+      "same_ID_local_sources_selectedconsumers_UI_modes": true,
+      "current_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/current-five-complete-source-procedure-repair-acceptance.json",
+      "full_originals_preimages_andpatches": "Existing per-package provenance; replay original Manager no-force source/lifecycle, no controller or credentials",
+      "source_commit": "84087d9beac9d62f9b43b94a1f36bfc83ec649e3",
+      "full_model_GUI_orhost_recovery": false
     }
   },
   "package_mode_recovery": [
