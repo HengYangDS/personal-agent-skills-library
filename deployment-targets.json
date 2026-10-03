@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-02T18:30:26.409573+00:00",
-  "library_head_before_snapshot": "232fa42da9b9052616bbfc668fafbd214dad4665",
+  "captured_at_utc": "2026-10-03T08:56:14.280935+00:00",
+  "library_head_before_snapshot": "a5fc36bdade2aa89b619465e7f832f939bbef3a6",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -5557,7 +5557,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
@@ -5733,6 +5733,19 @@
           "Independent-host/offsite and offline dependency recovery"
         ],
         "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c"
+      },
+      {
+        "package_ID": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
+        "name": "screenshot-qa",
+        "source_owner": "Existing complete versioned source and original Skills Manager ID, separate native UV runtime",
+        "destination_relative_runtime_dir": ".local/share/skill-runtimes/screenshot-qa",
+        "runtime_manifest": "screenshot-qa/pyproject.toml",
+        "runtime_lock": "screenshot-qa/uv.lock",
+        "runtime_lock_sha256": "e47f46619774a248a3ff755da1444ad3a369c9e5d123ba3c94a8757e8ca2ad39",
+        "native_owner": "Destination installed uv and permitted Python3.12; wheel-only frozen no-build/no-python-downloads",
+        "recovery": "Resolve destination HOME/XDG data, original UV/Python3.12 and canonical restored package. Check exact complete original helper/lock and all9external identities/advisories before native uv sync --project <package> --frozen --no-dev --no-build --no-python-downloads --python <existing3.12>. Use one UV_PROJECT_ENVIRONMENT destination. Preserve other runtimes; no copied venv or project-lock changes. Verify equality plus changed/negative image controls before exposure.",
+        "current_native_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/live-original-UV-runtime-acceptance.json",
+        "no_global_package_install_credential_orGUI_effects": true
       }
     ],
     "native_plugin_recovery": [
@@ -6439,6 +6452,19 @@
       "source_commit": "afa3e93f9190e95879ccabe8ae33cb86945bcc13",
       "complete_publisher_sources_andselected_package_preimages_in_source_commit": true,
       "normal_source_publication": "Original HTTPS GitHub credential helper used after preserved SSH publickey refusal; remote metadata/config/signing unchanged"
+    },
+    "full_refactor_design_screenshot_procedures_2026_10_03": {
+      "packages": [
+        "refactor-lens",
+        "design-sync",
+        "screenshot-qa"
+      ],
+      "complete_source_files": 22,
+      "same_ID_local_bindings_andselected_agents_preserved": true,
+      "current_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/current-three-complete-procedure-repair-acceptance.json",
+      "original_preimages_andreversiblepatches": "Existing per-package provenance; runtime recovery follows exact frozen declaration, not fixture binaries",
+      "source_commit": "Pending normal signed source content publication",
+      "whole_host_recovery": false
     }
   },
   "package_mode_recovery": [
