@@ -4715,7 +4715,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "eef64095dde39b7e18595ed4c346f831d9b7ed4f",
+    "source_snapshot_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
@@ -5936,7 +5936,7 @@
           "Running userApp/UI or already-open session reload",
           "Independent-host/offsite and offline dependency recovery"
         ],
-        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c",
+        "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
         "historical_native_sidecar_recovered": false,
         "current_native_runtime_recovery": {
           "observed_at_utc": "2026-10-03T15:38:17.086919+00:00",
@@ -5955,7 +5955,8 @@
           "owner": "Existing official npm runtime and unchanged component hydrator; not Skills Manager or a new installer",
           "provenance_record": "provenance/oh-my-codex/lineage.json",
           "provenance_entry": "current_original_native_runtime_recovery_2026_10_03",
-          "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery."
+          "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery.",
+          "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22"
         }
       },
       {
@@ -6071,7 +6072,7 @@
           "live_older_sidecar_andunknown_foreign_caches_preserved": true,
           "no_credential_models_orforeground_actions": true
         },
-        "provenance_source_commit": "439b83aafe4f09ace64ee8fe124ea1042056679c",
+        "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
         "historical_native_sidecar_recovery": false,
         "current_native_runtime_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/current-original-native-runtime-acceptance.json"
       },
@@ -6955,7 +6956,9 @@
       "owner": "Existing official npm runtime and unchanged component hydrator; not Skills Manager or a new installer",
       "provenance_record": "provenance/oh-my-codex/lineage.json",
       "provenance_entry": "current_original_native_runtime_recovery_2026_10_03",
-      "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery."
+      "scope": "Exact native component, 13 finite controls, and original default-cache readiness. Not hook trust, configured model tasks, natural triggering, running GUI or independent-host recovery.",
+      "provenance_source_commit": "49640253a3ac893336b0b6b435a530968e3c7f22",
+      "housekeeping_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-1531-original-omx-native-runtime/owned-fixture-housekeeping-acceptance.json"
     }
   },
   "package_mode_recovery": [
