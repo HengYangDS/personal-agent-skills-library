@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T13:24:01.002457+00:00",
+  "captured_at_utc": "2026-10-03T15:13:16.158807+00:00",
   "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
@@ -3943,7 +3943,7 @@
       "path": "~/.agents/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -3957,7 +3957,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4002,7 +4011,7 @@
       "path": "~/.claude/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4016,7 +4025,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4099,7 +4117,7 @@
       "path": "~/.config/goose/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4113,7 +4131,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4158,7 +4185,7 @@
       "path": "~/.config/opencode/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4172,7 +4199,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4217,7 +4253,7 @@
       "path": "~/.cursor/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4231,7 +4267,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4276,7 +4321,7 @@
       "path": "~/.gemini/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4290,7 +4335,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4335,7 +4389,7 @@
       "path": "~/.hermes/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4349,7 +4403,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4394,7 +4457,7 @@
       "path": "~/.junie/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4408,7 +4471,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4453,7 +4525,7 @@
       "path": "~/.pi/agent/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4467,7 +4539,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4512,7 +4593,7 @@
       "path": "~/.qwen/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4526,7 +4607,16 @@
         }
       },
       "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle."
+      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "local-mem0-memory",
@@ -4566,7 +4656,7 @@
       "path": "~/.omp/agent/skills/remembering-conversations",
       "source_package_id": null,
       "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/plugins/episodic-memory/skills/remembering-conversations",
+      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
       "source_files": {
         "SKILL.md": {
           "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
@@ -4584,7 +4674,16 @@
       "owner_dirty_paths_preserved": 0,
       "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
       "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
-      "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion."
+      "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion.",
+      "native_owner_relocation": {
+        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
+        "complete_two_file_source_unchanged": true,
+        "original_exact_rollback_thenrestore": true,
+        "native_Qwen_oruser_session_refresh": "not verified",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      }
     },
     {
       "name": "OpenCode original global instruction alias",
@@ -4598,7 +4697,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current observed native selection:151packages/88local maintenance and63Gitbindings/718literal links across16targetkeys. Current local-source790files andHermes130full1473regularfiles readback accepted. Zero resource-free short cards. Native globalOpenCode rulealias is a separate original instruction projection, not a719thManagerlink. OriginalHomebrewApp/bridge1.40.3, user-selectedbackup and native automaticidentity retained. Task/routing/UI/MCP/runtime/independent-host gates remain separately scoped.",
+  "count_boundary": "Current original Manager selection:151packages,88local maintenance bindings(86versioned packages,one officialnpm Skill,one native toolkit entry)and63Git bindings;718literal links across16existing target keys. Full790local source files andallrestrictive modes verified. Zero resource-free short cards. Eleven separately owned Episodic native links now resolve to the moved projects source after authorized source-owner repair. Link/source/rollback acceptance is not livecatalog,automaticintegration,naturaltrigger,GUI,MCP/model orindependent-host completion.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4616,12 +4715,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "b240ae1e8a85e21254a112422bc7a3690ff4d99e",
+    "source_snapshot_commit": "eef64095dde39b7e18595ed4c346f831d9b7ed4f",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
-    "git_source_packages": 61,
+    "git_source_packages": 63,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -6720,6 +6819,103 @@
       "models_config_credentials_sessions_orvendorpatch_change": false,
       "natural_trigger_automatic_integration_GUI_orwhole_goal_complete": false,
       "housekeeping": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/owned-fixture-housekeeping-acceptance.json"
+    },
+    "current_final_closeout_2026_10_03": {
+      "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+      "scope": "Latest complete source/native-library remote readback,original Manager IDs/source/link parity,complete selected local packages,restrictive modes,owned fixture absence and source-owner native Episodic path correction. Not whole-goal task/runtime/GUI acceptance.",
+      "source_HEAD_verified": "eef64095dde39b7e18595ed4c346f831d9b7ed4f",
+      "library_HEAD_verified": "7c5800e793986d95e1e588c0e3a328dfab1df1d8",
+      "source_complete_remote_tree_paths": 2118,
+      "library_complete_remote_tree_paths": 1908,
+      "full_changed_remote_blob_reads": 9,
+      "source_forge_maintainer_signature": "verified valid",
+      "library_original_backup_identity": "yheng-macbook-pro <yheng-macbook-pro@skills-manager.local>; original automatic unsigned commit retained",
+      "original_Manager_native_packages": 151,
+      "native_source_types": {
+        "local": 88,
+        "git": 63
+      },
+      "native_literal_links": 718,
+      "native_selected_target_keys": 16,
+      "selected_counts": {
+        "claude_code": 131,
+        "codex": 144,
+        "hermes": 130,
+        "cursor": 51,
+        "gemini_cli": 51,
+        "github_copilot": 51,
+        "kimi": 51,
+        "opencode": 51,
+        "omp_agent": 9,
+        "jetbrains_codex": 7,
+        "junie": 7,
+        "muse_code": 7,
+        "qoder": 7,
+        "qwen_code": 7,
+        "trae_cn": 7,
+        "workbuddy": 7
+      },
+      "all_literal_targets_inodes_preserved": true,
+      "full_local_source_files": 790,
+      "all_known_resource_free_short_cards_repaired": true,
+      "only_sub25_entry": {
+        "name": "gh-address-comments",
+        "lines": 22,
+        "complete_files": 6,
+        "publisher_helper_lines": 340
+      },
+      "exact_owned_fixture_paths_absent": [
+        "/private/tmp/skills-qwen-original-body-refresh-20261003",
+        "/private/tmp/skills-doctor-qwen-native-reference-20261003",
+        "/private/tmp/skills-doctor-patchcheck-20261003"
+      ],
+      "source_recovery_metadata_correction": {
+        "previous_fixed_source": "b240ae1e8a85e21254a112422bc7a3690ff4d99e",
+        "current_fixed_source": "eef64095dde39b7e18595ed4c346f831d9b7ed4f",
+        "reason": "Old fixed source contained9472byte doctor; current complete source is11585bytes. Align recovery source without changing live bindings.",
+        "previous_Git_count": 61,
+        "current_Git_count": 63,
+        "live_versioned_local_bindings": 86,
+        "native_npm_bindings": 1,
+        "native_toolkit_bindings": 1
+      },
+      "native_episodic_relocation": {
+        "owner": "Existing independently authorized MEMORY task/source",
+        "source_repository": "~/projects/episodic-memory",
+        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+        "existing_projection_paths": 11,
+        "initially_repaired_paths": 3,
+        "omitted_paths_repaired_by_owner": 8,
+        "all_16_complete_file_reads_equal": true,
+        "original_exact_rollback_thenrestore": true,
+        "preserved_sibling_objects": 185,
+        "known922historical_paths_readable_now": 922,
+        "source_bytes_modes_notice_unchanged": true,
+        "native_live_catalog_Qwen_ACP_oruser_session_refresh": "unqualified; owner has no exposed exact Qwen refresh connection",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      },
+      "evidence": {
+        "remote": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-original-remote-readback-acceptance.json",
+        "native": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-current-native-map-fidelity-housekeeping-acceptance.json",
+        "exactroots": "Revalidated after source-owner repair through /Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json; retain original broken-state observation /Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-exact58root-classification-andmode-observation.json",
+        "native_exception": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+      },
+      "whole_goal_complete": false,
+      "fresh_current_actualHOME_Hermes_native_read": {
+        "actual_HOME": true,
+        "selected_packages": 130,
+        "native_CLI": 130,
+        "native_Dashboard": 130,
+        "complete_regular_source_files": 1473,
+        "regular_source_bytes": 30285735,
+        "active_names": 193,
+        "cache_resets": false,
+        "config_writes": false,
+        "model_calls": 0,
+        "running_GUI_acceptance": false,
+        "observed_at_utc": "2026-10-03T15:14:41.984905+00:00",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-current-Hermes-full-native-read.json"
+      }
     }
   },
   "package_mode_recovery": [
