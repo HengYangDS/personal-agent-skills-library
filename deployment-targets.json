@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T12:48:17.190401+00:00",
+  "captured_at_utc": "2026-10-03T13:24:01.002457+00:00",
   "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
@@ -3469,6 +3469,34 @@
         "full_source_bytes": 30283622,
         "current_full_source_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/closeout-current-Hermes-full130-native-read.json",
         "current_read_boundary": "ActualHOME originalCLI/Dashboard, no writes/cache reset/model; runningGUI not accepted."
+      },
+      "current_native_provider_prerequisite": {
+        "observed_at_UTC": "2026-10-03T13:24:01.002457+00:00",
+        "current_native_model": "gpt-6.1-sol",
+        "current_native_provider": "aigw-ucloud-openai-responses",
+        "native_provider_shape": "Original current providers mapping, normalized by get_compatible_custom_providers; no legacy-only lookup",
+        "native_key_executable": "Resolve current destination original provider key command; this host observes Homebrew aigw",
+        "native_key_executable_version": "0.3.1",
+        "native_key_executable_SHA256": "ebfa87754f19c0302eb4e37ebf0eb2762dd0f3a57f2251aca833348b036027ce",
+        "public_projection_identity_valid": true,
+        "current_AIGW_Hermes_binding": {
+          "state": "configured",
+          "route": "ucloud-gpt-6.1-sol",
+          "account": "ucloud",
+          "authentication": "account-token",
+          "endpoint_configured": true,
+          "projection_ready": true
+        },
+        "metadata_backend": "keyring",
+        "exact_ucloud_item_metadata_present": true,
+        "value_auth_no_prompt": "unproved; no Token read or endpoint/model request performed",
+        "previous_error_scope": "Historical PID70092 key_cmd exit1 with unproved exact keycommand identity/profile bytes; not current failure or expired login",
+        "portable_recovery": "Resolve destination original Hermes provider view, native executable owner, HOME and public AIGW configuration. Preserve destination models, provider/endpoint and credentials. Original config path/export/status only qualify public metadata; require separately admitted original no-prompt value authorization before a model task. Never transplant the old private executable, Tokens/config/session store or relax policy.",
+        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/current-native-provider-prerequisite-evidence.json",
+        "live_config_secret_model_or_session_changes": false,
+        "whole_goal_complete": false,
+        "portable_runtime_metadata_only": true,
+        "scratch_cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/exact-native-provider-scratch-housekeeping-acceptance.json"
       }
     },
     {
@@ -6572,6 +6600,34 @@
       "inventory": "provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair",
       "Hermes_warmprocess_native_transaction": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/original-Hermes-doctor-reference-transaction.json",
       "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/exact-owned-source-task-housekeeping-acceptance.json"
+    },
+    "current_native_Hermes_provider_prerequisite_2026_10_03": {
+      "observed_at_UTC": "2026-10-03T13:24:01.002457+00:00",
+      "current_native_model": "gpt-6.1-sol",
+      "current_native_provider": "aigw-ucloud-openai-responses",
+      "native_provider_shape": "Original current providers mapping, normalized by get_compatible_custom_providers; no legacy-only lookup",
+      "native_key_executable": "Resolve current destination original provider key command; this host observes Homebrew aigw",
+      "native_key_executable_version": "0.3.1",
+      "native_key_executable_SHA256": "ebfa87754f19c0302eb4e37ebf0eb2762dd0f3a57f2251aca833348b036027ce",
+      "public_projection_identity_valid": true,
+      "current_AIGW_Hermes_binding": {
+        "state": "configured",
+        "route": "ucloud-gpt-6.1-sol",
+        "account": "ucloud",
+        "authentication": "account-token",
+        "endpoint_configured": true,
+        "projection_ready": true
+      },
+      "metadata_backend": "keyring",
+      "exact_ucloud_item_metadata_present": true,
+      "value_auth_no_prompt": "unproved; no Token read or endpoint/model request performed",
+      "previous_error_scope": "Historical PID70092 key_cmd exit1 with unproved exact keycommand identity/profile bytes; not current failure or expired login",
+      "portable_recovery": "Resolve destination original Hermes provider view, native executable owner, HOME and public AIGW configuration. Preserve destination models, provider/endpoint and credentials. Original config path/export/status only qualify public metadata; require separately admitted original no-prompt value authorization before a model task. Never transplant the old private executable, Tokens/config/session store or relax policy.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/current-native-provider-prerequisite-evidence.json",
+      "live_config_secret_model_or_session_changes": false,
+      "whole_goal_complete": false,
+      "portable_runtime_metadata_only": true,
+      "scratch_cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/exact-native-provider-scratch-housekeeping-acceptance.json"
     }
   },
   "package_mode_recovery": [
