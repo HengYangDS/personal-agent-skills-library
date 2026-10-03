@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
   "captured_at_utc": "2026-10-03T12:48:17.190401+00:00",
-  "library_head_before_snapshot": "c9934c0d14faf1e8d8da534276656406d4f6cf56",
+  "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4539,8 +4539,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "81a93c60b092f5bec47f995fe9ca460e7bbc6c21",
-    "library_snapshot_before_this_map": "c9934c0d14faf1e8d8da534276656406d4f6cf56",
+    "source_snapshot_commit": "b240ae1e8a85e21254a112422bc7a3690ff4d99e",
+    "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
@@ -6569,7 +6569,9 @@
       "model_naturaltrigger_GUI_accepted": false,
       "automaticconsumerdeployment": false,
       "purpose": "Portable nativecaller precondition, not anothercontroller/evaluator/model",
-      "inventory": "provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair"
+      "inventory": "provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair",
+      "Hermes_warmprocess_native_transaction": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/original-Hermes-doctor-reference-transaction.json",
+      "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/exact-owned-source-task-housekeeping-acceptance.json"
     }
   },
   "package_mode_recovery": [
