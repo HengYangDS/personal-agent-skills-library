@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T08:56:14.280935+00:00",
-  "library_head_before_snapshot": "a5fc36bdade2aa89b619465e7f832f939bbef3a6",
+  "captured_at_utc": "2026-10-03T08:59:31.202386+00:00",
+  "library_head_before_snapshot": "21b76616bc89afa349aa76505ecb2e9043c5356a",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4510,8 +4510,8 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "afa3e93f9190e95879ccabe8ae33cb86945bcc13",
-    "library_snapshot_before_this_map": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
+    "source_snapshot_commit": "e14a20452f34a2a09de76a8b78af46e0ae8640db",
+    "library_snapshot_before_this_map": "21b76616bc89afa349aa76505ecb2e9043c5356a",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
     "official_npm_source_packages": 1,
@@ -6463,7 +6463,7 @@
       "same_ID_local_bindings_andselected_agents_preserved": true,
       "current_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/current-three-complete-procedure-repair-acceptance.json",
       "original_preimages_andreversiblepatches": "Existing per-package provenance; runtime recovery follows exact frozen declaration, not fixture binaries",
-      "source_commit": "Pending normal signed source content publication",
+      "source_commit": "e14a20452f34a2a09de76a8b78af46e0ae8640db",
       "whole_host_recovery": false
     }
   },
