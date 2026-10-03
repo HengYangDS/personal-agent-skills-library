@@ -4510,7 +4510,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "84087d9beac9d62f9b43b94a1f36bfc83ec649e3",
+    "source_snapshot_commit": "03b05df85b4e5edf9c86e7b9a9bbeaa1f2c7a22a",
     "library_snapshot_before_this_map": "15f4809f3fbec8bb96f2a2bd8f1778b5e0ab950f",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
@@ -6500,7 +6500,7 @@
       },
       "current_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/current-seven-complete-source-repair-acceptance.json",
       "full_originals_preimages_andpatches": "Existing per-package provenance; complete fixed source bytes/modes and exact native update/withdraw/refusal/restore/rollback, no custom controller or credentials",
-      "source_commit": "Pending actual signed source content publication",
+      "source_commit": "03b05df85b4e5edf9c86e7b9a9bbeaa1f2c7a22a",
       "full_model_GUI_orindependenthost_recovery": false
     }
   },
