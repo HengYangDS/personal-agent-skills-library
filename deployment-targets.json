@@ -5557,7 +5557,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
@@ -5932,6 +5932,144 @@
           "regular_metadata_bytes": 11216508,
           "directories": 197,
           "links": 0
+        },
+        "dependency_recovery": {
+          "at_utc": "2026-10-03T04:56:23.837967+00:00",
+          "owner": "Original installed Codex App primary-runtime installer/downloader/checksum/archive-extractor/validator; not Skills Manager, a vendor fork, a copied runtime or a new controller",
+          "installed_App": {
+            "path": "/Applications/ChatGPT.app",
+            "identifier": "com.openai.codex",
+            "version": "26.930.21537",
+            "strict_signature_andoriginal_notarized_requirement_pass": true,
+            "original_ASAR_module": ".vite/build/application-network-startup-DN7Ktmlk.js",
+            "installer_export": "q",
+            "validator_export": "V",
+            "unchanged_original_module_closure": 10
+          },
+          "bundle_version": "26.930.11008",
+          "bundle_format_version": 2,
+          "platform": "darwin-arm64",
+          "official_manifest_url": "https://persistent.oaistatic.com/codex-primary-runtime/latest/darwin-arm64/LATEST.json",
+          "fixed_archive_url": "https://persistent.oaistatic.com/codex-primary-runtime/26.930.11008/codex-primary-runtime-darwin-arm64-26.930.11008.tar.xz",
+          "fixed_archive_bytes": 336735240,
+          "fixed_archive_sha256": "16be1350cfc297de3a7cdaab26bf583e53841710b6aae58750f158950c51b259",
+          "native_recovery_contract": "Resolve destination HOME/platform and original installed App/runtime owner. Use the unchanged original installer with caller-owned isolated installRoot and fixed public manifest, original download/hash/list/extract/activation/validator. Preserve source bytes, native link modes and user choices. Closed stdin, stripped environment and one caller-owned group/deadline; no account/CDN credential callbacks, App restart or live runtime cutover. Full dependency recovery is online and same-Mac scoped.",
+          "regular_files": 28503,
+          "regular_bytes": 1562296152,
+          "original_links": 1440,
+          "original_directories": 2752,
+          "complete_archive_member_paths_kinds_hashes_regular_modes_link_targets_equal": true,
+          "full_live_original_regular_bytes_modes_equal": true,
+          "no_generated_runtime_source_extras": true,
+          "native_symlink_mode_boundary": "Original archive symlinks0777 become0755 under original macOS extraction, matching live native owner; targets unchanged and no chmod applied. Raw symlink lstat mode is not a source-content mismatch.",
+          "native_validator_problems": [],
+          "native_dependency_versions": {
+            "Node": "24.19.0",
+            "Python": "3.12.14",
+            "artifact-tool": "2.8.84"
+          },
+          "tasks": {
+            "workbook": {
+              "unchanged_final_output": "/Users/yheng/outputs/019f746f-26be-7f11-965a-4f75e4a8e257/skills-overview-2026-10-03.xlsx",
+              "sha256": "847325e5205036654b0c5fc6d64210711661a21e12688aa93f964f9b5d9a6c45",
+              "full_data_rows": 2595,
+              "sheets": 10,
+              "complete_rows_andnative_tables_equal": true,
+              "headline_recalculation_andrender_pass": true,
+              "Excel_GUI_tested": false
+            },
+            "presentation": {
+              "original_helper": "plugins/openai-primary-runtime/plugins/presentations/skills/presentations/container_tools/render_presentation.mjs",
+              "recovered_native_Node_modules": true,
+              "existing_bilingual_slides": 3,
+              "every_rendered_slide_inspected": true,
+              "Chinese_English_andtable_visible_no_observed_clipping": true,
+              "historical_sample_counts_not_current_inventory": true
+            },
+            "PDF": {
+              "original_helper": "plugins/openai-primary-runtime/plugins/presentations/skills/presentations/container_tools/render_slides.py",
+              "full_original_helper_sha256": "ab4965cd3e7338767c83217780ed0efadc219b38f1ca7e824765400fbcf69705",
+              "full_original_runtime_helpers_sha256": "0524d854d0518e562613590a293dd23da8c2622e08c82026b0da469752c3ceff",
+              "PDF_only_branch_tested": true,
+              "native_existing_Homebrew_Poppler_version": "26.09.0",
+              "supported_environment": "RUNTIME_BIN_DIR",
+              "destination_contract": "Resolve the existing system Poppler installation owner and absolute directory with original pdfinfo/pdftoppm. Pass RUNTIME_BIN_DIR only to this finite original helper invocation; no permanent PATH, wrapper, vendor file edit or fabricated POPPLER_DATADIR environment.",
+              "native_positive_exit": 0,
+              "stderr_empty": true,
+              "full_bilingual_page_visible": true,
+              "same_pixels_as_existing_native_host_render": true,
+              "missing_required_tool_directory_exit": 1,
+              "missing_tool_output_absent": true,
+              "no_new_host_install": true
+            }
+          },
+          "bundled_Poppler_hold": {
+            "version": "26.05.0",
+            "data_version": "0.4.12",
+            "native_exit": 0,
+            "actual_failure": "Every Chinese string omitted despite exit0; missing Adobe-GB1 CMap/font and default fontconfig warnings",
+            "compiled_build_machine_data_root": "/Users/ec2-user/work/codex-native-deps/019e749a-1b9d-4d7d-9e1e-26f1c533bed8/poppler/prefix/share/poppler",
+            "data_files_present": true,
+            "original_wrapper_only_sets": "DYLD_FALLBACK_LIBRARY_PATH",
+            "official_source": "https://gitlab.freedesktop.org/poppler/poppler/-/raw/poppler-26.05.0/poppler/GlobalParams.cc",
+            "official_contract": "GlobalParams selects constructor custom data root or compiled POPPLER_DATADIR; no supported environment override established",
+            "no_vendor_rebuild_binary_patch_fake_build_root_orinvented_env": true,
+            "qualified_fallback_does_not_repair_bundle": true
+          },
+          "original_Python_external_link_hold": {
+            "absolute_build_time_links": 3,
+            "paths": [
+              "dependencies/python/share/man/man1/python3.1",
+              "dependencies/python/lib/pkgconfig/python3-embed.pc",
+              "dependencies/python/lib/pkgconfig/python3.pc"
+            ],
+            "original_targets_preserved_andnot_read": true,
+            "man_pkgconfig_portability_accepted": false
+          },
+          "Office_version_boundary": {
+            "manifest_label": "25.2-headless-codex.1",
+            "actual_original_version_output": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+            "original_version_probe_exit": 0,
+            "document_conversion_tested": false,
+            "general_latest_stable_Office_claim": false
+          },
+          "caller_failure_preservation": {
+            "default_deny_nonfile_envelope_pre_main_dyld_abort_PIDs": [
+              78517,
+              78530,
+              96248
+            ],
+            "exact_original_unsandboxed_version_pass": true,
+            "scoped_executable_map_hypothesis_failed_andretained": true,
+            "correction": "Use existing qualified native offline envelope with network/write/user-content denials; original OS loader operations preserved. Original recovered Python/PIL performs pixel checks; host Python missing PIL is a caller dependency, not native renderer failure.",
+            "live_policy_vendor_sources_unchanged": true
+          },
+          "housekeeping": {
+            "regular_files_removed": 34838,
+            "regular_bytes_removed": 1888578268,
+            "unfollowed_links_removed": 1441,
+            "directories_removed": 2766,
+            "owned_raw_crash_reports_removed": 3,
+            "old_invalid_install_staging_roots_removed": 2,
+            "full_second_manifests_andfresh_holder_checks_pass": true,
+            "fixture_absent": true,
+            "live_runtime_andother_roots_preserved": true,
+            "full_original_manifest_module_closure_andfailed_successful_task_evidence_retained": true
+          },
+          "evidence": {
+            "original_installer": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/original-native-installer-result.json",
+            "fixed_full_archive": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/full-original-runtime-archive-manifest.json",
+            "retained_original_installer_source": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/retained-original-App-installer-source-manifest.json",
+            "posttask_full_parity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/posttask-complete-native-runtime-parity-acceptance.json",
+            "workbook_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/recovered-native-artifact-task-acceptance.json",
+            "presentation_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/recovered-presentation-original-script-result.json",
+            "original_PDF_helper": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/original-PDF-helper-host-fallback-acceptance.json",
+            "visual_inspection": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/native-recovered-output-visual-acceptance.json",
+            "bundled_Poppler_negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/pdftoppm.stderr",
+            "external_link_limits": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/original-runtime-external-source-link-boundary.json",
+            "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-primary-runtime-dependency-recovery-20261003/exact-native-recovery-housekeeping-acceptance.json"
+          },
+          "scope": "Same-Mac unchanged original whole-bundle dependency installation/parity and exact isolated existing-XLSX/PPTX/PDF task recovery. No live central source/library/consumer choices changed; no model task, natural triggering, running GUI, authenticated app, independent-host/offsite or full bundled portability claim."
         }
       }
     ],
