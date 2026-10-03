@@ -4510,7 +4510,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "5cf07610fe4c0880d8c7777e01453a574a0b4ce4",
+    "source_snapshot_commit": "afa3e93f9190e95879ccabe8ae33cb86945bcc13",
     "library_snapshot_before_this_map": "f7196193c06f46c48ae3c9f9e9c25b5dd37045f6",
     "local_source_packages": 88,
     "versioned_local_source_packages": 86,
@@ -6435,7 +6435,10 @@
       "source_owner": "Existing versioned personal-agent-skills distributions; full stable publisher originals and notices retained",
       "fixture_lifecycle_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/evidence-worktree-full-procedure-20261003/fixture-native-complete-source-lifecycle-acceptance.json",
       "current_native_reader_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/evidence-worktree-full-procedure-20261003/current-two-complete-procedure-repair-acceptance.json",
-      "not_a_new_whole_library_orindependent_host_recovery": true
+      "not_a_new_whole_library_orindependent_host_recovery": true,
+      "source_commit": "afa3e93f9190e95879ccabe8ae33cb86945bcc13",
+      "complete_publisher_sources_andselected_package_preimages_in_source_commit": true,
+      "normal_source_publication": "Original HTTPS GitHub credential helper used after preserved SSH publickey refusal; remote metadata/config/signing unchanged"
     }
   },
   "package_mode_recovery": [
