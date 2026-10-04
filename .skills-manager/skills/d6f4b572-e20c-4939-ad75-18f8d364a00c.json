@@ -9,6 +9,6 @@
     "type": "git",
     "ref": "https://github.com/trycua/cua.git",
     "subpath": "libs/cua-driver/rust/Skills/cua-driver",
-    "branch": "cua-driver-rs-v0.32.0"
+    "branch": "cua-driver-rs-v0.33.1"
   }
 }
