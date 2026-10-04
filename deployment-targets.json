@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T00:54:18.654459+00:00",
+  "captured_at_utc": "2026-10-04T03:06:57.514162+00:00",
   "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
@@ -4648,7 +4648,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current originalManager selection:151packages,90localmaintenancebindings(88versioned completepackages,one officialnpm Skill,one native toolkitentry)and61Gitbindings;718literal links across16existingtargetkeys unchanged. Both full originalEmilpackages now add only official43byte Codexmanualmetadata; nativeoriginalCLI/App automaticlist omits them while all144selectedselectors/fullsource remain. Complete795local-sourcefiles/modes rechecked. Zeroresource-freeshortcards. ExistingseparateEpisodic/nativeownerlinks preserved. Source/read/update/rollback acceptance isnot all-Agentmodel/naturaltrigger/runningUIorautomaticHermesQwenintegration.",
+  "count_boundary": "Current original Manager selection:151packages,125localmaintenancebindings(123versioned completepackages,one officialnpm Skill,one native toolkitentry)and26Gitbindings;718literal links across16existingtargetkeys unchanged. Complete876versioned local-sourcefiles/modes preserved; zero resource-free shortcards. Original full37publisher distributions are versioned maintenance, not original authorship. Source/read/update/rollback and genuine OMX SessionStart no-inference acceptance do not prove all-Agentmodel/naturaltrigger/runningUIorautomaticHermesQwenintegration.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -7046,6 +7046,14 @@
       "exact_ownedcleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1024-original-Claude-explicit-review/exact-native-explicitreview-housekeeping-acceptance.json",
       "source_publication": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1024-original-Claude-explicit-review/source-complete-normal-publication-readback-acceptance.json",
       "scope": "One original explicit realtask and isolatedcaller control, not naturaltrigger/runningUI/automaticintegration. Allbudgetsclosed; noconfigurationcredentialmodelchoicechange; strict500wordlimitunmet."
+    },
+    "original_OMX_native_exec_hook_context_2026_10_04": {
+      "provenance": "provenance/oh-my-codex/lineage.json",
+      "entry": "original_OMX_native_exec_hook_context_2026_10_04",
+      "native_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1100-original-omx-exec-hooks/original-native-OMX-hook-request-lifecycle-acceptance.json",
+      "housekeeping": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1100-original-omx-exec-hooks/original-native-OMX-exec-exact-housekeeping-acceptance.json",
+      "scope": "Natural Skill selection, realprovider/model task, Stop/tool/compaction hooks, running GUI/user session and automatic Hermes/Qwen transactions remain unaccepted.",
+      "vendor_source_orconsumer_choices_changed": false
     }
   },
   "package_mode_recovery": [
