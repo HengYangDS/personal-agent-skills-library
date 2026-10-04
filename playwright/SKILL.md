@@ -60,7 +60,7 @@ Current task and consumer tool permissions still govern the actual action.
 Minimal loop:
 
 ```text
-playwright-cli -s=task-review open https://example.com
+playwright-cli -s=task-review open https://example.com --browser chrome
 playwright-cli -s=task-review snapshot
 playwright-cli -s=task-review click e3
 playwright-cli -s=task-review snapshot
@@ -82,7 +82,7 @@ Refs can go stale. When a command fails due to a missing ref, snapshot again.
 ### Form fill and submit
 
 ```text
-playwright-cli -s=task-review open https://example.com/form
+playwright-cli -s=task-review open https://example.com/form --browser chrome
 playwright-cli -s=task-review snapshot
 playwright-cli -s=task-review fill e1 "user@example.com"
 playwright-cli -s=task-review fill e2 "password123"
@@ -93,7 +93,7 @@ playwright-cli -s=task-review snapshot
 ### Debug a UI flow with traces
 
 ```text
-playwright-cli -s=task-review open https://example.com --headed
+playwright-cli -s=task-review open https://example.com --headed --browser chrome
 playwright-cli -s=task-review tracing-start
 # ...interactions...
 playwright-cli -s=task-review tracing-stop

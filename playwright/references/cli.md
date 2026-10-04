@@ -11,14 +11,16 @@ playwright-cli --help
 playwright-cli -s=task-review snapshot
 ```
 
-If the command is absent, resolve the host's installation owner before changing
-software. Preserve the complete original wrapper as source material; do not
-run it as an automatic downloader or fallback.
+If the command is absent, stop and report the missing host capability;
+installation belongs to a separately authorized software task. Preserve the
+complete original wrapper as source material, not an automatic downloader.
+For a new local session, use the installed Chrome channel with `--browser chrome`;
+do not install a browser as a fallback.
 
 ## Core
 
 ```text
-playwright-cli -s=task-review open https://example.com
+playwright-cli -s=task-review open https://example.com --browser chrome
 playwright-cli -s=task-review close
 playwright-cli -s=task-review snapshot
 playwright-cli -s=task-review click e3
@@ -103,7 +105,7 @@ playwright-cli -s=task-review tracing-stop
 Use a named session to isolate work:
 
 ```text
-playwright-cli -s=task-todo open https://demo.playwright.dev/todomvc
+playwright-cli -s=task-todo open https://demo.playwright.dev/todomvc --browser chrome
 playwright-cli -s=task-todo snapshot
 ```
 

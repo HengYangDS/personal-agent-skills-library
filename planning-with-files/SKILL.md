@@ -62,7 +62,7 @@ When a persistent file plan is actually needed:
 3. **Re-read the selected plan before decisions.** Update it after meaningful phase transitions and verify affected files after writes.
 4. **Assign one plan owner.** Workers report through their own ledgers or assigned files; they do not rewrite the shared planning files.
 
-> **Note:** Planning files go in your project root, not the skill installation folder.
+> **Note:** Planning files go in the selected task directory inside your project, not the skill installation folder.
 
 ## The Core Pattern
 
