@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T07:01:18.236872+00:00",
-  "library_head_before_snapshot": "e420f924cf1f34ed84254d32699670e991d8ddab",
+  "captured_at_utc": "2026-10-04T17:55:17.352363+00:00",
+  "library_head_before_snapshot": "a655f6e3eb04745d758899fa1a3d639b91d74d19",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1399,7 +1399,6 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
-        "hermes",
         "jetbrains_codex",
         "junie",
         "kimi",
@@ -1417,6 +1416,9 @@
         "subpath": "skills/i-have-adhd",
         "branch": "main",
         "selected_revision": "839872f9d1cd634fed642b4589ce7226199cc15f"
+      },
+      "consumer_policy_recovery": {
+        "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
       }
     },
     {
@@ -2103,7 +2105,6 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
-        "hermes",
         "kimi",
         "opencode"
       ],
@@ -2136,7 +2137,7 @@
         "mode": "0644",
         "original_publisher_policy": "disable-model-invocation:true unchanged",
         "Codex": "allow_implicit_invocation:false; explicitselectionretained",
-        "Hermes": "Unsupportedmanualonly; original selectedchoices unchanged, no silent withdrawal."
+        "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
       }
     },
     {
@@ -2299,7 +2300,6 @@
         "cursor",
         "gemini_cli",
         "github_copilot",
-        "hermes",
         "kimi",
         "opencode"
       ],
@@ -2332,7 +2332,7 @@
         "mode": "0644",
         "original_publisher_policy": "disable-model-invocation:true unchanged",
         "Codex": "allow_implicit_invocation:false; explicitselectionretained",
-        "Hermes": "Unsupportedmanualonly; original selectedchoices unchanged, no silent withdrawal."
+        "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
       }
     },
     {
@@ -3140,7 +3140,6 @@
         "skills/hindsight-coding-agent",
         "skills/humanizer",
         "skills/humanizer-zh",
-        "skills/i-have-adhd",
         "skills/idea-refine",
         "skills/improve-animations",
         "skills/improve-skill",
@@ -3167,7 +3166,6 @@
         "skills/openmontage",
         "skills/pdf",
         "skills/performance-optimization",
-        "skills/pick-ui-library",
         "skills/planning-and-task-breakdown",
         "skills/playwright",
         "skills/ponytail-review",
@@ -3176,7 +3174,6 @@
         "skills/productivity-first-resource-governance",
         "skills/prompt-harness",
         "skills/prompt-red-team",
-        "skills/prototype",
         "skills/public-market-data-ingestion",
         "skills/quant-data-lineage",
         "skills/quant-experiment-admission",
@@ -3219,15 +3216,16 @@
       "native_writer": "hermes_cli.config.atomic_config_write; merge exact raw native config without reading/transferring .env, resolving credentials or replacing unrelated fields",
       "reason": "Dashboard Path.rglob skips child directory symlinks; an explicit link-as-root resolves full selected source. Direct canonical refs bypass Manager withdrawal. Native resolved-path cache is keyed to config identity, so each native deployment transaction must reconcile the complete current refs through original config writer.",
       "acceptance": {
-        "selected_full_entry_reads": 130,
-        "complete_source_file_reads": 1370,
-        "enabled_names_preserved": 193,
+        "selected_full_entry_reads": 127,
+        "complete_source_file_reads": 1464,
+        "source_bytes": 30262707,
+        "enabled_names_preserved_except_user_withdrawn_three": 190,
         "exact_live_native_lookup": true,
-        "original_GET_handler_test": "All selected130 original full entries in owned native HOME; actual live helper reads complete1370 files. No server lifespan/model or running GUI claim.",
+        "original_GET_handler_test": "All127 selected original complete entries return full publisher bytes through original actual-HOME handler; three withdrawn names return404. No server lifespan/model or running GUI claim.",
         "all_unrelated_raw_bytes_comments_settings_modes_ownership_preserved": true,
         "live_ui_model_not_tested": true,
-        "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Hermes-current128-live-reference-repair-20261002/current130-delta/live-reference-acceptance.json",
-        "evidence_sha256": "3084b3bdc1804306df20a54a449f499bc5eec90e1c36c57bcad46766d19ddb92"
+        "existing_session_refresh_unproved": true,
+        "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hermes-manual-only-disposition-2026-10-05.json"
       },
       "recovery": "Resolve destination HOME/library first. Preserve destination native source and disabled choices. Dry-run, execute isolated reader and native config roundtrip/rollback, then change only those fields and repeat exact consumer acceptance.",
       "selected_package_ids": [
@@ -3288,7 +3286,6 @@
         "0484b15d-7b3f-4837-9606-0dfa358cc806",
         "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
         "45e14222-f5d6-479b-bea2-63dfb1847138",
-        "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
         "5b560d07-e725-4c41-aa16-6370e7b7bfca",
         "1373fef8-317e-4130-835b-b317a06b5f23",
         "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
@@ -3315,7 +3312,6 @@
         "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
         "cada786b-f74d-4764-abeb-1039e8466121",
         "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
-        "1bbb083e-06f6-4435-9464-9091d431a3ad",
         "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
         "352e0129-fda1-420b-b32c-0268a367be26",
         "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
@@ -3324,7 +3320,6 @@
         "bc923687-eb76-4d4b-a4e2-361f768e5db6",
         "1ace5285-30c3-498e-802c-ac267327ced9",
         "df74065c-26e9-4971-aa6f-3f3452e89fed",
-        "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
         "d95a420d-8688-4364-a801-04eaa559245c",
         "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
         "51013244-753e-42a3-8f1e-d5b7f825c2fe",
@@ -3481,12 +3476,12 @@
       },
       "path_base": "Native destination HERMES_HOME; relative skills/name resolves through exact original Manager projection",
       "current_selection_bound_transaction": {
-        "native_selected_canonical_packages": 130,
-        "native_relative_selected_refs": 130,
+        "native_selected_canonical_packages": 127,
+        "native_relative_selected_refs": 127,
         "preserved_native_extra_roots": 2,
-        "native_ref_total": 132,
-        "full_source_files": 1473,
-        "active_names": 193,
+        "native_ref_total": 129,
+        "full_source_files": 1464,
+        "active_names": 190,
         "missing_Dashboard_names_fixed": [
           "ai-sdk",
           "cua-driver"
@@ -3498,11 +3493,11 @@
         "complete130_reader_andprivate_live_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/Hermes-current128-live-reference-repair-20261002/current130-delta/live-reference-acceptance.json",
         "writer": "hermes_cli.config.atomic_config_write with complete readable destination state",
         "automatic_deployment_hook_exists": false,
-        "limits": "Every affected deployment change requires native reference reconciliation; running UI/session/model and independent-host/offsite acceptance remain unproved.",
+        "limits": "Every affected deployment requires native full-state reference reconciliation and supported reload on the exact authorized consumer connection. Existing-session refresh remains unproved; independent-host/offsite recovery is not a delivery requirement.",
         "historical_full_source_files_before_final_repairs": 1370,
-        "full_source_bytes": 30283622,
-        "current_full_source_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/closeout-current-Hermes-full130-native-read.json",
-        "current_read_boundary": "ActualHOME originalCLI/Dashboard, no writes/cache reset/model; runningGUI not accepted."
+        "full_source_bytes": 30262707,
+        "current_full_source_read": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hermes-manual-only-disposition-2026-10-05.json",
+        "current_read_boundary": "Actual-HOME original CLI/Dashboard GET/slash readers verify 127 selected full packages and refusal of three user-withdrawn manual-only packages. No running GUI/session/model qualification."
       },
       "current_native_provider_prerequisite": {
         "observed_at_UTC": "2026-10-03T13:24:01.002457+00:00",
@@ -3555,6 +3550,32 @@
         "write_only_slash_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/qualified-public/outputs/native-Hermes-slash-catalog-acceptance.json",
         "scope": "Full source-maintenance/native reader transaction reference. Direct original helper controls are an owned fixture, not active user-session refresh, natural model triggering, automatic Manager integration or running GUI.",
         "whole_goal_complete": false
+      },
+      "manual_only_disposition": {
+        "approved_at_local_date": "2026-10-05",
+        "user_choice": "Preserve manual-only policy; temporarily withdraw exactly three Hermes projections.",
+        "names": [
+          "i-have-adhd",
+          "pick-ui-library",
+          "prototype"
+        ],
+        "package_ids": [
+          "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
+          "1bbb083e-06f6-4435-9464-9091d431a3ad",
+          "58e3f1c3-750e-46f2-a4da-4f5c9d82623d"
+        ],
+        "original_Hermes_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
+        "runtime_enforces_disable_model_invocation": false,
+        "native_refs_removed": 3,
+        "selected_packages_after": 127,
+        "all_other_consumers_andcomplete_sources_preserved": true,
+        "fresh_native_readers_refuse_allthree": true,
+        "same_existing_session_reload": "unproved; no supported authorized connection currently exposed",
+        "restore_condition": "Original Hermes manual-only support plus full-source read, automatic-list exclusion, explicit-command availability and same-connection withdrawal/refusal/restoration qualification. No automatic reinstall.",
+        "owner": "Original Hermes consumer/runtime owner and existing centralized Skills task",
+        "next_action": "When an original supported connection or relevant original release is available, qualify its policy and exact reload transaction; restore only if the user choice remains applicable.",
+        "review_by": "2026-10-05 12:00 Asia/Shanghai or next safe active-work checkpoint",
+        "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hermes-manual-only-disposition-2026-10-05.json"
       }
     },
     {
@@ -4659,7 +4680,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager selection:151packages,125localmaintenancebindings(123versioned completepackages,one officialnpm Skill,one native toolkitentry)and26Gitbindings;718literal links across16existingtargetkeys unchanged. Complete876versioned local-sourcefiles/modes preserved; zero resource-free shortcards. Original full37publisher distributions are versioned maintenance, not original authorship. Source/read/update/rollback and genuine OMX SessionStart no-inference acceptance do not prove all-Agentmodel/naturaltrigger/runningUIorautomaticHermesQwenintegration.",
+  "count_boundary": "Current original Manager selection:151 packages,125 local maintenance bindings and26 Git bindings;715 literal links across16 existing target keys. User-approved Hermes-only withdrawal removes3 pairs, leaving127 Hermes selections. Complete package sources, IDs, notices, modes and all other choices remain unchanged. Native fresh-reader refusal is qualified; existing-session reload, all-Agent useful tasks and automatic Hermes/Qwen integration are not implied.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -7363,6 +7384,28 @@
       "credential_owner": "Original service goose / account secrets metadata query found no item; no secret values read or copied.",
       "historical_evidence_boundary": "Retain immutable public audits/receipts and other publishers compatibility code; these are not active Goose software/state.",
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json"
+    },
+    {
+      "consumer": "Hermes CLI and Desktop",
+      "disposition": "Temporary selected manual-only withdrawals approved by user; retained historical selection is not current deployment authority.",
+      "package_ids": [
+        "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
+        "1bbb083e-06f6-4435-9464-9091d431a3ad",
+        "58e3f1c3-750e-46f2-a4da-4f5c9d82623d"
+      ],
+      "names": [
+        "i-have-adhd",
+        "pick-ui-library",
+        "prototype"
+      ],
+      "previous_profile_relative_paths": [
+        "skills/i-have-adhd",
+        "skills/pick-ui-library",
+        "skills/prototype"
+      ],
+      "restore_automatically": false,
+      "restore_condition": "Original Hermes manual-only support plus full-source read, automatic-list exclusion, explicit-command availability and same-connection withdrawal/refusal/restoration qualification. No automatic reinstall.",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hermes-manual-only-disposition-2026-10-05.json"
     }
   ],
   "native_GUI_recovery": {
