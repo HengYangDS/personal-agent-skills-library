@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
+  "path": "cli-anything",
+  "path_key": "cli-anything",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
