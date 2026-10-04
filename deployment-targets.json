@@ -4666,7 +4666,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "60f810d10adfd042a60f7aa78ca869fd896bc3d3",
+    "source_snapshot_commit": "ee9e81614d5b1cf74dfd81595449467471840397",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7005,7 +7005,7 @@
     },
     "current_sameID_adaptation_binding": "For alreadyinstalled Gitpackages needing anadmittedadaptation, original --local install reuses originalID only atcompletecontentidentity; bindbaselinewithoutsync, verifychoices,thenmaintainnativepolicy andoriginalsameID update. Importingchangedcandidates createsduplicates. This isnot a secondmanager or permissiontosilentlychangesourcepins.",
     "current_two_source_policy_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
-    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/source35-full-original-normal-remote-publication-acceptance.json",
+    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/context-source-full-normal-remote-readback-acceptance.json",
     "current_original35_complete_maintenance_binding": {
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-original-sameID-maintenance-source-acceptance.json",
       "source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-existing280-sameID-sourcebinding-update-androllback-acceptance.json",
@@ -7018,6 +7018,26 @@
       },
       "versioned_completefiles": 876,
       "cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-exact-fixture-housekeeping-acceptance.json"
+    },
+    "current_Claude_original_native_context_reference": {
+      "source": "skills/skill-stack-doctor/SKILL.md",
+      "bytes": 13843,
+      "sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
+      "source_preimage": "provenance/skill-stack-doctor/before-Claude-native-context-reference-20261004/SKILL.md",
+      "source_patch": "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
+      "nativecontext_regression": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/original-Claude-native-rule-andpreset-context-delta-acceptance.json",
+      "sameIDbyteexactrollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-context-original-sameID-native-update-andbyteexact-rollback-acceptance.json",
+      "liveupdate": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/live-original-doctor-context-sameID-update-operation.json",
+      "fullnative_read_refusal_restore": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-original-Codex-Claude-native-withdrawrefusal-restore-acceptance.json",
+      "current_native_modeltask_route_failure": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/original-Claude-update-contract-native-task-androute-assessment.json",
+      "wholegoalcomplete": false
+    },
+    "current_original_Kernel_dualforge_closeout": {
+      "receipt": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/kernel-current-native-dual-forge-complete-closeout-acceptance.json",
+      "currentproject": 469,
+      "native_readcontext": "Existing configured host18086 API resolution inoriginal repositorycwd, no new protocol/authenticationconfiguration.",
+      "currentboth_archived_onlymain_noopenreviews_schedule_nonterminal": true,
+      "private_recovery_preserved": true
     }
   },
   "package_mode_recovery": [
