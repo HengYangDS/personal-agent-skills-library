@@ -11,9 +11,10 @@ metadata:
 # Planning with Files
 
 Use persistent Markdown files as task memory only when the project has no
-authoritative progress ledger already. This Codex adaptation does not install
-or run lifecycle hooks. The bundled hook and injection scripts are retained as
-publisher files but are not part of this host workflow.
+authoritative progress ledger already. This Codex adaptation uses the Agent's native
+file tools, without lifecycle hooks or a plan controller. Complete publisher
+scripts and references remain available as source material; this host workflow
+does not execute the Shell, PowerShell, hook or injection helpers.
 
 ## First: select the progress owner
 
@@ -21,41 +22,43 @@ Read the repository's current instructions and existing task state first. If
 OpenSpec `tasks.md`, an ETHOS work lane, Codex goal state, or another maintained
 ledger owns progress, update that owner instead of creating these files.
 
-When this package is the selected owner, pin the exact project root and plan
-identifier before resuming. Run `scripts/resolve-plan-dir.sh --check-ambiguity`
-first: `PWF_PLAN_AMBIGUOUS_V1` means stop and select an
-explicit `PLAN_ID`; empty output means only that no ambiguity was reported.
-Then run `scripts/resolve-plan-dir.sh` without that flag to obtain the exact
-plan directory, and read its `task_plan.md`, `progress.md`, and `findings.md`.
-If a selector is rejected or the directory is empty, do not fall back to a
-different plan. For parallel tasks, use separate worktrees or explicit
-`PLAN_ID` values; one orchestrator owns a shared plan.
+When this package is the selected owner, bind the exact project root and task
+directory from the current request or existing task record. With the Agent's
+native directory/read tools, enumerate `.planning/` without following an
+outside link and inspect the selected `task_plan.md`, `progress.md`, and
+`findings.md` completely. A shared `.active_plan` or newest directory does not
+select another session's task. If multiple plans remain ambiguous, ask for
+the intended task; an explicit missing or outside target is a gap, not a
+fallback to a different plan. Keep the selected directory in the current task
+context and preserve the shared pointer and other plans. Do not use
+`resolve-plan-dir.*` or `set-active-plan.*` as a hidden controller.
 
 The publisher's `session-catchup.py` can read local agent session records.
 Do not run it merely because this Skill was selected. Use `--metadata` or
 `--replay` only when the user explicitly asks for that same-project recovery;
 inspect the exact input scope and retain no transcript excerpts by default.
 
-Do not execute `scripts/skill-hook.sh`, `inject-plan.*`, or `gate-stop.sh` in
-this host adaptation. They belong to the publisher's hook-driven mode, which
-has not been admitted for this Codex consumer.
+The complete `skill-hook.*`, `inject-plan.*`, `gate-stop.sh`, attestation and
+plan-doctor sources describe the publisher's hook-driven mode. They do not
+create a host gate, install hooks, run automatic continuation or modify
+another progress owner here.
 
 ## Important: Where Files Go
 
-- **Templates** are in `~/.codex/skills/planning-with-files/templates/`
-- **Your planning files** go in **your project directory**
+- **Templates** are in the `templates/` directory next to the currently loaded `SKILL.md`.
+- **Planning files** belong to the exact selected project/task directory.
 
 | Location | What Goes There |
 |----------|-----------------|
-| Skill directory (`~/.codex/skills/planning-with-files/`) | Templates, scripts, reference docs |
+| Currently loaded Skill directory | Complete templates, publisher scripts, reference docs |
 | Selected task directory in your project | `task_plan.md`, `findings.md`, `progress.md` |
 
 ## Quick Start
 
 When a persistent file plan is actually needed:
 
-1. **Resolve or initialize the task directory.** Reuse an existing exact plan. For a new plan, inventory the project root and proposed `.planning/` target, review `scripts/init-session.sh --help`, and run `scripts/init-session.sh "Task Name"` only after confirming it will not create a second ledger. Do not use `--autonomous` or `--gated` in this adaptation.
-2. **Create missing planning files only.** Use the bundled templates, preserve unrelated files, and record the chosen `PLAN_ID` for resumption.
+1. **Select the exact task directory.** Reuse the user-selected plan or its existing task binding. For a new plan, inspect the project root and proposed `.planning/<task>/` parent, source files and preserved siblings before creating anything. An existing OpenSpec/ETHOS/native goal ledger takes precedence.
+2. **Create missing planning files natively.** Read the relevant complete bundled templates and use the Agent's native create/write tools for only the confirmed directory and missing files. Replace template placeholders with this task's real goal, phases, evidence and next action. Preserve existing files, `.active_plan` and every other task; read back full output. No initializer, attestation, Shell/PowerShell controller or automatic mode is needed.
 3. **Re-read the selected plan before decisions.** Update it after meaningful phase transitions and verify affected files after writes.
 4. **Assign one plan owner.** Workers report through their own ledgers or assigned files; they do not rewrite the shared planning files.
 
@@ -158,19 +161,24 @@ Copy these templates to start:
 - [templates/findings.md](templates/findings.md) — Research storage
 - [templates/progress.md](templates/progress.md) — Session logging
 
-## Scripts
+## Complete publisher helpers
 
-Helper scripts for automation:
+The full original scripts are retained for source fidelity and separately
+reviewed publisher behavior. This host workflow uses native file tools instead
+of `init-session.*`, `resolve-plan-dir.*`, `set-active-plan.*`,
+`check-complete.*`, `plan-doctor.sh`, `ledger-summary.sh`, attestation or hooks.
+Do not translate them into another homemade controller. Native progress
+updates and the task's actual acceptance evidence determine completion.
 
-- `scripts/init-session.sh` — Initialize a new plan only after exact-target preflight; never use autonomous or gated mode here
-- `scripts/check-complete.sh` — Advisory check for the selected plan, not an authority to block task completion
-- `scripts/session-catchup.py` — Optional same-project session-record aggregation or bounded replay only on explicit request
+### Find an existing plan
 
-### List saved plans
-
-To find a task before resuming it, run `sh "<skill-dir>/scripts/set-active-plan.sh" --list` or, in Windows PowerShell, `& "<skill-dir>/scripts/set-active-plan.ps1" -List`. Replace `<skill-dir>` with this installed skill directory and keep your current directory at the project root.
-
-This read-only command lists named plans and phase progress under the current directory's `.planning/`. `[active]` marks the shared default pointer; it does not bind a session. Concurrent tasks still require each host's `PLAN_ID` or separate worktrees.
+Use the current Agent's native directory listing on the exact selected project
+root and `.planning/`, then read each relevant `task_plan.md` completely.
+Select by the user's intended task, not by modification time or a shared
+active pointer. Preserve outside links without following them, unrelated files
+and concurrent plans. On Windows the same workflow requires that consumer's
+native file tools; no Bash/PowerShell installation or Windows execution claim
+is implied.
 
 ## Advanced Topics
 

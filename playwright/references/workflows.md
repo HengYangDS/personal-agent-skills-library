@@ -1,7 +1,8 @@
 # Playwright CLI Workflows
 
 Use the installed `playwright-cli` and snapshot often.
-Assume `PWCLI` resolves to that executable and `pwcli` is an alias for `"$PWCLI"`.
+Pass the exact task-owned session directly on every native command; no alias or
+Shell wrapper is required. Replace `<owned-session>` with that reserved name.
 Run each task from a task-owned output directory and leave other sessions and
 artifacts untouched.
 Use a unique named session and close only that session when the task ends;
@@ -9,68 +10,64 @@ never use `close-all` or `kill-all` as routine cleanup.
 
 ## Standard interaction loop
 
-```bash
-pwcli open https://example.com
-pwcli snapshot
-pwcli click e3
-pwcli snapshot
+```text
+playwright-cli -s=task-review open https://example.com
+playwright-cli -s=task-review snapshot
+playwright-cli -s=task-review click e3
+playwright-cli -s=task-review snapshot
 ```
 
 ## Form submission
 
-```bash
-pwcli open https://example.com/form --headed
-pwcli snapshot
-pwcli fill e1 "user@example.com"
-pwcli fill e2 "password123"
-pwcli click e3
-pwcli snapshot
-pwcli screenshot
+```text
+playwright-cli -s=task-review open https://example.com/form --headed
+playwright-cli -s=task-review snapshot
+playwright-cli -s=task-review fill e1 "user@example.com"
+playwright-cli -s=task-review fill e2 "password123"
+playwright-cli -s=task-review click e3
+playwright-cli -s=task-review snapshot
+playwright-cli -s=task-review screenshot
 ```
 
 ## Data extraction
 
-```bash
-pwcli open https://example.com
-pwcli snapshot
-pwcli eval "document.title"
-pwcli eval "el => el.textContent" e12
+```text
+playwright-cli -s=task-review open https://example.com
+playwright-cli -s=task-review snapshot
+playwright-cli -s=task-review eval "document.title"
+playwright-cli -s=task-review eval "el => el.textContent" e12
 ```
 
 ## Debugging and inspection
 
 Capture console messages and network activity after reproducing an issue:
 
-```bash
-pwcli console warning
-pwcli requests
+```text
+playwright-cli -s=task-review console warning
+playwright-cli -s=task-review requests
 ```
 
 Record a trace around a suspicious flow:
 
-```bash
-pwcli tracing-start
+```text
+playwright-cli -s=task-review tracing-start
 # reproduce the issue
-pwcli tracing-stop
-pwcli screenshot
+playwright-cli -s=task-review tracing-stop
+playwright-cli -s=task-review screenshot
 ```
 
 ## Sessions
 
 Use sessions to isolate work across projects:
 
-```bash
-pwcli -s=marketing open https://example.com
-pwcli -s=marketing snapshot
-pwcli -s=checkout open https://example.com/checkout
+```text
+playwright-cli -s=task-marketing open https://example.com
+playwright-cli -s=task-marketing snapshot
+playwright-cli -s=task-checkout open https://example.com/checkout
 ```
 
-Or set the session once:
-
-```bash
-export PLAYWRIGHT_CLI_SESSION=checkout
-pwcli open https://example.com/checkout
-```
+Explicit native session arguments keep each operation bound to its exact task.
+Preserve all other sessions and do not use a shared default.
 
 ## Configuration file
 
@@ -93,6 +90,6 @@ Minimal example:
 
 ## Troubleshooting
 
-- If an element ref fails, run `pwcli snapshot` again and retry.
+- If an element ref fails, run `playwright-cli -s=task-review snapshot` again and retry.
 - If the page looks wrong, re-open with `--headed` and resize the window.
 - If a flow depends on prior state, use a named `-s=<session>`.

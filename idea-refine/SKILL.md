@@ -17,10 +17,7 @@ Refines raw ideas into sharp, actionable concepts worth building through structu
 
 This skill is primarily an interactive dialogue. Invoke it with an idea, and the agent will guide you through the process.
 
-```bash
-# Optional: Initialize the ideas directory
-bash skills/idea-refine/scripts/idea-refine.sh
-```
+Use the current Agent's native file tools to save the confirmed one-pager at the user's selected destination. Inspect the exact parent and existing contents first; create only the needed directory/file and preserve existing ideas. No directory bootstrap is needed for the dialogue. The complete publisher `scripts/idea-refine.sh` remains as source material; this host workflow does not run it.
 
 **Trigger Phrases:**
 - "Help me refine this idea"
