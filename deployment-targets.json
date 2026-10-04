@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T03:33:00.552690+00:00",
-  "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
+  "captured_at_utc": "2026-10-04T05:19:46.532254+00:00",
+  "library_head_before_snapshot": "f39955480e51cb5f1a0c50009f704719729dde43",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4745,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "f09b295bb0f1ea0f3d011b3f2ce4813f8ab80967",
+    "source_snapshot_commit": "1c4deca246eaeb8ea3a1a486a1478c0baa7030e0",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7169,6 +7169,20 @@
       "cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/exact-native-framework-fixture-housekeeping-acceptance.json",
       "running_Hermes_Qwen_GUI_automaticintegration_OMXmodel_acceptance": false,
       "whole_goal_complete": false
+    },
+    "current_original_OMP1860_native_reader": {
+      "version": "18.6.0",
+      "installation_owner": "Original Homebrew formula",
+      "current_selected_root": "~/.omp/agent/skills",
+      "selected_packages": 9,
+      "complete_files": 30,
+      "complete_bytes": 370424,
+      "native_manual_commands": 9,
+      "automatic_summaries": 8,
+      "original_manualonly": "i-have-adhd; exact full body available via original manual route",
+      "acceptance": "provenance/agents-installed-2026-09-30.md#current-original-omp-1860-complete-reading-and-manual-policy",
+      "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
+      "configured_task_andrunning_session_accepted": false
     }
   },
   "package_mode_recovery": [
