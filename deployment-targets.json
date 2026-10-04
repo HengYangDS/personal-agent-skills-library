@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T17:55:17.352363+00:00",
-  "library_head_before_snapshot": "a655f6e3eb04745d758899fa1a3d639b91d74d19",
+  "captured_at_utc": "2026-10-04T20:58:12.090127+00:00",
+  "library_head_before_snapshot": "a24a0eeed6488562fa34c8bb7474a2d1ea3b3b02",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -469,6 +469,31 @@
       }
     },
     {
+      "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
+      "name": "cli-anything",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "local",
+        "source_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-anything",
+        "complete_package_archive": {
+          "archive_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources.tar.gz",
+          "sha256": "c8d89b9f8507fc7ccf512e1d7b9fd233b37520b66f8fb159968f9bb9a0a8d6b9",
+          "entry_directory": "cli-anything",
+          "publisher_repository": "https://github.com/HKUDS/CLI-Anything",
+          "publisher_tag": "v0.4.0",
+          "publisher_revision": "dc7392489222dbcc520817609290755d6dd8b0bb",
+          "manifest_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/source-manifest.json",
+          "manifest_sha256": "cbfef820a71429faa39b3f6a0d06b34594212cfd02dc64c17752974442b9b062",
+          "evidence_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.json",
+          "recovery": "Resolve destination HOME and the existing native source owner or qualified archive, verify complete package bytes/modes/notices, then original same-ID local-source binding without sync. Preserve explicit selected consumers.",
+          "boundary": "Publisher content with local adaptation/update commitment; not original local authorship or all-Agent runtime acceptance."
+        }
+      }
+    },
+    {
       "id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
       "name": "cli-creator",
       "agents": [
@@ -477,6 +502,31 @@
       "source": {
         "type": "local",
         "source_relative_path": "skills/cli-creator"
+      }
+    },
+    {
+      "id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
+      "name": "cli-hub-meta-skill",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "local",
+        "source_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-hub-meta-skill",
+        "complete_package_archive": {
+          "archive_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources.tar.gz",
+          "sha256": "c8d89b9f8507fc7ccf512e1d7b9fd233b37520b66f8fb159968f9bb9a0a8d6b9",
+          "entry_directory": "cli-hub-meta-skill",
+          "publisher_repository": "https://github.com/HKUDS/CLI-Anything",
+          "publisher_tag": "v0.4.0",
+          "publisher_revision": "dc7392489222dbcc520817609290755d6dd8b0bb",
+          "manifest_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/source-manifest.json",
+          "manifest_sha256": "cbfef820a71429faa39b3f6a0d06b34594212cfd02dc64c17752974442b9b062",
+          "evidence_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.json",
+          "recovery": "Resolve destination HOME and the existing native source owner or qualified archive, verify complete package bytes/modes/notices, then original same-ID local-source binding without sync. Preserve explicit selected consumers.",
+          "boundary": "Publisher content with local adaptation/update commitment; not original local authorship or all-Agent runtime acceptance."
+        }
       }
     },
     {
@@ -4680,7 +4730,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager selection:151 packages,125 local maintenance bindings and26 Git bindings;715 literal links across16 existing target keys. User-approved Hermes-only withdrawal removes3 pairs, leaving127 Hermes selections. Complete package sources, IDs, notices, modes and all other choices remain unchanged. Native fresh-reader refusal is qualified; existing-session reload, all-Agent useful tasks and automatic Hermes/Qwen integration are not implied.",
+  "count_boundary": "Current original Manager selection: 153 packages, 127 local maintenance bindings and 26 Git bindings; 719 literal links across 16 existing target keys. Codex/Claude/Hermes selections are 146/133/127. The two added complete CLI-Anything packages are selected only for Codex and Claude. Preserve approved Hermes-only manual-package withdrawal, all prior IDs/presets/sources/choices and native extras. Full literal entry reads match; this does not prove all references or same-connection/model/UI acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4700,7 +4750,7 @@
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
     "source_snapshot_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
-    "local_source_packages": 125,
+    "local_source_packages": 127,
     "versioned_local_source_packages": 123,
     "official_npm_source_packages": 1,
     "git_source_packages": 26,
@@ -7199,7 +7249,9 @@
       "scope": "Active task approximately60minutes at safe boundary; existing task context/ledger, no scheduler. Recover destination-native policy without copying credentials, models or session stores.",
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1715-hourly-agent-retrospective/native-hourly-shared-rule-exact-byte-acceptance.json",
       "other_consumers_andrunning_sessions": "Unproved"
-    }
+    },
+    "external_complete_local_source_packages": 2,
+    "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt."
   },
   "package_mode_recovery": [
     {
