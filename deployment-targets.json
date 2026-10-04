@@ -684,8 +684,8 @@
         "type": "git",
         "ref": "https://github.com/trycua/cua.git",
         "subpath": "libs/cua-driver/rust/Skills/cua-driver",
-        "branch": "cua-driver-rs-v0.32.0",
-        "selected_revision": "58aba84b5b83d77e7e2b0f006547699eb594e50d"
+        "branch": "cua-driver-rs-v0.33.1",
+        "selected_revision": "a9baa8d107fba8b0aef5a4ed6233e498e88d14d0"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; content/version/selection unchanged",
@@ -749,6 +749,85 @@
           }
         },
         "full_upstream_license_andruntime_acceptance": "not expanded by this record-only inventory"
+      },
+      "current_native_owner_observation": {
+        "owner": "Existing independent authorized maintenance through original Manager; preserved, not updated by this task",
+        "observed_at_utc": "2026-10-04T04:07:12.021363+00:00",
+        "original_native_ID": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+        "source_metadata_matches_original": true,
+        "full_official_fixed_tag_files_andmodes_verified": true,
+        "fixed_tag_commit": "a9baa8d107fba8b0aef5a4ed6233e498e88d14d0",
+        "current_files": {
+          "BROWSER.md": {
+            "sha256": "5359fee4550e9f8f605608a8e228fd2ad85fee54bb9ef03c7669ec550ff55dfe",
+            "bytes": 25843,
+            "mode": "0o644",
+            "gitblob": "b0d616871114db1d35b2449ad4c1c400b1437260"
+          },
+          "EMBEDDING.md": {
+            "sha256": "314ccec8fd7b96622149d7d0dbd3f7458cca0e80dcb4f0bd982c0b4b240de37b",
+            "bytes": 33869,
+            "mode": "0o644",
+            "gitblob": "a00eba98be7307b04b1ad3506727d28eff9d806f"
+          },
+          "LINUX.md": {
+            "sha256": "98535c92944e753a5d2b3d98fe772d0ef44af4c2aae136de39f5f4d7ad38a1fe",
+            "bytes": 27340,
+            "mode": "0o644",
+            "gitblob": "56ab893861a0555306f96ac5ba05173c6d952c2e"
+          },
+          "MACOS.md": {
+            "sha256": "64fff30a0ab3dc8e188bbf0bc0f1e05ed6cde7d1b50a28baff237f9a9d9bf333",
+            "bytes": 33429,
+            "mode": "0o644",
+            "gitblob": "8feb3f15f60e50d586374f4c82651746d4626316"
+          },
+          "README.md": {
+            "sha256": "3e6e3266a0a8a7249ac57f9be6eaaeeee68336789c7c4556d14889d0e8a0ca65",
+            "bytes": 4695,
+            "mode": "0o644",
+            "gitblob": "f227b289447ec694d895403c9be15c7e0aab113c"
+          },
+          "RECORDING.md": {
+            "sha256": "6d1d5f8ff192f37bd9c67efcda59154f3242b0fae72e86ba7e2ba5a4899fd248",
+            "bytes": 7260,
+            "mode": "0o644",
+            "gitblob": "1090ef5929585101526add0cf3697dcd00cd4002"
+          },
+          "RUNTIME.md": {
+            "sha256": "ad032aecfbee63812a2fda201aeb3c8b0ebc56dc8418690c71d2fc2c7850fe20",
+            "bytes": 9542,
+            "mode": "0o644",
+            "gitblob": "4913cf27bff2837f3e546e6d84294fe7ed0e3731"
+          },
+          "SKILL.md": {
+            "sha256": "3080bbabde94e0585e83015851ebebc739bdce89213219eedde3fa3223e032c3",
+            "bytes": 8922,
+            "mode": "0o644",
+            "gitblob": "404e805ca2a4afee5448603b94071416c719b398"
+          },
+          "VISUAL.md": {
+            "sha256": "66aa0fadd643ee4cd0deda751af1f3ebc2cec0b77607eec61c9b2a4ee7d4a256",
+            "bytes": 6225,
+            "mode": "0o644",
+            "gitblob": "e3d3a430e942137a66d60a4ba5def7e4318f0b83"
+          },
+          "WINDOWS.md": {
+            "sha256": "c324a52d18cde6349c9f0cd2a2798130cfb34367cf70479ddff92fbb5814d6a7",
+            "bytes": 47903,
+            "mode": "0o644",
+            "gitblob": "10bc995f2e7a864d8ff78528a3ae2a96fa137bdb"
+          },
+          "WORKFLOW.md": {
+            "sha256": "82cc769fcbcf60e30f39ad6bbf318ddef7056b16014e31d4273629c759e47223",
+            "bytes": 15286,
+            "mode": "0o644",
+            "gitblob": "dc6e0509f871b78dba40de46a355587ca78c77da"
+          }
+        },
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/foreign-original-cua-driver-source-delta-fullblob-qualification.json",
+        "runtime_GUI_acceptance": false,
+        "preserved_historical_observation": "native_owner_observation retains its exact dated2026-10-02 scope."
       }
     },
     {
@@ -4666,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "d29ea83ab204b9144376c844d1223527a22b6fe5",
+    "source_snapshot_commit": "864b70aa12061d4a335f507215d52230d14b4901",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7005,7 +7084,7 @@
     },
     "current_sameID_adaptation_binding": "For alreadyinstalled Gitpackages needing anadmittedadaptation, original --local install reuses originalID only atcompletecontentidentity; bindbaselinewithoutsync, verifychoices,thenmaintainnativepolicy andoriginalsameID update. Importingchangedcandidates createsduplicates. This isnot a secondmanager or permissiontosilentlychangesourcepins.",
     "current_two_source_policy_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
-    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/context-source-full-normal-remote-readback-acceptance.json",
+    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/source-full-normal-remote-readback-acceptance.json",
     "current_original35_complete_maintenance_binding": {
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-original-sameID-maintenance-source-acceptance.json",
       "source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-existing280-sameID-sourcebinding-update-androllback-acceptance.json",
@@ -7066,6 +7145,30 @@
       "existing_native_recipe": "AGENTS.md",
       "scope": "Actualmodel/naturalSkilltaskbenefit andexistingusersessionGUI remainunaccepted; automaticHermesQwentransactions andpendingauth/userchoicespreserved. ScriptednoinferenceSSE doesnotproveactualproviderwire.",
       "vendor_package_models_credentials_orchoices_changed": false
+    },
+    "original_real_Superpowers_diagnosis_2026_10_04": {
+      "native_original": "Claude2.1.289 / SDK0.3.285 / Superpowers6.4.1 exact current curatedpin",
+      "original_model": "claude-opus-5-5",
+      "original_effort": "medium",
+      "native_selected_standalone": 131,
+      "native_selected_plugin_commands": 15,
+      "natural_skill": "superpowers:systematic-debugging",
+      "complete_native_body_chars": 9299,
+      "complete_model_task_inputs": 8,
+      "native_positive_seconds": 86.642,
+      "native_positive_USD_listcost": 0.6393516,
+      "native_factual_seconds": 29.63,
+      "native_factual_USD_listcost": 0.1869604,
+      "factual_no_Skill": true,
+      "strict_raw_700word_pass": false,
+      "raw_words": 706,
+      "native_root_normalization_refusal_and_exact_restoration": true,
+      "source_notices_ids_choices_modes_preserved": true,
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/original-real-Superpowers-native-task-and-factualcontrol-assessment.json",
+      "reviewed_diagnosis": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/reviewed-native-Hermes-withdrawal-diagnosis.md",
+      "cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/exact-native-framework-fixture-housekeeping-acceptance.json",
+      "running_Hermes_Qwen_GUI_automaticintegration_OMXmodel_acceptance": false,
+      "whole_goal_complete": false
     }
   },
   "package_mode_recovery": [
