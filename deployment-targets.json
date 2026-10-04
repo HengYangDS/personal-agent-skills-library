@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T05:19:46.532254+00:00",
-  "library_head_before_snapshot": "f39955480e51cb5f1a0c50009f704719729dde43",
+  "captured_at_utc": "2026-10-04T07:01:18.236872+00:00",
+  "library_head_before_snapshot": "e420f924cf1f34ed84254d32699670e991d8ddab",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4745,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "1c4deca246eaeb8ea3a1a486a1478c0baa7030e0",
+    "source_snapshot_commit": "4a6faa9ae87b950f43246a81fb8f054e935c1998",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7183,6 +7183,22 @@
       "acceptance": "provenance/agents-installed-2026-09-30.md#current-original-omp-1860-complete-reading-and-manual-policy",
       "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
       "configured_task_andrunning_session_accepted": false
+    },
+    "source_snapshot_update_reason": "Complete existing doctor native caller source changed; records-only successors must preserve this content pin.",
+    "native_caller_preflight_reference_2026_10_04": {
+      "at_utc": "2026-10-04T07:01:18.236872+00:00",
+      "same_native_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+      "selected_consumers": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "complete_current_entry_bytes": 14793,
+      "complete_current_entry_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+      "full_preimage_source_path": "provenance/skill-stack-doctor/before-native-caller-preflight-20261004/SKILL.md",
+      "exact_reversible_patch": "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
+      "original_sameID_three_consumer_update_read_refusal_restore_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1500-native-caller-recovery/native-caller-source-threeconsumer-andpreset-final-acceptance.json",
+      "config_andcredentials_separate": "Resolve native SDK config root/current model/helper/public endpoint first; helper values stay native, model-facing public input names explicit. Never copy private state."
     }
   },
   "package_mode_recovery": [
@@ -7223,6 +7239,17 @@
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0152-original-integration-delta/native-complete-empty-preset-source-contract-correction.json",
       "prior_complete_metadata_recovery_unchanged": true,
       "live_preset_unchanged": true
+    },
+    "latest_complete_input_recovery": {
+      "at_utc": "2026-10-04T07:01:18.236872+00:00",
+      "native_cli": "1.40.3",
+      "exact_original_Default_ID": "4d7f9850-680c-4482-80d0-d752df3a3c6f",
+      "empty_membership": true,
+      "original_scenario_andempty_marker_carried_before_startup": true,
+      "exact_bytes_modes_preserved": true,
+      "no_database_IDedit_ornewhost_requirement": true,
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1500-native-caller-recovery/original-complete-input-preset-andcandidate-update-acceptance.json",
+      "historical_incomplete37input_failure_retained": true
     }
   },
   "retired_native_reference_recovery": [
