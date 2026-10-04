@@ -4745,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "c2469b174b819a4bb7bfd21eb24ae93922506057",
+    "source_snapshot_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7184,7 +7184,7 @@
       "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
       "configured_task_andrunning_session_accepted": false
     },
-    "source_snapshot_update_reason": "Complete three current native-execution Skill procedures and full publisher-wrapper source changed; records-only successors must preserve this content pin.",
+    "source_snapshot_update_reason": "Actual four Skill instruction files and complete fixed publisher helper executable mode changed; source7e93444 contains exact originals/patches. Records-only successors preserve this runtime-content pin.",
     "native_caller_preflight_reference_2026_10_04": {
       "at_utc": "2026-10-04T07:01:18.236872+00:00",
       "same_native_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
@@ -7220,6 +7220,32 @@
       "original_models_privatecredentials_policies_sessions_preserved": true,
       "currentuser_refresh_modeltrigger_Windows": "Unproved; not required by source-fidelity receipt",
       "whole_goal_complete": false
+    },
+    "native_review_fixes_2026_10_04": {
+      "source_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
+      "packages": [
+        "playwright",
+        "planning-with-files"
+      ],
+      "native_sameID_fullreads_withdraw_refusal_restore_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/native-live-original-five-file-correction-acceptance.json",
+      "actual_headless_two_session_task": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/complete-public-fixture/outputs/native-original-headless-two-session-corrected-task.json",
+      "fixed_publisher_helper": "openai/skills49f948faa9258a0c61caceaf225e179651397431 blob51fabc65500efd877d2c3de36b19b48b733ebb15 mode100755 full526bytes",
+      "current_helper_executor": "Direct original Homebrew CLI; preserved publisher npx helper is source-only, not run",
+      "historical_taskscope_correction": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/native-superseding-taskscope-andpublishermode-correction.json",
+      "all151IDs_sources_choices718literalLinks_preserved": true,
+      "actual_user_session_loading": "Unproved"
+    },
+    "hourly_retrospective_shared_rule_2026_10_04": {
+      "source_owner": "~/.codex/AGENTS.md",
+      "existing_native_aliases": [
+        "~/AGENTS.md",
+        "~/.claude/CLAUDE.md",
+        "~/.config/opencode/AGENTS.md"
+      ],
+      "source_bytes": 12998,
+      "scope": "Active task approximately60minutes at safe boundary; existing task context/ledger, no scheduler. Recover destination-native policy without copying credentials, models or session stores.",
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1715-hourly-agent-retrospective/native-hourly-shared-rule-exact-byte-acceptance.json",
+      "other_consumers_andrunning_sessions": "Unproved"
     }
   },
   "package_mode_recovery": [
