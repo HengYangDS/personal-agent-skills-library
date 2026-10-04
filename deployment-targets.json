@@ -4745,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "4a6faa9ae87b950f43246a81fb8f054e935c1998",
+    "source_snapshot_commit": "c2469b174b819a4bb7bfd21eb24ae93922506057",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7184,7 +7184,7 @@
       "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
       "configured_task_andrunning_session_accepted": false
     },
-    "source_snapshot_update_reason": "Complete existing doctor native caller source changed; records-only successors must preserve this content pin.",
+    "source_snapshot_update_reason": "Complete three current native-execution Skill procedures and full publisher-wrapper source changed; records-only successors must preserve this content pin.",
     "native_caller_preflight_reference_2026_10_04": {
       "at_utc": "2026-10-04T07:01:18.236872+00:00",
       "same_native_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
@@ -7199,6 +7199,27 @@
       "exact_reversible_patch": "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
       "original_sameID_three_consumer_update_read_refusal_restore_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1500-native-caller-recovery/native-caller-source-threeconsumer-andpreset-final-acceptance.json",
       "config_andcredentials_separate": "Resolve native SDK config root/current model/helper/public endpoint first; helper values stay native, model-facing public input names explicit. Never copy private state."
+    },
+    "native_execution_owner_2026_10_04": {
+      "source_content_commit": "c2469b174b819a4bb7bfd21eb24ae93922506057",
+      "complete_package_paths": [
+        "skills/idea-refine",
+        "skills/planning-with-files",
+        "skills/playwright"
+      ],
+      "source_changes": "Six exact files/modes; all42full source paths preserved",
+      "maintenance_bindings_andchoices_preserved": true,
+      "current_native_complete_read_withdraw_refusal_restore_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1640-native-Shell-owner-repair/native-live-complete-source-andselected-reader-acceptance.json",
+      "publisher_helper_restore": {
+        "package": "playwright",
+        "path": "scripts/playwright_cli.sh",
+        "sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5",
+        "mode": "0644",
+        "execution": "sourceonly; originalHomebrewCLI direct native session argument"
+      },
+      "original_models_privatecredentials_policies_sessions_preserved": true,
+      "currentuser_refresh_modeltrigger_Windows": "Unproved; not required by source-fidelity receipt",
+      "whole_goal_complete": false
     }
   },
   "package_mode_recovery": [
