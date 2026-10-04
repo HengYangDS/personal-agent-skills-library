@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T03:06:57.514162+00:00",
+  "captured_at_utc": "2026-10-04T03:33:00.552690+00:00",
   "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
@@ -7054,6 +7054,18 @@
       "housekeeping": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1100-original-omx-exec-hooks/original-native-OMX-exec-exact-housekeeping-acceptance.json",
       "scope": "Natural Skill selection, realprovider/model task, Stop/tool/compaction hooks, running GUI/user session and automatic Hermes/Qwen transactions remain unaccepted.",
       "vendor_source_orconsumer_choices_changed": false
+    },
+    "original_seven_OMX_native_callback_execution_2026_10_04": {
+      "provenance": "provenance/oh-my-codex/lineage.json",
+      "entry": "original_seven_OMX_native_callback_execution_2026_10_04",
+      "native_sevenhooks_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1115-original-omx-native-turn-callbacks/original-seven-native-hooks-scoped-acceptance.json",
+      "tool_anddisable": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1115-original-omx-native-turn-callbacks/original-native-tool-prepost-Stop-anddisabled-acceptance.json",
+      "Stopcontinuation": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1115-original-omx-native-turn-callbacks/original-native-Stop-andbounded-continuation-acceptance.json",
+      "manualcompaction": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1115-original-omx-native-turn-callbacks/original-native-prepost-manualcompaction-acceptance.json",
+      "housekeeping": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1115-original-omx-native-turn-callbacks/original-seven-hooks-exact-housekeeping-acceptance.json",
+      "existing_native_recipe": "AGENTS.md",
+      "scope": "Actualmodel/naturalSkilltaskbenefit andexistingusersessionGUI remainunaccepted; automaticHermesQwentransactions andpendingauth/userchoicespreserved. ScriptednoinferenceSSE doesnotproveactualproviderwire.",
+      "vendor_package_models_credentials_orchoices_changed": false
     }
   },
   "package_mode_recovery": [
