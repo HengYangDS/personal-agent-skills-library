@@ -4745,7 +4745,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "864b70aa12061d4a335f507215d52230d14b4901",
+    "source_snapshot_commit": "f09b295bb0f1ea0f3d011b3f2ce4813f8ab80967",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
     "local_source_packages": 125,
     "versioned_local_source_packages": 123,
@@ -7084,7 +7084,7 @@
     },
     "current_sameID_adaptation_binding": "For alreadyinstalled Gitpackages needing anadmittedadaptation, original --local install reuses originalID only atcompletecontentidentity; bindbaselinewithoutsync, verifychoices,thenmaintainnativepolicy andoriginalsameID update. Importingchangedcandidates createsduplicates. This isnot a secondmanager or permissiontosilentlychangesourcepins.",
     "current_two_source_policy_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
-    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/source-full-normal-remote-readback-acceptance.json",
+    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1215-original-ToolHive-model-task/source-normal-fullremote-readback-acceptance.json",
     "current_original35_complete_maintenance_binding": {
       "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-original-sameID-maintenance-source-acceptance.json",
       "source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-existing280-sameID-sourcebinding-update-androllback-acceptance.json",
