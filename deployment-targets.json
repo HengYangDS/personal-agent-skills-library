@@ -127,11 +127,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/animate",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/animate"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -157,11 +154,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/animate-expo",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/animate-expo"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -187,11 +181,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/animation-vocabulary",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/animation-vocabulary"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -217,11 +208,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/api-and-interface-design",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/api-and-interface-design"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -273,11 +261,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/apple-design",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/apple-design"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -324,11 +309,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/ask-sonner",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/ask-sonner"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -388,11 +370,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/browser-testing-with-devtools",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/browser-testing-with-devtools"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -463,11 +442,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/ci-cd-and-automation",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/ci-cd-and-automation"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -538,11 +514,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/code-review-and-quality",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/code-review-and-quality"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -568,11 +541,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/code-simplification",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/code-simplification"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -637,11 +607,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/constraint-driven-development",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/constraint-driven-development"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -667,11 +634,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/context-engineering",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/context-engineering"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -837,11 +801,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/debugging-and-error-recovery",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/debugging-and-error-recovery"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -907,11 +868,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/deprecation-and-migration",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/deprecation-and-migration"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -963,11 +921,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/documentation-and-adrs",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/documentation-and-adrs"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1019,11 +974,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/doubt-driven-development",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/doubt-driven-development"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1049,11 +1001,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/emil-design-eng",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/emil-design-eng"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1092,11 +1041,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/find-animation-opportunities",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/find-animation-opportunities"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1172,11 +1118,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/frontend-ui-engineering",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/frontend-ui-engineering"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1215,11 +1158,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/git-workflow-and-versioning",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/git-workflow-and-versioning"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1414,11 +1354,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/idea-refine",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/idea-refine"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1444,11 +1381,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/improve-animations",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/improve-animations"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1515,11 +1449,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/incremental-implementation",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/incremental-implementation"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1561,11 +1492,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/interview-me",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/interview-me"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1817,11 +1745,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/mobile-native",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/mobile-native"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1908,11 +1833,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/observability-and-instrumentation",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/observability-and-instrumentation"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2080,11 +2002,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/performance-optimization",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/performance-optimization"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2155,11 +2074,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/planning-and-task-breakdown",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/planning-and-task-breakdown"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2563,11 +2479,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/security-and-hardening",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/security-and-hardening"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2648,11 +2561,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/shipping-and-launch",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/shipping-and-launch"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2760,11 +2670,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/source-driven-development",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/source-driven-development"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2825,11 +2732,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/spec-driven-development",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/spec-driven-development"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2879,11 +2783,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/test-driven-development",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/test-driven-development"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2951,11 +2852,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills",
-        "subpath": "skills/using-agent-skills",
-        "branch": null,
-        "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+        "type": "local",
+        "source_relative_path": "skills/using-agent-skills"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3007,11 +2905,8 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/write-swift",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/write-swift"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -4771,12 +4666,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "7cf12390239be8352f3a3bf14437dc71165a5b2b",
+    "source_snapshot_commit": "60f810d10adfd042a60f7aa78ca869fd896bc3d3",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
-    "local_source_packages": 90,
-    "versioned_local_source_packages": 88,
+    "local_source_packages": 125,
+    "versioned_local_source_packages": 123,
     "official_npm_source_packages": 1,
-    "git_source_packages": 61,
+    "git_source_packages": 26,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -7110,7 +7005,20 @@
     },
     "current_sameID_adaptation_binding": "For alreadyinstalled Gitpackages needing anadmittedadaptation, original --local install reuses originalID only atcompletecontentidentity; bindbaselinewithoutsync, verifychoices,thenmaintainnativepolicy andoriginalsameID update. Importingchangedcandidates createsduplicates. This isnot a secondmanager or permissiontosilentlychangesourcepins.",
     "current_two_source_policy_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
-    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/terminal-source-complete-normal-remote-readback-acceptance.json"
+    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/source35-full-original-normal-remote-publication-acceptance.json",
+    "current_original35_complete_maintenance_binding": {
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-original-sameID-maintenance-source-acceptance.json",
+      "source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-existing280-sameID-sourcebinding-update-androllback-acceptance.json",
+      "full_sources_native_reads": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-full-source-native-reader-projection-acceptance.json",
+      "sourcechoice": "Original full byte-identical35packages bound locally sameIDs; no explicitpins replaced. Preserve original publisher identity/notice/shared refs and native choices.",
+      "native_current_source_counts": {
+        "local": 125,
+        "git": 26,
+        "versionedlocal": 123
+      },
+      "versioned_completefiles": 876,
+      "cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-exact-fixture-housekeeping-acceptance.json"
+    }
   },
   "package_mode_recovery": [
     {
