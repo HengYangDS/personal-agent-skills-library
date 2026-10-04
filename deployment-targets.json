@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-03T15:13:16.158807+00:00",
+  "captured_at_utc": "2026-10-04T00:54:18.654459+00:00",
   "library_head_before_snapshot": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
   "skills": [
     {
@@ -2110,11 +2110,9 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/pick-ui-library",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/pick-ui-library",
+        "maintenance": "Complete fixed original publisher with officialCodexmanualpolicy metadata; existingversioned source,originalManager sameID update."
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2124,6 +2122,23 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
+      },
+      "previous_git_source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/pick-ui-library",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "previous_git_source_selection_boundary": "Preserved pre-change URL/subpath/nullbranch; selected_revision was an observed package/source snapshot, not a user-selected immutable branch. Native snapshot+nextCLI restores exact sourcechoice withnotices, not the historical cachedrevision.",
+      "consumer_policy_recovery": {
+        "relative_path": "agents/openai.yaml",
+        "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "bytes": 43,
+        "mode": "0644",
+        "original_publisher_policy": "disable-model-invocation:true unchanged",
+        "Codex": "allow_implicit_invocation:false; explicitselectionretained",
+        "Hermes": "Unsupportedmanualonly; original selectedchoices unchanged, no silent withdrawal."
       }
     },
     {
@@ -2294,11 +2309,9 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/emilkowalski/skills",
-        "subpath": "skills/prototype",
-        "branch": null,
-        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+        "type": "local",
+        "source_relative_path": "skills/prototype",
+        "maintenance": "Complete fixed original publisher with officialCodexmanualpolicy metadata; existingversioned source,originalManager sameID update."
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2308,6 +2321,23 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
+      },
+      "previous_git_source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills",
+        "subpath": "skills/prototype",
+        "branch": null,
+        "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+      },
+      "previous_git_source_selection_boundary": "Preserved pre-change URL/subpath/nullbranch; selected_revision was an observed package/source snapshot, not a user-selected immutable branch. Native snapshot+nextCLI restores exact sourcechoice withnotices, not the historical cachedrevision.",
+      "consumer_policy_recovery": {
+        "relative_path": "agents/openai.yaml",
+        "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "bytes": 43,
+        "mode": "0644",
+        "original_publisher_policy": "disable-model-invocation:true unchanged",
+        "Codex": "allow_implicit_invocation:false; explicitselectionretained",
+        "Hermes": "Unsupportedmanualonly; original selectedchoices unchanged, no silent withdrawal."
       }
     },
     {
@@ -4723,7 +4753,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager selection:151packages,88local maintenance bindings(86versioned packages,one officialnpm Skill,one native toolkit entry)and63Git bindings;718literal links across16existing target keys. Full790local source files andallrestrictive modes verified. Zero resource-free short cards. Eleven separately owned Episodic native links now resolve to the moved projects source after authorized source-owner repair. Link/source/rollback acceptance is not livecatalog,automaticintegration,naturaltrigger,GUI,MCP/model orindependent-host completion.",
+  "count_boundary": "Current originalManager selection:151packages,90localmaintenancebindings(88versioned completepackages,one officialnpm Skill,one native toolkitentry)and61Gitbindings;718literal links across16existingtargetkeys unchanged. Both full originalEmilpackages now add only official43byte Codexmanualmetadata; nativeoriginalCLI/App automaticlist omits them while all144selectedselectors/fullsource remain. Complete795local-sourcefiles/modes rechecked. Zeroresource-freeshortcards. ExistingseparateEpisodic/nativeownerlinks preserved. Source/read/update/rollback acceptance isnot all-Agentmodel/naturaltrigger/runningUIorautomaticHermesQwenintegration.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4741,12 +4771,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "57e61887641284b1869448b9f2e252bee4b3a971",
+    "source_snapshot_commit": "b0eccd5ce90fc457581e349a338fb7d52732989c",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
-    "local_source_packages": 88,
-    "versioned_local_source_packages": 86,
+    "local_source_packages": 90,
+    "versioned_local_source_packages": 88,
     "official_npm_source_packages": 1,
-    "git_source_packages": 63,
+    "git_source_packages": 61,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -5788,7 +5818,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
@@ -7077,7 +7107,10 @@
         "2native local source installation owners",
         "native Agent/runtime/plugin/hook/settings/useful task/GUI"
       ]
-    }
+    },
+    "current_sameID_adaptation_binding": "For alreadyinstalled Gitpackages needing anadmittedadaptation, original --local install reuses originalID only atcompletecontentidentity; bindbaselinewithoutsync, verifychoices,thenmaintainnativepolicy andoriginalsameID update. Importingchangedcandidates createsduplicates. This isnot a secondmanager or permissiontosilentlychangesourcepins.",
+    "current_two_source_policy_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
+    "current_source_full_remote_verification": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/policy-source-complete-normal-remote-readback-acceptance.json"
   },
   "package_mode_recovery": [
     {
