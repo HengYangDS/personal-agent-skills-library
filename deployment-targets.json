@@ -4106,74 +4106,6 @@
     },
     {
       "name": "local-mem0-memory",
-      "path": "~/.config/goose/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
-      "name": "remembering-conversations",
-      "path": "~/.config/goose/skills/remembering-conversations",
-      "source_package_id": null,
-      "owner": "Existing native Episodic Memory plugin/source",
-      "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
-          "bytes": 1553,
-          "mode": "0644"
-        },
-        "MCP-TOOLS.md": {
-          "sha256": "d4a1dc01e6abd805cceb1e5f715c596cda684f3a0a448bfca188fb321ecd6f0d",
-          "bytes": 1898,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "native_owner_relocation": {
-        "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
-        "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
-        "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
-        "complete_two_file_source_unchanged": true,
-        "original_exact_rollback_thenrestore": true,
-        "native_Qwen_oruser_session_refresh": "not verified",
-        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
-      }
-    },
-    {
-      "name": "local-mem0-memory",
       "path": "~/.config/opencode/skills/local-mem0-memory",
       "source_package_id": null,
       "owner": "Existing native agent-memory service/source",
@@ -7342,6 +7274,95 @@
         "limits": "Only named running-UI panes tested; no all-Agent live UI/model/natural-trigger, Hindsight memory wiring or cross-host/offsite recovery claim."
       },
       "retirement_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/central-manager-comparison/SkillsGate-retirement-acceptance.json"
+    },
+    {
+      "consumer": "Goose",
+      "retired_at_utc": "2026-10-04T11:59:28.510535+00:00",
+      "user_choice": "Complete erasure of Goose installations and dedicated runtime. Do not restore or recreate Goose automatically.",
+      "native_manager_enabled": false,
+      "native_manager_installed": false,
+      "central_source_and718selectedlinks_unchanged": true,
+      "retired_projection_exceptions": [
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.config/goose/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "remembering-conversations",
+          "path": "~/.config/goose/skills/remembering-conversations",
+          "source_package_id": null,
+          "owner": "Existing native Episodic Memory plugin/source",
+          "source_root": "~/projects/episodic-memory/skills/remembering-conversations",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
+              "bytes": 1553,
+              "mode": "0644"
+            },
+            "MCP-TOOLS.md": {
+              "sha256": "d4a1dc01e6abd805cceb1e5f715c596cda684f3a0a448bfca188fb321ecd6f0d",
+              "bytes": 1898,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "native_owner_relocation": {
+            "observed_at_utc": "2026-10-03T15:13:16.158807+00:00",
+            "source_HEAD": "5dcd2e873f0087c5761f4b102c96805872f4ddbe",
+            "destination_relative_link": "../../../projects/episodic-memory/skills/remembering-conversations",
+            "complete_two_file_source_unchanged": true,
+            "original_exact_rollback_thenrestore": true,
+            "native_Qwen_oruser_session_refresh": "not verified",
+            "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
+          }
+        }
+      ],
+      "erased_native_roots": [
+        "~/.config/goose",
+        "~/.local/share/goose",
+        "~/.local/state/goose",
+        "~/Library/Caches/JetBrains/acp-agents/goose",
+        "~/Library/Caches/JetBrains/acp-agents/.icons/goose"
+      ],
+      "shell_and_stopped_PyCharm_auth_preferences_removed": true,
+      "credential_owner": "Original service goose / account secrets metadata query found no item; no secret values read or copied.",
+      "historical_evidence_boundary": "Retain immutable public audits/receipts and other publishers compatibility code; these are not active Goose software/state.",
+      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json"
     }
   ],
   "native_GUI_recovery": {
