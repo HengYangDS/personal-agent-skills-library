@@ -100,8 +100,11 @@ reason to keep extending the current one.
 Advance through focused tests, static checks, full gates, packaged/native
 execution, installed behavior and publication. Platform qualification executes
 the complete declared tool graph on realistic inputs; installation or a partial
-native suite is not that proof. Start a heavy gate only after every prerequisite
-handle is terminal and successful on the same inputs; issued is not passed.
+native suite is not that proof. Before a heavy gate, resolve each selected suite's
+required inputs, including installed-artifact tests, and pass their minimal
+invocation with the same bound environment. Every prerequisite handle must be
+terminal and successful on those inputs; a gate name does not narrow its
+verifier's language or product scope.
 Return higher-layer failures to their smallest reproducer.
 Retain source/artifact hashes, raw output, warnings and unproven limits.
 For shipped manifests or configuration, pair narrow regressions with the actual
