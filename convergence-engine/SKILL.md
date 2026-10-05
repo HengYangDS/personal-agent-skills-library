@@ -13,6 +13,11 @@ at a time through existing owners and the smallest effective change.
 The existing plan or task ledger owns progress. Retain remaining phases,
 current acceptance criterion, exact root/branch/HEAD, dirty paths, authority,
 protected resources, verified inputs, live handles, next action and evidence.
+Carry corrected premises and settled policy boundaries through resumption.
+Classify a refusal against that policy before treating it as a defect. An
+intentional isolation boundary selects an admitted native runner, not repeated
+host access, authentication or policy changes. Revisit the path only when its
+owning policy changes; tool availability alone does not reopen it.
 Reuse facts until their source changes. After interruption, resolve saved
 handles before replacing work; polling timeout is not termination. Classify
 the preceding interval as progress, verified wait or no progress. A status request
