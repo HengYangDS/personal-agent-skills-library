@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-04T20:58:12.090127+00:00",
-  "library_head_before_snapshot": "a24a0eeed6488562fa34c8bb7474a2d1ea3b3b02",
+  "captured_at_utc": "2026-10-05T10:50:52Z",
+  "library_head_before_snapshot": "ae93f79313c50eb0b821271bb78d2fe6fcb97df5",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -12,8 +12,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/accessibility-audit"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/accessibility-audit",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -25,8 +28,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/agent-handoff-packet"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/agent-handoff-packet",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -43,8 +49,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/agent-reach"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/agent-reach",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -54,8 +63,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/agent-swarm"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/agent-swarm",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -67,8 +79,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/agent-workstation-status"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/agent-workstation-status",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -109,8 +124,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/analysis-memo-writer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/analysis-memo-writer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -127,8 +145,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/animate"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/animate",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -154,8 +175,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/animate-expo"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/animate-expo",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -181,8 +205,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/animation-vocabulary"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/animation-vocabulary",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -208,8 +235,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/api-and-interface-design"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/api-and-interface-design",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -230,8 +260,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/api-contract-tester"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/api-contract-tester",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -243,8 +276,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/api-stitcher"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/api-stitcher",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -261,8 +297,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/apple-design"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/apple-design",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -309,8 +348,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ask-sonner"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ask-sonner",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -331,8 +373,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/automation-governance"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/automation-governance",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -370,8 +415,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/browser-testing-with-devtools"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/browser-testing-with-devtools",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -392,8 +440,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/canvas-design"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/canvas-design",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -405,14 +456,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/capability-admission",
-        "host_instruction_repair": {
-          "lineage": "provenance/capability-admission/lineage.json",
-          "entry_sha256": "553cb7bb1f4bab5ee9b44d4128ad563838dcc489702f1a1d6e1cf8861e0060e4",
-          "reason": "proportionate source repair vs model comparison; original source/resources retained",
-          "native_reader_acceptance": "2October2026 exact original consumers"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/capability-admission",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -424,8 +472,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/changelog-miner"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/changelog-miner",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -442,8 +493,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ci-cd-and-automation"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ci-cd-and-automation",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -464,8 +518,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ci-fixer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ci-fixer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -500,8 +557,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/cli-creator"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cli-creator",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -538,16 +598,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/code-review",
-        "publisher_identity": {
-          "repository": "getsentry/skills",
-          "selected_commit": "d18b7aa8ba878354e5c348310230e652f7690f9c",
-          "subpath": "skills/code-review",
-          "host_adaptation": "provenance/code-review/sentry-full-host-adaptation.patch",
-          "complete_original": "provenance/code-review/publisher-original-sentry",
-          "license": "Apache-2.0"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/code-review",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -564,8 +619,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/code-review-and-quality"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/code-review-and-quality",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -591,8 +649,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/code-simplification"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/code-simplification",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -626,8 +687,11 @@
         "workbuddy"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/codebase-design"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/codebase-design",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -639,8 +703,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/config-doctor"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/config-doctor",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -657,8 +724,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/constraint-driven-development"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/constraint-driven-development",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -684,8 +754,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/context-engineering"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/context-engineering",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -706,8 +779,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/context-pack"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/context-pack",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -717,8 +793,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/convergence-engine"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/convergence-engine",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -889,8 +968,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/data-cleaner"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/data-cleaner",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -902,18 +984,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/data-lineage",
-        "full_publisher_reference": {
-          "repository": "https://github.com/j4flmao/agent-skills",
-          "stable": "No official release observed;fixed selected source matches current fullpackageblobs",
-          "commit": "d9f812988c8926767ee96f66c1a340d65b595799",
-          "path": "skills/data/data-lineage",
-          "files": 9,
-          "full_installed_files": 12,
-          "host_lineage": "provenance/data-lineage/lineage.json",
-          "historical_ancestry": "unproved;complete same-task forward source"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/data-lineage",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -930,8 +1005,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/debugging-and-error-recovery"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/debugging-and-error-recovery",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -952,8 +1030,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/decision-log"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/decision-log",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -979,8 +1060,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/dependency-guard"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/dependency-guard",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -997,8 +1081,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/deprecation-and-migration"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/deprecation-and-migration",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1019,8 +1106,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/design-sync"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/design-sync",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1032,8 +1122,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/docs-whisperer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/docs-whisperer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1050,8 +1143,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/documentation-and-adrs"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/documentation-and-adrs",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1085,8 +1181,11 @@
         "workbuddy"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/domain-modeling"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/domain-modeling",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1103,8 +1202,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/doubt-driven-development"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/doubt-driven-development",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1130,8 +1232,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/emil-design-eng"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/emil-design-eng",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1152,8 +1257,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/evidence-auditor"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/evidence-auditor",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1170,8 +1278,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/find-animation-opportunities"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/find-animation-opportunities",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1205,19 +1316,11 @@
         "workbuddy"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/find-skills",
-        "selected_package_fidelity": {
-          "publisher_repository": "https://github.com/vercel-labs/skills",
-          "publisher_tag": "v1.7.0",
-          "publisher_revision": "7407f3893ad4dceab546ac002c3ef806e4000c73",
-          "publisher_package_path": "skills/find-skills",
-          "entry_sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
-          "LICENSE_sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
-          "tracked_files": 2,
-          "source_map_relative_path": "provenance/find-skills/full-restoration-source-map.json",
-          "adaptation_boundary": "Complete publisher procedure plus declared host command, package owner and source-verification adaptations. Not an unmodified publisher package or unique task-benefit claim."
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/find-skills",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1229,8 +1332,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/framework-designer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/framework-designer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1247,8 +1353,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/frontend-ui-engineering"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/frontend-ui-engineering",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1269,8 +1378,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/gh-address-comments"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/gh-address-comments",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1287,8 +1399,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/git-workflow-and-versioning"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/git-workflow-and-versioning",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1344,8 +1459,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/grill-me"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/grill-me",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1485,8 +1603,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/idea-refine"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/idea-refine",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1512,8 +1633,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/improve-animations"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/improve-animations",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1530,8 +1654,11 @@
       "name": "improve-codebase-architecture",
       "agents": [],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/improve-codebase-architecture"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/improve-codebase-architecture",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1543,14 +1670,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/improve-skill",
-        "host_instruction_repair": {
-          "lineage": "provenance/improve-skill/lineage.json",
-          "entry_sha256": "5bb72939e231235cf7f02a422a74035a129e214723e6dc568ed371e3a4771b15",
-          "reason": "proportionate source repair vs model comparison; original source/resources retained",
-          "native_reader_acceptance": "2October2026 exact original consumers"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/improve-skill",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1562,8 +1686,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/incident-runbook"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/incident-runbook",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1580,8 +1707,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/incremental-implementation"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/incremental-implementation",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1623,8 +1753,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/interview-me"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/interview-me",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1645,8 +1778,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/issue-gardener"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/issue-gardener",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1670,8 +1806,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/knowledge-base"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/knowledge-base",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1683,8 +1822,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/knowledge-distillation-writer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/knowledge-distillation-writer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1696,8 +1838,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/local-provenance-index"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/local-provenance-index",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1751,8 +1896,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/manual-csv-lane"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/manual-csv-lane",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1764,8 +1912,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/market-data-contract-test"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/market-data-contract-test",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1775,8 +1926,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/marketplace-inventory-router"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/marketplace-inventory-router",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1788,8 +1942,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/mcp-builder"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/mcp-builder",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1801,8 +1958,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/meeting-doc-writer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/meeting-doc-writer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1812,8 +1972,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/memory-curator"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/memory-curator",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1824,8 +1987,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/mermaid-design-review"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/mermaid-design-review",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1835,8 +2001,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/migrate-to-codex"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/migrate-to-codex",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1848,18 +2017,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/migration-buddy",
-        "full_publisher_reference": {
-          "repository": "https://github.com/alirezarezvani/claude-skills",
-          "stable": "v2.12.0",
-          "commit": "437f321c8cadf9f68ba0d8440ef02dc21ebb3d72",
-          "path": "engineering/skills/migration-architect",
-          "files": 20,
-          "full_installed_files": 23,
-          "host_lineage": "provenance/migration-buddy/lineage.json",
-          "historical_ancestry": "unproved;complete same-task forward source"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/migration-buddy",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1876,8 +2038,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/mobile-native"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/mobile-native",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1898,8 +2063,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/nightly-runner"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/nightly-runner",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -1964,8 +2132,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/observability-and-instrumentation"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/observability-and-instrumentation",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2002,17 +2173,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/onboarding-map",
-        "full_publisher_reference": {
-          "repository": "alirezarezvani/claude-skills",
-          "stable_release": "v2.12.0",
-          "selected_commit": "437f321c8cadf9f68ba0d8440ef02dc21ebb3d72",
-          "complete_original_package": "engineering/skills/codebase-onboarding",
-          "host_lineage": "provenance/onboarding-map/lineage.json",
-          "full_installed_files": 6,
-          "historical_ancestry": "unproved; same-task forward source"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/onboarding-map",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2133,8 +2298,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/performance-optimization"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/performance-optimization",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2159,9 +2327,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/pick-ui-library",
-        "maintenance": "Complete fixed original publisher with officialCodexmanualpolicy metadata; existingversioned source,originalManager sameID update."
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pick-ui-library",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2204,8 +2374,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/planning-and-task-breakdown"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/planning-and-task-breakdown",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2224,8 +2397,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/planning-with-files"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/planning-with-files",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2237,8 +2413,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/playwright"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/playwright",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2250,8 +2429,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ponytail-review"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ponytail-review",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2263,8 +2445,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/pptx-generator"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pptx-generator",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2276,8 +2461,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/pr-narrator"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pr-narrator",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2289,8 +2477,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/productivity-first-resource-governance"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/productivity-first-resource-governance",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2302,8 +2493,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/prompt-harness"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/prompt-harness",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "content_provenance": {
         "kind": "Complete licensed forward reference source with exact host adaptation, not historical ancestry.",
@@ -2328,17 +2522,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/prompt-red-team",
-        "full_publisher_reference": {
-          "repository": "promptfoo/promptfoo",
-          "stable_release": "0.123.1",
-          "selected_commit": "34f74d34e140b5e17d23770dfb2340057b1936b8",
-          "complete_original_skilltree": "plugins/promptfoo/skills",
-          "host_lineage": "provenance/prompt-red-team/lineage.json",
-          "full_installed_files": 24,
-          "historical_ancestry": "unproved; same-task forward source"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/prompt-red-team",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2354,9 +2542,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/prototype",
-        "maintenance": "Complete fixed original publisher with officialCodexmanualpolicy metadata; existingversioned source,originalManager sameID update."
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/prototype",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2394,8 +2584,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/public-market-data-ingestion"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/public-market-data-ingestion",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2407,8 +2600,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/quant-data-lineage"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/quant-data-lineage",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2420,8 +2616,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/quant-experiment-admission"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/quant-experiment-admission",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2433,8 +2632,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/quant-research-writer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/quant-research-writer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2446,8 +2648,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/refactor-lens"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/refactor-lens",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2459,8 +2664,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/release-notes"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/release-notes",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2472,8 +2680,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/remotion-best-practices"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/remotion-best-practices",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2485,8 +2696,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/repo-cartographer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/repo-cartographer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2498,8 +2712,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/research-synthesis-writer"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/research-synthesis-writer",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2511,8 +2728,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/review-animations"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/review-animations",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2524,8 +2744,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/review-router"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/review-router",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2537,8 +2760,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/risk-aging-review"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/risk-aging-review",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2550,8 +2776,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/risk-register"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/risk-register",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2563,8 +2792,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/router-benchmark-curator"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/router-benchmark-curator",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2590,8 +2822,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/screenshot-qa"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/screenshot-qa",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2608,8 +2843,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/security-and-hardening"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/security-and-hardening",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2646,8 +2884,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/security-ownership-map"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/security-ownership-map",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2659,8 +2900,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/security-threat-model"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/security-threat-model",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2672,8 +2916,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ship-checklist"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ship-checklist",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2690,8 +2937,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/shipping-and-launch"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/shipping-and-launch",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2711,8 +2961,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/show-me"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/show-me",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2724,65 +2977,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/skill-stack-doctor",
-        "host_instruction_repair": {
-          "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
-          "complete_entry_bytes": 12607,
-          "reason": "A native configuration write corrects read roots but does not invalidate the original slash-command map. Original /reload-skills alone does not invalidate cached canonical external roots after Manager link withdrawal. Preserve both observed misses and add the actual complete native command/reference transaction.",
-          "native_reader_acceptance": "Current original Codex0.160.0/Claude2.1.288/actual-HOME Hermes complete12,607byte source reads; native write/reload/slash/refusal/restore fixture controls. No automatic or active-session claim.",
-          "native_same_ID_update_withdraw_restore_rollback": true,
-          "same_selected_agents": [
-            "claude_code",
-            "codex",
-            "hermes"
-          ],
-          "native_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/live-doctor-native-sameID-update-acceptance.json",
-          "source_patch": "provenance/skill-stack-doctor/hermes-native-reload-reference.patch"
-        },
-        "historical_host_instruction_repair_before_samecwd": {
-          "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "225aa289178f1abde9b483d50d6560f192554507dc49eca3be2070f8c40b77c0",
-          "complete_entry_bytes": 9472,
-          "reason": "Native task path, merged-permission, alias-reference and structured-error classification correction; full prior source retained.",
-          "native_reader_acceptance": "Current original Codex/Claude complete no-model read and actual-home Hermes CLI/Dashboard/owned HTTP handler; no running GUI or future behavior claim.",
-          "native_same_ID_update_withdraw_restore_rollback": true,
-          "same_selected_agents": [
-            "claude_code",
-            "codex",
-            "hermes"
-          ]
-        },
-        "historical_host_instruction_repair_before_Qwen_reference": {
-          "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
-          "complete_entry_bytes": 10103,
-          "reason": "Require same actualcwd/HOME/globaldiscovery/orderedpermissions for native requiredread/refusal preflight and inference; preserve complete prior source.",
-          "native_reader_acceptance": "Current original Codex0.160.0/Claude2.1.287 SDK0.3.285 full10103byte catalog/read and actualHOME Hermes CLI/Dashboard/SkillTool; no model/UI claim.",
-          "native_same_ID_update_withdraw_restore_rollback": true,
-          "same_selected_agents": [
-            "claude_code",
-            "codex",
-            "hermes"
-          ],
-          "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/same-cwd-source-read-native-routing-20261003/doctor-live-native-sameID-update-acceptance.json"
-        },
-        "historical_host_instruction_repair_before_Hermes_slash_reference": {
-          "lineage": "provenance/skill-stack-doctor/lineage.json",
-          "entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
-          "complete_entry_bytes": 11585,
-          "reason": "Add exact original Qwen content-refresh/current-loaded-body transaction to the existing complete local maintenance procedure; preserve all prior content and source choices.",
-          "native_reader_acceptance": "Original Codex0.160.0/Claude2.1.288 SDK0.3.285 complete11,585byte catalog/read; actualHOME Hermes CLI/Dashboard/SkillTool and original warmHTTP200404 refusal/restoration. No model/UI/automaticintegration claim.",
-          "native_same_ID_update_withdraw_restore_rollback": true,
-          "same_selected_agents": [
-            "claude_code",
-            "codex",
-            "hermes"
-          ],
-          "native_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/qualified-public/outputs/live-doctor-native-sameID-update-acceptance.json",
-          "source_patch": "provenance/skill-stack-doctor/qwen-native-reference.patch"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/skill-stack-doctor",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2799,8 +2998,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/source-driven-development"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/source-driven-development",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2821,17 +3023,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/source-grounded-research",
-        "full_publisher_reference": {
-          "repository": "EgoistDeveloper/codex-skills-foundation",
-          "stable_release": "v0.2.1",
-          "selected_commit": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
-          "complete_original_package": "plugins/engineering-foundation-core/skills/source-grounded-research",
-          "host_lineage": "provenance/source-grounded-research/lineage.json",
-          "full_installed_files": 4,
-          "historical_ancestry": "unproved; same-task forward source"
-        }
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/source-grounded-research",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2843,8 +3039,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/spec-aligner"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/spec-aligner",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2861,8 +3060,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/spec-driven-development"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/spec-driven-development",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2883,8 +3085,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/technical-writing-architect"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/technical-writing-architect",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2894,8 +3099,11 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/terminal-sense"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/terminal-sense",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2912,8 +3120,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/test-driven-development"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/test-driven-development",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2934,8 +3145,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/test-pilot"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/test-pilot",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2963,8 +3177,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/ui-ux-pro-max"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ui-ux-pro-max",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -2981,8 +3198,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/using-agent-skills"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/using-agent-skills",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3003,8 +3223,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/weekly-local-ops-sweep"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/weekly-local-ops-sweep",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -3016,8 +3239,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/worktree-guardian"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/worktree-guardian",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     },
     {
@@ -3034,8 +3260,11 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/write-swift"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/write-swift",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3056,8 +3285,11 @@
         "hermes"
       ],
       "source": {
-        "type": "local",
-        "source_relative_path": "skills/writing-clearly-and-concisely"
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/writing-clearly-and-concisely",
+        "branch": null,
+        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
     }
   ],
@@ -4730,7 +4962,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager selection: 153 packages, 127 local maintenance bindings and 26 Git bindings; 719 literal links across 16 existing target keys. Codex/Claude/Hermes selections are 146/133/127. The two added complete CLI-Anything packages are selected only for Codex and Claude. Preserve approved Hermes-only manual-package withdrawal, all prior IDs/presets/sources/choices and native extras. Full literal entry reads match; this does not prove all references or same-connection/model/UI acceptance.",
+  "count_boundary": "Current original Manager: 153 packages, 4 independently owned local and 149 Git bindings; 719 literal links across 16 targets, with Codex/Claude/Hermes 146/133/127. Only 123 complete versioned distribution bindings changed from local to Git; all sources/procedures/modes/IDs/presets and explicit choices remain equal. Local/Git maintenance is not original authorship or all-consumer task/GUI/session acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4750,16 +4982,16 @@
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
     "source_snapshot_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
     "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
-    "local_source_packages": 127,
-    "versioned_local_source_packages": 123,
+    "local_source_packages": 4,
+    "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 26,
+    "git_source_packages": 149,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
     "source_vs_package_originality": "local installation type does not establish intellectual authorship",
     "runtime_and_cache_boundary": "Generated Swift/Python caches are native disposable/rebuildable output, not package source. Keep live working caches; do not export them as publisher source.",
-    "versioned_local_restore": "For local rows with source_relative_path, resolve that path under the verified destination source checkout. Native install --local exact package path without --sync restores binding and keeps ID.",
+    "versioned_local_restore": "Historical local-only recovery; current complete versioned distribution rows are Git-bound. Use the recorded exact Git ref/subpath/selected revision with original no-force same-ID source binding; verified destination-local complete source remains the original same-ID fallback.",
     "official_npm_restore": "Resolve the single npm-source row through its existing destination installation owner or exact staged npm package with scripts disabled. Verify dist integrity and full Skill bytes before native install --local. Do not install hooks, copy credentials or start memory.",
     "git_restore": "For git rows, use native set-source dry-run with ref/subpath/branch. Apply without force only when returned revision equals selected_revision and content_changed=false. Otherwise preserve recovered package bytes and record unrecovered binding.",
     "current_native_rebind_rehearsal": {
@@ -7251,7 +7483,10 @@
       "other_consumers_andrunning_sessions": "Unproved"
     },
     "external_complete_local_source_packages": 2,
-    "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt."
+    "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
+    "versioned_Git_distribution_packages": 123,
+    "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded public Git/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
+    "current_native_Git_distribution_evidence": "provenance/native-git-maintenance-20261005.json"
   },
   "package_mode_recovery": [
     {
