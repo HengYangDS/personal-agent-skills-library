@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-05T10:50:52Z",
+  "captured_at_utc": "2026-10-05T11:42:03.763184+00:00",
   "library_head_before_snapshot": "ae93f79313c50eb0b821271bb78d2fe6fcb97df5",
   "skills": [
     {
@@ -2684,7 +2684,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/remotion-best-practices",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "eb01f6c7c48339c468313c334933b9c8b32b1210"
       }
     },
     {
@@ -7486,7 +7486,27 @@
     "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
     "versioned_Git_distribution_packages": 123,
     "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded public Git/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
-    "current_native_Git_distribution_evidence": "provenance/native-git-maintenance-20261005.json"
+    "current_native_Git_distribution_evidence": "provenance/native-git-maintenance-20261005.json",
+    "current_remotion_publisher_update": {
+      "package_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+      "publisher_repository": "remotion-dev/skills",
+      "publisher_commit": "473352613039e718e46655a26df224851e84c4aa",
+      "publisher_skill_subpath": "skills/remotion-best-practices",
+      "publisher_skill_version": "4.0.533",
+      "complete_maintained_source_commit": "eb01f6c7c48339c468313c334933b9c8b32b1210",
+      "complete_source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "exact_source_subpath": "skills/remotion-best-practices",
+      "selected_agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "complete_selected_package_files": 143,
+      "source_notice_adaptation_and_license_retained": true,
+      "evidence": "provenance/remotion-publisher-update-20261005.json",
+      "restore": "Resolve destination HOME and original native Manager, restore this complete immutable distribution and its notices/modes, preserve ID/source choices and exact selected links, then original same-ID update and full native consumer readback. Current publisher skill version does not change a project runtime or company licensing.",
+      "running_user_connection_boundary": "Fresh native full reads accepted for Codex, Claude and Hermes; existing user-session refresh/GUI remains unproved."
+    }
   },
   "package_mode_recovery": [
     {
