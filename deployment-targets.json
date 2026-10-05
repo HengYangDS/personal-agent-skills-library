@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-05T11:42:03.763184+00:00",
-  "library_head_before_snapshot": "ae93f79313c50eb0b821271bb78d2fe6fcb97df5",
+  "captured_at_utc": "2026-10-05T23:05:27.545770+00:00",
+  "library_head_before_snapshot": "153181c73bdf29a490b8b9429a7c0a7d7f915f42",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -219,6 +219,21 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
+      }
+    },
+    {
+      "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "name": "answer-me-with-html",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/QingYunA/answer-me-with-html/tree/v0.4.9/skills/answer-me-with-html",
+        "subpath": "skills/answer-me-with-html",
+        "branch": "v0.4.9",
+        "selected_revision": "bac7c464ee85f7008931de38e9fcaac95fa5a007"
       }
     },
     {
@@ -2981,7 +2996,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/skill-stack-doctor",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "2f9130eaf8b7f53d4776677fbf6ccbdf865af4fe"
       }
     },
     {
@@ -4962,7 +4977,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 153 packages, 4 independently owned local and 149 Git bindings; 719 literal links across 16 targets, with Codex/Claude/Hermes 146/133/127. Only 123 complete versioned distribution bindings changed from local to Git; all sources/procedures/modes/IDs/presets and explicit choices remain equal. Local/Git maintenance is not original authorship or all-consumer task/GUI/session acceptance.",
+  "count_boundary": "Current original Manager: 154 packages, 4 independently owned local and 150 Git bindings; 721 literal links across 16 targets, with Codex/Claude/Hermes 147/134/127. The 123 complete versioned distribution bindings remain unchanged. This recovery correction adds the independently accepted original answer-me-with-html and records the proved doctor source revision only; all existing IDs/sources/presets/consumer choices and native reference/export/custom-agent exceptions are preserved. Local/Git maintenance is not original authorship or all-consumer task/GUI/session acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4981,11 +4996,11 @@
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
     "source_snapshot_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
-    "library_snapshot_before_this_map": "b8a6f2fe83889fe37ddde028a030f92d882fbfdb",
+    "library_snapshot_before_this_map": "153181c73bdf29a490b8b9429a7c0a7d7f915f42",
     "local_source_packages": 4,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 149,
+    "git_source_packages": 150,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -7506,6 +7521,57 @@
       "evidence": "provenance/remotion-native-production-20261005.json",
       "restore": "Resolve destination HOME and original native Manager, restore this complete immutable distribution and its notices/modes, preserve ID/source choices and exact selected links, then original same-ID update and full native consumer readback. Current publisher skill version does not change a project runtime or company licensing.",
       "running_user_connection_boundary": "Fresh native full reads accepted for Codex, Claude and Hermes; existing user-session refresh/GUI remains unproved."
+    },
+    "current_desktop_refresh_repair_2026_10_06": {
+      "package_id": "f13af336-95bf-4127-8916-5085b9a4e086",
+      "complete_source_commit": "2f9130eaf8b7f53d4776677fbf6ccbdf865af4fe",
+      "source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "source_subpath": "skills/skill-stack-doctor",
+      "selected_agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "entry_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
+      "evidence": "provenance/skill-stack-doctor/hermes-desktop-refresh-20261006.json",
+      "scope": "Signed source publication, original same-ID live update, complete actual native Codex/Claude/Hermes reads and exact fixture cleanup accepted. Running Hermes Desktop same-connection refresh remains unproved."
+    },
+    "answer_me_with_html_original_2026_10_06": {
+      "package_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "official_repository": "https://github.com/QingYunA/answer-me-with-html",
+      "selected_stable_tag": "v0.4.9",
+      "selected_commit": "bac7c464ee85f7008931de38e9fcaac95fa5a007",
+      "source_ref": "https://github.com/QingYunA/answer-me-with-html/tree/v0.4.9/skills/answer-me-with-html",
+      "source_subpath": "skills/answer-me-with-html",
+      "selected_agents": [
+        "claude_code",
+        "codex"
+      ],
+      "tags": [],
+      "complete_files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1089,
+          "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+          "mode": "0644"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 14692,
+          "sha256": "adbbfe6c6aa1d9364ffd6f1fdc2c5ffa59c9819e9c60d821c6304d5d9afe7c13",
+          "mode": "0644"
+        },
+        {
+          "path": "scripts/am.mjs",
+          "bytes": 322427,
+          "sha256": "22aba64b660f3036cbb4986d88ee3eb0a6a83cd923af4d8f52315e853380e2b1",
+          "mode": "0755"
+        }
+      ],
+      "root_license": "Complete original MIT LICENSE from the selected repository root, retained unchanged beside the original Skill subpath files.",
+      "update_and_removal_guard": "Preserve the added root LICENSE and executable renderer during original no-force update and restore. A held_back_removals result is not permission to force/remove/reimport or discard the notice. Read the original selected package and preserve same-ID/source/consumer choices.",
+      "source_evidence": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/answer-me-with-html-official-install-20261006/receipt.json",
+      "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     }
   },
   "package_mode_recovery": [
