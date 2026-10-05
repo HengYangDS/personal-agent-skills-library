@@ -160,6 +160,9 @@ Report changed behavior, narrowed cause, completed gate, retired residue or
 proved blocker; reading and narration alone are not progress.
 
 Before cleanup, enumerate ownership and active users, then verify exact absence
-and preserved resources. Check every requirement against source, tests, quality,
+and preserved resources. Required cleanup must gate the executor's terminal
+result, not only run in a post-job phase whose failure cannot fail the job.
+Reuse that same owner for failure-path cleanup and qualify actual native absence
+separately. Check every requirement against source, tests, quality,
 artifacts, installation, remote projections and residue. A clean tree, green CI,
 checked task or agent summary alone cannot prove the full goal complete.
