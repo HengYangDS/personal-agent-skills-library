@@ -2684,7 +2684,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/remotion-best-practices",
         "branch": null,
-        "selected_revision": "eb01f6c7c48339c468313c334933b9c8b32b1210"
+        "selected_revision": "abc364d48cae5b9cbd186a88e8be52d259a98814"
       }
     },
     {
@@ -7493,7 +7493,7 @@
       "publisher_commit": "473352613039e718e46655a26df224851e84c4aa",
       "publisher_skill_subpath": "skills/remotion-best-practices",
       "publisher_skill_version": "4.0.533",
-      "complete_maintained_source_commit": "eb01f6c7c48339c468313c334933b9c8b32b1210",
+      "complete_maintained_source_commit": "abc364d48cae5b9cbd186a88e8be52d259a98814",
       "complete_source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
       "exact_source_subpath": "skills/remotion-best-practices",
       "selected_agents": [
@@ -7503,7 +7503,7 @@
       ],
       "complete_selected_package_files": 143,
       "source_notice_adaptation_and_license_retained": true,
-      "evidence": "provenance/remotion-publisher-update-20261005.json",
+      "evidence": "provenance/remotion-native-production-20261005.json",
       "restore": "Resolve destination HOME and original native Manager, restore this complete immutable distribution and its notices/modes, preserve ID/source choices and exact selected links, then original same-ID update and full native consumer readback. Current publisher skill version does not change a project runtime or company licensing.",
       "running_user_connection_boundary": "Fresh native full reads accepted for Codex, Claude and Hermes; existing user-session refresh/GUI remains unproved."
     }
