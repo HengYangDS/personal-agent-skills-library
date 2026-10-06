@@ -67,7 +67,7 @@ Apply the actual repository's native decision and review contract.
 For the RFC example, use valid code fences in the produced record; its nested
 triple-backtick source sample is retained unchanged for source fidelity.
 
-The [complete original entry](references/architecture-decision-records/SKILL.md)
+The [complete original entry](references/architecture-decision-records.md)
 and [original MIT license](LICENSE) are retained byte-for-byte. The full
 publisher body follows, without shortening or reformatting it.
 
