@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-05T23:05:27.545770+00:00",
-  "library_head_before_snapshot": "153181c73bdf29a490b8b9429a7c0a7d7f915f42",
+  "captured_at_utc": "2026-10-06T05:02:02.571055+00:00",
+  "library_head_before_snapshot": "7db18c263ecb170e64a933894f8546f3aafce990",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
