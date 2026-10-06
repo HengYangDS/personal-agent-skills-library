@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/QingYunA/answer-me-with-html/tree/v0.4.9/skills/answer-me-with-html",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/answer-me-with-html",
     "subpath": "skills/answer-me-with-html",
-    "branch": "v0.4.9"
+    "branch": "main"
   }
 }

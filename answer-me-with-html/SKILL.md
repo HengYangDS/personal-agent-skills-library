@@ -2,17 +2,17 @@
 name: answer-me-with-html
 argument-hint: "[config [key value] | clean | update]"
 description: >-
-  Renders a complex answer as a one-page visual HTML explainer: the model writes a short Markdown
-  draft and the bundled CLI builds a single page (templates, SVG auto-layout, STE writing check).
-  Also for explainer videos ("3b1b style video", "make a video", "做个视频", "讲成视频"): the same draft
-  plus narration lines renders a narrated player page, optionally an MP4. Also for
-  `/answer-me-with-html config` or settings (auto-open, always-on mode, default theme). Use
-  proactively, without being asked, when the answer involves: 3+ interrelated concepts; a flow /
-  protocol / architecture with branches or multiple actors; a comparison or trade-off across 3+
-  dimensions; a hierarchy (directories, modules, taxonomies); an evolution or phases; or the user
-  says "explain how it works / I don’t get it / draw a diagram / explain this codebase / explain
-  visually / 讲讲原理 / 没看懂 / 画个图 / 用 HTML 讲". Do not use for: short Q&A (clear in under ~150 words),
-  commands to copy and run, pure code changes, or plain-text requests.
+  Turns an answer into a one-page visual HTML explainer: the model writes a short Markdown draft and
+  the bundled CLI builds one page. Use it proactively and liberally, without being asked, whenever a
+  page would help the reader more than plain text, even if plain text would also work: any explanation
+  of how something works or how parts relate (flow, request path, architecture, code or folder
+  structure, state machine, lifecycle, history); any comparison, trade-off or decision with pros and
+  cons; any diagnosis, review or investigation, especially with several causes or findings to rank;
+  any answer with a table, a numbered or ranked list, steps, branches or several sections; or when the
+  user says "I don't get it / draw it / explain visually / 讲讲原理 / 没看懂 / 画个图". When in doubt, use it: a
+  page is quick and cheap to make. Also for explainer videos ("make a video", "做个视频") and for changing
+  its settings. Skip only for small talk, a trivial one-line answer, or when the user asks for plain
+  text.
 ---
 
 # Answer me with HTML: answer a complex question with one HTML page
@@ -27,11 +27,11 @@ Arguments for this call: `$ARGUMENTS`
 
 When the arguments start with `config` (for example `/answer-me-with-html config open off`), this turn handles settings only and produces no page:
 
-- `config`: run `am config` to show the current settings, then ask the user which one to change.
+- `config`: run `am config` to show the current settings, then let the user choose. Where the agent has a choice tool such as AskUserQuestion, use it: at most 4 settings at a time, these first: `open`, `theme`, `mode`, `style`, with the current value marked in the options. Otherwise ask in plain text.
 - `config <key> <value>`: run `am config set <key> <value>`.
 - `config reset [key]`: run `am config reset [key]`.
 
-When the user asks in natural language ("stop opening the browser", "turn off always-on mode", "use the card theme by default"), also convert it to `am config set`. Settings: `open` (auto-open the browser), `always` (always-on mode), `theme`, `mode`, `style`, `voice` (video narration), `update_check` (new-version notices). Run `am config` to see all descriptions.
+When the user asks in natural language ("stop opening the browser", "use the card theme by default"), also convert it to `am config set`. Settings: `open` (auto-open the browser), `theme`, `mode`, `style`, `voice` (video narration), `update_check` (new-version notices). Run `am config` to see all descriptions.
 
 When the arguments start with `clean`, or the user asks to clean up pages / the cache: first run `am clean --dry-run` and tell the user how many items and how much space will be deleted. Run `am clean` only after the user agrees (add `--all` to delete all pages and videos, `--days N` to change how many days to keep).
 
@@ -49,13 +49,13 @@ Otherwise answer in plain text. When unsure: the more the question "needs a pict
 
 ### Always-on mode
 
-If the context contains the `[answer-me-with-html always-on]` reminder (the user installed the answer-me-with-html-always plugin, or turned on always-on mode in a rules file), the bar is lower:
+If the context contains the `[answer-me-with-html always-on]` reminder (the user added the always-on rule to a rules file such as `CLAUDE.md` or `AGENTS.md`), the bar is lower:
 
 - Whenever this turn gives a conclusion, summary, plan, comparison, review or explanation, attach a page.
 - Do not skip it because "the answer is short". If there is a conclusion, produce a page.
 - For everyday conclusions use a small page with 2–4 panels: one callout with the conclusion, plus one table or one diagram. Do not add panels just to fill space.
 - Render with `--no-open`, so no browser window interrupts the user. The user opens the page by clicking the path at the end of the reply.
-- In the terminal, give the text conclusion first as usual, and put the page path on the last line.
+- Order: render the page first, then write the text reply. The reply is the last thing in the turn, with the page link on its last line (see step 5). Do not write the reply and then call `am render`.
 - Produce no page for small talk, one or two sentences with no conclusion, pure command output, or when the user asks for plain text.
 
 ## 2. Workflow (one Bash call)
@@ -69,7 +69,7 @@ node "${CLAUDE_SKILL_DIR}/scripts/am.mjs"
 In Claude Code, the path above is replaced with this skill's directory automatically. If you see the variable unreplaced (other agents), replace it with the absolute path of the directory that contains this SKILL.md. If the user installed the `am` command globally, you can also use `am` directly.
 
 1. First list 3–8 panels in your head. Each panel answers one sub-question only.
-   The draft language follows the language of the user's question: an English question gets an English draft, a Chinese question a Chinese draft, a Japanese question a Japanese draft. The page button labels, `<html lang>` and the STE check rules switch automatically by the draft language (a draft containing kana counts as Japanese); STE applies the English or Chinese rules to each sentence by its language (Japanese sentences get only the sentence-length and paragraph-length checks, with the same character limits as Chinese). To force the interface language, write `lang: en`, `lang: zh` or `lang: ja` in the frontmatter.
+   The draft language follows the language of the user's question: an English question gets an English draft, a Chinese question a Chinese draft, a Japanese question a Japanese draft. The page button labels, `<html lang>` and the STE check rules switch automatically by the draft language (a draft containing kana counts as Japanese); STE applies the English or Chinese rules to each sentence by its language (Japanese sentences get only the sentence-length and paragraph-length checks, with the same character limits as Chinese; any other language gets only those two checks, counted in words). To set the language yourself, write `lang:` in the frontmatter: `en`, `zh` (Simplified Chinese), `zh-Hant` or `zh-TW` (Traditional Chinese), `ja`, or any other language tag such as `fr` or `ko`. Detection reads Chinese (Simplified, or Traditional when the text has characters written in only one form), Japanese, Korean, and Cyrillic, Arabic, Hebrew, Thai and Greek text, and reads all Latin-script text as English. Declare the language when the user writes a Latin-script language other than English, when a Chinese text is too short or too plain to show Traditional characters, or when an exact tag matters (Arabic script also writes Persian, Cyrillic also Ukrainian). A language without its own labels still gets the right `<html lang>`, with English page labels.
 2. Choose components by the shape of the information (see section 4).
 3. Render in one go with a heredoc:
 
@@ -90,7 +90,8 @@ AM_EOF
    - `✗ L<line> [component] …` + `Correct example:`: fix that line following the example, then render again.
    - `STE n warnings`: rewrite the flagged lines as suggested, then render again. Retry at most 2 rounds; if warnings remain, keep the page and say so.
    - `! Cleanup hint: …` or `! Update hint: …`: pass it on to the user in one sentence at the end of the reply, and ask whether to clean up / update. **Do not run am clean or the update command yourself**; wait until the user agrees. The CLI throttles these: the cleanup hint appears at most once every 7 days, the update hint at most once every 3 days.
-5. Reply in the terminal with only 2–3 lines: one core conclusion + the page path. Do not paste the draft or the HTML back into the terminal.
+5. Reply in the terminal with only 2–3 lines: one core conclusion + the page link. Do not paste the draft or the HTML back into the terminal. Write this reply after the render, as the last step of the turn: render the page first, then reply. No tool call comes after the reply.
+   Write the page link as a Markdown link to a `file://` URL, with the URL as the label too: `[file:///abs/path.html](file:///abs/path.html)`. Take the absolute path from the `✓` line and add `file://` in front; do not percent-encode it. GUI hosts (Codex, Antigravity) render this as a clickable link, and a terminal still shows the full URL.
 
 When a page already exists and only one panel needs to change, do not rewrite the whole page. Take the source draft from the HTML's `#am-source`, replace only the matching `##` section, and overwrite the page in place:
 
@@ -108,7 +109,7 @@ AM_EOF
 ```markdown
 ---
 template: sheet     # sheet board (default, one-screen overview) | doc linear explanation (read step by step)
-theme: blueprint    # blueprint drawing style (default) | shadcn card style
+theme: auto         # auto (default): paper for doc or text-only drafts, blueprint with diagrams | blueprint | shadcn | paper | a theme the user made (am list shows it)
 title: Title
 subtitle: One-line summary     # optional
 cols: 3             # most columns in a sheet row, default 3
@@ -158,6 +159,7 @@ Selection rules:
 - No more than 6 sentences per paragraph. Use lists for complex content.
 - In English, use common short words: use, not utilize; start, not commence; before, not prior to.
 - In Chinese, do not use light verbs (`进行优化` → `优化`, `加以说明` → `说明`), do not chain more than three `的`, and do not use clichés (`赋能`, `闭环`, `至关重要`…).
+- Chinese also gets warnings for typos (`登陆` → `登录`), vague quantities (`尽快`, `若干`, `大概`, `多次`), `以上` / `以下` / `以内` after a number (write `大于` / `不小于` / `不超过`) and one meaning written several ways (`单击` → `点击`, `键入` → `输入`, `入参` → `参数`). The list comes from [Simplified Technical Chinese](https://github.com/mzopedia/simplified-technical-chinese).
 - For counter-examples shown on purpose, use `~~strikethrough~~` or put them in a table row whose status is `no`; the check skips them.
 
 ## 6. Explainer videos (am video, 3Blue1Brown style)
@@ -195,4 +197,4 @@ AM_EOF
 - The look follows the theme in the settings by default (usually the blueprint drawing style). When the user wants "that dark 3b1b style", write `theme: 3b1b` in the frontmatter.
 - Narration voice: the default is `--voice auto`: ElevenLabs when `ELEVENLABS_API_KEY` is set, otherwise system TTS (macOS say), and subtitles only when neither is available. When the user says "no sound", add `--voice off`. When the user runs a local OpenAI-compatible speech service and has set `AM_TTS_URL`, use `--voice local`.
 - The output is a single-file player page under `~/.answer-me-with-html/videos/` (audio embedded). When the user wants a video file, add `--mp4`; this needs Chrome, ffmpeg and Node.js 22+ on the machine, and export takes about 1.3 times the video length.
-- Full syntax: `am help video`. In the terminal, reply with one sentence plus the player page path (and the MP4 path).
+- Full syntax: `am help video`. In the terminal, reply with one sentence plus the player page link (and the MP4 link), written as in step 5 of section 2.
