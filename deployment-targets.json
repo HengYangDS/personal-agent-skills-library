@@ -548,9 +548,12 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-anything",
-        "complete_package_archive": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cli-anything",
+        "branch": null,
+        "selected_revision": "645d1f895046912761b7c111e5c4ede73e6b947c",
+        "predecessor_capture": {
           "archive_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources.tar.gz",
           "sha256": "c8d89b9f8507fc7ccf512e1d7b9fd233b37520b66f8fb159968f9bb9a0a8d6b9",
           "entry_directory": "cli-anything",
@@ -587,9 +590,12 @@
         "codex"
       ],
       "source": {
-        "type": "local",
-        "source_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-hub-meta-skill",
-        "complete_package_archive": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cli-hub-meta-skill",
+        "branch": null,
+        "selected_revision": "645d1f895046912761b7c111e5c4ede73e6b947c",
+        "predecessor_capture": {
           "archive_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources.tar.gz",
           "sha256": "c8d89b9f8507fc7ccf512e1d7b9fd233b37520b66f8fb159968f9bb9a0a8d6b9",
           "entry_directory": "cli-hub-meta-skill",
@@ -4978,7 +4984,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 154 packages, 4 independently owned local and 150 Git bindings; 721 literal links across 16 targets, with Codex/Claude/Hermes 147/134/127. The 123 complete versioned distribution bindings remain unchanged. This recovery correction adds the independently accepted original answer-me-with-html and records the proved doctor source revision only; all existing IDs/sources/presets/consumer choices and native reference/export/custom-agent exceptions are preserved. Local/Git maintenance is not original authorship or all-consumer task/GUI/session acceptance.",
+  "count_boundary": "Current original Manager: 154 packages, 2 native local owners and 152 Git bindings; 721 explicit selections/links remain unchanged. The CLI-Anything and CLI-Hub packages now track their complete maintained distribution in the existing source repository; all 29 source files, package IDs, selected Codex/Claude consumers and native extras are unchanged. Source bindings describe maintenance, not original authorship or running-session/task acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -4996,12 +5002,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "7e93444cd20ea214e79bba21e9e16d2e3870d100",
+    "source_snapshot_commit": "645d1f895046912761b7c111e5c4ede73e6b947c",
     "library_snapshot_before_this_map": "153181c73bdf29a490b8b9429a7c0a7d7f915f42",
-    "local_source_packages": 4,
+    "local_source_packages": 2,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 150,
+    "git_source_packages": 152,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
