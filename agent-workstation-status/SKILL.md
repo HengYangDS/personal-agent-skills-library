@@ -2,12 +2,25 @@
 name: agent-workstation-status
 description: Use when checking local software maintenance status.
 ---
+
 # Local Software Maintenance Status
 
 Identify the requested software and its installation owner before running checks.
 Use that owner's native inventory, version and diagnostic commands. Read project
 version constraints from the owning project; a global newer version does not
 authorize changing them.
+
+Resolve product identity before accepting an update. Compare the installed
+executable or package's real target, publisher repository, selected channel and
+revision with the proposed release. A matching command or package name, a
+registry's `latest` tag or a larger version alone does not establish that
+relationship. If Skills Manager owns a registry-linked package's source, use its
+selected source binding and complete package manifest, not a same-name registry
+entry. Keep one source owner; preserve native command links during an update and
+withdraw them before retiring their source. An unresolved publisher or product
+mismatch does not qualify as an update: leave the installation unchanged, report
+the mismatch and continue independent maintenance. A deliberate source or product
+migration is a separate authorized operation, not a registry update.
 
 Distinguish installed version, channel evidence, project constraints and functional
 health. Local metadata or a successful command proves only its stated scope.
@@ -17,6 +30,12 @@ targets by library parent. Pass each library root via `--skills-root` to Manager
 `repo` and `skills` status commands. The CLI default can be an unrelated empty
 library; its count is not evidence about the consumer. If no managed link can
 be resolved, report the consumer inventory as unverified.
+
+An Agent's detected or installed flag may reflect only a directory. Resolve its
+actual executable or App and native Skill reader; distinguish shared roots,
+plugin-owned sources, independently installed copies and Manager deployments.
+Zero explicit deployments does not prove the Agent has no Skills. Do not overwrite
+foreign entries or enable an unused Agent merely to make coverage counts uniform.
 
 On macOS, a `codesign --verify` failure inside a constrained sandbox is not by
 itself proof that the installed bytes are damaged. Bind the exact file hash and
