@@ -1,26 +1,13 @@
 ---
 name: data-cleaner
-description: Use when cleaning, normalizing, validating, deduplicating, reshaping, or quality-checking CSV, JSON, spreadsheets, logs, or tabular datasets; preserve raw data and apply the task-defined rules.
+description: "Use this skill when preparing raw data for analysis—handling missing values, removing duplicates, fixing data types, resolving inconsistent formats, or filtering outliers. Trigger phrases: 'clean this data', 'fix the missing values', 'standardize these dates', 'deduplicate this dataset', 'the data has formatting issues'. Not for designing database schemas, building ETL pipelines for production systems, or statistical modeling."
+version: 1.0.1
+author: community
+tags: [data, cleaning, preprocessing, pandas]
 license: MIT
-metadata:
-  version: "1.0.0"
-  author: "community"
-  tags: "data, cleaning, preprocessing, pandas"
 ---
 
 # Data Cleaner
-
-## Host integration and execution contract
-
-This package retains the complete MIT-licensed `data-cleaner` procedure from `xcrrr/claude-skills`, fixed commit `145342ceff6318d2f5ffe8f95473fecc8b27d1e9`. The original notice and all procedure/example sections remain. Existing UI metadata and task-selected consumers are unchanged; no framework, dependency, scheduler or extra storage owner is introduced. The pandas examples are optional techniques for an already available compatible environment, not an instruction to install pandas, SciPy, scikit-learn, Dask or another tool. Prefer the repository's locked runtime or an available standard-library implementation when appropriate.
-
-Before a transformation, resolve the input, output parent, task/schema authority, permitted changes and retained raw data. Use a dry-run on a copy and refuse unrequested overwrites. Define column types, lexical identifiers, units/currency, null markers, date formats/time zone, key/duplicate semantics, row order and quality rules from the actual consumer. Unknown policy stays unknown. Counts, sample bounds and columns in the examples below are illustrative, never inferred business requirements or observed results. Report only actual derived counts; omit sensitive rows from diagnostics.
-
-Ingest losslessly before inference: preserve leading-zero identifiers, literal `NA`, case-sensitive text and the complete original columns. `csv.DictReader` or `pd.read_csv(..., dtype="string", keep_default_na=False)` preserves lexical CSV fields; define any other missing tokens explicitly. Retain a raw table and derive normalized/status columns separately when the task requires raw-column fidelity. Empty, invalid and ambiguous values need distinct status/masks; `errors="coerce"` without those masks hides corruption. Use `Decimal` for exact monetary arithmetic when the task's precision demands it; removing currency punctuation or binary-float casting is not a universal money parser.
-
-Choose one justified method per column/problem. Missingness percentages, median/mode, fill-forward, dropping, key deduplication, case-folding and IQR/Z-score treatment are alternatives, not an automatically executed chain. For all-missing categories, an empty mode cannot supply an index-zero value. Before forward-fill, establish entity grouping, chronological ordering, maximum gap and the meaning of missing observations; weekends or a sorting column alone do not authorize imputation. Before deduplication, distinguish exact duplicates, legitimate repeats and conflicting versions; preserve members or quarantine conflicts unless the task declares a selection rule. Flag anomalies by default; an unusual amount is not proof of a bad observation or a trading signal.
-
-Pandas `format="mixed"` handles mixed string parsing in a compatible installed version, but cannot decide day/month semantics. Match declared exact formats when those semantics matter; leave ambiguous slash dates unresolved rather than applying `dayfirst=True` automatically. Preserve time zones or convert only under an explicit zone policy. Validate raw-input bytes, raw-cell preservation when required, before/after rows and keys, new nulls, statuses and totals. Re-read the written output and reconcile report counts; a clean-looking table is not task acceptance.
 
 ## Overview
 This skill provides a structured approach to data quality—diagnosing issues in raw datasets and resolving them systematically before analysis or modeling. It covers the six most common data problems (missing values, duplicates, wrong types, outliers, inconsistent formats, and invalid values), with practical pandas code snippets and decision logic for each. Clean data is the foundation of trustworthy analysis.
@@ -35,13 +22,11 @@ This skill provides a structured approach to data quality—diagnosing issues in
 
 ## When NOT to Use
 - Designing a data warehouse or ETL orchestration system (use dbt, Airflow)
-- Cleaning data in a SQL database directly (use an available SQL tool under the database task authority)
+- Cleaning data in a SQL database directly (use sql-analyst skill)
 - Feature engineering for machine learning (use an ML preprocessing skill)
 - Processing real-time streaming data
 
 ## Quick Reference
-These are selectable methods after the input/schema contract is known, not universal defaults. Preserve separate raw invalid/ambiguous markers before a coercion or missing-value strategy.
-
 | Issue | Detection | Fix Strategy |
 |-------|-----------|--------------|
 | Missing values | `df.isnull().sum()` | Drop, fill with mean/median/mode, or flag |
@@ -65,17 +50,16 @@ import pandas as pd
 import numpy as np
 
 raw_df = pd.read_csv("raw_data.csv", dtype="string", keep_default_na=False)
-df = raw_df.copy()  # Preserve raw_df; convert only task-selected working columns.
+df = raw_df.replace("", pd.NA)  # This example treats only empty cells as missing.
 
 # Overview
 print("Shape:", df.shape)
 print("\nData types:\n", df.dtypes)
-print("Column count:", len(df.columns))  # Do not log private sample rows.
+print("\nFirst 5 rows:\n", df.head())
 
 # Missing value report
-audit_df = df.replace("", pd.NA)  # Empty cells only; other null markers need a task rule.
-missing = audit_df.isnull().sum()
-missing_pct = (audit_df.isnull().mean() * 100).round(1)
+missing = df.isnull().sum()
+missing_pct = (df.isnull().mean() * 100).round(1)
 missing_report = pd.DataFrame({'count': missing, 'pct': missing_pct})
 print("\nMissing values:\n", missing_report[missing_report['count'] > 0])
 
@@ -85,11 +69,11 @@ print(f"\nDuplicate rows: {df.duplicated().sum()}")
 # Unique values in categoricals
 for col in df.select_dtypes(include=['object', 'string']).columns:
     n_unique = df[col].nunique()
-    print(f"{col}: {n_unique} unique values")  # Counts only, not sensitive values.
+    print(f"{col}: {n_unique} unique values — {df[col].unique()[:5]}")
 ```
 
 ### Step 2: Handle Missing Values
-Choose the right strategy based on missingness type and business context. Each numbered fragment is an alternative for explicitly selected working columns, not a sequence to run. The audit table is not permission to replace the raw table or guess missing-token semantics.
+Choose the right strategy based on missingness type and business context. The fragments are alternatives for working columns with declared types and missing markers.
 
 ```python
 # Strategy 1: Drop rows with too many missing values (>50% missing)
@@ -121,7 +105,7 @@ df = df.sort_values('date')
 df['price'] = df['price'].ffill()
 ```
 
-**Decision guide (illustrative heuristics, not automatic action authority):**
+**Decision guide:**
 - < 5% missing → fill with median/mode or drop rows
 - 5–30% missing → fill with median/mode + add a `_missing` flag column
 - > 30% missing → consider dropping the column; or use advanced imputation
@@ -132,7 +116,7 @@ df['price'] = df['price'].ffill()
 # Find duplicates
 dupes = df[df.duplicated(keep=False)]
 print(f"Duplicate rows: {len(dupes)}")
-print("Duplicate groups:", dupes.drop_duplicates().shape[0])  # Counts, not raw rows.
+print(dupes.head(10))
 
 # Remove all exact duplicates (keep first occurrence)
 df = df.drop_duplicates()
@@ -151,13 +135,15 @@ revenue_source = df['revenue'].copy()
 revenue_missing = revenue_source.isna() | revenue_source.eq('')
 df['revenue'] = pd.to_numeric(revenue_source, errors='coerce')
 revenue_invalid = ~revenue_missing & df['revenue'].isna()
-# After validating whole-number semantics, use nullable Int64 for missing integers.
-df['quantity'] = pd.to_numeric(df['quantity'], errors='raise').astype('Int64')
+df['quantity'] = df['quantity'].astype(int)
 
 # Parse dates — handle mixed formats
 date_source = df['order_date'].copy()
 date_missing = date_source.isna() | date_source.eq('')
-date_ambiguous = date_source.astype('string').str.fullmatch(r'\d{1,2}[/-]\d{1,2}[/-]\d{4}', na=False)
+parts = date_source.astype('string').str.extract(r'^(\d{1,2})[/-](\d{1,2})[/-](\d{2}|\d{4})$')
+first = pd.to_numeric(parts[0], errors='coerce')
+second = pd.to_numeric(parts[1], errors='coerce')
+date_ambiguous = (first.between(1, 12) & second.between(1, 12) & first.ne(second)).fillna(False)
 df['order_date'] = pd.to_datetime(
     date_source.mask(date_missing | date_ambiguous), format='mixed', errors='coerce'
 )
@@ -176,8 +162,8 @@ print("Unparseable dates:", df['order_date'].isnull().sum())
 
 ### Step 5: Standardize String/Format Inconsistencies
 ```python
-# Normalize only explicitly selected case-insensitive working columns.
-for col in normalization_columns:  # Declared by the current task, never all text columns.
+# Normalize only these case-insensitive fields; preserve other lexical text.
+for col in ['country', 'email']:
     df[col] = df[col].str.strip().str.lower()
 
 # Fix specific column
@@ -209,8 +195,6 @@ df['email'] = df['email'].str.lower().str.strip()
 ```
 
 ### Step 6: Handle Outliers
-Choose only a task-authorized branch. IQR capping and Z-score filtering change data; their presence in this example does not authorize them. SciPy is optional and is not installed by this Skill.
-
 ```python
 # IQR-based capping (winsorization) — preserves row, limits extreme values
 def cap_outliers_iqr(series, factor=1.5):
@@ -237,12 +221,8 @@ df_clean = df[df['revenue_zscore'].abs() <= 3].copy()
 def validate_dataset(df):
     issues = []
 
-    # Illustrative schema only: substitute the actual consumer's requirements.
+    # No remaining nulls in required columns
     required = ['customer_id', 'order_date', 'revenue']
-    absent = [col for col in required + ['order_id'] if col not in df.columns]
-    if absent:
-        print(f"FAIL: missing required columns: {absent}")
-        return
     for col in required:
         nulls = df[col].isnull().sum()
         if nulls > 0:
@@ -281,7 +261,6 @@ import numpy as np
 
 raw_df = pd.read_csv("sales_raw.csv", dtype="string", keep_default_na=False)
 df = raw_df.copy()
-# Only these illustrative fields are normalized; raw_df remains unchanged.
 revenue_missing = df['revenue'].eq('')
 df['revenue'] = pd.to_numeric(df['revenue'], errors='coerce')
 revenue_invalid = ~revenue_missing & df['revenue'].isna()
@@ -293,7 +272,10 @@ df['region'] = df['region'].str.strip().str.title()
 # Fix dates
 date_source = df['order_date'].copy()
 date_missing = date_source.eq('')
-date_ambiguous = date_source.str.fullmatch(r'\d{1,2}[/-]\d{1,2}[/-]\d{4}', na=False)
+parts = date_source.astype('string').str.extract(r'^(\d{1,2})[/-](\d{1,2})[/-](\d{2}|\d{4})$')
+first = pd.to_numeric(parts[0], errors='coerce')
+second = pd.to_numeric(parts[1], errors='coerce')
+date_ambiguous = (first.between(1, 12) & second.between(1, 12) & first.ne(second)).fillna(False)
 df['order_date'] = pd.to_datetime(
     date_source.mask(date_missing | date_ambiguous), format='mixed', errors='coerce'
 )
@@ -303,14 +285,15 @@ bad_dates = df['order_date'].isnull().sum()
 if bad_dates > 0:
     print(f"Warning: {bad_dates} dates could not be parsed — review these rows")
 
-# This illustrative imputation is allowed only if the task selected it.
+# Handle genuinely missing revenue; retain invalid amounts separately.
 df['revenue_missing'] = revenue_missing.astype(int)
 df['revenue_invalid'] = revenue_invalid.astype(int)
 df.loc[revenue_missing, 'revenue'] = df['revenue'].median()
-# Invalid amounts stay invalid rather than silently becoming the median.
+df['order_date_missing'] = date_missing.astype(int)
+df['order_date_invalid'] = date_invalid.astype(int)
+df['order_date_ambiguous'] = date_ambiguous.astype(int)
 
-# This exact-duplicate removal also requires the declared selection policy.
-# Compare raw tuples so normalization cannot merge distinct raw observations.
+# Remove raw exact duplicates, not observations that became equal after cleaning.
 df = df.loc[~raw_df.duplicated()].copy()
 
 print(f"After: {df.shape[0]} rows, {df.isnull().sum().sum()} nulls")
@@ -323,7 +306,7 @@ Before: 5,240 rows, 786 nulls
 Warning: 12 dates could not be parsed — review these rows
 After: 5,214 rows, 12 nulls (unparseable dates only)
 ```
-The printed numbers above are illustrative, not a measured result. The output is ready only after the actual downstream schema and approved imputation/drop policy pass; preserve and report the separate `revenue_invalid` mask as well as missingness.
+The sample counts are illustrative. Keep the missing/invalid/ambiguous flags for downstream review; invalid values were not imputed. Validate the result against the actual analysis schema before use.
 
 ---
 
@@ -391,8 +374,6 @@ All five formats normalized to `YYYY-MM-DD`.
 - `df.memory_usage(deep=True).sum() / 1e6` to check memory before/after optimization
 
 ## Related Skills
-- Data analysis: use an already available analysis capability when the task asks for interpretation.
-- SQL work: use an already available SQL tool and the database's current authority.
-- Excel work: use the installed spreadsheets capability when workbook formulas or layout matter.
-
-These optional task routes are not in-package files, required sibling installs or permission to expand the cleaning assignment.
+- [data-analyst](../../data/data-analyst/SKILL.md)
+- [sql-analyst](../../data/sql-analyst/SKILL.md)
+- [excel-expert](../../data/excel-expert/SKILL.md)
