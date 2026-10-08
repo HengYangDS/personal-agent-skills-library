@@ -47,7 +47,8 @@ agent-reach transcribe "https://www.youtube.com/watch?v=VIDEO_ID"
 agent-reach transcribe ./local_audio.mp3 -o /tmp/transcript.txt
 ```
 
-> `agent-reach transcribe` 只接收公开 http(s) URL 或本地音频文件。用 `ytsearch5:` 搜索时，先从 yt-dlp 结果里选出具体视频 URL，再转写。仅在已有、已授权的转写凭据与运行时可用时使用；不得配置 key、写入凭据或安装转写组件。否则报告该路径不可用。
+> 需要先配置 key：`agent-reach configure groq-key gsk_xxx`（免费，console.groq.com）
+> 或 `agent-reach configure openai-key sk-xxx`。默认 auto 模式：groq 失败自动降级 openai。
 
 ## B站 / Bilibili（bili-cli 为主，OpenCLI 补字幕）
 
@@ -90,7 +91,7 @@ curl -s -b /tmp/bili_ck.txt -A "$UA" -e "https://www.bilibili.com/" \
   "https://api.bilibili.com/x/web-interface/search/all/v2?keyword=QUERY&page=1"
 ```
 
-> **bili-cli 前置条件**：仅使用已获准且已就绪的 bili-cli。只读场景无需登录；缺失工具时报告阻塞，不安装或登录。
+> **安装 bili-cli**: `pipx install bilibili-cli`（上游 2026-03 起停更但实测健康；只读场景无需登录，`bili login` 扫码可解锁动态/收藏等个人功能）。
 
 ## 小宇宙播客 / Xiaoyuzhou Podcast
 
@@ -105,15 +106,16 @@ curl -s -b /tmp/bili_ck.txt -A "$UA" -e "https://www.bilibili.com/" \
 
 ### 前置要求
 
-使用此转录路径前，ffmpeg、转写运行时与凭据必须已经由其拥有工作流配置完成。不得从本包安装工具、配置 key、导入凭据或执行 `agent-reach install`；任一前提缺失时报告 hold。
+1. **ffmpeg**: `brew install ffmpeg`
+2. **Groq API Key** (免费): https://console.groq.com/keys
+3. **配置 Key**: `agent-reach configure groq-key YOUR_KEY`
+4. **首次运行**: `agent-reach install --env=auto` 安装工具
 
 ### 检查状态
 
 ```bash
-agent-reach doctor --json
+agent-reach doctor
 ```
-
-> Use only `doctor --json` for a read-only status check. In installed Agent Reach 1.5.0, bare `doctor` invokes the native Skill installer and can replace centrally managed links. It is not a diagnostic-only command.
 
 > 输出 Markdown 文件默认保存到 `/tmp/`。
 

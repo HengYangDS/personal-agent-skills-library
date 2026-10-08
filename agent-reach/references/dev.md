@@ -1,11 +1,14 @@
 # 开发工具
 
-GitHub CLI 的只读研究路径：仓库、Issue、PR、Actions、Release 和 API 的检索。
+GitHub CLI 
 
-## GitHub（gh CLI）
+## GitHub (gh CLI)
+
+GitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。
 
 ```bash
-# 已有登录态的只读状态检查
+# 认证
+gh auth login
 gh auth status
 
 # 搜索
@@ -15,12 +18,20 @@ gh search code "query" --language python
 # 仓库
 gh repo view owner/repo
 gh repo clone owner/repo
+gh repo create my-repo --private
+gh repo fork owner/repo
+gh repo fork owner/repo --clone
+gh repo sync owner/repo
 
-# Issues / Pull Requests
+# Issues
 gh issue list -R owner/repo --state open
 gh issue view 123 -R owner/repo
+gh issue create -R owner/repo --title "Title" --body "Body"
+
+# Pull Requests
 gh pr list -R owner/repo --state open
 gh pr view 123 -R owner/repo
+gh pr create -R owner/repo --title "Title" --body "Body"
 gh pr checks 123 --repo owner/repo
 
 # Actions / CI
@@ -29,8 +40,11 @@ gh run view <run-id> --repo owner/repo
 gh run view <run-id> --repo owner/repo --log-failed
 gh workflow list --repo owner/repo
 
-# Releases / API
+# Releases
 gh release list -R owner/repo
+gh release create v1.0.0
+
+# API
 gh api /user
 gh api repos/owner/repo
 
@@ -38,12 +52,11 @@ gh api repos/owner/repo
 gh issue list --repo owner/repo --json number,title --jq '.[] | "\(.number): \(.title)"'
 ```
 
-> 若 `gh auth status` 表明未登录，记录阻塞并使用公开网页/搜索回退；不得执行登录、创建、fork、同步、发布或其他外部写操作。
 
 ## 选择指南
 
 | 工具 | 来源 | 用途 |
 |-----|------|------|
-| gh CLI | agent-reach | GitHub 只读研究 |
+| gh CLI | agent-reach | Git 操作 |
 | zread | my-mcp-tools | 读仓库内容 |
 | context7 | my-mcp-tools | 查技术文档 |

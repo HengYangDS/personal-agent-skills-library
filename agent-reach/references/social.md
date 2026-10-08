@@ -1,6 +1,6 @@
 # 社交媒体 & 社区
 
-小红书、Twitter/X、B站、V2EX、Reddit、Facebook、Instagram。
+小红书、Twitter/X、B站、V2EX、Reddit。
 
 ## 小红书 / XiaoHongShu（多后端）
 
@@ -25,13 +25,14 @@ opencli xiaohongshu feed -f yaml
 opencli xiaohongshu user USER_ID -f yaml
 ```
 
-> 要求 Chrome 打开且已有 OpenCLI 扩展和小红书登录态。报 `AUTH_REQUIRED` 时记录阻塞并改走已可用的只读路径；不得执行登录或配置。
+> 要求 Chrome 打开且装了 OpenCLI 扩展。报 AUTH_REQUIRED 说明浏览器里没登录小红书，让用户在 Chrome 里登录一次即可。
 
 ### 后端 B：xiaohongshu-mcp（服务器场景）
 
 ```bash
-# 仅检查既有登录状态；未登录时停止该后端
+# 未登录时：先查状态，再取二维码给用户扫
 mcporter call 'xiaohongshu.check_login_status()' --timeout 120000
+mcporter call 'xiaohongshu.get_login_qrcode()' --timeout 120000
 
 # 搜索
 mcporter call 'xiaohongshu.search_feeds(keyword: "query")' --timeout 120000
@@ -40,7 +41,7 @@ mcporter call 'xiaohongshu.search_feeds(keyword: "query")' --timeout 120000
 mcporter call 'xiaohongshu.get_feed_detail(feed_id: "...", xsec_token: "...")' --timeout 120000
 ```
 
-> 首次调用可能触发下载无头浏览器；本包不允许该安装/配置副作用。若运行时尚未就绪或未登录，保留 preflight 结果并改走其他已就绪的只读路径。
+> 首次调用会自动下载约 150MB 无头浏览器，务必带 `--timeout 120000`。未登录时 search 会挂死，先 check_login_status。
 
 ### 后端 C：xhs-cli（存量备选，上游 2026-03 起停更）
 
@@ -52,7 +53,7 @@ xhs hot                     # 热门
 xhs feed                    # 推荐
 ```
 
-> 已知不稳定：`xhs user` / `xhs user-posts` / `xhs favorites` 可能返回 API error（上游停更无人修）。不要为了切换后端而安装、配置或导入登录态。
+> 已知不稳定：`xhs user` / `xhs user-posts` / `xhs favorites` 可能返回 API error（上游停更无人修）。新装用户建议直接走后端 A/B。
 
 ### 通用注意事项
 
@@ -60,7 +61,7 @@ xhs feed                    # 推荐
 >
 > **频率控制**: 高频请求（批量搜索、深翻评论）会触发验证码，平台限制无法绕过。每次操作间隔 2-3 秒。
 >
-> **写操作（发帖/评论/点赞）**: 本包严格只读，不执行这些操作。
+> **写操作（发帖/评论/点赞）**: 建议只读。xhs-cli v0.6.x 写操作可能因签名问题返回 406。
 
 ## Twitter/X (twitter-cli)
 
@@ -96,16 +97,19 @@ twitter likes
 ### search 失败时的重试链（按序执行，成功即停）
 
 1. 直接重试一次（偶发失败常见）：`twitter search "query" -n 10`
-2. 若已有可用 OpenCLI 后端，换只读备选：`opencli twitter search "query" -f yaml`。
-3. 都不行就改用 `twitter feed` / `twitter user-posts @somebody` 等稳定命令绕路；记录未覆盖的搜索需求。
+2. 升级后再试：`pipx upgrade twitter-cli && twitter search "query" -n 10`
+3. 换 OpenCLI 备选（桌面，复用浏览器登录态）：`opencli twitter search "query" -f yaml`
+4. 都不行就改用 `twitter feed` / `twitter user-posts @somebody` 等稳定命令绕路
 
 ### 重要注意事项
 
-> **运行前提**：仅使用已获准、已就绪的 twitter-cli 或 OpenCLI。缺失工具、登录态或网络能力时报告 hold；不得安装、更新、登录、导出 Cookie 或写入环境变量。
+> **安装**: `pipx install twitter-cli`（确保 v0.8.5+）
 >
-> **IP 风控**: 不要在 VPS/数据中心 IP 上频繁调用，尤其是 followers/following，有封号风险；不要通过新增代理或宿主配置规避该限制。
+> **认证**: 推荐用 Cookie-Editor 导出后设置环境变量 `TWITTER_AUTH_TOKEN` + `TWITTER_CT0`。自动提取在 SSH/Docker/无头环境不可用。
 >
-> **OpenCLI 备选**: 已有 OpenCLI 时，`opencli twitter search/article/user-posts -f yaml` 可作只读回退（使用既有浏览器登录态，不写 cookie 环境变量）。
+> **IP 风控**: 不要在 VPS/数据中心 IP 上频繁调用，尤其是 followers/following，有封号风险。使用住宅代理或本地环境。
+>
+> **OpenCLI 备选**: 桌面装了 OpenCLI 的话，`opencli twitter search/article/user-posts -f yaml` 全套可用（浏览器登录态，无需 cookie 环境变量）。
 >
 > **输出格式**: 建议用 `--yaml` 或 `--json` 获得结构化输出，对 AI agent 更友好。
 
@@ -208,7 +212,7 @@ opencli reddit popular -f yaml
 opencli reddit subreddit-info LocalLLaMA -f yaml
 ```
 
-> 要求 Chrome 打开且浏览器里已有 reddit.com 登录态；未满足时停止该后端。
+> 要求 Chrome 打开且浏览器里登录过 reddit.com。
 
 ### 后端 B：rdt-cli（存量/服务器备选，上游 2026-03 起停更）
 
@@ -220,52 +224,9 @@ rdt popular --limit 10          # 浏览热门
 rdt all --limit 10              # 浏览 /r/all
 ```
 
-> **rdt-cli 前置条件**：仅使用已获准且已有登录态的 rdt-cli；缺失时记录阻塞并改走可用只读后端。不得安装、登录或手动写 Cookie。
+> **安装**: `pipx install 'git+https://github.com/public-clis/rdt-cli.git'`（PyPI 版本落后，需从 GitHub 装 v0.4.2+）。先 `rdt login` 才能搜索和阅读（服务器无浏览器时手动写 Cookie，见 doctor 提示）。
 > 建议使用 `--yaml` 输出，对 AI agent 更友好。
 
 ### 高级选项：官方 API + PRAW（仅限已有凭证的用户）
 
 2025-11 前注册过 Reddit script app（持有 client_id/client_secret）的用户可以用 PRAW 走官方 API（100 QPM 免费）。新申请需人工审批且个人项目基本不批，**不要推荐新用户走这条路**。
-
-## Facebook（OpenCLI，必须登录态）
-
-Facebook is a separate OpenCLI host route, not a key in Agent Reach's 13-route `doctor --json` output. Use only the installed CLI with an existing Chrome login; a read-only `opencli facebook whoami -f yaml` can check that exact consumer when needed. Command availability alone does not prove account access. Do not recommend Jina, Exa, or Graph API as a default replacement.
-
-```bash
-# 搜索用户 / 主页 / 帖子
-opencli facebook search "query" -f yaml
-
-# 用户或主页信息
-opencli facebook profile zuck -f yaml
-
-# 当前账号 News Feed
-opencli facebook feed --limit 10 -f yaml
-
-# 当前账号可见的群组列表/最近动态
-opencli facebook groups --limit 20 -f yaml
-```
-
-> 要求 Chrome 打开且已有 OpenCLI 扩展和 facebook.com 登录态。Facebook Groups 当前只承诺读取当前账号可见的群组列表/最近动态，不承诺任意群帖子和评论 API；未满足登录态时停止该后端。
-
-## Instagram（OpenCLI，必须登录态）
-
-Instagram is a separate OpenCLI host route, not a key in Agent Reach's 13-route `doctor --json` output. Use only the installed CLI with an existing Chrome login; a read-only `opencli instagram whoami -f yaml` can check that exact consumer when needed. Command availability alone does not prove account access. Do not restore instaloader by default; historical cookies/401/429 behavior was unstable.
-
-```bash
-# 搜索用户（不是全站帖子关键词搜索）
-opencli instagram search "query" -f yaml
-
-# 用户 Profile
-opencli instagram profile nasa -f yaml
-
-# 用户最近帖子
-opencli instagram user nasa --limit 12 -f yaml
-
-# Explore / Discover
-opencli instagram explore --limit 20 -f yaml
-
-# 当前账号收藏
-opencli instagram saved --limit 20 -f yaml
-```
-
-> 要求 Chrome 打开且已有 OpenCLI 扩展和 instagram.com 登录态。`instagram search` 是用户搜索；读帖子需要先确定 username，再用 `instagram user USERNAME`。若出现 429 / login required，降低频率并记录 hold；不得重新登录或改变浏览器配置。

@@ -1,28 +1,50 @@
-# Web Pages and RSS
+# 网页阅读
 
-Use the configured Exa server to fetch source content after search. A search
-highlight is not the page. Check the live tool signature when in doubt:
+通用网页、RSS。
+
+## 通用网页 (Jina Reader)
 
 ```bash
-mcporter call exa.web_fetch_exa --args '{"urls":["https://agentskills.io/specification"],"maxCharacters":6000}' --no-oauth
+# 读取任意网页内容
+curl -s "https://r.jina.ai/URL"
+
+# 示例
+curl -s "https://r.jina.ai/https://example.com/article"
 ```
 
-If the signature is rejected, inspect `mcporter list exa --schema --json` once.
-An `offline` listing alone does not prove a no-OAuth read call will fail.
+**适用场景**: 大多数网页可以直接用 Jina Reader 读取。
 
-`maxCharacters` bounds the returned text; a truncated response does not prove
-the entire page. Record the source URL, retrieval time, backend, relevant
-excerpt, and any inaccessible or omitted content. For a named platform with a
-working official CLI or API, use that native reader when it gives a more exact
-source identity.
+## Web Reader (MCP)
 
-If Exa is unavailable, preserve the exact error and use an already configured
-read-only platform reader. Do not assume a `web-reader` MCP server exists, treat
-an HTTP error such as 401 as usable content, install a new reader, or retry an
-unchanged authentication failure. If no reader works, report the source as
-unverified rather than turning a search snippet into evidence.
+```bash
+# 读取网页内容 (Markdown 格式)
+mcporter call 'web-reader.webReader(url: "https://example.com")'
 
-For RSS, fetch the feed URL through an available reader. Parse entries with
-`feedparser` only after verifying that the selected Python environment already
-provides it. If it is absent, do not silently install it or claim structured
-feed extraction from a raw response.
+# 保留图片
+mcporter call 'web-reader.webReader(url: "https://example.com", retain_images: true)'
+
+# 纯文本格式
+mcporter call 'web-reader.webReader(url: "https://example.com", return_format: "text")'
+```
+
+**适用场景**: 需要更精确控制输出格式时使用。
+
+## RSS (feedparser)
+
+```python
+python3 -c "
+import feedparser
+for e in feedparser.parse('FEED_URL').entries[:5]:
+    print(f'{e.title} — {e.link}')
+"
+```
+
+**适用场景**: 订阅博客、新闻源、播客等 RSS feed。
+
+## 选择指南
+
+| 场景 | 推荐工具 |
+|-----|---------|
+| 通用网页 | Jina Reader (`curl r.jina.ai`) |
+| 需要图片/格式控制 | web-reader MCP |
+| RSS 订阅 | feedparser |
