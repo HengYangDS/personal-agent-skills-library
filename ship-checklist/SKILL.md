@@ -1,38 +1,71 @@
 ---
 name: ship-checklist
-description: Use when closing out a change, release, PR, migration, or local workstation update and checking whether it is ready to hand off or publish.
+description: Run a pre-ship production checklist for web or API projects covering build, env, security basics, and release readiness. Use when the user asks if something is ready to ship, deploy, go live, or needs a launch review.
 ---
 
-# Ship Checklist
+# Ship checklist
 
-Close the exact requested change with current evidence. This package preserves the complete same-name MIT `solvemotive/claude-project-kit` source at `e768a69bc995688d4acb9d66b223101f2805110c` in [references/ship-checklist.md](references/ship-checklist.md), unchanged with its notice. This is a same-task forward source adaptation, not historical original authorship proof. Read its full checklist for web/API release-readiness; the scope/evidence checks below apply to local handoff, PR, migration and workstation updates too.
+Assess release readiness from the repository and any provided environment or deploy context.
 
-## Resolve the actual ship target
+## Check areas
 
-State whether this is a local handoff, PR/merge, versioned release, production deploy, package migration or workstation capability update. Identify the existing task/spec/acceptance owner, source revision, precise destination/platform, consumers and required effects. Do not turn “is it ready?” into a push/deploy/issue closure or a new checklist system.
+### 1. Build and quality
 
-Inventory changed files/modes and unrelated work; preserve the whole task-owned preimage and rollback. Compare the intended deliverable with the current source, build/test artifacts and installed/runtime state. Local files, a green fixture and a successful push prove different boundaries.
+- [ ] App builds successfully
+- [ ] Typecheck / lint clean for touched areas
+- [ ] Critical tests pass (or gaps are documented)
 
-## Select and check the relevant full checklist
+### 2. Configuration
 
-Use the publisher's complete build/quality, configuration, product/security, operability, docs/rollback categories for the actual target. Existing repo tools, locks, tests and critical user paths decide what applies. A library/document-only/local package update does not inherit a mandatory web app/auth/payment flow. Label a real exclusion `not applicable` with its reason; required gaps remain gaps, not waivers to get green.
+- [ ] `.env.example` matches required runtime vars
+- [ ] No secrets committed
+- [ ] Prod vs local config differences are understood
 
-Verify concrete evidence at the current revision: test/build results, complete source/notice/resources, permission/config modes, owned dependencies, deployment identity, destination files/hashes and actual selected-consumer reads. Match each check to its claim; no generic threshold, static score or unseen UI state establishes readiness.
+### 3. Product surfaces
 
-Use metadata-only secret inventory and native authorized tooling. Do not read/export passwords/tokens, run blanket secret-store scans, install a tool for a green grade, restart a user session or disable a failed gate. Unsupported or unchanged denied routes hold only their dependent claim.
+- [ ] Primary user flows work (auth, core CRUD, payments if any)
+- [ ] Error states are handled for key paths
+- [ ] Empty states are not broken
 
-## Verify destination and rollback
+### 4. Security basics
 
-For publication/migration, verify exact parent/target, platform/guest/container context, complete path set, every regular file hash, literal link and necessary mode, preserved contents and required native UI/consumer path. A manager registration/link or `exit 0` does not replace this complete readback.
+- [ ] Authz checks on sensitive mutations
+- [ ] User input validated at boundaries
+- [ ] Dangerous defaults removed (open CORS, debug flags, sample keys)
 
-For a new release/update, rehearse only the relevant native update, failure/refusal and restore/rollback controls. Preserve IDs, consumers and unrelated settings/bytes; remove only hash/mode-qualified owned additions if rollback requires it. Do not force away publisher notices, reimport renamed duplicates or restore a whole private database.
+### 5. Operability
 
-Remote API and process operations need closed stdin, original no-prompt consumer settings, finite execution deadlines and exact owned-process cleanup. Authentication refusal stops without password loops/scope widening. Preserve remote histories and foreign branches/worktrees; local clean state is not remote completion.
+- [ ] Health/readiness or smoke path exists when expected
+- [ ] Logging is enough to debug failures without leaking secrets
+- [ ] Migrations / data backfill plan exists if schema changed
 
-## Decide and clean up
+### 6. Docs and handoff
 
-Report `ready`, `ready with conditions`, or `not ready` for the exact target; name hard blockers, conditional scope and the next supported native verification. Conditions never conceal a failed mandatory requirement. Do not fabricate metrics, approvals, current CI status or current remote contents.
+- [ ] README setup still works
+- [ ] Breaking changes noted for consumers
+- [ ] Rollback plan is clear
 
-Classify artifacts as durable evidence, active owned state, foreign/unknown or proved disposable residue. After terminal-process/holder and repeated no-follow manifest checks, remove only the exact authorized disposable resources. Keep full originals, rollback, failed tests and useful outputs. Verify absence and preserved sources/settings/runtime before closeout.
+## Output format
 
-A file on disk, historical hash parity, safe preview or parser pass is not full source repair, configured task benefit, natural triggering, running GUI acceptance or independent-host recovery. State facts, evidence, unproved limits and next action, and stop after the requested outcome.
+```markdown
+## Ship verdict
+Ready | Ready with conditions | Not ready
+
+## Blocking
+- item — evidence — fix
+
+## Conditions to ship
+- item
+
+## Nice to have
+- item
+
+## Suggested next commands
+- exact commands to verify remaining risks
+```
+
+## Rules
+
+- Base claims on repo evidence; mark unknowns clearly
+- Prefer a short blocking list over a vague essay
+- Do not deploy or push unless explicitly asked
