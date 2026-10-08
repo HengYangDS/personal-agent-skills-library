@@ -1673,7 +1673,10 @@
     {
       "id": "ab975519-debc-4602-8db5-2a124d4630c6",
       "name": "improve-codebase-architecture",
-      "agents": [],
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4984,7 +4987,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 154 packages, 2 native local owners and 152 Git bindings; 721 explicit selections/links remain unchanged. The CLI-Anything and CLI-Hub packages now track their complete maintained distribution in the existing source repository; all 29 source files, package IDs, selected Codex/Claude consumers and native extras are unchanged. Source bindings describe maintenance, not original authorship or running-session/task acceptance.",
+  "count_boundary": "Current original Manager: 154 packages, 2 native local owners and 152 Git bindings; 723 explicit selected links. The original manual-only improve-codebase-architecture package is selected only for Codex and Claude; its two original invocation constraints and all four complete publisher files remain unchanged. All other choices, package IDs, native extras and source bindings are preserved. This recovery map is not runtime authority and does not prove running-session or natural-trigger acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
