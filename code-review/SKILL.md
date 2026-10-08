@@ -1,19 +1,11 @@
 ---
 name: code-review
-description: Review code changes for correctness, security, performance, tests, and design using Sentry's full engineering checklist. Use for pull-request, branch, commit or working-tree review; not an automatic fix or remote approval request.
+description: Perform code reviews following Sentry engineering practices. Use when reviewing pull requests, examining code changes, or providing feedback on code quality. Covers security, performance, testing, and design review.
 ---
 
 # Sentry Code Review
 
-Host adaptation notice (1 October 2026): derived from `getsentry/skills` at `d18b7aa8ba878354e5c348310230e652f7690f9c`; changed discovery/scope and local evidence/approval boundaries. The complete publisher checklist, examples and reference are retained.
-
-Apply the complete Sentry checklist below to the requested code change. The repository's own requirements and standards take precedence; technology-specific examples apply only to matching code.
-
-## Scope and evidence
-
-- Resolve the exact repository, change range or working-tree diff, and supplied requirement before reviewing. A branch or PR name is not evidence that another repository is the target.
-- Read affected code and relevant callers/tests; report only actionable defects introduced by the change, with file/line, concrete impact and the smallest useful correction. Keep missing evidence and unrun checks distinct from findings.
-- Keep this pass read-only unless the user asks for changes. A local recommendation does not authorize posting comments, approving a PR, resolving threads, pushing, changing credentials or adding tooling.
+Follow these guidelines when reviewing code for Sentry projects.
 
 ## Review Checklist
 
@@ -64,7 +56,7 @@ Flag for senior engineer review when changes involve:
 
 ### Approval
 
-- Recommend approval when only minor issues remain; actual approval remains with the authorized reviewer
+- Approve when only minor issues remain
 - Don't block PRs for stylistic preferences
 - Remember: the goal is risk reduction, not perfect code
 
