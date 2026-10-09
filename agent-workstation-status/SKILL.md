@@ -24,12 +24,14 @@ migration is a separate authorized operation, not a registry update.
 
 Distinguish installed version, channel evidence, project constraints and functional
 health. Local metadata or a successful command proves only its stated scope.
-For a Manager inventory of deployed Skills, first inspect the consumer's
-managed Skill links (Codex: `$HOME/.codex/skills`) and group their resolved
-targets by library parent. Pass each library root via `--skills-root` to Manager
-`repo` and `skills` status commands. The CLI default can be an unrelated empty
-library; its count is not evidence about the consumer. If no managed link can
-be resolved, report the consumer inventory as unverified.
+For a Manager inventory of deployed Skills, resolve the consumer's managed
+Skill links (Codex: `$HOME/.codex/skills`) and group their canonical package
+parents: the physical directory containing the complete Skill packages. Run
+the installed `manage-skills` resolver and pass that physical Skills directory
+as `--skills-root`, not its parent or external-state namespace. Require native
+`repo status.skills_dir` to resolve to the same directory before interpreting
+`skills list` or `skills status`. If no managed link or matching native root
+can be resolved, report that consumer inventory as unverified.
 
 An Agent's detected or installed flag may reflect only a directory. Resolve its
 actual executable or App and native Skill reader; distinguish shared roots,
