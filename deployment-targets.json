@@ -2227,10 +2227,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review",
         "subpath": "plugins/open-code-review/skills/open-code-review",
-        "branch": "v1.12.11",
-        "selected_revision": "a758d9cbfb689937c7857ad64b2dd66adb58c0c2"
+        "branch": "v1.12.13",
+        "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
       }
     },
     {
@@ -2256,10 +2256,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review-delegate",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review-delegate",
         "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
-        "branch": "v1.12.11",
-        "selected_revision": "a758d9cbfb689937c7857ad64b2dd66adb58c0c2"
+        "branch": "v1.12.13",
+        "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
       }
     },
     {
