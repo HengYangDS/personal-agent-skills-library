@@ -410,10 +410,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/Qiuner/birdview/tree/v0.3.1",
+        "ref": "https://github.com/Qiuner/birdview/tree/v0.4.0",
         "subpath": null,
-        "branch": "v0.3.1",
-        "selected_revision": "a9e6c60f30b02fbb5aedbc64b2d4b49c89a5fdb7"
+        "branch": "v0.4.0",
+        "selected_revision": "cdea5340f9710d71c9375e1ca99910c6f59c9704"
       }
     },
     {
@@ -6085,7 +6085,64 @@
           "no_owned_process_holders": true,
           "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/birdview-native-dependency-recovery-20261002/exact-native-runtime-fixture-housekeeping-acceptance.json"
         },
-        "native_checks_evidence_sha256": "df79407572b0ec44be2a910040f30ccc28091d31c2a9429c48475c170c3db16b"
+        "native_checks_evidence_sha256": "df79407572b0ec44be2a910040f30ccc28091d31c2a9429c48475c170c3db16b",
+        "current_source_maintenance": {
+          "observed_at_utc": "2026-10-11T09:18:34.588697+00:00",
+          "package_ID": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+          "source_ref": "https://github.com/Qiuner/birdview/tree/v0.4.0",
+          "selected_source_commit": "cdea5340f9710d71c9375e1ca99910c6f59c9704",
+          "release_url": "https://github.com/Qiuner/birdview/releases/tag/v0.4.0",
+          "publisher_source_paths": 218,
+          "complete_publisher_blobs_modes_equal": true,
+          "publisher_commit_signature": "GitHub verified valid; annotated release tag is unsigned",
+          "publisher_package_manifest_sha256": "5185d6ea1f583e533a17df626b6e2e7736b00be4daf6fc34ec2e1adb01e595c2",
+          "publisher_package_lock_sha256": "daaca164b42c1aa802acc3d06d6216226994cc36bcbefa40d1cb4a335fe76ee5",
+          "native_same_ID_update_source_rollback_and_target_withdraw_read_refusal_accepted": true,
+          "explicit_consumer_choices_unchanged": [
+            "claude_code",
+            "codex",
+            "cursor",
+            "gemini_cli",
+            "github_copilot",
+            "hermes",
+            "kimi",
+            "opencode"
+          ],
+          "eight_complete_current_source_alias_reads_equal": true,
+          "native_doctor_accepted_aliases": [
+            "codex",
+            "claude_code",
+            "hermes"
+          ],
+          "native_typecheck_build_paired_documentation_checks": true,
+          "native_unit_tests": {
+            "passed": 99,
+            "failed": 0,
+            "qualified_source_history": "71287e5205f0e33ac8564d37293657e6a11c275e",
+            "initial_archive_without_declared_history": {
+              "passed": 96,
+              "failed": 3,
+              "cause": "Review example names an earlier immutable source commit; source archive did not include Git history. No original source was edited to fix this."
+            }
+          },
+          "selected_three_trigger_scenarios": "Original read-only quote/digest validated text assessment; no whole-library or natural-trigger advantage claim",
+          "evidence": "provenance/birdview/native-stable-maintenance-20261011/acceptance.json",
+          "runtime_retained": {
+            "destination_relative_runtime_dir": ".local/share/skill-runtimes/birdview/0.3.1",
+            "runtime_version_label": "Retained dependency installation identity, not the new Skill source version",
+            "versioned_runtime_package_manifest": "provenance/birdview/runtime-0.3.1/package.json",
+            "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
+            "versioned_runtime_lock": "provenance/birdview/runtime-0.3.1/package-lock.json",
+            "runtime_lock_sha256": "4d347815cc6b616edd5c4f74bb96f5646fbfc66072d14b1d08c9e5f13f19bdac",
+            "dependency_entries_unchanged": 40,
+            "existing_fast_uri_security_repair": "3.1.8 retained; publisher 3.1.7 lock is unchanged, not installed or downgraded",
+            "fresh_native_advisory_total": 0,
+            "runtime_reinstalled_or_modified": false,
+            "recovery": "Restore the complete v0.4.0 publisher package separately. For dependencies use the retained original 0.3.1 runtime package.json and qualified current runtime lock, not the new publisher lock. Resolve destination HOME, run the existing original npm ci recipe with scripts disabled, and bind only the exact derived package node_modules reference. Preserve destination/native choices."
+          },
+          "warm_agent_discovery_content_refresh_natural_trigger_and_gui": "Unproved; no user-session restart/model call or automatic project mode change",
+          "new_standalone_compatibility_and_review_entry_deployment": "Not installed separately; the full existing Birdview bundle contains both original routes. No new ID or consumer selection is inferred."
+        }
       },
       {
         "observed_at_utc": "2026-10-02T02:47:56.005177+00:00",
