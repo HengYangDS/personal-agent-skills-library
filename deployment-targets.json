@@ -3005,8 +3005,8 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/skill-stack-doctor",
         "branch": null,
-        "selected_revision": "e891e0c1c95ff3975f3643e3b62895d43ce77e1c",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-warm-Hermes-catalog-failure-andrecipe-acceptance-20261011.json#owning_recipe_correction; original same-ID update, current exact-source dry-run and up_to_date check; a recorded moving-ref observation, not a new immutable pin"
+        "selected_revision": "1946e0c0db9b78aa921d1172aa51b6736d09afcd",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json#publication_and_live_update; original same-ID update at source 752a6ca and current exact-source no-difference dry-run at signed 1946e0c; moving-ref recovery observation, not an immutable source pin"
       }
     },
     {
