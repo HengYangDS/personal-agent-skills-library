@@ -2,7 +2,7 @@
 name: remotion-best-practices
 description: Create, edit, review and export Remotion videos, animated explainers, captions or motion graphics; not a default Studio launch or cloud rendering request.
 metadata:
-  version: "4.0.533"
+  version: "4.0.534"
 ---
 
 ## Host execution, preview and license boundary
