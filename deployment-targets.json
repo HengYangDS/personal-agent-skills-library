@@ -3005,8 +3005,8 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/skill-stack-doctor",
         "branch": null,
-        "selected_revision": "8097bb677107fb82e53eaedb798b9371cbf1323f",
-        "selected_revision_evidence": "Original same-ID Git update, complete source readback and native up_to_date check; provenance/native-stable-currency-20261006.json#native_20261007_opencode_directory_recipe_increment"
+        "selected_revision": "e891e0c1c95ff3975f3643e3b62895d43ce77e1c",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-warm-Hermes-catalog-failure-andrecipe-acceptance-20261011.json#owning_recipe_correction; original same-ID update, current exact-source dry-run and up_to_date check; a recorded moving-ref observation, not a new immutable pin"
       }
     },
     {
