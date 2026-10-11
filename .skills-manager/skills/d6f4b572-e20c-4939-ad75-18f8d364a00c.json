@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/trycua/cua.git",
-    "subpath": "libs/cua-driver/rust/Skills/cua-driver",
-    "branch": "cua-driver-rs-v0.33.1"
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/cua-driver",
+    "branch": null
   }
 }

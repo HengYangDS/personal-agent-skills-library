@@ -832,10 +832,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/trycua/cua.git",
-        "subpath": "libs/cua-driver/rust/Skills/cua-driver",
-        "branch": "cua-driver-rs-v0.33.1",
-        "selected_revision": "a9baa8d107fba8b0aef5a4ed6233e498e88d14d0"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cua-driver",
+        "branch": null,
+        "selected_revision": "6073cc0531f0a69db18b8b7bf01ce25992e2838c"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; content/version/selection unchanged",
