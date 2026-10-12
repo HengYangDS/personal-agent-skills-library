@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
+  "path": "powerpoint",
+  "path_key": "powerpoint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+  "path": "google-workspace",
+  "path_key": "google-workspace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

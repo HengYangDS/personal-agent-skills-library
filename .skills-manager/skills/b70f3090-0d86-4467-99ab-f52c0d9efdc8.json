@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
+  "path": "test-driven-development-2",
+  "path_key": "test-driven-development-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

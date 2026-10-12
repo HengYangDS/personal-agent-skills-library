@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5063a2e1-db24-4fba-ba84-ac6d95646542",
+  "path": "teams-meeting-pipeline",
+  "path_key": "teams-meeting-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

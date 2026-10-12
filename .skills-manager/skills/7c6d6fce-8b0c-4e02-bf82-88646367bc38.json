@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c6d6fce-8b0c-4e02-bf82-88646367bc38",
+  "path": "minecraft-modpack-server",
+  "path_key": "minecraft-modpack-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

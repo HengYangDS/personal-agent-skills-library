@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbffd18c-9e17-408b-87aa-dcb11b1c4c51",
+  "path": "github-repo-management",
+  "path_key": "github-repo-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

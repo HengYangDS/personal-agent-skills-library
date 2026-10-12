@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
+  "path": "plan",
+  "path_key": "plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

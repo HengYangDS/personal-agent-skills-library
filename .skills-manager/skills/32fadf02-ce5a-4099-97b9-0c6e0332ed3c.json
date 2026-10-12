@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+  "path": "grpo-rl-training",
+  "path_key": "grpo-rl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

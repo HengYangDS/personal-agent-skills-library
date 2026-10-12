@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "633ed496-4dd6-4180-844e-ce3361b6470a",
+  "path": "ascii-art",
+  "path_key": "ascii-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

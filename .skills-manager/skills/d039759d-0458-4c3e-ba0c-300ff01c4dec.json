@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
+  "path": "manim-video",
+  "path_key": "manim-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+  "path": "nano-pdf",
+  "path_key": "nano-pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

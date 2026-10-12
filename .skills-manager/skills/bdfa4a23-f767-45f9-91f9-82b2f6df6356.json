@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
+  "path": "arxiv",
+  "path_key": "arxiv",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

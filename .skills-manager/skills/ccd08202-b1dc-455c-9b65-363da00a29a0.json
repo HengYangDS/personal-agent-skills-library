@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+  "path": "youtube-content",
+  "path_key": "youtube-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

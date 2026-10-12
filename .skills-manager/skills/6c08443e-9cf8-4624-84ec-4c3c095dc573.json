@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c08443e-9cf8-4624-84ec-4c3c095dc573",
+  "path": "agentic-mac-workbench",
+  "path_key": "agentic-mac-workbench",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

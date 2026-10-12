@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74e50161-697c-4853-aa8f-988164bf9b94",
+  "path": "yuanbao",
+  "path_key": "yuanbao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

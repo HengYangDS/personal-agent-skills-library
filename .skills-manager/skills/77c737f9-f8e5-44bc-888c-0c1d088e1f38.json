@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+  "path": "notion",
+  "path_key": "notion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

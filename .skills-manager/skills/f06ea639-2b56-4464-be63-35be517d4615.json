@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f06ea639-2b56-4464-be63-35be517d4615",
+  "path": "segment-anything-model",
+  "path_key": "segment-anything-model",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

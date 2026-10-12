@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
+  "path": "songsee",
+  "path_key": "songsee",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

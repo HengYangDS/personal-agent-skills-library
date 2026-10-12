@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+  "path": "hermes-agent-skill-authoring",
+  "path_key": "hermes-agent-skill-authoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

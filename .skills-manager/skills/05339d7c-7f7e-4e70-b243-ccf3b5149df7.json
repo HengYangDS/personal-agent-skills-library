@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
+  "path": "sdlc-review",
+  "path_key": "sdlc-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

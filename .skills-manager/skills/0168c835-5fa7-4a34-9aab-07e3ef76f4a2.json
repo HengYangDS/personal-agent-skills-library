@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+  "path": "ocr-and-documents",
+  "path_key": "ocr-and-documents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

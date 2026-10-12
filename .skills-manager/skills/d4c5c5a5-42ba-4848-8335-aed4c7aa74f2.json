@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4c5c5a5-42ba-4848-8335-aed4c7aa74f2",
+  "path": "baoyu-infographic",
+  "path_key": "baoyu-infographic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

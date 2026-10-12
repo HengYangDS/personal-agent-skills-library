@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcc291e2-4af9-4712-bef1-2775d892bd32",
+  "path": "xitter",
+  "path_key": "xitter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

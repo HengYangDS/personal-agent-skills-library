@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
+  "path": "communication-preferences",
+  "path_key": "communication-preferences",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

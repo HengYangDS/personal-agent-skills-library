@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
+  "path": "dspy",
+  "path_key": "dspy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

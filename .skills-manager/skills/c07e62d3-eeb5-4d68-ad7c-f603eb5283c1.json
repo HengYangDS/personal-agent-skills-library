@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
+  "path": "reddit-reading",
+  "path_key": "reddit-reading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

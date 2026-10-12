@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26f942cd-709a-494e-8fe3-8fd981876f04",
+  "path": "weights-and-biases",
+  "path_key": "weights-and-biases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

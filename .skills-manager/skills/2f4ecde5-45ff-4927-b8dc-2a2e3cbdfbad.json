@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+  "path": "huggingface-hub",
+  "path_key": "huggingface-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

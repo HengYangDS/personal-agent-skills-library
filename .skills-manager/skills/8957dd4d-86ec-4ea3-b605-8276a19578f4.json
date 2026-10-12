@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
+  "path": "requesting-code-review",
+  "path_key": "requesting-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

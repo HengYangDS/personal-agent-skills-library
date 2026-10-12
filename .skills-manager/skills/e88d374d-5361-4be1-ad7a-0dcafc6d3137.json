@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
+  "path": "rss-feeds",
+  "path_key": "rss-feeds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
+  "path": "architecture-diagram",
+  "path_key": "architecture-diagram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

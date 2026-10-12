@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c55393c1-e3ee-4a84-bb07-13d620db94d5",
+  "path": "design-md",
+  "path_key": "design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

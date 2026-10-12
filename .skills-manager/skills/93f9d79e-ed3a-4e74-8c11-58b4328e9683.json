@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93f9d79e-ed3a-4e74-8c11-58b4328e9683",
+  "path": "native-mcp",
+  "path_key": "native-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

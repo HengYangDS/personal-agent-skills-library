@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd7b0007-d527-4d12-8689-e368df5da5a5",
+  "path": "pretext",
+  "path_key": "pretext",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

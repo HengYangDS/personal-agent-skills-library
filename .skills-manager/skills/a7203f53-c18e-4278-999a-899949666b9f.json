@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7203f53-c18e-4278-999a-899949666b9f",
+  "path": "competitor-news-monitor",
+  "path_key": "competitor-news-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

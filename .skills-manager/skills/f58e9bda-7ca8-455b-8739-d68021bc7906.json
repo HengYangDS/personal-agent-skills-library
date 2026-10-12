@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f58e9bda-7ca8-455b-8739-d68021bc7906",
+  "path": "product-price-monitor",
+  "path_key": "product-price-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

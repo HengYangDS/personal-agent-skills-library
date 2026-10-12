@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c8b0eef-816c-405f-9819-8858c4545d04",
+  "path": "ascii-video",
+  "path_key": "ascii-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

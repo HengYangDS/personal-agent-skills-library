@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
+  "path": "blogwatcher",
+  "path_key": "blogwatcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

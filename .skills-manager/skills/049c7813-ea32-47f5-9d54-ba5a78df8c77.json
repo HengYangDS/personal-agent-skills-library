@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+  "path": "docx",
+  "path_key": "docx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

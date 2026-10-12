@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fc17d58-1a46-4971-b626-1dbe5e275403",
+  "path": "codebase-inspection",
+  "path_key": "codebase-inspection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

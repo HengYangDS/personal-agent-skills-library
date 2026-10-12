@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
+  "path": "petdex",
+  "path_key": "petdex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

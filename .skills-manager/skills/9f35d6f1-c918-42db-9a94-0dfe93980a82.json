@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
+  "path": "imessage",
+  "path_key": "imessage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

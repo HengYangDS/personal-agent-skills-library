@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "894118be-6403-4485-ab11-b51e3b8c7a66",
+  "path": "popular-web-designs",
+  "path_key": "popular-web-designs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

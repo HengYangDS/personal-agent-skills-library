@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48072788-5380-4422-af1e-2c07644c7d28",
+  "path": "sketch",
+  "path_key": "sketch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

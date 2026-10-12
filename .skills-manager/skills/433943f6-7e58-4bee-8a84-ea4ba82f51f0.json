@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
+  "path": "opencode",
+  "path_key": "opencode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
+  "path": "whisper",
+  "path_key": "whisper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23bf7721-8537-4c74-b78f-bc6b6098eb18",
+  "path": "email-inbox-triage",
+  "path_key": "email-inbox-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
