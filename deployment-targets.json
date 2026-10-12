@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-06T05:02:02.571055+00:00",
-  "library_head_before_snapshot": "7db18c263ecb170e64a933894f8546f3aafce990",
+  "captured_at_utc": "2026-10-12T18:27:13.665220+00:00",
+  "library_head_before_snapshot": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -87,6 +87,21 @@
       }
     },
     {
+      "id": "6c08443e-9cf8-4624-84ec-4c3c095dc573",
+      "name": "agentic-mac-workbench",
+      "physical_name": "agentic-mac-workbench",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/agentic-mac-workbench",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
       "name": "ai-sdk",
       "agents": [
@@ -99,8 +114,9 @@
         "type": "git",
         "ref": "https://github.com/vercel/ai.git",
         "subpath": "skills/use-ai-sdk",
-        "branch": "ai@7.0.127",
-        "selected_revision": "eb77f09e3c06c28e860d92e0de941b143c2eecec"
+        "branch": "ai@7.0.128",
+        "selected_revision": "92e2a4b31bd7982e960c142de1081be3e112cea7",
+        "selected_revision_evidence": "provenance/native-stable-currency-20261006.json#native_stable_20261007_direct_source_increment"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; no content/source/selection change by this goal",
@@ -114,6 +130,23 @@
         },
         "full_upstream_andruntimeacceptance": "not expanded by this record-only inventory"
       }
+    },
+    {
+      "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+      "name": "airtable",
+      "physical_name": "airtable",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/airtable",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "22d74b77-5059-4d62-9d70-885d86896e86",
@@ -230,10 +263,11 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/QingYunA/answer-me-with-html/tree/v0.4.9/skills/answer-me-with-html",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/answer-me-with-html",
         "subpath": "skills/answer-me-with-html",
-        "branch": "v0.4.9",
-        "selected_revision": "bac7c464ee85f7008931de38e9fcaac95fa5a007"
+        "branch": "main",
+        "selected_revision": "38bd4911ec05682b540c1c124dc7396a83dee3bd",
+        "selected_revision_evidence": "provenance/answer-me-with-html/lineage.json"
       }
     },
     {
@@ -329,6 +363,40 @@
       }
     },
     {
+      "id": "65f48988-1450-4c2f-89ef-13cfb4b780bf",
+      "name": "apple-notes",
+      "physical_name": "apple-notes",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/apple-notes",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "8c61473e-4d95-4888-bafc-85df6492bc8c",
+      "name": "apple-reminders",
+      "physical_name": "apple-reminders",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/apple-reminders",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
       "name": "archify",
       "agents": [
@@ -348,6 +416,74 @@
         "branch": "v3.0.1",
         "selected_revision": "2ab3cae7ac2c2a55d7386ca789d03c4fcd31816c"
       }
+    },
+    {
+      "id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
+      "name": "architecture-diagram",
+      "physical_name": "architecture-diagram",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/architecture-diagram",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
+      "name": "arxiv",
+      "physical_name": "arxiv",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/arxiv",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "633ed496-4dd6-4180-844e-ce3361b6470a",
+      "name": "ascii-art",
+      "physical_name": "ascii-art",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ascii-art",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "2c8b0eef-816c-405f-9819-8858c4545d04",
+      "name": "ascii-video",
+      "physical_name": "ascii-video",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ascii-video",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "ec2494b1-8b8c-4b7f-8652-1acbb3a4c167",
@@ -380,6 +516,21 @@
       }
     },
     {
+      "id": "17e0d186-f7f9-4bcf-a3ad-64e12a014542",
+      "name": "audiocraft-audio-generation",
+      "physical_name": "audiocraft-audio-generation",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/models/audiocraft",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
       "name": "automation-governance",
       "agents": [
@@ -394,6 +545,36 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "0f24bea5-e6f1-454f-bb0a-b279d96cdef6",
+      "name": "axolotl",
+      "physical_name": "axolotl",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/training/axolotl",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "d4c5c5a5-42ba-4848-8335-aed4c7aa74f2",
+      "name": "baoyu-infographic",
+      "physical_name": "baoyu-infographic",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/baoyu-infographic",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
@@ -415,6 +596,53 @@
         "branch": "v0.4.0",
         "selected_revision": "cdea5340f9710d71c9375e1ca99910c6f59c9704"
       }
+    },
+    {
+      "id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
+      "name": "blocked-page-recovery",
+      "physical_name": "blocked-page-recovery",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/blocked-page-recovery",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
+      "name": "blogwatcher",
+      "physical_name": "blogwatcher",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/research/blogwatcher",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0919aa76-6966-4754-862e-4b146f5221ac",
+      "name": "box",
+      "physical_name": "box",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/box",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "5eca554b-dcc7-47a3-a96f-d329766d23dc",
@@ -541,6 +769,38 @@
       }
     },
     {
+      "id": "21f1ba62-1eef-43c0-878e-9730b9550801",
+      "name": "claude-code",
+      "physical_name": "claude-code",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/claude-code",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "1d67dc76-7d26-4c7a-b366-ef283eaf507c",
+      "name": "claude-design",
+      "physical_name": "claude-design",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/claude-design",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
       "name": "cli-anything",
       "agents": [
@@ -609,6 +869,21 @@
           "boundary": "Publisher content with local adaptation/update commitment; not original local authorship or all-Agent runtime acceptance."
         }
       }
+    },
+    {
+      "id": "642afde8-a8f8-414f-9b49-0e2a23c3c9fa",
+      "name": "clip",
+      "physical_name": "clip",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/models/clip",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "7af058f1-0027-4dba-801e-db4135bf7a82",
@@ -714,6 +989,115 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "f624fd12-47ce-49e4-9806-134b479c430f",
+      "name": "codebase-design",
+      "physical_name": "codebase-design-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.gitlab/duo/skills/codebase-design",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "1fc17d58-1a46-4971-b626-1dbe5e275403",
+      "name": "codebase-inspection",
+      "physical_name": "codebase-inspection",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/codebase-inspection",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "7e70d4b3-6d91-42f6-990c-94fd8bf5e578",
+      "name": "codex",
+      "physical_name": "codex",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/codex",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62",
+      "name": "comfyui",
+      "physical_name": "comfyui",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/creative/comfyui",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
+      "name": "communication-preferences",
+      "physical_name": "communication-preferences",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/communication-preferences",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "a7203f53-c18e-4278-999a-899949666b9f",
+      "name": "competitor-news-monitor",
+      "physical_name": "competitor-news-monitor",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/competitor-news-monitor",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "7b5f0c93-0fde-4470-aee8-738e5c59b848",
+      "name": "computer-use",
+      "physical_name": "computer-use",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/computer-use",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
@@ -1119,6 +1503,23 @@
       }
     },
     {
+      "id": "c55393c1-e3ee-4a84-bb07-13d620db94d5",
+      "name": "design-md",
+      "physical_name": "design-md",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/design-md",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
       "name": "design-sync",
       "agents": [
@@ -1151,6 +1552,23 @@
       }
     },
     {
+      "id": "dd2d40ea-6f93-418e-b7a6-d604146958bb",
+      "name": "document-to-action-items",
+      "physical_name": "document-to-action-items",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/document-to-action-items",
+        "branch": null,
+        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
       "name": "documentation-and-adrs",
       "agents": [
@@ -1179,6 +1597,53 @@
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
+    },
+    {
+      "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+      "name": "docx",
+      "physical_name": "docx",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/docx",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "01dab3bb-282a-4c90-b2eb-c8e887787e92",
+      "name": "dogfood",
+      "physical_name": "dogfood",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/dogfood",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0427731b-8feb-4f42-aeab-8e193b4a1c68",
+      "name": "domain-modeling",
+      "physical_name": "domain-modeling-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.gitlab/duo/skills/domain-modeling",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
@@ -1240,6 +1705,36 @@
       }
     },
     {
+      "id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
+      "name": "dspy",
+      "physical_name": "dspy",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/research/dspy",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "23bf7721-8537-4c74-b78f-bc6b6098eb18",
+      "name": "email-inbox-triage",
+      "physical_name": "email-inbox-triage",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/email-inbox-triage",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
       "name": "emil-design-eng",
       "agents": [
@@ -1270,6 +1765,38 @@
       }
     },
     {
+      "id": "22c06692-578a-4dd8-ab3f-2697232dc687",
+      "name": "ethos-assessment",
+      "physical_name": "ethos-assessment",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/ethos-assessment",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "8fb1fc76-dcc0-4315-ba95-c9f8d658ade8",
+      "name": "evaluating-llms-harness",
+      "physical_name": "evaluating-llms-harness",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/evaluating-llms-harness",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
       "name": "evidence-auditor",
       "agents": [
@@ -1284,6 +1811,23 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "3dc89633-6093-4477-aecd-ee1f8b3a316f",
+      "name": "excalidraw",
+      "physical_name": "excalidraw",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/excalidraw",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "34cc7d7a-c162-4924-935c-8398ba00671a",
@@ -1316,6 +1860,21 @@
       }
     },
     {
+      "id": "b6108049-a47f-46d6-8c80-6d62d9483e62",
+      "name": "find-nearby",
+      "physical_name": "find-nearby",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/leisure/find-nearby",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "c8187960-7577-494e-b4b8-58902ae67968",
       "name": "find-skills",
       "agents": [
@@ -1343,6 +1902,36 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
+      "name": "findmy",
+      "physical_name": "findmy",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/findmy",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "972bf5cc-9f1c-4959-af0d-5d1b60e272b1",
+      "name": "fine-tuning-with-trl",
+      "physical_name": "fine-tuning-with-trl",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/training/trl-fine-tuning",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "d084c2f4-54f6-42e0-859f-65f0729351cc",
@@ -1391,6 +1980,21 @@
       }
     },
     {
+      "id": "84d7248a-86b7-450e-bcb3-5a06cd5a931f",
+      "name": "gguf-quantization",
+      "physical_name": "gguf-quantization",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/inference/gguf",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
       "name": "gh-address-comments",
       "agents": [
@@ -1405,6 +2009,23 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0",
+      "name": "gif-search",
+      "physical_name": "gif-search",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/gif-search",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "63a2d1be-c2dd-473e-a271-873bd48f49ed",
@@ -1435,6 +2056,143 @@
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
+    },
+    {
+      "id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
+      "name": "github",
+      "physical_name": "github",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "4f7dda53-38be-4fc6-b25a-a33fa5ee76aa",
+      "name": "github-auth",
+      "physical_name": "github-auth",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-auth",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0e3091a0-02bc-4425-83f1-20c506d0f032",
+      "name": "github-code-review",
+      "physical_name": "github-code-review",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-code-review",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "51d0f6ae-20c5-466f-904d-4694db5fc34e",
+      "name": "github-issue-to-pr",
+      "physical_name": "github-issue-to-pr",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-issue-to-pr",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "24c0ab79-4312-48d7-99d9-29c4169789cb",
+      "name": "github-issues",
+      "physical_name": "github-issues",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-issues",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "b38c19e1-4478-4ed5-9af7-02370507a7bd",
+      "name": "github-pr-workflow",
+      "physical_name": "github-pr-workflow",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-pr-workflow",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "fbffd18c-9e17-408b-87aa-dcb11b1c4c51",
+      "name": "github-repo-management",
+      "physical_name": "github-repo-management",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-repo-management",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "4a5a01f9-458c-45a3-9388-a9b5f7c06e3c",
+      "name": "godmode",
+      "physical_name": "godmode",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/godmode",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+      "name": "google-workspace",
+      "physical_name": "google-workspace",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/google-workspace",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
@@ -1488,6 +2246,51 @@
       }
     },
     {
+      "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+      "name": "grounded-citations",
+      "physical_name": "grounded-citations",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/grounded-citations",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+      "name": "grpo-rl-training",
+      "physical_name": "grpo-rl-training",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/training/grpo-rl-training",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "2e530eba-ee18-4884-a9d4-0652128fb0d2",
+      "name": "guidance",
+      "physical_name": "guidance",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/inference/guidance",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
       "name": "hallmark",
       "agents": [
@@ -1518,6 +2321,143 @@
       }
     },
     {
+      "id": "92fee560-39ed-4eea-9d65-113d5a65fa27",
+      "name": "heartmula",
+      "physical_name": "heartmula",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/media/heartmula",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "name": "hermes-agent",
+      "physical_name": "hermes-agent",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-agent",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "b6f0a3f4-761c-4f5d-9170-a803cbd223ab",
+      "name": "hermes-agent",
+      "physical_name": "hermes-agent-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/hermes-agent",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+      "name": "hermes-agent-skill-authoring",
+      "physical_name": "hermes-agent-skill-authoring",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-agent-skill-authoring",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0a434839-a77e-4efc-882c-fa8f2b555159",
+      "name": "hermes-config-optimizations-offline",
+      "physical_name": "hermes-config-optimizations-offline",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-config-optimizations-offline",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "505546db-49a7-4380-bcc5-90f602b6b8c8",
+      "name": "hermes-frontend",
+      "physical_name": "hermes-frontend",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "80773074-108c-453a-9f02-17f8f1374595",
+      "name": "hermes-frontend-setup",
+      "physical_name": "hermes-frontend-setup",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend-setup",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "1fb91589-313e-4c28-bfae-b92551bd4056",
+      "name": "hermes-setup-fix",
+      "physical_name": "hermes-setup-fix",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-setup-fix",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
+      "name": "himalaya",
+      "physical_name": "himalaya",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/himalaya",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
       "name": "hindsight-coding-agent",
       "agents": [
@@ -1546,6 +2486,38 @@
         "dist_integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==",
         "entry_sha256": "32416c84c1055690ce85925882d9072378b543e56e72f9e0f6eb77d411a3619b"
       }
+    },
+    {
+      "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+      "name": "huggingface-hub",
+      "physical_name": "huggingface-hub",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/huggingface-hub",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64",
+      "name": "humanizer",
+      "physical_name": "humanizer-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/humanizer-2",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
@@ -1639,6 +2611,38 @@
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
+    },
+    {
+      "id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+      "name": "ideation",
+      "physical_name": "ideation",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/creative/creative-ideation",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
+      "name": "imessage",
+      "physical_name": "imessage",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/imessage",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "1373fef8-317e-4130-835b-b317a06b5f23",
@@ -1748,6 +2752,21 @@
       }
     },
     {
+      "id": "2c55649e-e8f5-469d-a0c9-0aff32dda846",
+      "name": "inspecting-hermes-desktop-dom",
+      "physical_name": "inspecting-hermes-desktop-dom",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/inspecting-hermes-desktop-dom",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
       "name": "internal-comms",
       "agents": [
@@ -1810,6 +2829,21 @@
       }
     },
     {
+      "id": "c8bb26db-8615-4863-9262-0afc3a9f76ee",
+      "name": "jupyter-live-kernel",
+      "physical_name": "jupyter-live-kernel",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/jupyter-live-kernel",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
       "name": "jupyter-notebook",
       "agents": [
@@ -1852,6 +2886,70 @@
         "branch": null,
         "selected_revision": "dda9270350264d28768fac87b89fbe14bc7e6f74"
       }
+    },
+    {
+      "id": "ce2f5c51-5a21-448b-92f4-38426e03a3f1",
+      "name": "linear",
+      "physical_name": "linear",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/productivity/linear",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "b6a81934-5cec-41b1-a317-962feea5fd1b",
+      "name": "llama-cpp",
+      "physical_name": "llama-cpp",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/llama-cpp",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "026cfabb-fcfa-42c2-83d8-01556802243a",
+      "name": "llm-wiki",
+      "physical_name": "llm-wiki",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/llm-wiki",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
+      "name": "local-mem0-memory",
+      "physical_name": "local-mem0-memory",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.cursor/skills/local-mem0-memory",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
@@ -1912,6 +3010,23 @@
       }
     },
     {
+      "id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
+      "name": "manim-video",
+      "physical_name": "manim-video",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/manim-video",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
       "name": "manual-csv-lane",
       "agents": [
@@ -1926,6 +3041,23 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "c1c316a3-5296-4427-a744-609babc5ad3d",
+      "name": "maps",
+      "physical_name": "maps",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/maps",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
@@ -1974,6 +3106,40 @@
       }
     },
     {
+      "id": "ac38c245-474f-4672-b11d-8190e623ab8a",
+      "name": "mcporter",
+      "physical_name": "mcporter",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/mcporter",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "df7457e8-9386-4c0f-9969-e86444ec592f",
+      "name": "meeting-action-items",
+      "physical_name": "meeting-action-items",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/meeting-action-items",
+        "branch": null,
+        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "5992284a-2c69-417f-a1c3-4b3a0c0df77b",
       "name": "meeting-doc-writer",
       "agents": [
@@ -2002,6 +3168,21 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
+      "name": "merge-reconciler",
+      "physical_name": "merge-reconciler",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
@@ -2049,6 +3230,23 @@
       }
     },
     {
+      "id": "7c6d6fce-8b0c-4e02-bf82-88646367bc38",
+      "name": "minecraft-modpack-server",
+      "physical_name": "minecraft-modpack-server",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/minecraft-modpack-server",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "fae0be56-0fe2-4239-871c-6f2152391432",
       "name": "mobile-native",
       "agents": [
@@ -2079,6 +3277,51 @@
       }
     },
     {
+      "id": "78120178-0515-4d74-a8ec-095bbd070f61",
+      "name": "modal-serverless-gpu",
+      "physical_name": "modal-serverless-gpu",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/cloud/modal",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+      "name": "nano-pdf",
+      "physical_name": "nano-pdf",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/productivity/nano-pdf",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "93f9d79e-ed3a-4e74-8c11-58b4328e9683",
+      "name": "native-mcp",
+      "physical_name": "native-mcp",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/native-mcp",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "3db6fae4-5350-440a-910a-366bed1a0602",
       "name": "nightly-runner",
       "agents": [
@@ -2093,6 +3336,36 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "5dd0c2ea-bbbc-461d-b60f-5371141a4422",
+      "name": "node-inspect-debugger",
+      "physical_name": "node-inspect-debugger",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/node-inspect-debugger",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+      "name": "notion",
+      "physical_name": "notion",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/notion",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "7754d731-8853-4846-bed7-5be52fbba44c",
@@ -2143,6 +3416,21 @@
       }
     },
     {
+      "id": "b4289e2e-74cc-4ded-8726-5f1ef52c98ef",
+      "name": "obliteratus",
+      "physical_name": "obliteratus",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/obliteratus",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
       "name": "observability-and-instrumentation",
       "agents": [
@@ -2187,6 +3475,38 @@
         "branch": "main",
         "selected_revision": "fd0ed521d22efd28221d532c9abab97af0b9bf0e"
       }
+    },
+    {
+      "id": "9c53ce79-cd0e-4946-a1c0-ff7bf17640bb",
+      "name": "obsidian",
+      "physical_name": "obsidian",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/obsidian",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+      "name": "ocr-and-documents",
+      "physical_name": "ocr-and-documents",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/productivity/ocr-and-documents",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "23d94777-544e-4367-b7ed-7e1fc0d306c4",
@@ -2263,6 +3583,38 @@
       }
     },
     {
+      "id": "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
+      "name": "opencode",
+      "physical_name": "opencode",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/opencode",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "57ed9a83-e8fd-4234-91cb-c0ff09ff9197",
+      "name": "openhue",
+      "physical_name": "openhue",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/openhue",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
       "name": "openmontage",
       "agents": [
@@ -2294,6 +3646,51 @@
       }
     },
     {
+      "id": "d4dd1013-80b4-4405-a8d3-fda87d034526",
+      "name": "outlines",
+      "physical_name": "outlines",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/inference/outlines",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "374f8cfc-2e5c-4083-8397-3b6316a34a48",
+      "name": "p5js",
+      "physical_name": "p5js",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/p5js",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
+      "name": "pdf",
+      "physical_name": "pdf-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/pdf",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "cada786b-f74d-4764-abeb-1039e8466121",
       "name": "pdf",
       "agents": [
@@ -2307,6 +3704,21 @@
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
       }
+    },
+    {
+      "id": "96120396-6d44-4a7b-9201-3e966f1e2e5a",
+      "name": "peft-fine-tuning",
+      "physical_name": "peft-fine-tuning",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/training/peft",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
@@ -2337,6 +3749,21 @@
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
       }
+    },
+    {
+      "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
+      "name": "petdex",
+      "physical_name": "petdex",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/productivity/petdex",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
@@ -2383,6 +3810,21 @@
         "Codex": "allow_implicit_invocation:false; explicitselectionretained",
         "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
       }
+    },
+    {
+      "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
+      "name": "plan",
+      "physical_name": "plan",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/software-development/plan",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
@@ -2445,6 +3887,38 @@
       }
     },
     {
+      "id": "068f86c8-b0e7-444c-9543-54c75ed00cf7",
+      "name": "pokemon-player",
+      "physical_name": "pokemon-player",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pokemon-player",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "6feef9aa-690a-4cd1-b24d-8ea61a043c6b",
+      "name": "polymarket",
+      "physical_name": "polymarket",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/research/polymarket",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
       "name": "ponytail-review",
       "agents": [
@@ -2459,6 +3933,36 @@
         "branch": null,
         "selected_revision": "a1b76502e6f3a4455b1bed6b43d304f1e7ae36db"
       }
+    },
+    {
+      "id": "894118be-6403-4485-ab11-b51e3b8c7a66",
+      "name": "popular-web-designs",
+      "physical_name": "popular-web-designs",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/popular-web-designs",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
+      "name": "powerpoint",
+      "physical_name": "powerpoint",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/powerpoint",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
@@ -2491,6 +3995,40 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "dd7b0007-d527-4d12-8689-e368df5da5a5",
+      "name": "pretext",
+      "physical_name": "pretext",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pretext",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "f58e9bda-7ca8-455b-8739-d68021bc7906",
+      "name": "product-price-monitor",
+      "physical_name": "product-price-monitor",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/product-price-monitor",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "bc923687-eb76-4d4b-a4e2-361f768e5db6",
@@ -2616,6 +4154,38 @@
       }
     },
     {
+      "id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
+      "name": "python-debugpy",
+      "physical_name": "python-debugpy",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/python-debugpy",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "ebb5bd6c-9a67-4072-8086-9f9ea7c89714",
+      "name": "pytorch-fsdp",
+      "physical_name": "pytorch-fsdp",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/pytorch-fsdp",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
       "name": "quant-data-lineage",
       "agents": [
@@ -2664,6 +4234,21 @@
       }
     },
     {
+      "id": "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
+      "name": "reddit-reading",
+      "physical_name": "reddit-reading",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/social-media/reddit-reading",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
       "name": "refactor-lens",
       "agents": [
@@ -2696,6 +4281,21 @@
       }
     },
     {
+      "id": "960e52c2-690f-45a4-994f-613fd29457f7",
+      "name": "remembering-conversations",
+      "physical_name": "remembering-conversations",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.cursor/skills/remembering-conversations",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "name": "remotion-best-practices",
       "agents": [
@@ -2726,6 +4326,36 @@
         "branch": null,
         "selected_revision": "3c08e74f9b9728e5268343ba9d75a9c731050b76"
       }
+    },
+    {
+      "id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
+      "name": "requesting-code-review",
+      "physical_name": "requesting-code-review",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/requesting-code-review",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "de90ea8c-d274-4c09-86b2-8ea3198c437b",
+      "name": "research-paper-writing",
+      "physical_name": "research-paper-writing",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/research/research-paper-writing",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
@@ -2824,6 +4454,21 @@
       }
     },
     {
+      "id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
+      "name": "rss-feeds",
+      "physical_name": "rss-feeds",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/research/rss-feeds",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "976adfdd-9067-4f02-8508-b2e099acdab0",
       "name": "screenshot",
       "agents": [
@@ -2852,6 +4497,23 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
+      "name": "sdlc-review",
+      "physical_name": "sdlc-review",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/sdlc-review",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
@@ -2932,6 +4594,53 @@
       }
     },
     {
+      "id": "f06ea639-2b56-4464-be63-35be517d4615",
+      "name": "segment-anything-model",
+      "physical_name": "segment-anything-model",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/models/segment-anything",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "9df0a8c8-88da-434b-b976-f2237ae0846d",
+      "name": "serving-llms-vllm",
+      "physical_name": "serving-llms-vllm",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/serving-llms-vllm",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
+      "name": "session-librarian",
+      "physical_name": "session-librarian",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/productivity/session-librarian",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
       "name": "ship-checklist",
       "agents": [
@@ -2993,6 +4702,40 @@
       }
     },
     {
+      "id": "1e92f9ab-e4e1-4694-8a27-1a3fec43d1b8",
+      "name": "simplify-code",
+      "physical_name": "simplify-code",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/simplify-code",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "48072788-5380-4422-af1e-2c07644c7d28",
+      "name": "sketch",
+      "physical_name": "sketch",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/sketch",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "f13af336-95bf-4127-8916-5085b9a4e086",
       "name": "skill-stack-doctor",
       "agents": [
@@ -3008,6 +4751,40 @@
         "selected_revision": "1946e0c0db9b78aa921d1172aa51b6736d09afcd",
         "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json#publication_and_live_update; original same-ID update at source 752a6ca and current exact-source no-difference dry-run at signed 1946e0c; moving-ref recovery observation, not an immutable source pin"
       }
+    },
+    {
+      "id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
+      "name": "songsee",
+      "physical_name": "songsee",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/songsee",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "e0b84866-5633-4c19-8793-4e4b01497878",
+      "name": "songwriting-and-ai-music",
+      "physical_name": "songwriting-and-ai-music",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/songwriting-and-ai-music",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
@@ -3102,6 +4879,87 @@
       }
     },
     {
+      "id": "a54f5ffb-1f01-47b4-b626-0fb173d7a698",
+      "name": "spike",
+      "physical_name": "spike",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/spike",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "c2437025-5275-4a55-9bbb-123a5267519f",
+      "name": "stable-diffusion-image-generation",
+      "physical_name": "stable-diffusion-image-generation",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/models/stable-diffusion",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "1ee6cdf0-cf06-4989-803b-50dfa2c28bf5",
+      "name": "subagent-driven-development",
+      "physical_name": "subagent-driven-development",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/software-development/subagent-driven-development",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "884c5c55-9627-42f5-9f50-ff5a9262f780",
+      "name": "systematic-debugging",
+      "physical_name": "systematic-debugging",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/systematic-debugging",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "5063a2e1-db24-4fba-ba84-ac6d95646542",
+      "name": "teams-meeting-pipeline",
+      "physical_name": "teams-meeting-pipeline",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/teams-meeting-pipeline",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
       "name": "technical-writing-architect",
       "agents": [
@@ -3130,6 +4988,23 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
+      "name": "test-driven-development",
+      "physical_name": "test-driven-development-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/test-driven-development-2",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
@@ -3194,6 +5069,21 @@
       }
     },
     {
+      "id": "c7b62c19-fd5e-4192-85a1-4d956b311cb4",
+      "name": "touchdesigner-mcp",
+      "physical_name": "touchdesigner-mcp",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/creative/touchdesigner-mcp",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
       "name": "ui-ux-pro-max",
       "agents": [
@@ -3208,6 +5098,21 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "3cf8b722-fed8-492c-a6d5-021f32232aeb",
+      "name": "unsloth",
+      "physical_name": "unsloth",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/training/unsloth",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "cda30d3f-86df-49a8-88a8-406959608fd7",
@@ -3240,6 +5145,21 @@
       }
     },
     {
+      "id": "d68589c1-2bcd-4910-a413-b27b6d869996",
+      "name": "webhook-subscriptions",
+      "physical_name": "webhook-subscriptions",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/webhook-subscriptions",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
       "id": "2798114b-8714-4106-80fd-d1e98b89906e",
       "name": "weekly-local-ops-sweep",
       "agents": [
@@ -3254,6 +5174,55 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "ca9ae56f-af60-49c2-85f1-0a1b97292803",
+      "name": "weekly-review-planning",
+      "physical_name": "weekly-review-planning",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/weekly-review-planning",
+        "branch": null,
+        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "26f942cd-709a-494e-8fe3-8fd981876f04",
+      "name": "weights-and-biases",
+      "physical_name": "weights-and-biases",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/weights-and-biases",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
+      "name": "whisper",
+      "physical_name": "whisper",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/mlops/models/whisper",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
@@ -3316,6 +5285,98 @@
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
       }
+    },
+    {
+      "id": "286d5460-6f29-4341-bd6a-c3bf864f89f7",
+      "name": "writing-plans",
+      "physical_name": "writing-plans",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/software-development/writing-plans",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "bcc291e2-4af9-4712-bef1-2775d892bd32",
+      "name": "xitter",
+      "physical_name": "xitter",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/xitter",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "bf3d8dcc-3b4f-4aa1-95f8-904d6e7ab086",
+      "name": "xlsx",
+      "physical_name": "xlsx",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/xlsx",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "8376f338-57d3-4bec-b890-407bc25d65a1",
+      "name": "xurl",
+      "physical_name": "xurl",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/xurl",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+      "name": "youtube-content",
+      "physical_name": "youtube-content",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.hermes/skills/.archive/youtube-content",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "74e50161-697c-4853-aa8f-988164bf9b94",
+      "name": "yuanbao",
+      "physical_name": "yuanbao",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/yuanbao",
+        "branch": null,
+        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     }
   ],
   "custom_agent_recovery": [
@@ -4987,7 +7048,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 154 packages, 2 native local owners and 152 Git bindings; 723 explicit selected links. The original manual-only improve-codebase-architecture package is selected only for Codex and Claude; its two original invocation constraints and all four complete publisher files remain unchanged. All other choices, package IDs, native extras and source bindings are preserved. This recovery map is not runtime authority and does not prove running-session or natural-trigger acceptance.",
+  "count_boundary": "Current original Manager: 285 package IDs, 199 Git bindings, 84 imports and two separately owned local sources; 723 explicit deployment pairs and 748 literal consumer links. The 131 human-imported packages retain zero deployment and preset membership. Full publisher packages, stricter/manual-only choices and native extras are preserved. Import/local state does not establish originality; this map records recovery data, not runtime or all-Agent acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -5005,16 +7066,16 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "645d1f895046912761b7c111e5c4ede73e6b947c",
-    "library_snapshot_before_this_map": "153181c73bdf29a490b8b9429a7c0a7d7f915f42",
+    "source_snapshot_commit": "db14a8330ba27f5d85f814073a99ba153a76092e",
+    "library_snapshot_before_this_map": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
     "local_source_packages": 2,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 152,
+    "git_source_packages": 199,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
-    "source_vs_package_originality": "local installation type does not establish intellectual authorship",
+    "source_vs_package_originality": "local/import acquisition and maintenance types do not establish intellectual authorship. Full package bytes, publisher attribution, primary source identity and license obligations remain distinct. Source revision fields are observations from accepted native calls, not invented user pins.",
     "runtime_and_cache_boundary": "Generated Swift/Python caches are native disposable/rebuildable output, not package source. Keep live working caches; do not export them as publisher source.",
     "versioned_local_restore": "Historical local-only recovery; current complete versioned distribution rows are Git-bound. Use the recorded exact Git ref/subpath/selected revision with original no-force same-ID source binding; verified destination-local complete source remains the original same-ID fallback.",
     "official_npm_restore": "Resolve the single npm-source row through its existing destination installation owner or exact staged npm package with scripts disabled. Verify dist integrity and full Skill bytes before native install --local. Do not install hooks, copy credentials or start memory.",
@@ -7566,9 +9627,9 @@
     },
     "external_complete_local_source_packages": 2,
     "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
-    "versioned_Git_distribution_packages": 123,
+    "versioned_Git_distribution_packages": 174,
     "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded public Git/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
-    "current_native_Git_distribution_evidence": "provenance/native-git-maintenance-20261005.json",
+    "current_native_Git_distribution_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json; earlier retained primary-source and same-ID binding receipts still apply to unchanged packages.",
     "current_remotion_publisher_update": {
       "package_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "publisher_repository": "remotion-dev/skills",
@@ -7639,7 +9700,9 @@
       "update_and_removal_guard": "Preserve the added root LICENSE and executable renderer during original no-force update and restore. A held_back_removals result is not permission to force/remove/reimport or discard the notice. Read the original selected package and preserve same-ID/source/consumer choices.",
       "source_evidence": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/answer-me-with-html-official-install-20261006/receipt.json",
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
-    }
+    },
+    "import_source_packages": 84,
+    "import_restore": "Preserve each exact manual-import ID, original physical basename, full source package and explicit zero-deployment/preset choice. Imported source refs describe the captured local source, not original authorship. The 47 notice-complete maintained imports are Git-backed at their recorded qualified source revisions; the other 84 remain imports, including two explicit source/license holds. Do not silently distribute or replace them. Use original same-ID snapshot/reindex recovery and complete-source notice restoration as qualified in the linked receipts."
   },
   "package_mode_recovery": [
     {
@@ -7648,6 +9711,14 @@
       "mode": "0600",
       "sha256": "803c172cf18e8703d944b4ed3254df9430dbe0a72fb201733c85afa7aedfa989",
       "git_blob": "9fc7f4a62e70bb9e09adc138e0aefe7c8e533323"
+    },
+    {
+      "package": "excalidraw",
+      "path": "SKILL.md",
+      "mode": "0600",
+      "sha256": "cb0558445251fc1087a99dd85b445b83565a98aef6d3e0874641000f7e89e253",
+      "git_blob": "898aaa979e0b144a337d0f0c21787efbeab5cf1d",
+      "evidence": "provenance/restore-file-modes.json; preserved stricter imported mode, not official Git 0600"
     }
   ],
   "preset_recovery": {
