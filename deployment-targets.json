@@ -2489,18 +2489,20 @@
     },
     {
       "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
-      "name": "huggingface-hub",
+      "name": "hf-cli",
       "physical_name": "huggingface-hub",
       "agents": [],
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/mlops/huggingface-hub",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/huggingface-hub",
+        "branch": null,
+        "selected_revision": "81c0c2007150de039928b9f4114181d6368249ba"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved."
     },
     {
       "id": "0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64",
