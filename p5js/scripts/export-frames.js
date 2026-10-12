@@ -1,4 +1,4 @@
-#!/opt/homebrew/opt/node/bin/node
+#!/usr/bin/env node
 /**
  * p5.js Skill — Headless Frame Export
  *
