@@ -557,12 +557,13 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/mlops/training/axolotl",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/axolotl",
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
     },
     {
       "id": "d4c5c5a5-42ba-4848-8335-aed4c7aa74f2",
@@ -3968,12 +3969,13 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/research/polymarket",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/polymarket",
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
     },
     {
       "id": "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
@@ -5180,12 +5182,13 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/mlops/training/unsloth",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/unsloth",
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
     },
     {
       "id": "cda30d3f-86df-49a8-88a8-406959608fd7",
@@ -7127,7 +7130,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 285 package IDs, 243 Git bindings, 40 imports and two separately owned local sources; 723 explicit deployment pairs and 748 literal consumer links. All 131 human-imported packages retain zero deployment/preset choices;91 now have qualified complete maintained sources/notices. Full publisher sources, stricter/manual-only choices and native extras are preserved. Import/local state is not authorship; this is recovery metadata, not runtime or all-Agent acceptance.",
+  "count_boundary": "Current original Manager: 285 package IDs, 246 Git bindings, 37 imports and two separately owned local sources; 723 explicit deployment pairs and the separately qualified 748 literal consumer links. Current immediate-root enumeration preserves 751 links, including three native/foreign extras. All 131 human-imported packages retain zero deployment/preset choices; 94 now have qualified complete maintained sources/notices. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -7145,12 +7148,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+    "source_snapshot_commit": "7831ca96cd098f378a743cf0e9534f678e9e379a",
     "library_snapshot_before_this_map": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
     "local_source_packages": 2,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 243,
+    "git_source_packages": 246,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -8192,7 +8195,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
@@ -9641,7 +9644,7 @@
       "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
       "configured_task_andrunning_session_accepted": false
     },
-    "source_snapshot_update_reason": "Current full five Hermes-distributed source updates and portable original notices with preserved manual import identities and zero choices; native distribution revision is observed, not a user pin.",
+    "source_snapshot_update_reason": "Three unchanged stable publisher MLOps/finance distributions and portable original notices; observed native distribution revision is not a user pin.",
     "native_caller_preflight_reference_2026_10_04": {
       "at_utc": "2026-10-04T07:01:18.236872+00:00",
       "same_native_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
@@ -9706,7 +9709,7 @@
     },
     "external_complete_local_source_packages": 2,
     "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
-    "versioned_Git_distribution_packages": 217,
+    "versioned_Git_distribution_packages": 220,
     "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded existing authenticated Git URL/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
     "current_native_Git_distribution_evidence": "provenance/skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json; reuse unchanged earlier source/notice/native rollback receipts.",
     "current_remotion_publisher_update": {
@@ -9780,8 +9783,8 @@
       "source_evidence": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/answer-me-with-html-official-install-20261006/receipt.json",
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     },
-    "import_source_packages": 40,
-    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources and explicit zero-deployment/preset choices. Ninety-one imports now have qualified maintained complete sources/notices and native Git maintenance; 40 remain imports. Import/local types do not establish originality. Use complete retained predecessors and original same-ID snapshot/rebind/reindex/restore; never whole-library live rollback, force or automatic deployment."
+    "import_source_packages": 37,
+    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources and explicit zero-deployment/preset choices. Ninety-four imports now have qualified complete maintained sources/notices and native Git maintenance; 37 remain imports. Import/local types do not establish originality. Use complete retained predecessors and original same-ID snapshot/rebind/reindex/restore; never whole-library live rollback, force or automatic deployment."
   },
   "package_mode_recovery": [
     {
