@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+  "path": "diagram-design",
+  "path_key": "diagram-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cathrynlavery/diagram-design/diagram-design",
+    "subpath": "skills/diagram-design",
+    "branch": null
+  }
+}
