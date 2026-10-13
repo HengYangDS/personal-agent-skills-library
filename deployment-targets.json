@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-12T18:27:13.665220+00:00",
-  "library_head_before_snapshot": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
+  "captured_at_utc": "2026-10-13T05:57:04.874167+00:00",
+  "library_head_before_snapshot": "74d96855548be52104114144831444e033b57908",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2131,10 +2131,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-auth",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-auth",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2146,10 +2147,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-code-review",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-code-review",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2161,10 +2163,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-issue-to-pr",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-issue-to-pr",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2176,10 +2179,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-issues",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-issues",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2191,10 +2195,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-pr-workflow",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-pr-workflow",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2206,10 +2211,11 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/github-historical-suite-2026-09-30/github-repo-management",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/github-repo-management",
+        "branch": null,
+        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -7176,7 +7182,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 285 package IDs, 249 Git bindings, 34 imports and two separately owned local sources; 723 explicit deployment pairs and the separately qualified 748 literal consumer links. Current immediate-root enumeration preserves 751 links, including three native/foreign extras. All 131 human-imported packages retain zero deployment/preset choices; 97 now have qualified complete maintained sources/notices. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
+  "count_boundary": "Current original Manager: 285 package IDs, 255 Git bindings, 28 imports and two separately owned local sources; 723 explicit deployment pairs and 748 distinct selected literal consumer links remain unchanged. Historical 751 alias observations duplicated three cline/warp paths; those were not extra physical links. All 131 human-imported packages retain zero deployment/preset choices; 103 have complete maintained Git distributions/notices, including six frozen historical official GitHub packages. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -9755,9 +9761,9 @@
     },
     "external_complete_local_source_packages": 2,
     "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
-    "versioned_Git_distribution_packages": 222,
+    "versioned_Git_distribution_packages": 231,
     "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded existing authenticated Git URL/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
-    "current_native_Git_distribution_evidence": "provenance/skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json; reuse unchanged earlier source/notice/native rollback receipts.",
+    "current_native_Git_distribution_evidence": "provenance/skill-stack-doctor/native-six-historical-github-sources-20261013.json; retain unchanged earlier complete source/notice/native rollback receipts.",
     "current_remotion_publisher_update": {
       "package_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "publisher_repository": "remotion-dev/skills",
@@ -9829,8 +9835,8 @@
       "source_evidence": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/answer-me-with-html-official-install-20261006/receipt.json",
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     },
-    "import_source_packages": 37,
-    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources and explicit zero-deployment/preset choices. Ninety-four imports now have qualified complete maintained sources/notices and native Git maintenance; 37 remain imports. Import/local types do not establish originality. Use complete retained predecessors and original same-ID snapshot/rebind/reindex/restore; never whole-library live rollback, force or automatic deployment."
+    "import_source_packages": 28,
+    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources and explicit zero-deployment/preset choices. 103 now have complete maintained Git distributions/notices; 28 remain imports. The six historical GitHub packages retain complete official predecessors and notices, not independently modernized workflows. Import/local types do not establish originality. Use complete retained predecessors and original same-ID snapshot/rebind/reindex/restore; never whole-library live rollback, force or automatic deployment."
   },
   "package_mode_recovery": [
     {
