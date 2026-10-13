@@ -3507,6 +3507,24 @@
         "entry_bytes": 1605,
         "entry_sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
         "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      },
+      "upstream_original_notice_recovery": {
+        "publisher": "https://github.com/NousResearch/hermes-agent",
+        "original_commit": "0728f21613554394a7fcd70ab4168bc4151bf8a6",
+        "original_path": "skills/productivity/nano-pdf/SKILL.md",
+        "original_complete_subtree_files": 1,
+        "entry_bytes": 1605,
+        "entry_sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+        "notice_relative_to_package": "LICENSE",
+        "notice_bytes": 1070,
+        "notice_sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "notice_mode": "0644",
+        "lineage_source_repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "lineage_relative_path": "provenance/nano-pdf/lineage.json",
+        "preserved_source_binding_and_all_choices": true,
+        "maintenance": "Retained complete official historical standalone import. Later official rename into PDF references is not silently deployed. Notice-only repair does not claim latest standalone tracking.",
+        "recovery": "Original unexposed Manager clone/snapshot/withdraw/refusal/notice restoration qualified with existing import source.ref null. Resolve destination physical library and original source_ref independently; a fresh clone alone does not restore a non-null import binding. Preserve current live import binding.",
+        "evidence": "provenance/nano-pdf/notice-repair-20261014.json"
       }
     },
     {
