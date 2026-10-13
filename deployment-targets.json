@@ -3535,9 +3535,9 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/native-mcp",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/native-mcp",
         "branch": null
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
@@ -5486,9 +5486,9 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/webhook-subscriptions",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/webhook-subscriptions",
         "branch": null
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
@@ -5644,9 +5644,9 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/xitter",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/xitter",
         "branch": null
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
