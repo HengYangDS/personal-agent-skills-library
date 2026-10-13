@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-13T05:57:04.874167+00:00",
-  "library_head_before_snapshot": "74d96855548be52104114144831444e033b57908",
+  "captured_at_utc": "2026-10-13T07:33:40.784342+00:00",
+  "library_head_before_snapshot": "fd98766d6385743a5820f559de5477d1fe73b250",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1676,16 +1676,28 @@
       "id": "0427731b-8feb-4f42-aeab-8e193b4a1c68",
       "name": "domain-modeling",
       "physical_name": "domain-modeling-2",
-      "agents": [],
+      "agents": [
+        "gitlab_duo"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.gitlab/duo/skills/domain-modeling",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling-2",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.gitlab/duo/skills/domain-modeling",
+      "native_target_recovery": {
+        "agent": "gitlab_duo",
+        "path_relative_to_HOME": ".gitlab/duo/skills/domain-modeling",
+        "physical_package": "domain-modeling-2",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 3331,
+        "entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
@@ -1910,16 +1922,28 @@
       "id": "b6108049-a47f-46d6-8c80-6d62d9483e62",
       "name": "find-nearby",
       "physical_name": "find-nearby",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/leisure/find-nearby",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/find-nearby",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/leisure/find-nearby",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/leisure/find-nearby",
+        "physical_package": "find-nearby",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 3088,
+        "entry_sha256": "392c0c6880331527f079f535e8d9e2aa4238b8859c50c17659156af02e290411",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "c8187960-7577-494e-b4b8-58902ae67968",
@@ -2706,16 +2730,28 @@
       "id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
       "name": "ideation",
       "physical_name": "ideation",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/creative/creative-ideation",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/creative-ideation",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/creative/creative-ideation",
+        "physical_package": "ideation",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 6270,
+        "entry_sha256": "9eaa91b9cce5295b02750ac146fa8ffb46effab769789e926d522bccf7b072f6",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
@@ -2983,16 +3019,28 @@
       "id": "ce2f5c51-5a21-448b-92f4-38426e03a3f1",
       "name": "linear",
       "physical_name": "linear",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/productivity/linear",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/linear",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/linear",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/productivity/linear",
+        "physical_package": "linear",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 11324,
+        "entry_sha256": "1ba229c589fea08632cd49be33fae72137bcc372050ff2bd7f7166977d959192",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "b6a81934-5cec-41b1-a317-962feea5fd1b",
@@ -3032,16 +3080,28 @@
       "id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
       "name": "local-mem0-memory",
       "physical_name": "local-mem0-memory",
-      "agents": [],
+      "agents": [
+        "cursor"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.cursor/skills/local-mem0-memory",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/local-mem0-memory",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.cursor/skills/local-mem0-memory",
+      "native_target_recovery": {
+        "agent": "cursor",
+        "path_relative_to_HOME": ".cursor/skills/local-mem0-memory",
+        "physical_package": "local-mem0-memory",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 3651,
+        "entry_sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "a1bd5736-8314-4caf-a374-72e8b8ea465d",
@@ -3265,16 +3325,28 @@
       "id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
       "name": "merge-reconciler",
       "physical_name": "merge-reconciler",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/autonomous-ai-agents/merge-reconciler",
+        "physical_package": "merge-reconciler",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 7606,
+        "entry_sha256": "24ffd1be973b0e884876fe0db9f49783fffe6a2337a4e74a83cdd895cb6fce23",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
@@ -3390,16 +3462,28 @@
       "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
       "name": "nano-pdf",
       "physical_name": "nano-pdf",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/productivity/nano-pdf",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/nano-pdf",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/productivity/nano-pdf",
+        "physical_package": "nano-pdf",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 1605,
+        "entry_sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "93f9d79e-ed3a-4e74-8c11-58b4328e9683",
@@ -3595,16 +3679,28 @@
       "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
       "name": "ocr-and-documents",
       "physical_name": "ocr-and-documents",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/productivity/ocr-and-documents",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/ocr-and-documents",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/productivity/ocr-and-documents",
+        "physical_package": "ocr-and-documents",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 5784,
+        "entry_sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "23d94777-544e-4367-b7ed-7e1fc0d306c4",
@@ -3864,16 +3960,28 @@
       "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
       "name": "petdex",
       "physical_name": "petdex",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/productivity/petdex",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/petdex",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/productivity/petdex",
+        "physical_package": "petdex",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 3534,
+        "entry_sha256": "ca52cda72a9c49d60c4a3c2dbfa6c64c87e62562857b598599cc496b30116fd1",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
@@ -3925,16 +4033,28 @@
       "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
       "name": "plan",
       "physical_name": "plan",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/software-development/plan",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/software-development/plan",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/software-development/plan",
+        "physical_package": "plan",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 8903,
+        "entry_sha256": "7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
@@ -4401,16 +4521,28 @@
       "id": "960e52c2-690f-45a4-994f-613fd29457f7",
       "name": "remembering-conversations",
       "physical_name": "remembering-conversations",
-      "agents": [],
+      "agents": [
+        "cursor"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.cursor/skills/remembering-conversations",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/remembering-conversations",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.cursor/skills/remembering-conversations",
+      "native_target_recovery": {
+        "agent": "cursor",
+        "path_relative_to_HOME": ".cursor/skills/remembering-conversations",
+        "physical_package": "remembering-conversations",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 1553,
+        "entry_sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
@@ -4751,16 +4883,28 @@
       "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
       "name": "session-librarian",
       "physical_name": "session-librarian",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/productivity/session-librarian",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/session-librarian",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/productivity/session-librarian",
+        "physical_package": "session-librarian",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 4827,
+        "entry_sha256": "9da2d0ba82b771ae83560965ffaa910db01e76bba8c1d914133a0d8c6957f2ba",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
@@ -5199,16 +5343,28 @@
       "id": "c7b62c19-fd5e-4192-85a1-4d956b311cb4",
       "name": "touchdesigner-mcp",
       "physical_name": "touchdesigner-mcp",
-      "agents": [],
+      "agents": [
+        "hermes"
+      ],
       "preset_ids": [],
       "tags": [],
       "source": {
         "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/creative/touchdesigner-mcp",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/touchdesigner-mcp",
         "subpath": null,
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/touchdesigner-mcp",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/creative/touchdesigner-mcp",
+        "physical_package": "touchdesigner-mcp",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 15269,
+        "entry_sha256": "925c387c16a3a0752e4670d48ab9bde94f930cd3dd27fe08cefda2e05c0765e9",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      }
     },
     {
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
@@ -7182,7 +7338,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 285 package IDs, 255 Git bindings, 28 imports and two separately owned local sources; 723 explicit deployment pairs and 748 distinct selected literal consumer links remain unchanged. Historical 751 alias observations duplicated three cline/warp paths; those were not extra physical links. All 131 human-imported packages retain zero deployment/preset choices; 103 have complete maintained Git distributions/notices, including six frozen historical official GitHub packages. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
+  "count_boundary": "Original Manager 1.41.0: 285 IDs / 255 Git / 28 import / 2 separately owned local sources, 736 explicit pairs, 759 distinct literal Skill links across 17 selected consumers. The 13 native startup backfills preserve exact existing import-source targets; 11 links are newly managed and two prior Cursor links are repointed to complete central import counterparts. All 748 prior literal paths and 285 IDs remain. The 131 human imports now include 13 native adopted deployments and 103 maintained Git distributions/notices; these are maintenance/registration facts, not new human choices, authorship, current-source freshness or loaded-session acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -9836,7 +9992,7 @@
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     },
     "import_source_packages": 28,
-    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources and explicit zero-deployment/preset choices. 103 now have complete maintained Git distributions/notices; 28 remain imports. The six historical GitHub packages retain complete official predecessors and notices, not independently modernized workflows. Import/local types do not establish originality. Use complete retained predecessors and original same-ID snapshot/rebind/reindex/restore; never whole-library live rollback, force or automatic deployment."
+    "import_restore": "Preserve all 131 exact human-import IDs, physical names, complete sources, presets/tags and currently observed native deployment choices. 103 have complete maintained Git distributions/notices and 28 remain imports. The 13 original 1.41.0 startup-adopted targets are recorded in each affected skills entry together with their historical import paths. Do not infer publisher origin from a central-self import ref, or follow that host-specific ref on another HOME. Use retained full predecessors and the original same-ID snapshot/rebind/reindex/restore; no force, whole-library live rollback or automatic deployment. Six historical GitHub packages remain complete frozen official predecessors, not independently modernized workflows."
   },
   "package_mode_recovery": [
     {
@@ -10151,6 +10307,14 @@
       "foreground_input_restart_geometry_permissions_changed": false,
       "named_session_ended": true,
       "unchanged_retry_or_bypass": false
+    },
+    "current_startup_backfill_boundary": {
+      "owner": "Original Skills Manager 1.41.0 startup lifecycle",
+      "official_commit": "73d6b8f77bba6719924885c1f3be56b828d5a192",
+      "source": "src-tauri/src/commands/agent_workspace.rs:336-591 and src-tauri/src/lib.rs:874-892",
+      "effect": "Background startup may register previously imported exact-source targets and repoint import source refs after original complete-content/fresh-match checks. Native GUI app selection can launch an inactive app; it is not guaranteed read-only. Use the original CLI for inventory and preserve startup results.",
+      "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary",
+      "runtime_acceptance": "Full native CLI reads of the 13 entries are equal. Warm Hermes/Qwen refresh, retained-session effects and Manager full-body GUI/original-view restoration remain unproved."
     }
   }
 }
