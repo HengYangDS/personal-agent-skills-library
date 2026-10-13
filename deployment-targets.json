@@ -2988,12 +2988,22 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/jupyter-live-kernel",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/jupyter-live-kernel",
         "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "lineage": "provenance/jupyter-live-kernel/lineage.json",
+      "source_notice": {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+        "upstream_commit": "98db898c0bd4df0b09a5830b6a18a069c771e67c",
+        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "original_procedure_and_resources_unchanged": true
+      }
     },
     {
       "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
@@ -4031,6 +4041,16 @@
         "entry_bytes": 3534,
         "entry_sha256": "ca52cda72a9c49d60c4a3c2dbfa6c64c87e62562857b598599cc496b30116fd1",
         "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      },
+      "lineage": "provenance/petdex/lineage.json",
+      "source_notice": {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+        "upstream_commit": "6fd839ac84d0c5032977271e8b2b57a2539dbd4f",
+        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "original_procedure_and_resources_unchanged": true
       }
     },
     {
@@ -4104,7 +4124,28 @@
         "entry_bytes": 8903,
         "entry_sha256": "7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c",
         "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
+      },
+      "lineage": "provenance/plan/lineage.json",
+      "source_notice": {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+        "upstream_commit": "b0ef72a8a0a20fb9dd85d1e74b85edabc0c80813",
+        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "original_procedure_and_resources_unchanged": true
+      },
+      "additional_source_notices": [
+        {
+          "path": "LICENSE.superpowers",
+          "bytes": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "upstream_repository": "https://github.com/obra/superpowers",
+          "notice_blob": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+          "declared_adaptation_preserved": true,
+          "exact_derivation_commit_unproved": true
+        }
+      ]
     },
     {
       "id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
@@ -4954,6 +4995,16 @@
         "entry_bytes": 4827,
         "entry_sha256": "9da2d0ba82b771ae83560965ffaa910db01e76bba8c1d914133a0d8c6957f2ba",
         "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      },
+      "lineage": "provenance/session-librarian/lineage.json",
+      "source_notice": {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+        "upstream_commit": "f508c6e40a373cc3296d0f0e71c79361f08e2768",
+        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "original_procedure_and_resources_unchanged": true
       }
     },
     {
@@ -5414,6 +5465,16 @@
         "entry_bytes": 15269,
         "entry_sha256": "925c387c16a3a0752e4670d48ab9bde94f930cd3dd27fe08cefda2e05c0765e9",
         "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+      },
+      "lineage": "provenance/touchdesigner-mcp/lineage.json",
+      "source_notice": {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+        "upstream_commit": "26685a9f343ec5ba86270bf00e48b3cd6109d55c",
+        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "original_procedure_and_resources_unchanged": true
       }
     },
     {
