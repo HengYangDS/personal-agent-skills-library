@@ -35,7 +35,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import (  # noqa: E402
+from _common import (
     DEFAULT_LOCAL_HOST, ENV_API_KEY, log, new_client_id, resolve_api_key, is_cloud_host,
 )
 
@@ -170,7 +170,7 @@ def main(argv: list[str] | None = None) -> int:
                 parsed = parse_binary_frame(msg)
                 if parsed is None:
                     continue
-                if parsed["kind"] in ("preview", "preview_with_metadata") and preview_dir:
+                if parsed["kind"] in {"preview", "preview_with_metadata"} and preview_dir:
                     img_bytes = parsed.get("image_bytes", b"")
                     if img_bytes:
                         ext = parsed.get("ext", "png")

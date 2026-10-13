@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import (  # noqa: E402
+from _common import (
     DEFAULT_LOCAL_HOST, ENV_API_KEY, emit_json, http_get, parse_model_list,
     resolve_api_key, resolve_url, unwrap_workflow,
 )
@@ -163,7 +163,7 @@ def main(argv: list[str] | None = None) -> int:
             workflow_check = {"error": "workflow file not found"}
         else:
             try:
-                with wf_path.open() as f:
+                with wf_path.open(encoding="utf-8-sig") as f:
                     workflow = unwrap_workflow(json.load(f))
                 from check_deps import check_deps
                 workflow_check = check_deps(workflow, host=args.host, api_key=api_key)

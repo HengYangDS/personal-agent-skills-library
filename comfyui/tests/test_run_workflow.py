@@ -2,10 +2,7 @@
 
 from __future__ import annotations
 
-import copy
-import json
 
-import pytest
 
 from extract_schema import extract_schema
 from run_workflow import (
@@ -19,21 +16,21 @@ from run_workflow import (
 class TestParseInputImageArg:
     def test_with_name(self, tmp_path):
         f = tmp_path / "x.png"
-        f.write_text("x")
+        f.write_text("x", encoding="utf-8")
         n, p = parse_input_image_arg(f"image={f}")
         assert n == "image"
         assert p == f
 
     def test_without_name_defaults(self, tmp_path):
         f = tmp_path / "x.png"
-        f.write_text("x")
-        n, p = parse_input_image_arg(str(f))
+        f.write_text("x", encoding="utf-8")
+        n, _p = parse_input_image_arg(str(f))
         assert n == "image"
 
     def test_custom_name(self, tmp_path):
         f = tmp_path / "x.png"
-        f.write_text("x")
-        n, p = parse_input_image_arg(f"mask_image={f}")
+        f.write_text("x", encoding="utf-8")
+        n, _p = parse_input_image_arg(f"mask_image={f}")
         assert n == "mask_image"
 
 
@@ -65,7 +62,7 @@ class TestInjectParams:
     def test_randomize_seed_when_unset(self, sd15_workflow):
         schema = extract_schema(sd15_workflow)
         original = sd15_workflow["3"]["inputs"]["seed"]
-        wf, warnings = inject_params(sd15_workflow, schema, {}, randomize_seed_if_unset=True)
+        wf, _warnings = inject_params(sd15_workflow, schema, {}, randomize_seed_if_unset=True)
         assert wf["3"]["inputs"]["seed"] != original
         assert isinstance(wf["3"]["inputs"]["seed"], int)
 

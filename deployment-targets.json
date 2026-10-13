@@ -1083,10 +1083,10 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/creative/comfyui",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/comfyui",
+        "branch": "main"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4047,10 +4047,10 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/popular-web-designs",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/popular-web-designs",
+        "branch": "main"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4461,10 +4461,10 @@
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/research/research-paper-writing",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/research-paper-writing",
+        "branch": "main"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -7176,7 +7176,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Current original Manager: 285 package IDs, 246 Git bindings, 37 imports and two separately owned local sources; 723 explicit deployment pairs and the separately qualified 748 literal consumer links. Current immediate-root enumeration preserves 751 links, including three native/foreign extras. All 131 human-imported packages retain zero deployment/preset choices; 94 now have qualified complete maintained sources/notices. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
+  "count_boundary": "Current original Manager: 285 package IDs, 249 Git bindings, 34 imports and two separately owned local sources; 723 explicit deployment pairs and the separately qualified 748 literal consumer links. Current immediate-root enumeration preserves 751 links, including three native/foreign extras. All 131 human-imported packages retain zero deployment/preset choices; 97 now have qualified complete maintained sources/notices. Import/local state is not authorship; recovery metadata is not runtime or all-Agent acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -7194,12 +7194,12 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "0d1bd060aaa137717f4799219500a4b3d4012c9d",
+    "source_snapshot_commit": "54fecc7292bef19f5a2d73d99ecf326d304e709f",
     "library_snapshot_before_this_map": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
     "local_source_packages": 2,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 246,
+    "git_source_packages": 249,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",

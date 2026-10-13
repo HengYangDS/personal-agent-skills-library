@@ -53,7 +53,7 @@ class TestCloudEndpointsLive:
         url = resolve_url("https://cloud.comfy.org", "/object_info")
         r = http_get(url, headers={"X-API-Key": cloud_key})
         # Should be either 200 (paid) or 403 (free) — not 404 / 500
-        assert r.status in (200, 403)
+        assert r.status in {200, 403}
         if r.status == 403:
             # Body should mention the limitation
             assert "free tier" in r.text().lower() or "subscription" in r.text().lower()
@@ -85,7 +85,7 @@ class TestCloudCheckDepsLive:
 class TestHealthCheckLive:
     def test_health_check_passes(self, cloud_key, capsys):
         from health_check import main as health_main
-        rc = health_main(["--host", "https://cloud.comfy.org", "--api-key", cloud_key])
+        health_main(["--host", "https://cloud.comfy.org", "--api-key", cloud_key])
         captured = capsys.readouterr()
         # Should produce JSON
         import json
