@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/vercel/ai.git",
-    "subpath": "skills/use-ai-sdk",
-    "branch": "ai@7.0.128"
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/ai-sdk",
+    "branch": "skills-source-ai-sdk-7.0.128-notices-2026-10-13"
   }
 }

@@ -112,11 +112,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/vercel/ai.git",
-        "subpath": "skills/use-ai-sdk",
-        "branch": "ai@7.0.128",
-        "selected_revision": "92e2a4b31bd7982e960c142de1081be3e112cea7",
-        "selected_revision_evidence": "provenance/native-stable-currency-20261006.json#native_stable_20261007_direct_source_increment"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ai-sdk",
+        "branch": "skills-source-ai-sdk-7.0.128-notices-2026-10-13",
+        "selected_revision": "0d1bd060aaa137717f4799219500a4b3d4012c9d"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; no content/source/selection change by this goal",
@@ -129,7 +128,34 @@
           }
         },
         "full_upstream_andruntimeacceptance": "not expanded by this record-only inventory"
-      }
+      },
+      "notice_maintenance": {
+        "publisher_source_preimage": {
+          "type": "git",
+          "ref": "https://github.com/vercel/ai.git",
+          "subpath": "skills/use-ai-sdk",
+          "branch": "ai@7.0.128",
+          "selected_revision": "92e2a4b31bd7982e960c142de1081be3e112cea7",
+          "selected_revision_evidence": "provenance/native-stable-currency-20261006.json#native_stable_20261007_direct_source_increment"
+        },
+        "complete_source_receipt": "provenance/skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json",
+        "complete_original_content_unchanged": true,
+        "consumer_choices_unchanged": true
+      },
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Vercel",
+          "sha256": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529",
+          "bytes": 552,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Apache-2.0",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
@@ -2234,12 +2260,32 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/freestylefly/awesome-gpt-image-2",
-        "subpath": "agents/skills/gpt-image-2-style-library",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/gpt-image-2-style-library",
         "branch": null,
-        "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4"
+        "selected_revision": "0d1bd060aaa137717f4799219500a4b3d4012c9d"
       },
-      "distribution_notice": {
+      "notice_maintenance": {
+        "publisher_source_preimage": {
+          "type": "git",
+          "ref": "https://github.com/freestylefly/awesome-gpt-image-2",
+          "subpath": "agents/skills/gpt-image-2-style-library",
+          "branch": null,
+          "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4"
+        },
+        "complete_source_receipt": "provenance/skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json",
+        "complete_original_content_unchanged": true,
+        "consumer_choices_unchanged": true
+      },
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.freestylefly",
+          "sha256": "27a75c48bac29eb78f43c19f75c4e175974c8f1046d848d5562eae1ead2f1176",
+          "bytes": 1069,
+          "mode": "0644"
+        }
+      ],
+      "historical_distribution_notice_before_current_repair": {
         "relative_path": "LICENSE",
         "publisher": "https://github.com/freestylefly/awesome-gpt-image-2",
         "selected_revision": "b93c18ad45397c828fcc39a1ed347830433b3de4",
@@ -7148,7 +7194,7 @@
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
     "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
-    "source_snapshot_commit": "7831ca96cd098f378a743cf0e9534f678e9e379a",
+    "source_snapshot_commit": "0d1bd060aaa137717f4799219500a4b3d4012c9d",
     "library_snapshot_before_this_map": "83fa8b14e1f477f751618e01fe7daa3204d3fefa",
     "local_source_packages": 2,
     "versioned_local_source_packages": 0,
@@ -9644,7 +9690,7 @@
       "destination_contract": "Resolve installed asset/configuration/Agent-state roots from destination HOME; native PI_CODING_AGENT_DIR alone does not isolate all configuration-root runtime. Preserve exact selected packages and original manual-only/denied choices. Offline fixture model is not a restored daily model/account.",
       "configured_task_andrunning_session_accepted": false
     },
-    "source_snapshot_update_reason": "Three unchanged stable publisher MLOps/finance distributions and portable original notices; observed native distribution revision is not a user pin.",
+    "source_snapshot_update_reason": "Two exact notice-only direct-publisher distributions; preserve AI SDK original ai@7.0.128 content under a signed immutable notice-distribution ref. Hallmark stays direct upstream; no consumer selection changes.",
     "native_caller_preflight_reference_2026_10_04": {
       "at_utc": "2026-10-04T07:01:18.236872+00:00",
       "same_native_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
@@ -9709,7 +9755,7 @@
     },
     "external_complete_local_source_packages": 2,
     "external_complete_local_restore": "Resolve destination HOME, the source_HOME_relative_path and native source owner separately from credentials. Verify complete archive, package paths, all bytes/modes/notices before original same-ID local binding. The versioned runtime-content source pin remains unchanged; these two complete package commitments belong to the linked native adoption receipt.",
-    "versioned_Git_distribution_packages": 220,
+    "versioned_Git_distribution_packages": 222,
     "versioned_Git_distribution_restore": "Resolve original native Manager and exact recorded existing authenticated Git URL/subpath. Preserve IDs, all explicit choices, recorded selected revisions and independent publisher lineage. Rehearse no-force content-identical native source binding and local same-ID rollback before effectful update. Native Git equality against this complete maintained distribution does not prove upstream author currency or natural triggering.",
     "current_native_Git_distribution_evidence": "provenance/skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json; reuse unchanged earlier source/notice/native rollback receipts.",
     "current_remotion_publisher_update": {
