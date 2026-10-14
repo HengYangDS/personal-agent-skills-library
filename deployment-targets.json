@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-14T02:07:50.361764+00:00",
+  "captured_at_utc": "2026-10-14T08:22:05.344099+00:00",
   "library_head_before_snapshot": "e404fa47b5d4e80baba3020f2bcbb2f7831f50f1",
   "skills": [
     {
@@ -797,10 +797,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
         "subpath": "skills/canvas-design",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "branch": "main",
+        "observed_revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
       },
       "physical_name": "canvas-design",
       "preset_ids": [],
