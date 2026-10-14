@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/security-ownership-map",
-    "branch": null
+    "ref": "https://github.com/openai/skills.git",
+    "subpath": "skills/.curated/security-ownership-map",
+    "branch": "main"
   }
 }
