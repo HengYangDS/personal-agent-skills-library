@@ -5951,10 +5951,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
         "subpath": "skills/writing-clearly-and-concisely",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "branch": "main",
+        "observed_revision": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e"
       },
       "physical_name": "writing-clearly-and-concisely",
       "preset_ids": [],

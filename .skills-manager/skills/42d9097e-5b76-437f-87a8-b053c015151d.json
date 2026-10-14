@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
     "subpath": "skills/writing-clearly-and-concisely",
-    "branch": null
+    "branch": "main"
   }
 }
