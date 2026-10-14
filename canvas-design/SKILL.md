@@ -4,12 +4,6 @@ description: Create beautiful visual art in .png and .pdf documents using design
 license: Complete terms in LICENSE.txt
 ---
 
-## Host scope and truthful design boundary
-
-Use this package for an explicitly requested artwork, poster or static visual. For architecture, workflows, data lineage or evidence graphics, preserve the authoritative entities and relationships and use `mermaid-design-review`, Archify or the existing native visualization route; artistic freedom cannot change factual topology. Apply the user's language and visual brief before the artistic defaults below.
-
-The craftsmanship and imagined reviewer prompts below express a quality target, not a factual claim about time spent, expertise or words the user actually said. Do not invent evidence, user quotes, measurements or endorsements in the artwork or delivery. Reuse bundled licensed fonts or a verified installed font; do not download another font unnecessarily. Keep an editable source, inspect the final rendered PNG/PDF at the target size and revise only observed defects. Respect quiet execution, exact output ownership and original font licenses; never open or focus the user's foreground as an automatic step.
-
 These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.
 
 Complete this in two steps:
