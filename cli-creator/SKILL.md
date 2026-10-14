@@ -67,8 +67,6 @@ Do not expose only a generic `request` command. Give Codex high-level verbs for 
 
 Document the JSON policy in the CLI README or equivalent: API pass-through versus CLI envelope, success shape, error shape, and one example for each command family. Under `--json`, errors must be machine-readable and must not contain credentials.
 
-Before accepting fixture or API records, validate the fields each command depends on, unique stable IDs, cross-resource references, and parseable values used for ordering. Reject inconsistent data with a stable machine-readable error under `--json`; do not present partial results as valid.
-
 ## Auth and Config
 
 Support the boring paths first, in this precedence order:
@@ -91,7 +89,7 @@ Use screenshots to infer workflow, UI vocabulary, fields, and confirmation point
 2. Sketch the command list in chat. Keep names short and shell-friendly.
 3. Scaffold the CLI with a README or equivalent repo-facing instructions.
 4. Implement `doctor`, discovery, resolve, read commands, one narrow draft or dry-run write path if requested, and the raw escape hatch.
-5. Before installing on PATH, identify the exact target and current installation owner, preview the changes, and obtain authorization for that host write. Until then, keep the CLI project-local and demonstrate it by absolute path or a temporary PATH entry.
+5. Install the CLI on PATH so `tool-name ...` works outside the source folder.
 6. Smoke test from another repo or `/tmp`, not only with `cargo run` or package-manager wrappers. Run `command -v <tool-name>`, `<tool-name> --help`, and `<tool-name> --json doctor`.
 7. Run format, typecheck/build, unit tests for request builders, pagination/request-body builders, no-auth `doctor`, help output, and at least one fixture, dry-run, or live read-only API call.
 
@@ -145,7 +143,7 @@ Add a `Makefile` target such as `make install-local` that installs the command o
 
 ## Companion Skill
 
-Create or update a companion skill only when the user requests it or repeated use demonstrates a concrete discovery or ordering need. A CLI request alone does not authorize writing to `$CODEX_HOME/skills`. When a companion skill is justified, use `$skill-creator` if available and determine its exact target and owner before writing; use `$CODEX_HOME/skills/<tool-name>/SKILL.md` only when the user has authorized a personal skill rather than a repo-local `.codex/skills/...` path or another skill repo.
+After the CLI works, create or update a small skill for it. Use `$skill-creator` when it is available. Use `$CODEX_HOME/skills/<tool-name>/SKILL.md` for a personal companion skill unless the user names a repo-local `.codex/skills/...` path or another skill repo.
 
 Write the companion skill in the order a future Codex thread should use the CLI, not as a tour of every feature. Explain:
 
