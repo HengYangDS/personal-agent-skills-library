@@ -10,8 +10,6 @@ license: Complete terms in LICENSE.txt
 
 Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks.
 
-**Codex host adaptation:** Use the configured read-only research route for external specifications and SDK documentation. Do not install tools, configure credentials, authenticate, or contact external services merely to use this Skill. Use the project-pinned runtime. The bundled Claude/Anthropic evaluation script and its dependency list remain publisher reference material, not this host's default evaluator. For acceptance, exercise the actual MCP client and tool loop under the user's authorized scope.
-
 ---
 
 # Process
@@ -60,17 +58,17 @@ Key pages to review:
 - **MCP Best Practices**: [📋 View Best Practices](./reference/mcp_best_practices.md) - Core guidelines
 
 **For TypeScript (recommended):**
-- **TypeScript SDK**: Read `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/main/README.md` through the configured read-only research route, preferably at a pinned revision
+- **TypeScript SDK**: Use WebFetch to load `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/main/README.md`
 - [⚡ TypeScript Guide](./reference/node_mcp_server.md) - TypeScript patterns and examples
 
 **For Python:**
-- **Python SDK**: Read `https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md` through the configured read-only research route, preferably at a pinned revision
+- **Python SDK**: Use WebFetch to load `https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md`
 - [🐍 Python Guide](./reference/python_mcp_server.md) - Python patterns and examples
 
 #### 1.4 Plan Your Implementation
 
 **Understand the API:**
-Review the service's API documentation to identify key endpoints, authentication requirements, and data models. Use the configured read-only research route as needed; do not treat browser login as MCP/API authorization.
+Review the service's API documentation to identify key endpoints, authentication requirements, and data models. Use web search and WebFetch as needed.
 
 **Tool Selection:**
 Prioritize comprehensive API coverage. List endpoints to implement, starting with the most common operations.
@@ -140,10 +138,10 @@ Review for:
 
 **TypeScript:**
 - Run `npm run build` to verify compilation
-- Test with an already installed, pinned MCP Inspector or the project's MCP client SDK. Do not let `npx` install a tool implicitly.
+- Test with MCP Inspector: `npx @modelcontextprotocol/inspector`
 
 **Python:**
-- Verify syntax with the project-pinned Python 3.12 runtime and its `-m py_compile` module.
+- Verify syntax: `python -m py_compile your_server.py`
 - Test with MCP Inspector
 
 See language-specific guides for detailed testing approaches and quality checklists.
@@ -154,7 +152,7 @@ See language-specific guides for detailed testing approaches and quality checkli
 
 After implementing your MCP server, create comprehensive evaluations to test its effectiveness.
 
-**Read [✅ Evaluation Guide](./reference/evaluation.md) for question-design guidance. Its Claude-specific executable workflow is not the default Codex evaluator; verify through the actual client and tool loop instead.**
+**Load [✅ Evaluation Guide](./reference/evaluation.md) for complete evaluation guidelines.**
 
 #### 4.1 Understand Evaluation Purpose
 

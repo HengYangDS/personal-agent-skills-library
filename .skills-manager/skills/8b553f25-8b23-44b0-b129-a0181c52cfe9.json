@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
     "subpath": "skills/mcp-builder",
-    "branch": null
+    "branch": "main"
   }
 }
