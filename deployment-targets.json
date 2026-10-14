@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-13T07:33:40.784342+00:00",
-  "library_head_before_snapshot": "fd98766d6385743a5820f559de5477d1fe73b250",
+  "captured_at_utc": "2026-10-14T02:07:50.361764+00:00",
+  "library_head_before_snapshot": "e404fa47b5d4e80baba3020f2bcbb2f7831f50f1",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -17,7 +17,10 @@
         "subpath": "skills/accessibility-audit",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "accessibility-audit",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
@@ -33,6 +36,36 @@
         "subpath": "skills/agent-handoff-packet",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+      },
+      "physical_name": "agent-handoff-packet",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
+      "id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
+      "name": "agent-merge-conflict-arbiter",
+      "physical_name": "merge-reconciler",
+      "agents": [
+        "hermes"
+      ],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/autonomous-ai-agents/merge-reconciler",
+        "physical_package": "merge-reconciler",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 7629,
+        "entry_sha256": "f8b1a0cf2392a1da0d3890e1ebc6429b1edb83a8f076e104b8f7c8cb7465d1be",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
       }
     },
     {
@@ -54,7 +87,10 @@
         "subpath": "skills/agent-reach",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "agent-reach",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "f4fb5de7-f396-4974-8526-0c69ccc9f111",
@@ -68,7 +104,10 @@
         "subpath": "skills/agent-swarm",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "agent-swarm",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "6267bfcd-752c-40f8-8852-ad9c4dd076dd",
@@ -84,22 +123,10 @@
         "subpath": "skills/agent-workstation-status",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
-    },
-    {
-      "id": "6c08443e-9cf8-4624-84ec-4c3c095dc573",
-      "name": "agentic-mac-workbench",
-      "physical_name": "agentic-mac-workbench",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/agentic-mac-workbench",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "physical_name": "agent-workstation-status",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
@@ -155,7 +182,10 @@
           "bytes": 11358,
           "mode": "0644"
         }
-      ]
+      ],
+      "physical_name": "ai-sdk",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
@@ -188,7 +218,10 @@
         "subpath": "skills/analysis-memo-writer",
         "branch": null,
         "selected_revision": "c821791c59a81e840ef731c923f2d13c59779938"
-      }
+      },
+      "physical_name": "analysis-memo-writer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
@@ -218,7 +251,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "animate",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "366d4046-b986-4fec-8bb2-bbc1871ce25b",
@@ -248,7 +284,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "animate-expo",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "7d80cd7b-0e68-4d6c-9c67-7221f7b7c965",
@@ -278,7 +317,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "animation-vocabulary",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
@@ -294,7 +336,10 @@
         "branch": "main",
         "selected_revision": "38bd4911ec05682b540c1c124dc7396a83dee3bd",
         "selected_revision_evidence": "provenance/answer-me-with-html/lineage.json"
-      }
+      },
+      "physical_name": "answer-me-with-html",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5fbca808-7b15-4320-aa40-b93ca4530bf0",
@@ -324,7 +369,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "api-and-interface-design",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
@@ -340,7 +388,10 @@
         "subpath": "skills/api-contract-tester",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "api-contract-tester",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "44e1ad84-764c-410f-8e61-a701657be9fb",
@@ -356,7 +407,10 @@
         "subpath": "skills/api-stitcher",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "api-stitcher",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "6c653449-4a8f-46d4-a0f9-b41b5b3de3db",
@@ -386,7 +440,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "apple-design",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "65f48988-1450-4c2f-89ef-13cfb4b780bf",
@@ -437,11 +494,14 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/tt-a1i/archify/tree/v3.0.1/archify",
+        "ref": "https://github.com/tt-a1i/archify/tree/v3.1.0/archify",
         "subpath": "archify",
-        "branch": "v3.0.1",
-        "selected_revision": "2ab3cae7ac2c2a55d7386ca789d03c4fcd31816c"
-      }
+        "branch": "v3.1.0",
+        "historical_selected_revision": "2ab3cae7ac2c2a55d7386ca789d03c4fcd31816c"
+      },
+      "physical_name": "archify",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
@@ -539,7 +599,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "ask-sonner",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "17e0d186-f7f9-4bcf-a3ad-64e12a014542",
@@ -573,7 +636,10 @@
         "subpath": "skills/automation-governance",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "automation-governance",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "0f24bea5-e6f1-454f-bb0a-b279d96cdef6",
@@ -633,7 +699,10 @@
         "subpath": null,
         "branch": "v0.4.0",
         "selected_revision": "cdea5340f9710d71c9375e1ca99910c6f59c9704"
-      }
+      },
+      "physical_name": "birdview",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
@@ -713,7 +782,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "browser-testing-with-devtools",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "153a9309-4937-4884-8eba-80258d63a4a8",
@@ -729,7 +801,10 @@
         "subpath": "skills/canvas-design",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "canvas-design",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
@@ -745,7 +820,10 @@
         "subpath": "skills/capability-admission",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "capability-admission",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
@@ -761,7 +839,10 @@
         "subpath": "skills/changelog-miner",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "changelog-miner",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "fc8caecf-682a-48ba-934a-9934d163c081",
@@ -791,7 +872,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "ci-cd-and-automation",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "7be67091-3f9b-4946-a937-2755087a6d7a",
@@ -807,7 +891,10 @@
         "subpath": "skills/ci-fixer",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "ci-fixer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "21f1ba62-1eef-43c0-878e-9730b9550801",
@@ -869,7 +956,10 @@
           "recovery": "Resolve destination HOME and the existing native source owner or qualified archive, verify complete package bytes/modes/notices, then original same-ID local-source binding without sync. Preserve explicit selected consumers.",
           "boundary": "Publisher content with local adaptation/update commitment; not original local authorship or all-Agent runtime acceptance."
         }
-      }
+      },
+      "physical_name": "cli-anything",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
@@ -883,7 +973,10 @@
         "subpath": "skills/cli-creator",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "cli-creator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
@@ -911,7 +1004,10 @@
           "recovery": "Resolve destination HOME and the existing native source owner or qualified archive, verify complete package bytes/modes/notices, then original same-ID local-source binding without sync. Preserve explicit selected consumers.",
           "boundary": "Publisher content with local adaptation/update commitment; not original local authorship or all-Agent runtime acceptance."
         }
-      }
+      },
+      "physical_name": "cli-hub-meta-skill",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "642afde8-a8f8-414f-9b49-0e2a23c3c9fa",
@@ -943,7 +1039,10 @@
         "subpath": "skills/code-review",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "code-review",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c93d5026-175a-4371-88e6-9721ad2968a7",
@@ -973,7 +1072,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "code-review-and-quality",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
@@ -1003,7 +1105,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "code-simplification",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
@@ -1032,7 +1137,10 @@
         "subpath": "skills/codebase-design",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "codebase-design",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "f624fd12-47ce-49e4-9806-134b479c430f",
@@ -1161,7 +1269,10 @@
         "subpath": "skills/config-doctor",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "config-doctor",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "bd3991db-6fd3-4831-b1b7-d9175a61e327",
@@ -1191,7 +1302,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "constraint-driven-development",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3580596c-84bd-46a0-a7e4-23d16e5fa500",
@@ -1221,7 +1335,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "context-engineering",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
@@ -1237,7 +1354,10 @@
         "subpath": "skills/context-pack",
         "branch": null,
         "selected_revision": "94d0e02c2f30e91428dcca3ee543ed167dbf446a"
-      }
+      },
+      "physical_name": "context-pack",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
@@ -1251,6 +1371,36 @@
         "subpath": "skills/convergence-engine",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+      },
+      "physical_name": "convergence-engine",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
+      "id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+      "name": "creative-ideation",
+      "physical_name": "ideation",
+      "agents": [
+        "hermes"
+      ],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
+        "subpath": null,
+        "branch": null
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/creative-ideation",
+      "native_target_recovery": {
+        "agent": "hermes",
+        "path_relative_to_HOME": ".hermes/skills/creative/creative-ideation",
+        "physical_package": "ideation",
+        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "entry_bytes": 10434,
+        "entry_sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c",
+        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
       }
     },
     {
@@ -1410,7 +1560,10 @@
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1155-original-Claude-native-debug/foreign-original-cua-driver-source-delta-fullblob-qualification.json",
         "runtime_GUI_acceptance": false,
         "preserved_historical_observation": "native_owner_observation retains its exact dated2026-10-02 scope."
-      }
+      },
+      "physical_name": "cua-driver",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5409f299-676f-40d7-a803-b8abf036e44b",
@@ -1426,7 +1579,10 @@
         "subpath": "skills/data-cleaner",
         "branch": null,
         "selected_revision": "45bbf5fca10d4bb197e081f38e2a4c7ec931775f"
-      }
+      },
+      "physical_name": "data-cleaner",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
@@ -1442,7 +1598,10 @@
         "subpath": "skills/data-lineage",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "data-lineage",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
@@ -1472,7 +1631,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "debugging-and-error-recovery",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5cf4526d-f377-4d0c-9759-438c19276cc2",
@@ -1488,7 +1650,10 @@
         "subpath": "skills/decision-log",
         "branch": null,
         "selected_revision": "0868acc21eba911387d5c5faf982096ac264b6ce"
-      }
+      },
+      "physical_name": "decision-log",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8",
@@ -1502,7 +1667,10 @@
         "subpath": "skills/.curated/define-goal",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "define-goal",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
@@ -1518,7 +1686,10 @@
         "subpath": "skills/dependency-guard",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "dependency-guard",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
@@ -1548,7 +1719,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "deprecation-and-migration",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c55393c1-e3ee-4a84-bb07-13d620db94d5",
@@ -1581,6 +1755,27 @@
         "subpath": "skills/design-sync",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+      },
+      "physical_name": "design-sync",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
+      "id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+      "name": "diagram-design",
+      "physical_name": "diagram-design",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "skillssh",
+        "ref": "cathrynlavery/diagram-design/diagram-design",
+        "subpath": "skills/diagram-design",
+        "branch": null
       }
     },
     {
@@ -1597,7 +1792,10 @@
         "subpath": "skills/docs-whisperer",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "docs-whisperer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "dd2d40ea-6f93-418e-b7a6-d604146958bb",
@@ -1644,7 +1842,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "documentation-and-adrs",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
@@ -1681,33 +1882,6 @@
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
-      "id": "0427731b-8feb-4f42-aeab-8e193b4a1c68",
-      "name": "domain-modeling",
-      "physical_name": "domain-modeling-2",
-      "agents": [
-        "gitlab_duo"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling-2",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.gitlab/duo/skills/domain-modeling",
-      "native_target_recovery": {
-        "agent": "gitlab_duo",
-        "path_relative_to_HOME": ".gitlab/duo/skills/domain-modeling",
-        "physical_package": "domain-modeling-2",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 3331,
-        "entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
-    },
-    {
       "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
       "name": "domain-modeling",
       "agents": [
@@ -1734,7 +1908,10 @@
         "subpath": "skills/domain-modeling",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "domain-modeling",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
@@ -1764,7 +1941,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "doubt-driven-development",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
@@ -1829,22 +2009,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
-    },
-    {
-      "id": "22c06692-578a-4dd8-ab3f-2697232dc687",
-      "name": "ethos-assessment",
-      "physical_name": "ethos-assessment",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/ethos-assessment",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "physical_name": "emil-design-eng",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8fb1fc76-dcc0-4315-ba95-c9f8d658ade8",
@@ -1877,7 +2045,10 @@
         "subpath": "skills/evidence-auditor",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "evidence-auditor",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3dc89633-6093-4477-aecd-ee1f8b3a316f",
@@ -1924,34 +2095,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
-    },
-    {
-      "id": "b6108049-a47f-46d6-8c80-6d62d9483e62",
-      "name": "find-nearby",
-      "physical_name": "find-nearby",
-      "agents": [
-        "hermes"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/find-nearby",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.hermes/skills/leisure/find-nearby",
-      "native_target_recovery": {
-        "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/leisure/find-nearby",
-        "physical_package": "find-nearby",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 3088,
-        "entry_sha256": "392c0c6880331527f079f535e8d9e2aa4238b8859c50c17659156af02e290411",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
+      "physical_name": "find-animation-opportunities",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c8187960-7577-494e-b4b8-58902ae67968",
@@ -1980,7 +2127,10 @@
         "subpath": "skills/find-skills",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "find-skills",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
@@ -2027,7 +2177,10 @@
         "subpath": "skills/framework-designer",
         "branch": null,
         "selected_revision": "0e8859fb4904c186c8e6fc886f9020607902da70"
-      }
+      },
+      "physical_name": "framework-designer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
@@ -2057,7 +2210,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "frontend-ui-engineering",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "84d7248a-86b7-450e-bcb3-5a06cd5a931f",
@@ -2089,7 +2245,10 @@
         "subpath": "skills/gh-address-comments",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "gh-address-comments",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0",
@@ -2136,7 +2295,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "git-workflow-and-versioning",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
@@ -2339,7 +2501,10 @@
         "bytes": 1069,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "gpt-image-2-style-library",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "adeb28c1-fa35-491f-aac6-03ca73e95e21",
@@ -2360,7 +2525,10 @@
         "subpath": "skills/grill-me",
         "branch": null,
         "selected_revision": "af0289bc801338784e2f7b04ed81f0761c13c724"
-      }
+      },
+      "physical_name": "grill-me",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
@@ -2441,7 +2609,10 @@
         "bytes": 1078,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "hallmark",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "92fee560-39ed-4eea-9d65-113d5a65fa27",
@@ -2517,64 +2688,21 @@
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
     },
     {
-      "id": "0a434839-a77e-4efc-882c-fa8f2b555159",
-      "name": "hermes-config-optimizations-offline",
-      "physical_name": "hermes-config-optimizations-offline",
+      "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+      "name": "hf-cli",
+      "physical_name": "huggingface-hub",
       "agents": [],
       "preset_ids": [],
       "tags": [],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-config-optimizations-offline",
-        "subpath": null,
-        "branch": null
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/huggingface-hub",
+        "branch": null,
+        "selected_revision": "81c0c2007150de039928b9f4114181d6368249ba"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "505546db-49a7-4380-bcc5-90f602b6b8c8",
-      "name": "hermes-frontend",
-      "physical_name": "hermes-frontend",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "80773074-108c-453a-9f02-17f8f1374595",
-      "name": "hermes-frontend-setup",
-      "physical_name": "hermes-frontend-setup",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend-setup",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "1fb91589-313e-4c28-bfae-b92551bd4056",
-      "name": "hermes-setup-fix",
-      "physical_name": "hermes-setup-fix",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.hermes/skills/.archive/hermes-setup-fix",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved."
     },
     {
       "id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
@@ -2617,28 +2745,36 @@
       "source": {
         "type": "local",
         "package": "@vectorize-io/hindsight-coding-agents",
-        "version": "0.8.0",
+        "version": "0.8.1",
         "package_subpath": "skill",
-        "dist_integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==",
-        "entry_sha256": "32416c84c1055690ce85925882d9072378b543e56e72f9e0f6eb77d411a3619b"
-      }
+        "entry_sha256": "30d04263f840c03f6ad90293255165bac108db662754488343717ccb800580f5",
+        "ref": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents/skill",
+        "subpath": null,
+        "branch": null,
+        "historical_dist_integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow=="
+      },
+      "physical_name": "hindsight-coding-agent",
+      "preset_ids": [],
+      "tags": []
     },
     {
-      "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
-      "name": "hf-cli",
-      "physical_name": "huggingface-hub",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
+      "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+      "name": "humanizer",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/huggingface-hub",
-        "branch": null,
-        "selected_revision": "81c0c2007150de039928b9f4114181d6368249ba"
+        "ref": "https://github.com/blader/humanizer.git",
+        "subpath": null,
+        "branch": "v3.1.0",
+        "selected_revision": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved."
+      "physical_name": "humanizer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64",
@@ -2658,22 +2794,6 @@
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
-      "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
-      "name": "humanizer",
-      "agents": [
-        "claude_code",
-        "codex",
-        "hermes"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/blader/humanizer.git",
-        "subpath": null,
-        "branch": "v3.1.0",
-        "selected_revision": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8"
-      }
-    },
-    {
       "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
       "name": "humanizer-zh",
       "agents": [
@@ -2687,7 +2807,10 @@
         "subpath": null,
         "branch": null,
         "selected_revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930"
-      }
+      },
+      "physical_name": "humanizer-zh",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
@@ -2718,7 +2841,10 @@
       },
       "consumer_policy_recovery": {
         "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
-      }
+      },
+      "physical_name": "i-have-adhd",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
@@ -2748,34 +2874,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
-    },
-    {
-      "id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
-      "name": "ideation",
-      "physical_name": "ideation",
-      "agents": [
-        "hermes"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/creative-ideation",
-      "native_target_recovery": {
-        "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/creative/creative-ideation",
-        "physical_package": "ideation",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 6270,
-        "entry_sha256": "9eaa91b9cce5295b02750ac146fa8ffb46effab769789e926d522bccf7b072f6",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
+      "physical_name": "idea-refine",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
@@ -2822,7 +2924,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "improve-animations",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ab975519-debc-4602-8db5-2a124d4630c6",
@@ -2837,7 +2942,10 @@
         "subpath": "skills/improve-codebase-architecture",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "improve-codebase-architecture",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
@@ -2853,7 +2961,10 @@
         "subpath": "skills/improve-skill",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "improve-skill",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
@@ -2869,7 +2980,10 @@
         "subpath": "skills/incident-runbook",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "incident-runbook",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
@@ -2899,7 +3013,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "incremental-implementation",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2c55649e-e8f5-469d-a0c9-0aff32dda846",
@@ -2932,7 +3049,10 @@
         "subpath": "skills/internal-comms",
         "branch": "main",
         "selected_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
-      }
+      },
+      "physical_name": "internal-comms",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "a982f30d-38bd-4473-8d46-797c36cc3320",
@@ -2962,7 +3082,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "interview-me",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "618fcf8b-5ff3-4860-9e42-51542da59f4d",
@@ -2978,7 +3101,10 @@
         "subpath": "skills/issue-gardener",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "issue-gardener",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c8bb26db-8615-4863-9262-0afc3a9f76ee",
@@ -3017,7 +3143,10 @@
         "subpath": "skills/.curated/jupyter-notebook",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "jupyter-notebook",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
@@ -3031,7 +3160,10 @@
         "subpath": "skills/knowledge-base",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "knowledge-base",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
@@ -3047,34 +3179,10 @@
         "subpath": "skills/knowledge-distillation-writer",
         "branch": null,
         "selected_revision": "dda9270350264d28768fac87b89fbe14bc7e6f74"
-      }
-    },
-    {
-      "id": "ce2f5c51-5a21-448b-92f4-38426e03a3f1",
-      "name": "linear",
-      "physical_name": "linear",
-      "agents": [
-        "hermes"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/linear",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/linear",
-      "native_target_recovery": {
-        "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/productivity/linear",
-        "physical_package": "linear",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 11324,
-        "entry_sha256": "1ba229c589fea08632cd49be33fae72137bcc372050ff2bd7f7166977d959192",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
+      "physical_name": "knowledge-distillation-writer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "b6a81934-5cec-41b1-a317-962feea5fd1b",
@@ -3151,7 +3259,10 @@
         "subpath": "skills/local-provenance-index",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "local-provenance-index",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
@@ -3165,7 +3276,10 @@
         "subpath": null,
         "branch": "v0.2.0",
         "selected_revision": "f0351844eb43c2f211fd87a80d4d0d5e742a7b9c"
-      }
+      },
+      "physical_name": "mac-computer-use",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
@@ -3179,7 +3293,10 @@
         "subpath": "skills/manage-skills",
         "branch": "v1.40.3",
         "selected_revision": "def946d78ef4c739b0ba429e38ac509b8660ec34"
-      }
+      },
+      "physical_name": "manage-skills",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
@@ -3193,7 +3310,10 @@
         "subpath": "skills/managing-youtrack/skills/managing-youtrack",
         "branch": "main",
         "selected_revision": "9555ee4b8c0bef56911d19b32507b92202f098b2"
-      }
+      },
+      "physical_name": "managing-youtrack",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
@@ -3226,7 +3346,10 @@
         "subpath": "skills/manual-csv-lane",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "manual-csv-lane",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c1c316a3-5296-4427-a744-609babc5ad3d",
@@ -3259,7 +3382,10 @@
         "subpath": "skills/market-data-contract-test",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "market-data-contract-test",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "fabb25ea-b874-42be-9799-552fdada36d6",
@@ -3273,7 +3399,10 @@
         "subpath": "skills/marketplace-inventory-router",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "marketplace-inventory-router",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
@@ -3289,7 +3418,10 @@
         "subpath": "skills/mcp-builder",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "mcp-builder",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ac38c245-474f-4672-b11d-8190e623ab8a",
@@ -3339,7 +3471,10 @@
         "subpath": "skills/meeting-doc-writer",
         "branch": null,
         "selected_revision": "67da8d7ca6c7d202bdbf0a70d03f60e6c24d3734"
-      }
+      },
+      "physical_name": "meeting-doc-writer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1b599790-7325-42fa-9054-ac2be8b0057a",
@@ -3353,34 +3488,10 @@
         "subpath": "skills/memory-curator",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
-    },
-    {
-      "id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
-      "name": "merge-reconciler",
-      "physical_name": "merge-reconciler",
-      "agents": [
-        "hermes"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
-        "subpath": null,
-        "branch": null
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
-      "native_target_recovery": {
-        "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/autonomous-ai-agents/merge-reconciler",
-        "physical_package": "merge-reconciler",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 7606,
-        "entry_sha256": "24ffd1be973b0e884876fe0db9f49783fffe6a2337a4e74a83cdd895cb6fce23",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
+      "physical_name": "memory-curator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
@@ -3395,7 +3506,10 @@
         "subpath": "skills/mermaid-design-review",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "mermaid-design-review",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "a179dfbe-902e-4e66-b5ec-761caa198855",
@@ -3409,7 +3523,10 @@
         "subpath": "skills/migrate-to-codex",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "migrate-to-codex",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
@@ -3425,7 +3542,10 @@
         "subpath": "skills/migration-buddy",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "migration-buddy",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "7c6d6fce-8b0c-4e02-bf82-88646367bc38",
@@ -3472,7 +3592,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "mobile-native",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "78120178-0515-4d74-a8ec-095bbd070f61",
@@ -3566,7 +3689,10 @@
         "subpath": "skills/nightly-runner",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "nightly-runner",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5dd0c2ea-bbbc-461d-b60f-5371141a4422",
@@ -3611,7 +3737,10 @@
         "subpath": "skills/.curated/notion-knowledge-capture",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "notion-knowledge-capture",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
@@ -3623,7 +3752,10 @@
         "subpath": "skills/.curated/notion-meeting-intelligence",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "notion-meeting-intelligence",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
@@ -3635,7 +3767,10 @@
         "subpath": "skills/.curated/notion-research-documentation",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "notion-research-documentation",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
@@ -3647,7 +3782,10 @@
         "subpath": "skills/.curated/notion-spec-to-implementation",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "notion-spec-to-implementation",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "b4289e2e-74cc-4ded-8726-5f1ef52c98ef",
@@ -3700,7 +3838,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "observability-and-instrumentation",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
@@ -3716,7 +3857,10 @@
         "subpath": ".agents/skills/observability-integrator",
         "branch": "main",
         "selected_revision": "fd0ed521d22efd28221d532c9abab97af0b9bf0e"
-      }
+      },
+      "physical_name": "observability-integrator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "9c53ce79-cd0e-4946-a1c0-ff7bf17640bb",
@@ -3776,7 +3920,10 @@
         "subpath": "skills/onboarding-map",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "onboarding-map",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
@@ -3805,7 +3952,10 @@
         "subpath": "plugins/open-code-review/skills/open-code-review",
         "branch": "v1.12.13",
         "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
-      }
+      },
+      "physical_name": "open-code-review",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
@@ -3834,7 +3984,10 @@
         "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
         "branch": "v1.12.13",
         "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
-      }
+      },
+      "physical_name": "open-code-review-delegate",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
@@ -3898,8 +4051,14 @@
           "runtime_recovery_record": "provenance/openmontage/lineage.json",
           "runtime_recovery_boundary": "Original fixed-source/dependency/native render recovery now qualified together in an owned same-Mac destination; current native installation untouched. Providers, budget/credential transfer, creative pipeline/audio/commercialvoice, running UI/model/natural-trigger and independent-host remain unproved.",
           "runtime_recovery_source_commit": "a85163ebfeb6578e3eafccc98d6bcd5b4ff06b3a"
-        }
-      }
+        },
+        "ref": "/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill",
+        "subpath": null,
+        "branch": null
+      },
+      "physical_name": "openmontage",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "d4dd1013-80b4-4405-a8d3-fda87d034526",
@@ -3937,6 +4096,24 @@
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
     },
     {
+      "id": "cada786b-f74d-4764-abeb-1039e8466121",
+      "name": "pdf",
+      "agents": [
+        "claude_code",
+        "hermes"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/openai/skills.git",
+        "subpath": "skills/.curated/pdf",
+        "branch": "main",
+        "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "physical_name": "pdf",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
       "id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
       "name": "pdf",
       "physical_name": "pdf-2",
@@ -3952,21 +4129,6 @@
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
-    },
-    {
-      "id": "cada786b-f74d-4764-abeb-1039e8466121",
-      "name": "pdf",
-      "agents": [
-        "claude_code",
-        "hermes"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/openai/skills.git",
-        "subpath": "skills/.curated/pdf",
-        "branch": "main",
-        "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
     },
     {
       "id": "96120396-6d44-4a7b-9201-3e966f1e2e5a",
@@ -4014,7 +4176,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "performance-optimization",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
@@ -4097,7 +4262,10 @@
         "original_publisher_policy": "disable-model-invocation:true unchanged",
         "Codex": "allow_implicit_invocation:false; explicitselectionretained",
         "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
-      }
+      },
+      "physical_name": "pick-ui-library",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
@@ -4175,7 +4343,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "planning-and-task-breakdown",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
@@ -4189,7 +4360,10 @@
         "subpath": "skills/planning-with-files",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "planning-with-files",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "352e0129-fda1-420b-b32c-0268a367be26",
@@ -4205,7 +4379,10 @@
         "subpath": "skills/playwright",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "playwright",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "068f86c8-b0e7-444c-9543-54c75ed00cf7",
@@ -4254,7 +4431,10 @@
         "subpath": "skills/ponytail-review",
         "branch": null,
         "selected_revision": "a1b76502e6f3a4455b1bed6b43d304f1e7ae36db"
-      }
+      },
+      "physical_name": "ponytail-review",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "894118be-6403-4485-ab11-b51e3b8c7a66",
@@ -4302,7 +4482,10 @@
         "subpath": "skills/pptx-generator",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "pptx-generator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "9df84a07-7130-40f0-b719-bb5b01cc6452",
@@ -4318,7 +4501,10 @@
         "subpath": "skills/pr-narrator",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "pr-narrator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "dd7b0007-d527-4d12-8689-e368df5da5a5",
@@ -4368,7 +4554,10 @@
         "subpath": "skills/productivity-first-resource-governance",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "productivity-first-resource-governance",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1ace5285-30c3-498e-802c-ac267327ced9",
@@ -4397,7 +4586,10 @@
         "full_source_files": 6,
         "full_installed_entry_sha256": "0a37361d09a95b0cfa991fd79e2e6317ac84c57eb35314c834da46bb86d9ab5e",
         "no_model_natural_trigger_or_UI_claim": true
-      }
+      },
+      "physical_name": "prompt-harness",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "df74065c-26e9-4971-aa6f-3f3452e89fed",
@@ -4413,7 +4605,10 @@
         "subpath": "skills/prompt-red-team",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "prompt-red-team",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
@@ -4459,7 +4654,10 @@
         "original_publisher_policy": "disable-model-invocation:true unchanged",
         "Codex": "allow_implicit_invocation:false; explicitselectionretained",
         "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
-      }
+      },
+      "physical_name": "prototype",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "d95a420d-8688-4364-a801-04eaa559245c",
@@ -4475,7 +4673,10 @@
         "subpath": "skills/public-market-data-ingestion",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "public-market-data-ingestion",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
@@ -4525,7 +4726,10 @@
         "subpath": "skills/quant-data-lineage",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "quant-data-lineage",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "51013244-753e-42a3-8f1e-d5b7f825c2fe",
@@ -4541,7 +4745,10 @@
         "subpath": "skills/quant-experiment-admission",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "quant-experiment-admission",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
@@ -4557,7 +4764,10 @@
         "subpath": "skills/quant-research-writer",
         "branch": null,
         "selected_revision": "9f6d24f60bfaceb3868d63a68cc5a22f26efcc47"
-      }
+      },
+      "physical_name": "quant-research-writer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
@@ -4590,7 +4800,10 @@
         "subpath": "skills/refactor-lens",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "refactor-lens",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
@@ -4606,7 +4819,10 @@
         "subpath": "skills/release-notes",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "release-notes",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "960e52c2-690f-45a4-994f-613fd29457f7",
@@ -4649,7 +4865,10 @@
         "subpath": "skills/remotion-best-practices",
         "branch": null,
         "selected_revision": "503782899e36546d4286bd2c8d4dc4d49fae2d2e"
-      }
+      },
+      "physical_name": "remotion-best-practices",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
@@ -4665,7 +4884,10 @@
         "subpath": "skills/repo-cartographer",
         "branch": null,
         "selected_revision": "3c08e74f9b9728e5268343ba9d75a9c731050b76"
-      }
+      },
+      "physical_name": "repo-cartographer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
@@ -4711,7 +4933,10 @@
         "subpath": "skills/research-synthesis-writer",
         "branch": null,
         "selected_revision": "100f21ad422e2992856077b928e77dc979e1b6bd"
-      }
+      },
+      "physical_name": "research-synthesis-writer",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
@@ -4727,7 +4952,10 @@
         "subpath": "skills/review-animations",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "review-animations",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
@@ -4743,7 +4971,10 @@
         "subpath": "skills/review-router",
         "branch": null,
         "selected_revision": "1a62e2189bfeaa2e2822570fcd51984aa608ea14"
-      }
+      },
+      "physical_name": "review-router",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "7c642233-acd9-43d5-b4bb-682fcd132799",
@@ -4759,7 +4990,10 @@
         "subpath": "skills/risk-aging-review",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "risk-aging-review",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
@@ -4775,7 +5009,10 @@
         "subpath": "skills/risk-register",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "risk-register",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba",
@@ -4791,7 +5028,10 @@
         "subpath": "skills/router-benchmark-curator",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "router-benchmark-curator",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
@@ -4822,7 +5062,10 @@
         "subpath": "skills/.curated/screenshot",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "screenshot",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
@@ -4838,7 +5081,10 @@
         "subpath": "skills/screenshot-qa",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "screenshot-qa",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
@@ -4885,7 +5131,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "security-and-hardening",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
@@ -4901,7 +5150,10 @@
         "subpath": "skills/.curated/security-best-practices",
         "branch": "main",
         "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
-      }
+      },
+      "physical_name": "security-best-practices",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
@@ -4917,7 +5169,10 @@
         "subpath": "skills/security-ownership-map",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "security-ownership-map",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8ba4bf31-31da-43d2-8605-5bb389b862fc",
@@ -4933,7 +5188,10 @@
         "subpath": "skills/security-threat-model",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "security-threat-model",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "f06ea639-2b56-4464-be63-35be517d4615",
@@ -5021,7 +5279,10 @@
         "subpath": "skills/ship-checklist",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "ship-checklist",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "abace1d4-0732-49eb-b99d-101d87dc9441",
@@ -5051,7 +5312,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "shipping-and-launch",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
@@ -5066,7 +5330,10 @@
         "subpath": "skills/show-me",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "show-me",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "1e92f9ab-e4e1-4694-8a27-1a3fec43d1b8",
@@ -5117,7 +5384,10 @@
         "branch": null,
         "selected_revision": "1946e0c0db9b78aa921d1172aa51b6736d09afcd",
         "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json#publication_and_live_update; original same-ID update at source 752a6ca and current exact-source no-difference dry-run at signed 1946e0c; moving-ref recovery observation, not an immutable source pin"
-      }
+      },
+      "physical_name": "skill-stack-doctor",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
@@ -5181,7 +5451,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "source-driven-development",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
@@ -5197,7 +5470,10 @@
         "subpath": "skills/source-grounded-research",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "source-grounded-research",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "a380a022-7437-4a6b-87d7-a3984f9feb26",
@@ -5213,7 +5489,10 @@
         "subpath": "skills/spec-aligner",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "spec-aligner",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "8c782234-1c0c-412d-ad92-c20217d78929",
@@ -5243,7 +5522,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "spec-driven-development",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "a54f5ffb-1f01-47b4-b626-0fb173d7a698",
@@ -5345,7 +5627,10 @@
         "subpath": "skills/technical-writing-architect",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "technical-writing-architect",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
@@ -5359,24 +5644,10 @@
         "subpath": "skills/terminal-sense",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
-    },
-    {
-      "id": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
-      "name": "test-driven-development",
-      "physical_name": "test-driven-development-2",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/test-driven-development-2",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "physical_name": "terminal-sense",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
@@ -5406,7 +5677,27 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "test-driven-development",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
+      "id": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
+      "name": "test-driven-development",
+      "physical_name": "test-driven-development-2",
+      "agents": [],
+      "preset_ids": [],
+      "tags": [],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/test-driven-development-2",
+        "branch": null,
+        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+      },
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "842017eb-e9ff-401b-9742-8d6fc5e74f15",
@@ -5422,7 +5713,10 @@
         "subpath": "skills/test-pilot",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "test-pilot",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
@@ -5438,44 +5732,10 @@
         "subpath": "skills/theme-factory",
         "branch": "main",
         "selected_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
-      }
-    },
-    {
-      "id": "c7b62c19-fd5e-4192-85a1-4d956b311cb4",
-      "name": "touchdesigner-mcp",
-      "physical_name": "touchdesigner-mcp",
-      "agents": [
-        "hermes"
-      ],
+      },
+      "physical_name": "theme-factory",
       "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/touchdesigner-mcp",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/touchdesigner-mcp",
-      "native_target_recovery": {
-        "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/creative/touchdesigner-mcp",
-        "physical_package": "touchdesigner-mcp",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 15269,
-        "entry_sha256": "925c387c16a3a0752e4670d48ab9bde94f930cd3dd27fe08cefda2e05c0765e9",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      },
-      "lineage": "provenance/touchdesigner-mcp/lineage.json",
-      "source_notice": {
-        "path": "LICENSE",
-        "bytes": 1070,
-        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
-        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
-        "upstream_commit": "26685a9f343ec5ba86270bf00e48b3cd6109d55c",
-        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
-        "original_procedure_and_resources_unchanged": true
-      }
+      "tags": []
     },
     {
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
@@ -5491,7 +5751,10 @@
         "subpath": "skills/ui-ux-pro-max",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "ui-ux-pro-max",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "3cf8b722-fed8-492c-a6d5-021f32232aeb",
@@ -5537,7 +5800,10 @@
         "bytes": 1068,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "using-agent-skills",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "d68589c1-2bcd-4910-a413-b27b6d869996",
@@ -5568,7 +5834,10 @@
         "subpath": "skills/weekly-local-ops-sweep",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "weekly-local-ops-sweep",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ca9ae56f-af60-49c2-85f1-0a1b97292803",
@@ -5634,7 +5903,10 @@
         "subpath": "skills/worktree-guardian",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "worktree-guardian",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "c2903797-af14-4c1c-a1b0-07b8aebfcd57",
@@ -5664,7 +5936,10 @@
         "bytes": 1070,
         "mode": "0644",
         "recovery_policy": "source_recovery.publisher_notice_recovery"
-      }
+      },
+      "physical_name": "write-swift",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "42d9097e-5b76-437f-87a8-b053c015151d",
@@ -5680,7 +5955,10 @@
         "subpath": "skills/writing-clearly-and-concisely",
         "branch": null,
         "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
-      }
+      },
+      "physical_name": "writing-clearly-and-concisely",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "286d5460-6f29-4341-bd6a-c3bf864f89f7",
@@ -7449,7 +7727,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.41.0 current maintenance: 285 IDs / 258 Git / 25 import / 2 separately owned local sources; 736 explicit pairs, 759 distinct literal links, 56 Agent records. 106 of the 131 manual imports have complete maintained Git distributions/notices. Same-ID source/notice maintenance preserves explicit consumer and preset choices; counts are not first authorship, task benefit, natural triggering or running GUI acceptance.",
+  "count_boundary": "Original Manager 1.41.0 observed 276 active IDs: 263 Git, 10 import, 1 skills.sh and 2 product-owned local bindings; 735 explicit deployment pairs. Acquisition labels do not prove authorship, publisher currency, useful tasks, natural triggering or warm-user-session acceptance. Active recovery rows mirror the exact current native ID/source/selection inventory; retired historical rows are not automatic restoration authority.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -7472,7 +7750,7 @@
     "local_source_packages": 2,
     "versioned_local_source_packages": 0,
     "official_npm_source_packages": 1,
-    "git_source_packages": 249,
+    "git_source_packages": 263,
     "reference_restoration": "Clone exact source/library, verify all files/modes and unchanged package IDs, then package-by-package native rebind. Apply original deployment targets only after dry-run into resolved consumer roots.",
     "source_mode_record": "provenance/restore-file-modes.json",
     "selected_revision_boundary": "A Git URL or branch survives metadata clone but selected revision is external DB state; record it explicitly. No force update or inferred moving-branch pin.",
@@ -10102,8 +10380,8 @@
       "source_evidence": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/answer-me-with-html-official-install-20261006/receipt.json",
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     },
-    "import_source_packages": 24,
-    "import_restore": "Preserve all 131 human-import IDs, complete original sources, physical/display names, tags/presets and explicit choices. 107 now have complete maintained Git distributions and portable original notices; 24 remain imports. Historical godmode/obliteratus and Baoyu remain undeployed without preset membership, with complete original imports and exact native import-reference recovery preserved. Original 1.41.0 startup targets retain their historical acquisition paths. Maintenance type and notice custody are not exclusive authorship, helper/model-task, warm-consumer or legal acceptance. Do not force, restore the whole live library, deploy automatically or copy host-specific roots to another HOME."
+    "import_source_packages": 10,
+    "import_restore": "Preserve the current human-import IDs, complete original sources, physical/display names, tags/presets and explicit choices. Retired native IDs are not automatic restoration targets. Complete official replacements may preserve historical import refs; unchanged content and a current row do not prove automatic upstream tracking. Snapshot import refs are null; original same-ID local source reinstatement retains the exact source path but changes the maintenance label to local. Preserve complete rollback files/modes and historical labels in evidence, never force, restore the whole live library, deploy automatically or copy this host paths to another HOME."
   },
   "package_mode_recovery": [
     {
@@ -10318,6 +10596,230 @@
       "restore_automatically": false,
       "restore_condition": "Original Hermes manual-only support plus full-source read, automatic-list exclusion, explicit-command availability and same-connection withdrawal/refusal/restoration qualification. No automatic reinstall.",
       "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hermes-manual-only-disposition-2026-10-05.json"
+    },
+    {
+      "consumer": "Original Skills Manager central library",
+      "at_utc": "2026-10-14T02:07:50.361764+00:00",
+      "disposition": "Native rows below are absent from the current library and must not be recreated during ordinary current-state recovery. Four undeployed obsolete Hermes imports were removed in this batch; other rows were already absent before it and no change to their source/consumer state is claimed here. Complete earlier recovery records remain in original Git.",
+      "retired_current_batch_ids": [
+        "0a434839-a77e-4efc-882c-fa8f2b555159",
+        "505546db-49a7-4380-bcc5-90f602b6b8c8",
+        "80773074-108c-453a-9f02-17f8f1374595",
+        "1fb91589-313e-4c28-bfae-b92551bd4056"
+      ],
+      "historical_recovery_rows": [
+        {
+          "id": "6c08443e-9cf8-4624-84ec-4c3c095dc573",
+          "name": "agentic-mac-workbench",
+          "physical_name": "agentic-mac-workbench",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/agentic-mac-workbench",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "0427731b-8feb-4f42-aeab-8e193b4a1c68",
+          "name": "domain-modeling",
+          "physical_name": "domain-modeling-2",
+          "agents": [
+            "gitlab_duo"
+          ],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling-2",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+          "historical_import_source_ref": "/Users/yheng/.gitlab/duo/skills/domain-modeling",
+          "native_target_recovery": {
+            "agent": "gitlab_duo",
+            "path_relative_to_HOME": ".gitlab/duo/skills/domain-modeling",
+            "physical_package": "domain-modeling-2",
+            "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+            "entry_bytes": 3331,
+            "entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+            "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+          }
+        },
+        {
+          "id": "22c06692-578a-4dd8-ab3f-2697232dc687",
+          "name": "ethos-assessment",
+          "physical_name": "ethos-assessment",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/ethos-assessment",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "b6108049-a47f-46d6-8c80-6d62d9483e62",
+          "name": "find-nearby",
+          "physical_name": "find-nearby",
+          "agents": [
+            "hermes"
+          ],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/find-nearby",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+          "historical_import_source_ref": "/Users/yheng/.hermes/skills/leisure/find-nearby",
+          "native_target_recovery": {
+            "agent": "hermes",
+            "path_relative_to_HOME": ".hermes/skills/leisure/find-nearby",
+            "physical_package": "find-nearby",
+            "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+            "entry_bytes": 3088,
+            "entry_sha256": "392c0c6880331527f079f535e8d9e2aa4238b8859c50c17659156af02e290411",
+            "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+          }
+        },
+        {
+          "id": "0a434839-a77e-4efc-882c-fa8f2b555159",
+          "name": "hermes-config-optimizations-offline",
+          "physical_name": "hermes-config-optimizations-offline",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/hermes-config-optimizations-offline",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "505546db-49a7-4380-bcc5-90f602b6b8c8",
+          "name": "hermes-frontend",
+          "physical_name": "hermes-frontend",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "80773074-108c-453a-9f02-17f8f1374595",
+          "name": "hermes-frontend-setup",
+          "physical_name": "hermes-frontend-setup",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/hermes-frontend-setup",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "1fb91589-313e-4c28-bfae-b92551bd4056",
+          "name": "hermes-setup-fix",
+          "physical_name": "hermes-setup-fix",
+          "agents": [],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.hermes/skills/.archive/hermes-setup-fix",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+        },
+        {
+          "id": "ce2f5c51-5a21-448b-92f4-38426e03a3f1",
+          "name": "linear",
+          "physical_name": "linear",
+          "agents": [
+            "hermes"
+          ],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/linear",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+          "historical_import_source_ref": "/Users/yheng/.hermes/skills/productivity/linear",
+          "native_target_recovery": {
+            "agent": "hermes",
+            "path_relative_to_HOME": ".hermes/skills/productivity/linear",
+            "physical_package": "linear",
+            "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+            "entry_bytes": 11324,
+            "entry_sha256": "1ba229c589fea08632cd49be33fae72137bcc372050ff2bd7f7166977d959192",
+            "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+          }
+        },
+        {
+          "id": "c7b62c19-fd5e-4192-85a1-4d956b311cb4",
+          "name": "touchdesigner-mcp",
+          "physical_name": "touchdesigner-mcp",
+          "agents": [
+            "hermes"
+          ],
+          "preset_ids": [],
+          "tags": [],
+          "source": {
+            "type": "import",
+            "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/touchdesigner-mcp",
+            "subpath": null,
+            "branch": null
+          },
+          "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+          "historical_import_source_ref": "/Users/yheng/.hermes/skills/creative/touchdesigner-mcp",
+          "native_target_recovery": {
+            "agent": "hermes",
+            "path_relative_to_HOME": ".hermes/skills/creative/touchdesigner-mcp",
+            "physical_package": "touchdesigner-mcp",
+            "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+            "entry_bytes": 15269,
+            "entry_sha256": "925c387c16a3a0752e4670d48ab9bde94f930cd3dd27fe08cefda2e05c0765e9",
+            "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+          },
+          "lineage": "provenance/touchdesigner-mcp/lineage.json",
+          "source_notice": {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "upstream_repository": "https://github.com/NousResearch/hermes-agent",
+            "upstream_commit": "26685a9f343ec5ba86270bf00e48b3cd6109d55c",
+            "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+            "original_procedure_and_resources_unchanged": true
+          }
+        }
+      ],
+      "restore_automatically": false,
+      "preimage_owner_commit": "e404fa47b5d4e80baba3020f2bcbb2f7831f50f1",
+      "current_retirement_evidence": "provenance/skill-stack-doctor/native-obsolete-hermes-import-retirement-20261014.json"
     }
   ],
   "native_GUI_recovery": {
