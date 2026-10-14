@@ -2126,7 +2126,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/find-skills",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "cd9906e59193613ddadba3655747decd56bd7f36"
       },
       "physical_name": "find-skills",
       "preset_ids": [],
@@ -6949,7 +6949,7 @@
           "mode": 420
         },
         "SKILL.md": {
-          "sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
+          "sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
           "mode": 420
         }
       },
