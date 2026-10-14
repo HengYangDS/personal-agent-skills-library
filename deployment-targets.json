@@ -2241,10 +2241,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/gh-address-comments",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/openai/skills.git",
+        "subpath": "skills/.curated/gh-address-comments",
+        "branch": "main",
+        "selected_revision": "49f948faa9258a0c61caceaf225e179651397431"
       },
       "physical_name": "gh-address-comments",
       "preset_ids": [],

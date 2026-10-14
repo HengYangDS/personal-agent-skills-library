@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 Fetch all PR conversation comments + reviews + review threads (inline threads)
 for the PR associated with the current git branch, by shelling out to:
@@ -5,7 +6,7 @@ for the PR associated with the current git branch, by shelling out to:
   gh api graphql
 
 Requires:
-  - an already authorized gh CLI identity
+  - `gh auth login` already set up
   - current branch has an associated (open) PR
 
 Usage:
@@ -15,16 +16,9 @@ Usage:
 from __future__ import annotations
 
 import json
-import os
-import signal
 import subprocess
-import time
+import sys
 from typing import Any
-from urllib.parse import urlparse
-
-DEFAULT_CALL_TIMEOUT_SECONDS = 20.0
-MAX_PAGES = 20
-FETCH_DEADLINE_SECONDS = 60.0
 
 QUERY = """\
 query(
@@ -82,7 +76,6 @@ query(
           originalStartLine
           resolvedBy { login }
           comments(first: 100) {
-            pageInfo { hasNextPage endCursor }
             nodes {
               id
               body
@@ -99,94 +92,43 @@ query(
 """
 
 
-def _run(
-    cmd: list[str],
-    stdin: str | None = None,
-    *,
-    timeout_seconds: float = DEFAULT_CALL_TIMEOUT_SECONDS,
-) -> str:
-    env = os.environ.copy()
-    env["GH_PROMPT_DISABLED"] = "1"
-    process = subprocess.Popen(
-        cmd,
-        stdin=subprocess.PIPE if stdin is not None else subprocess.DEVNULL,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-        env=env,
-        start_new_session=True,
-    )
-    try:
-        stdout, stderr = process.communicate(input=stdin, timeout=timeout_seconds)
-    except subprocess.TimeoutExpired:
-        try:
-            os.killpg(process.pid, signal.SIGKILL)
-        except ProcessLookupError:
-            pass
-        process.communicate()
-        raise RuntimeError("gh command timed out") from None
-    if process.returncode != 0:
-        lowered = stderr.lower()
-        if "http 401" in lowered or "authentication" in lowered:
-            reason = "authentication unavailable"
-        elif "http 403" in lowered or "forbidden" in lowered:
-            reason = "permission denied"
-        else:
-            reason = f"exit {process.returncode}"
-        raise RuntimeError(f"gh command failed: {reason}")
-    return stdout
+def _run(cmd: list[str], stdin: str | None = None) -> str:
+    p = subprocess.run(cmd, input=stdin, capture_output=True, text=True)
+    if p.returncode != 0:
+        raise RuntimeError(f"Command failed: {' '.join(cmd)}\n{p.stderr}")
+    return p.stdout
 
 
-def _run_json(
-    cmd: list[str],
-    stdin: str | None = None,
-    *,
-    timeout_seconds: float = DEFAULT_CALL_TIMEOUT_SECONDS,
-) -> dict[str, Any]:
-    out = _run(cmd, stdin=stdin, timeout_seconds=timeout_seconds)
+def _run_json(cmd: list[str], stdin: str | None = None) -> dict[str, Any]:
+    out = _run(cmd, stdin=stdin)
     try:
         return json.loads(out)
     except json.JSONDecodeError as e:
-        raise RuntimeError("gh command returned invalid JSON") from e
+        raise RuntimeError(f"Failed to parse JSON from command output: {e}\nRaw:\n{out}") from e
 
 
 def _ensure_gh_authenticated() -> None:
     try:
         _run(["gh", "auth", "status"])
     except RuntimeError:
-        raise RuntimeError(
-            "gh CLI authorization unavailable; stop without an interactive login"
-        ) from None
+        print("run `gh auth login` to authenticate the GitHub CLI", file=sys.stderr)
+        raise RuntimeError("gh auth status failed; run `gh auth login` to authenticate the GitHub CLI") from None
 
 
 def gh_pr_view_json(fields: str) -> dict[str, Any]:
-    # fields is a comma-separated list like: "number,url"
+    # fields is a comma-separated list like: "number,headRepositoryOwner,headRepository"
     return _run_json(["gh", "pr", "view", "--json", fields])
 
 
 def get_current_pr_ref() -> tuple[str, str, int]:
     """
-    Resolve the PR's base repository from its canonical URL.
-
-    The PR number belongs to the base repository, not to a forked head.
+    Resolve the PR for the current branch (whatever gh considers associated).
+    Works for cross-repo PRs too, by reading head repository owner/name.
     """
-    pr = gh_pr_view_json("number,url")
+    pr = gh_pr_view_json("number,headRepositoryOwner,headRepository")
+    owner = pr["headRepositoryOwner"]["login"]
+    repo = pr["headRepository"]["name"]
     number = int(pr["number"])
-    parsed = urlparse(pr["url"])
-    parts = [part for part in parsed.path.split("/") if part]
-    if (
-        parsed.scheme not in ("http", "https")
-        or not parsed.netloc
-        or parsed.username
-        or len(parts) != 4
-        or parts[2] != "pull"
-        or not parts[0]
-        or not parts[1]
-        or not parts[3].isdigit()
-        or int(parts[3]) != number
-    ):
-        raise RuntimeError("gh returned an invalid pull-request URL")
-    owner, repo = parts[:2]
     return owner, repo, number
 
 
@@ -197,7 +139,6 @@ def gh_api_graphql(
     comments_cursor: str | None = None,
     reviews_cursor: str | None = None,
     threads_cursor: str | None = None,
-    timeout_seconds: float = DEFAULT_CALL_TIMEOUT_SECONDS,
 ) -> dict[str, Any]:
     """
     Call `gh api graphql` using -F variables, avoiding JSON blobs with nulls.
@@ -223,17 +164,10 @@ def gh_api_graphql(
     if threads_cursor:
         cmd += ["-F", f"threadsCursor={threads_cursor}"]
 
-    return _run_json(cmd, stdin=QUERY, timeout_seconds=timeout_seconds)
+    return _run_json(cmd, stdin=QUERY)
 
 
-def fetch_all(
-    owner: str,
-    repo: str,
-    number: int,
-    *,
-    max_pages: int = MAX_PAGES,
-    deadline_seconds: float = FETCH_DEADLINE_SECONDS,
-) -> dict[str, Any]:
+def fetch_all(owner: str, repo: str, number: int) -> dict[str, Any]:
     conversation_comments: list[dict[str, Any]] = []
     reviews: list[dict[str, Any]] = []
     review_threads: list[dict[str, Any]] = []
@@ -241,22 +175,10 @@ def fetch_all(
     comments_cursor: str | None = None
     reviews_cursor: str | None = None
     threads_cursor: str | None = None
-    comments_done = False
-    reviews_done = False
-    threads_done = False
 
     pr_meta: dict[str, Any] | None = None
-    seen_cursors: set[tuple[str | None, str | None, str | None]] = set()
-    deadline = time.monotonic() + deadline_seconds
-    page_count = 0
 
     while True:
-        if page_count >= max_pages:
-            raise RuntimeError("pagination limit reached; comments incomplete")
-        remaining = deadline - time.monotonic()
-        if remaining <= 0:
-            raise RuntimeError("comment fetch timed out; comments incomplete")
-        page_count += 1
         payload = gh_api_graphql(
             owner=owner,
             repo=repo,
@@ -264,16 +186,12 @@ def fetch_all(
             comments_cursor=comments_cursor,
             reviews_cursor=reviews_cursor,
             threads_cursor=threads_cursor,
-            timeout_seconds=min(DEFAULT_CALL_TIMEOUT_SECONDS, remaining),
         )
 
-        if payload.get("errors"):
-            raise RuntimeError("GitHub GraphQL returned errors; comments incomplete")
+        if "errors" in payload and payload["errors"]:
+            raise RuntimeError(f"GitHub GraphQL errors:\n{json.dumps(payload['errors'], indent=2)}")
 
-        repository = (payload.get("data") or {}).get("repository") or {}
-        pr = repository.get("pullRequest")
-        if not pr:
-            raise RuntimeError("pull request not found in the base repository")
+        pr = payload["data"]["repository"]["pullRequest"]
         if pr_meta is None:
             pr_meta = {
                 "number": pr["number"],
@@ -287,38 +205,17 @@ def fetch_all(
         c = pr["comments"]
         r = pr["reviews"]
         t = pr["reviewThreads"]
-        if not comments_done:
-            conversation_comments.extend(c.get("nodes") or [])
-            comments_done = not c["pageInfo"]["hasNextPage"]
-            comments_cursor = None if comments_done else c["pageInfo"]["endCursor"]
-            if not comments_done and not comments_cursor:
-                raise RuntimeError("pagination cursor missing; comments incomplete")
 
-        if not reviews_done:
-            reviews.extend(r.get("nodes") or [])
-            reviews_done = not r["pageInfo"]["hasNextPage"]
-            reviews_cursor = None if reviews_done else r["pageInfo"]["endCursor"]
-            if not reviews_done and not reviews_cursor:
-                raise RuntimeError("pagination cursor missing; reviews incomplete")
+        conversation_comments.extend(c.get("nodes") or [])
+        reviews.extend(r.get("nodes") or [])
+        review_threads.extend(t.get("nodes") or [])
 
-        if not threads_done:
-            for thread in t.get("nodes") or []:
-                if thread["comments"]["pageInfo"]["hasNextPage"]:
-                    raise RuntimeError(
-                        "thread comments incomplete; nested pagination is not supported"
-                    )
-            review_threads.extend(t.get("nodes") or [])
-            threads_done = not t["pageInfo"]["hasNextPage"]
-            threads_cursor = None if threads_done else t["pageInfo"]["endCursor"]
-            if not threads_done and not threads_cursor:
-                raise RuntimeError("pagination cursor missing; threads incomplete")
+        comments_cursor = c["pageInfo"]["endCursor"] if c["pageInfo"]["hasNextPage"] else None
+        reviews_cursor = r["pageInfo"]["endCursor"] if r["pageInfo"]["hasNextPage"] else None
+        threads_cursor = t["pageInfo"]["endCursor"] if t["pageInfo"]["hasNextPage"] else None
 
-        cursors = (comments_cursor, reviews_cursor, threads_cursor)
-        if comments_done and reviews_done and threads_done:
+        if not (comments_cursor or reviews_cursor or threads_cursor):
             break
-        if cursors in seen_cursors:
-            raise RuntimeError("repeated cursor; comments incomplete")
-        seen_cursors.add(cursors)
 
     assert pr_meta is not None
     return {

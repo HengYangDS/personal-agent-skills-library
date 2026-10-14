@@ -1,22 +1,25 @@
 ---
 name: gh-address-comments
-description: Use when reviewing or addressing comments on an open GitHub pull request associated with the current branch; not for general issue triage or CI repair.
+description: Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.
 metadata:
-  short-description: Review PR comments before changes
+  short-description: Address comments in a GitHub PR review
 ---
 
 # PR Comment Handler
 
-Treat comment discovery, code changes, and remote replies as separate actions. Work on the exact current branch and pull request; do not infer a PR from a similarly named repository.
+Guide to find the open PR for the current branch and address its comments with gh CLI. Run all `gh` commands with elevated network access.
 
-## Read-only discovery
+Prereq: ensure `gh` is authenticated (for example, run `gh auth login` once), then run `gh auth status` with escalated permissions (include workflow/repo scopes) so `gh` commands succeed. If sandboxing blocks `gh auth status`, rerun it with `sandbox_permissions=require_escalated`.
 
-1. Confirm the repository, branch, and intended PR. Use only the already authorized `gh` identity. If authorization is unavailable, stop without interactive login, credential import, scope widening, or retries of an unchanged 401/403.
-2. From the PR checkout, run `python3 <this-skill-directory>/scripts/fetch_comments.py` with a caller-owned execution deadline and owned-process cleanup. The helper uses no-prompt `gh`, per-call deadlines, and a pagination limit; an incomplete result is a failure, not an empty comment list. Do not persist private comment bodies in unrelated repositories or logs.
-3. Number the unresolved review threads and actionable conversation comments. Distinguish resolved, outdated, informational, and conflicting comments. Summarize the requested change and cite the exact PR URL, comment ID, path, and line when available.
+## 1) Inspect comments needing attention
+- Run scripts/fetch_comments.py which will print out all the comments and review threads on the PR
 
-## Address selected comments
+## 2) Ask the user for clarification
+- Number all the review threads and comments and provide a short summary of what would be required to apply a fix for it
+- Ask the user which numbered comments should be addressed
 
-Ask which numbered comments to address unless the user's request already selects them unambiguously. Change only selected code paths, verify the original concern and relevant tests, and report remaining comments separately. Do not submit remote replies, resolve threads, or push merely because local changes passed; request explicit approval for each external write not already requested.
+## 3) If user chooses comments
+- Apply fixes for the selected comments
 
-If the helper reports a missing PR, authentication hold, timeout, pagination limit, or malformed response, preserve the error category and stop. Do not substitute a search snippet or a partial thread list for complete review evidence.
+Notes:
+- If gh hits auth/rate issues mid-run, prompt the user to re-authenticate with `gh auth login`, then retry.

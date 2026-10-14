@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/gh-address-comments",
-    "branch": null
+    "ref": "https://github.com/openai/skills.git",
+    "subpath": "skills/.curated/gh-address-comments",
+    "branch": "main"
   }
 }
