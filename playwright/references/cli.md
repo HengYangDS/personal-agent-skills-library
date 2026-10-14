@@ -1,113 +1,116 @@
 # Playwright CLI Reference
 
-Use the already installed `playwright-cli` on PATH. On this workstation its
-installation owner is Homebrew Core; do not use `npx` or npm as an automatic
-fallback. Pass the exact named session directly with native `-s=<owned-session>` on
-every command; replace `task-review` in the examples with the current task's reserved name.
-No wrapper, environment-selected session or permanent alias is needed.
+Use the wrapper script unless the CLI is already installed globally:
 
-```text
-playwright-cli --help
-playwright-cli -s=task-review snapshot
+```bash
+export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
+"$PWCLI" --help
 ```
 
-If the command is absent, stop and report the missing host capability;
-installation belongs to a separately authorized software task. Preserve the
-complete original wrapper as source material, not an automatic downloader.
-For a new local session, use the installed Chrome channel with `--browser chrome`;
-do not install a browser as a fallback.
+User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
+
+Optional convenience alias:
+
+```bash
+alias pwcli="$PWCLI"
+```
 
 ## Core
 
-```text
-playwright-cli -s=task-review open https://example.com --browser chrome
-playwright-cli -s=task-review close
-playwright-cli -s=task-review snapshot
-playwright-cli -s=task-review click e3
-playwright-cli -s=task-review dblclick e7
-playwright-cli -s=task-review type "search terms"
-playwright-cli -s=task-review press Enter
-playwright-cli -s=task-review fill e5 "user@example.com"
-playwright-cli -s=task-review drag e2 e8
-playwright-cli -s=task-review hover e4
-playwright-cli -s=task-review select e9 "option-value"
-playwright-cli -s=task-review upload ./document.pdf
-playwright-cli -s=task-review check e12
-playwright-cli -s=task-review uncheck e12
-playwright-cli -s=task-review eval "document.title"
-playwright-cli -s=task-review eval "el => el.textContent" e5
-playwright-cli -s=task-review dialog-accept
-playwright-cli -s=task-review dialog-accept "confirmation text"
-playwright-cli -s=task-review dialog-dismiss
-playwright-cli -s=task-review resize 1920 1080
+```bash
+pwcli open https://example.com
+pwcli close
+pwcli snapshot
+pwcli click e3
+pwcli dblclick e7
+pwcli type "search terms"
+pwcli press Enter
+pwcli fill e5 "user@example.com"
+pwcli drag e2 e8
+pwcli hover e4
+pwcli select e9 "option-value"
+pwcli upload ./document.pdf
+pwcli check e12
+pwcli uncheck e12
+pwcli eval "document.title"
+pwcli eval "el => el.textContent" e5
+pwcli dialog-accept
+pwcli dialog-accept "confirmation text"
+pwcli dialog-dismiss
+pwcli resize 1920 1080
 ```
 
 ## Navigation
 
-```text
-playwright-cli -s=task-review go-back
-playwright-cli -s=task-review go-forward
-playwright-cli -s=task-review reload
+```bash
+pwcli go-back
+pwcli go-forward
+pwcli reload
 ```
 
 ## Keyboard
 
-```text
-playwright-cli -s=task-review press Enter
-playwright-cli -s=task-review press ArrowDown
-playwright-cli -s=task-review keydown Shift
-playwright-cli -s=task-review keyup Shift
+```bash
+pwcli press Enter
+pwcli press ArrowDown
+pwcli keydown Shift
+pwcli keyup Shift
 ```
 
 ## Mouse
 
-```text
-playwright-cli -s=task-review mousemove 150 300
-playwright-cli -s=task-review mousedown
-playwright-cli -s=task-review mousedown right
-playwright-cli -s=task-review mouseup
-playwright-cli -s=task-review mouseup right
-playwright-cli -s=task-review mousewheel 0 100
+```bash
+pwcli mousemove 150 300
+pwcli mousedown
+pwcli mousedown right
+pwcli mouseup
+pwcli mouseup right
+pwcli mousewheel 0 100
 ```
 
 ## Save as
 
-```text
-playwright-cli -s=task-review screenshot
-playwright-cli -s=task-review screenshot e5
-playwright-cli -s=task-review pdf
+```bash
+pwcli screenshot
+pwcli screenshot e5
+pwcli pdf
 ```
 
 ## Tabs
 
-```text
-playwright-cli -s=task-review tab-list
-playwright-cli -s=task-review tab-new
-playwright-cli -s=task-review tab-new https://example.com/page
-playwright-cli -s=task-review tab-close
-playwright-cli -s=task-review tab-close 2
-playwright-cli -s=task-review tab-select 0
+```bash
+pwcli tab-list
+pwcli tab-new
+pwcli tab-new https://example.com/page
+pwcli tab-close
+pwcli tab-close 2
+pwcli tab-select 0
 ```
 
 ## DevTools
 
-```text
-playwright-cli -s=task-review console
-playwright-cli -s=task-review console warning
-playwright-cli -s=task-review requests
-playwright-cli -s=task-review run-code "async page => await page.waitForTimeout(1000)"
-playwright-cli -s=task-review tracing-start
-playwright-cli -s=task-review tracing-stop
+```bash
+pwcli console
+pwcli console warning
+pwcli network
+pwcli run-code "await page.waitForTimeout(1000)"
+pwcli tracing-start
+pwcli tracing-stop
 ```
 
 ## Sessions
 
 Use a named session to isolate work:
 
-```text
-playwright-cli -s=task-todo open https://demo.playwright.dev/todomvc --browser chrome
-playwright-cli -s=task-todo snapshot
+```bash
+pwcli --session todo open https://demo.playwright.dev/todomvc
+pwcli --session todo snapshot
 ```
 
-The session is an explicit argument to the original CLI. Preserve all other
-sessions; do not create an alias or environment wrapper merely to select it.
+Or set an environment variable once:
+
+```bash
+export PLAYWRIGHT_CLI_SESSION=todo
+pwcli open https://demo.playwright.dev/todomvc
+```

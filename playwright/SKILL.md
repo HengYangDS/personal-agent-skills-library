@@ -1,53 +1,64 @@
 ---
 name: "playwright"
-description: "Use when a task requires terminal-driven browser automation for navigation, interaction, snapshots, screenshots, data extraction, or UI-flow debugging through an installed Playwright CLI."
+description: "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script."
 ---
+
 
 # Playwright CLI Skill
 
-Drive a real browser with the installed `playwright-cli` directly. Complete publisher and earlier host-wrapper source remain retained; the current workflow does not run a Shell wrapper or install software.
+Drive a real browser from the terminal using `playwright-cli`. Prefer the bundled wrapper script so the CLI works even when it is not globally installed.
 Treat this skill as CLI-first automation. Do not pivot to `@playwright/test` unless the user explicitly asks for test files.
 
-## Runtime preflight and installation owner
+## Prerequisite check (required)
 
-Check the installed executable and version before proposing commands:
+Before proposing commands, check whether `npx` is available (the wrapper depends on it):
 
 ```bash
-command -v playwright-cli
-playwright-cli --version
+command -v npx >/dev/null 2>&1
 ```
 
-On this workstation Homebrew Core owns stable `playwright-cli`. If it is absent, stop and report the missing host capability; do not invoke `npx`, install an npm-global copy, or install a browser as a task fallback. Use an already installed browser channel; `--browser chrome` selects this workstation's Chrome without fetching a new browser.
+If it is not available, pause and ask the user to install Node.js/npm (which provides `npx`). Provide these steps verbatim:
 
-## Native named sessions
+```bash
+# Verify Node/npm are installed
+node --version
+npm --version
 
-Resolve the original installed CLI through the host's current installation
-owner. Choose a unique task-owned session and pass `-s=<name>` directly on
-every command. This is the CLI's native session selector; no environment
-wrapper or permanent alias is needed. Preserve other Agent sessions and close
-only the exact owned session at the end.
+# If missing, install Node.js/npm, then:
+npm install -g @playwright/cli@latest
+playwright-cli --help
+```
+
+Once `npx` is present, proceed with the wrapper script. A global install of `playwright-cli` is optional.
+
+## Skill path (set once)
+
+```bash
+export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
+```
+
+User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
 
 ## Quick start
 
-This example assumes `task-diagram-review` is the exact session reserved for
-the current task; replace it and every page/element reference with observed
-values. Run commands from a task-owned output directory and use the permitted
-native automation route for that task.
+Use the wrapper script:
 
-```text
-playwright-cli -s=task-diagram-review open https://playwright.dev --browser chrome
-playwright-cli -s=task-diagram-review snapshot
-playwright-cli -s=task-diagram-review click e15
-playwright-cli -s=task-diagram-review type "Playwright"
-playwright-cli -s=task-diagram-review press Enter
-playwright-cli -s=task-diagram-review screenshot
-playwright-cli -s=task-diagram-review close
+```bash
+"$PWCLI" open https://playwright.dev --headed
+"$PWCLI" snapshot
+"$PWCLI" click e15
+"$PWCLI" type "Playwright"
+"$PWCLI" press Enter
+"$PWCLI" screenshot
 ```
 
-All examples below require the same explicit native `-s=<owned-session>`
-selector; they do not authorize using the default shared session, opening a
-browser or an account page, submitting forms, or capturing private content.
-Current task and consumer tool permissions still govern the actual action.
+If the user prefers a global install, this is also valid:
+
+```bash
+npm install -g @playwright/cli@latest
+playwright-cli --help
+```
 
 ## Core workflow
 
@@ -59,11 +70,11 @@ Current task and consumer tool permissions still govern the actual action.
 
 Minimal loop:
 
-```text
-playwright-cli -s=task-review open https://example.com --browser chrome
-playwright-cli -s=task-review snapshot
-playwright-cli -s=task-review click e3
-playwright-cli -s=task-review snapshot
+```bash
+"$PWCLI" open https://example.com
+"$PWCLI" snapshot
+"$PWCLI" click e3
+"$PWCLI" snapshot
 ```
 
 ## When to snapshot again
@@ -81,39 +92,42 @@ Refs can go stale. When a command fails due to a missing ref, snapshot again.
 
 ### Form fill and submit
 
-```text
-playwright-cli -s=task-review open https://example.com/form --browser chrome
-playwright-cli -s=task-review snapshot
-playwright-cli -s=task-review fill e1 "user@example.com"
-playwright-cli -s=task-review fill e2 "password123"
-playwright-cli -s=task-review click e3
-playwright-cli -s=task-review snapshot
+```bash
+"$PWCLI" open https://example.com/form
+"$PWCLI" snapshot
+"$PWCLI" fill e1 "user@example.com"
+"$PWCLI" fill e2 "password123"
+"$PWCLI" click e3
+"$PWCLI" snapshot
 ```
 
 ### Debug a UI flow with traces
 
-```text
-playwright-cli -s=task-review open https://example.com --headed --browser chrome
-playwright-cli -s=task-review tracing-start
+```bash
+"$PWCLI" open https://example.com --headed
+"$PWCLI" tracing-start
 # ...interactions...
-playwright-cli -s=task-review tracing-stop
+"$PWCLI" tracing-stop
 ```
 
 ### Multi-tab work
 
-```text
-playwright-cli -s=task-review tab-new https://example.com
-playwright-cli -s=task-review tab-list
-playwright-cli -s=task-review tab-select 0
-playwright-cli -s=task-review snapshot
+```bash
+"$PWCLI" tab-new https://example.com
+"$PWCLI" tab-list
+"$PWCLI" tab-select 0
+"$PWCLI" snapshot
 ```
 
-## Complete retained wrapper source
+## Wrapper script
 
-`scripts/playwright_cli.sh` is a full preserved source resource, not the
-current executor. Its original `npx` downloader is not invoked here. Use original `playwright-cli --help` and its native
-`-s=<owned-session>` command shape instead; no `npx`, wrapper, permanent alias
-or second installation is needed.
+The wrapper script uses `npx --package @playwright/cli playwright-cli` so the CLI can run without a global install:
+
+```bash
+"$PWCLI" --help
+```
+
+Prefer the wrapper unless the repository already standardizes on a global install.
 
 ## References
 
@@ -129,6 +143,5 @@ Open only what you need:
 - Prefer explicit commands over `eval` and `run-code` unless needed.
 - When you do not have a fresh snapshot, use placeholder refs like `eX` and say why; do not bypass refs with `run-code`.
 - Use `--headed` when a visual check will help.
-- For a new local session on this workstation, pass `--browser chrome` instead of invoking `install-browser` or relying on an unavailable default browser revision.
-- Capture artifacts in a task-owned output directory and preserve other agents' browser sessions and files.
+- When capturing artifacts in this repo, use `output/playwright/` and avoid introducing new top-level artifact folders.
 - Default to CLI commands and workflows, not Playwright test specs.
