@@ -1856,10 +1856,10 @@
       "tags": [],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/docx",
+        "ref": "https://github.com/NousResearch/hermes-agent",
+        "subpath": "skills/productivity/docx",
         "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -4460,10 +4460,10 @@
       "tags": [],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/powerpoint",
+        "ref": "https://github.com/NousResearch/hermes-agent",
+        "subpath": "skills/productivity/powerpoint",
         "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -5999,10 +5999,10 @@
       "tags": [],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/xlsx",
+        "ref": "https://github.com/NousResearch/hermes-agent",
+        "subpath": "skills/productivity/xlsx",
         "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
