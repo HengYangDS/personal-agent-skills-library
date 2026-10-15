@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-15T13:28:32.179Z",
-  "library_head_before_snapshot": "c2b8dcd459b22346adb27a2fd4491e5f75152db0",
+  "captured_at_utc": "2026-10-15T13:42:02.566Z",
+  "library_head_before_snapshot": "e39ff2c1d0c985f741ad815dc5a4d7577c00f5ae",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1198,11 +1198,11 @@
         "claude_code"
       ],
       "source": {
-        "type": "local",
-        "ref": "/Users/yheng/projects/personal-agent-skills/skills/codex-thread-messaging",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/codex-thread-messaging",
         "branch": null,
-        "selected_revision": null
+        "selected_revision": "ad40b6f709f19dab5c97fef3adffa6f0456c1410"
       },
       "physical_name": "codex-thread-messaging",
       "preset_ids": [],
@@ -7762,7 +7762,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.0 observed 278 active IDs and 738 explicit deployment pairs at this capture. All earlier recovery choices and native exceptions are preserved. codex-thread-messaging is Claude-only and remains a local source until signed remote source publication and content-identical no-force set-source pass. Acquisition labels do not prove authorship, upstream freshness, model benefit or warm-user-session acceptance.",
+  "count_boundary": "Original Manager 1.42.0: 278 active IDs (264 Git, 10 import, 1 skills.sh and 3 product-owned local bindings); 738 explicit deployment pairs. codex-thread-messaging retains one ID and Claude Code only, with the signed repository subtree and verified native same-ID update. Complete sources, imports and all prior selections/native exceptions are preserved. Labels and counts do not establish exclusive authorship, general triggering or warm-user-session acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
