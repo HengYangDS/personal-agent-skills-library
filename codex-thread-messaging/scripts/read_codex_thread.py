@@ -1,6 +1,6 @@
 """Read identity or a marked final reply through the original Codex app-server.
 
-Only a same-turn final_answer starting with [re:MARKER] qualifies. This reader
+Only a later final_answer starting with [re:MARKER] qualifies. This reader
 does not send messages, resume a thread, invoke a model or print tool output.
 """
 
@@ -186,7 +186,7 @@ def message(entry: dict) -> Message | None:
 
 
 def since_marker(server: AppServer, thread: str, marker: str, pages: int) -> list[Message] | None:
-    """Return the latest marked user and later same-turn agent messages."""
+    """Return the latest marked user and later agent messages across turns."""
     newer: list[Message] = []
     cursor = None
     seen_cursors: set[str] = set()
@@ -204,11 +204,7 @@ def since_marker(server: AppServer, thread: str, marker: str, pages: int) -> lis
             if found is None:
                 continue
             if found.role == "user" and f"[msg:{marker}]" in found.text:
-                return [found] + [
-                    item
-                    for item in reversed(newer)
-                    if item.role == "agent" and item.turn_id == found.turn_id
-                ]
+                return [found] + [item for item in reversed(newer) if item.role == "agent"]
             newer.append(found)
         cursor = result.get("nextCursor")
         if cursor is None:

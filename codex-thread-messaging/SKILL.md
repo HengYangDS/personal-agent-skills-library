@@ -58,9 +58,11 @@ python3 -I scripts/read_codex_thread.py <uuid> --marker <marker> --wait 3600 --i
 The helper opens one short-lived `codex app-server` connection, reads persisted
 items newest first within `--pages` (default 30, 200 items per page), and finds
 the latest user message containing the exact `[msg:<marker>]` token. Success
-requires a later agent message in that same turn with phase `final_answer`
+requires a later agent message with phase `final_answer`
 whose text starts with `[re:<marker>]`. Commentary, partial/unknown phases,
 an unrelated final answer and queue acceptance never count as a completed reply.
+An interruption or a human follow-up can move the answer into a later turn;
+the exact reply prefix, not a shared turn ID, correlates it to the request.
 
 Only the complete correlated final text is printed, without a character cap.
 Tool calls, tool output, reasoning and unrelated conversations are not printed.
