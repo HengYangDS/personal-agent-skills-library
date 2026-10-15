@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-14T11:06:02.496611+00:00",
-  "library_head_before_snapshot": "e404fa47b5d4e80baba3020f2bcbb2f7831f50f1",
+  "captured_at_utc": "2026-10-15T13:28:32.179Z",
+  "library_head_before_snapshot": "c2b8dcd459b22346adb27a2fd4491e5f75152db0",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1190,6 +1190,23 @@
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+    },
+    {
+      "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+      "name": "codex-thread-messaging",
+      "agents": [
+        "claude_code"
+      ],
+      "source": {
+        "type": "local",
+        "ref": "/Users/yheng/projects/personal-agent-skills/skills/codex-thread-messaging",
+        "subpath": null,
+        "branch": null,
+        "selected_revision": null
+      },
+      "physical_name": "codex-thread-messaging",
+      "preset_ids": [],
+      "tags": []
     },
     {
       "id": "ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62",
@@ -4939,6 +4956,24 @@
       "tags": []
     },
     {
+      "id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
+      "name": "reverse-engineer-anything",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "local",
+        "ref": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+        "subpath": null,
+        "branch": null,
+        "selected_revision": null
+      },
+      "physical_name": "reverse-engineer-anything",
+      "preset_ids": [],
+      "tags": []
+    },
+    {
       "id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
       "name": "review-animations",
       "agents": [
@@ -7727,7 +7762,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.41.0 observed 276 active IDs: 263 Git, 10 import, 1 skills.sh and 2 product-owned local bindings; 735 explicit deployment pairs. Acquisition labels do not prove authorship, publisher currency, useful tasks, natural triggering or warm-user-session acceptance. Active recovery rows mirror the exact current native ID/source/selection inventory; retired historical rows are not automatic restoration authority.",
+  "count_boundary": "Original Manager 1.42.0 observed 278 active IDs and 738 explicit deployment pairs at this capture. All earlier recovery choices and native exceptions are preserved. codex-thread-messaging is Claude-only and remains a local source until signed remote source publication and content-identical no-force set-source pass. Acquisition labels do not prove authorship, upstream freshness, model benefit or warm-user-session acceptance.",
   "native_root_alias_recovery": [
     {
       "consumer": "Multica Kimi runtime, installed Multica 0.6.0 with Kimi Code 2.1.1",
@@ -8792,7 +8827,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
