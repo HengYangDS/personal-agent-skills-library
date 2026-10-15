@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+  "path": "codex-thread-messaging",
+  "path_key": "codex-thread-messaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
