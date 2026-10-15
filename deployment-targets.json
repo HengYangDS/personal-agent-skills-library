@@ -1832,7 +1832,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/documentation-and-adrs",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2200,7 +2200,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/frontend-ui-engineering",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2864,7 +2864,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/idea-refine",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -4166,7 +4166,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/performance-optimization",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5121,7 +5121,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/security-and-hardening",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5302,7 +5302,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/shipping-and-launch",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5667,7 +5667,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/test-driven-development",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "4625eea3a0933caca6847d181384e1330e02d0dc"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -8330,11 +8330,11 @@
         },
         {
           "publisher": "addyosmani/agent-skills",
-          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
           "source_path": "references/performance-checklist.md",
           "relative_to_library_parent": "references/performance-checklist.md",
-          "git_blob": "ba9744fe60dbe4f04f3f907029638d923158d7a2",
-          "sha256": "40f564d1e62341e277c01ba42c42d95264b9ef3b8e5a23249dc6e121a7e70067",
+          "git_blob": "88b6f6a41be7561746c5580137a892583e5f0029",
+          "sha256": "fffc38b8f3b328a973aab8b1a2efdd72b65710d8f4b57f28f8374ddae7f8a88b",
           "mode": "0o644",
           "library_relative_path": "shared-resources/references/performance-checklist.md"
         },
