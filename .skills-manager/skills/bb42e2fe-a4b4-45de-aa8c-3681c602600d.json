@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/NousResearch/hermes-agent/tree/v0.22.1/skills/productivity/pdf",
+    "ref": "https://github.com/NousResearch/hermes-agent/tree/v0.22.2/skills/productivity/pdf",
     "subpath": "skills/productivity/pdf",
-    "branch": "v0.22.1"
+    "branch": "v0.22.2"
   }
 }
