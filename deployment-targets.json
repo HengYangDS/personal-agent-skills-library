@@ -4122,10 +4122,10 @@
       "tags": [],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/pdf-2",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent/tree/v0.22.1/skills/productivity/pdf",
+        "subpath": "skills/productivity/pdf",
+        "branch": "v0.22.1",
+        "selected_revision": "297552a9d646119871391d202509822cd86330df"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."

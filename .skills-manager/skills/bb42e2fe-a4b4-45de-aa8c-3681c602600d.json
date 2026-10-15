@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/pdf-2",
-    "branch": null
+    "ref": "https://github.com/NousResearch/hermes-agent/tree/v0.22.1/skills/productivity/pdf",
+    "subpath": "skills/productivity/pdf",
+    "branch": "v0.22.1"
   }
 }
