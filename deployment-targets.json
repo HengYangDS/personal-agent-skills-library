@@ -3289,10 +3289,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.40.3/skills/manage-skills",
+        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.42.0/skills/manage-skills",
         "subpath": "skills/manage-skills",
-        "branch": "v1.40.3",
-        "selected_revision": "def946d78ef4c739b0ba429e38ac509b8660ec34"
+        "branch": "v1.42.0",
+        "selected_revision": "e6dcedf968f3f0ebf62e24edf5d90ec8cbf23509"
       },
       "physical_name": "manage-skills",
       "preset_ids": [],
