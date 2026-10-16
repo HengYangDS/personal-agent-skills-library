@@ -4842,33 +4842,6 @@
       "tags": []
     },
     {
-      "id": "960e52c2-690f-45a4-994f-613fd29457f7",
-      "name": "remembering-conversations",
-      "physical_name": "remembering-conversations",
-      "agents": [
-        "cursor"
-      ],
-      "preset_ids": [],
-      "tags": [],
-      "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/remembering-conversations",
-        "subpath": null,
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "historical_import_source_ref": "/Users/yheng/.cursor/skills/remembering-conversations",
-      "native_target_recovery": {
-        "agent": "cursor",
-        "path_relative_to_HOME": ".cursor/skills/remembering-conversations",
-        "physical_package": "remembering-conversations",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 1553,
-        "entry_sha256": "d0354bd666525d4c9534af651853e0d2d0c16675282a388378703e321fd8cea0",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
-      }
-    },
-    {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "name": "remotion-best-practices",
       "agents": [
