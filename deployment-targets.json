@@ -57,6 +57,13 @@
         "agent-tooling"
       ],
       "source": {
+        "type": "git",
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+      },
+      "original_import_source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
         "subpath": null,
@@ -71,7 +78,7 @@
         "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
         "entry_bytes": 7629,
         "entry_sha256": "f8b1a0cf2392a1da0d3890e1ebc6429b1edb83a8f076e104b8f7c8cb7465d1be",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+        "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
       }
     },
     {
@@ -1486,6 +1493,13 @@
         "design"
       ],
       "source": {
+        "type": "git",
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/creative-ideation",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+      },
+      "original_import_source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
         "subpath": null,
@@ -1500,7 +1514,7 @@
         "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
         "entry_bytes": 10434,
         "entry_sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+        "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
       }
     },
     {
