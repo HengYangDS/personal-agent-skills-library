@@ -4,7 +4,9 @@
   "path": "convergence-engine",
   "path_key": "convergence-engine",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

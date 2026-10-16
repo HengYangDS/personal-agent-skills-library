@@ -4,7 +4,9 @@
   "path": "knowledge-distillation-writer",
   "path_key": "knowledge-distillation-writer",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

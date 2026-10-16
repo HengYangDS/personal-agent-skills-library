@@ -4,7 +4,9 @@
   "path": "openmontage",
   "path_key": "openmontage",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "local",
     "ref": null,

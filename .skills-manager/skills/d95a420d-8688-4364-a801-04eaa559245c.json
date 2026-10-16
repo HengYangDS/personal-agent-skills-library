@@ -4,7 +4,9 @@
   "path": "public-market-data-ingestion",
   "path_key": "public-market-data-ingestion",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

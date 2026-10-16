@@ -4,7 +4,9 @@
   "path": "internal-comms",
   "path_key": "internal-comms",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/anthropics/skills.git",

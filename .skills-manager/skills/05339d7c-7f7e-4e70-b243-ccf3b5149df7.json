@@ -4,7 +4,9 @@
   "path": "sdlc-review",
   "path_key": "sdlc-review",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "incremental-implementation",
   "path_key": "incremental-implementation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

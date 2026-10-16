@@ -4,7 +4,9 @@
   "path": "hermes-agent-skill-authoring",
   "path_key": "hermes-agent-skill-authoring",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

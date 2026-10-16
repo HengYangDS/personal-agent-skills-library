@@ -20,7 +20,7 @@
       },
       "physical_name": "accessibility-audit",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
@@ -39,7 +39,7 @@
       },
       "physical_name": "agent-handoff-packet",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
@@ -49,7 +49,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
@@ -90,7 +90,7 @@
       },
       "physical_name": "agent-reach",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "f4fb5de7-f396-4974-8526-0c69ccc9f111",
@@ -107,7 +107,7 @@
       },
       "physical_name": "agent-swarm",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "6267bfcd-752c-40f8-8852-ad9c4dd076dd",
@@ -126,7 +126,7 @@
       },
       "physical_name": "agent-workstation-status",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
@@ -185,7 +185,7 @@
       ],
       "physical_name": "ai-sdk",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
@@ -193,7 +193,7 @@
       "physical_name": "airtable",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -221,7 +221,7 @@
       },
       "physical_name": "analysis-memo-writer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
@@ -254,7 +254,7 @@
       },
       "physical_name": "animate",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "366d4046-b986-4fec-8bb2-bbc1871ce25b",
@@ -287,7 +287,7 @@
       },
       "physical_name": "animate-expo",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "7d80cd7b-0e68-4d6c-9c67-7221f7b7c965",
@@ -320,7 +320,7 @@
       },
       "physical_name": "animation-vocabulary",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
@@ -339,7 +339,7 @@
       },
       "physical_name": "answer-me-with-html",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "5fbca808-7b15-4320-aa40-b93ca4530bf0",
@@ -372,7 +372,7 @@
       },
       "physical_name": "api-and-interface-design",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
@@ -391,7 +391,7 @@
       },
       "physical_name": "api-contract-tester",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "44e1ad84-764c-410f-8e61-a701657be9fb",
@@ -410,7 +410,7 @@
       },
       "physical_name": "api-stitcher",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "6c653449-4a8f-46d4-a0f9-b41b5b3de3db",
@@ -443,7 +443,7 @@
       },
       "physical_name": "apple-design",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "65f48988-1450-4c2f-89ef-13cfb4b780bf",
@@ -451,7 +451,7 @@
       "physical_name": "apple-notes",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -468,7 +468,7 @@
       "physical_name": "apple-reminders",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -501,7 +501,7 @@
       },
       "physical_name": "archify",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
@@ -509,7 +509,7 @@
       "physical_name": "architecture-diagram",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -526,7 +526,7 @@
       "physical_name": "arxiv",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -543,7 +543,7 @@
       "physical_name": "ascii-art",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -560,7 +560,7 @@
       "physical_name": "ascii-video",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -602,7 +602,7 @@
       },
       "physical_name": "ask-sonner",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "17e0d186-f7f9-4bcf-a3ad-64e12a014542",
@@ -610,7 +610,7 @@
       "physical_name": "audiocraft-audio-generation",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -639,7 +639,7 @@
       },
       "physical_name": "automation-governance",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "0f24bea5-e6f1-454f-bb0a-b279d96cdef6",
@@ -647,7 +647,7 @@
       "physical_name": "axolotl",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -663,7 +663,7 @@
       "physical_name": "baoyu-infographic",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -702,7 +702,7 @@
       },
       "physical_name": "birdview",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
@@ -710,7 +710,7 @@
       "physical_name": "blocked-page-recovery",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -727,7 +727,7 @@
       "physical_name": "blogwatcher",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -743,7 +743,7 @@
       "physical_name": "box",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -785,7 +785,7 @@
       },
       "physical_name": "browser-testing-with-devtools",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "153a9309-4937-4884-8eba-80258d63a4a8",
@@ -804,7 +804,7 @@
       },
       "physical_name": "canvas-design",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
@@ -823,7 +823,7 @@
       },
       "physical_name": "capability-admission",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
@@ -842,7 +842,7 @@
       },
       "physical_name": "changelog-miner",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "fc8caecf-682a-48ba-934a-9934d163c081",
@@ -875,7 +875,7 @@
       },
       "physical_name": "ci-cd-and-automation",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "7be67091-3f9b-4946-a937-2755087a6d7a",
@@ -894,7 +894,7 @@
       },
       "physical_name": "ci-fixer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "21f1ba62-1eef-43c0-878e-9730b9550801",
@@ -902,7 +902,7 @@
       "physical_name": "claude-code",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -919,7 +919,7 @@
       "physical_name": "claude-design",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -959,7 +959,7 @@
       },
       "physical_name": "cli-anything",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
@@ -976,7 +976,7 @@
       },
       "physical_name": "cli-creator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
@@ -1007,7 +1007,7 @@
       },
       "physical_name": "cli-hub-meta-skill",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "642afde8-a8f8-414f-9b49-0e2a23c3c9fa",
@@ -1015,7 +1015,7 @@
       "physical_name": "clip",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1042,7 +1042,7 @@
       },
       "physical_name": "code-review",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "c93d5026-175a-4371-88e6-9721ad2968a7",
@@ -1075,7 +1075,7 @@
       },
       "physical_name": "code-review-and-quality",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
@@ -1108,7 +1108,7 @@
       },
       "physical_name": "code-simplification",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
@@ -1140,7 +1140,7 @@
       },
       "physical_name": "codebase-design",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "f624fd12-47ce-49e4-9806-134b479c430f",
@@ -1148,7 +1148,7 @@
       "physical_name": "codebase-design-2",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["architecture"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1163,7 +1163,7 @@
       "physical_name": "codebase-inspection",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["architecture"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1180,7 +1180,7 @@
       "physical_name": "codex",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1206,7 +1206,7 @@
       },
       "physical_name": "codex-thread-messaging",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62",
@@ -1214,7 +1214,7 @@
       "physical_name": "comfyui",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1229,7 +1229,7 @@
       "physical_name": "communication-preferences",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.hermes/skills/.archive/communication-preferences",
@@ -1244,7 +1244,7 @@
       "physical_name": "competitor-news-monitor",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1261,7 +1261,7 @@
       "physical_name": "computer-use",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1289,7 +1289,7 @@
       },
       "physical_name": "config-doctor",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "bd3991db-6fd3-4831-b1b7-d9175a61e327",
@@ -1322,7 +1322,7 @@
       },
       "physical_name": "constraint-driven-development",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "3580596c-84bd-46a0-a7e4-23d16e5fa500",
@@ -1355,7 +1355,7 @@
       },
       "physical_name": "context-engineering",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
@@ -1374,7 +1374,7 @@
       },
       "physical_name": "context-pack",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
@@ -1391,7 +1391,7 @@
       },
       "physical_name": "convergence-engine",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
@@ -1401,7 +1401,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
@@ -1580,7 +1580,7 @@
       },
       "physical_name": "cua-driver",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "5409f299-676f-40d7-a803-b8abf036e44b",
@@ -1599,7 +1599,7 @@
       },
       "physical_name": "data-cleaner",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
@@ -1618,7 +1618,7 @@
       },
       "physical_name": "data-lineage",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
@@ -1651,7 +1651,7 @@
       },
       "physical_name": "debugging-and-error-recovery",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "5cf4526d-f377-4d0c-9759-438c19276cc2",
@@ -1670,7 +1670,7 @@
       },
       "physical_name": "decision-log",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8",
@@ -1687,7 +1687,7 @@
       },
       "physical_name": "define-goal",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
@@ -1706,7 +1706,7 @@
       },
       "physical_name": "dependency-guard",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
@@ -1739,7 +1739,7 @@
       },
       "physical_name": "deprecation-and-migration",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "c55393c1-e3ee-4a84-bb07-13d620db94d5",
@@ -1747,7 +1747,7 @@
       "physical_name": "design-md",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1775,7 +1775,7 @@
       },
       "physical_name": "design-sync",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
@@ -1787,7 +1787,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "skillssh",
         "ref": "cathrynlavery/diagram-design/diagram-design",
@@ -1812,7 +1812,7 @@
       },
       "physical_name": "docs-whisperer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "dd2d40ea-6f93-418e-b7a6-d604146958bb",
@@ -1820,7 +1820,7 @@
       "physical_name": "document-to-action-items",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1862,7 +1862,7 @@
       },
       "physical_name": "documentation-and-adrs",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
@@ -1870,7 +1870,7 @@
       "physical_name": "docx",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/NousResearch/hermes-agent",
@@ -1887,7 +1887,7 @@
       "physical_name": "dogfood",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["testing-review"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1928,7 +1928,7 @@
       },
       "physical_name": "domain-modeling",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
@@ -1961,7 +1961,7 @@
       },
       "physical_name": "doubt-driven-development",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
@@ -1969,7 +1969,7 @@
       "physical_name": "dspy",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -1987,7 +1987,7 @@
       "physical_name": "email-inbox-triage",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2029,7 +2029,7 @@
       },
       "physical_name": "emil-design-eng",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "8fb1fc76-dcc0-4315-ba95-c9f8d658ade8",
@@ -2037,7 +2037,7 @@
       "physical_name": "evaluating-llms-harness",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2065,7 +2065,7 @@
       },
       "physical_name": "evidence-auditor",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "3dc89633-6093-4477-aecd-ee1f8b3a316f",
@@ -2073,7 +2073,7 @@
       "physical_name": "excalidraw",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2115,7 +2115,7 @@
       },
       "physical_name": "find-animation-opportunities",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "c8187960-7577-494e-b4b8-58902ae67968",
@@ -2147,7 +2147,7 @@
       },
       "physical_name": "find-skills",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
@@ -2155,7 +2155,7 @@
       "physical_name": "findmy",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2171,7 +2171,7 @@
       "physical_name": "fine-tuning-with-trl",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2197,7 +2197,7 @@
       },
       "physical_name": "framework-designer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
@@ -2230,7 +2230,7 @@
       },
       "physical_name": "frontend-ui-engineering",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "84d7248a-86b7-450e-bcb3-5a06cd5a931f",
@@ -2238,7 +2238,7 @@
       "physical_name": "gguf-quantization",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2265,7 +2265,7 @@
       },
       "physical_name": "gh-address-comments",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0",
@@ -2273,7 +2273,7 @@
       "physical_name": "gif-search",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2315,7 +2315,7 @@
       },
       "physical_name": "git-workflow-and-versioning",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
@@ -2323,7 +2323,7 @@
       "physical_name": "github",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2340,7 +2340,7 @@
       "physical_name": "github-auth",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2356,7 +2356,7 @@
       "physical_name": "github-code-review",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["testing-review"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2372,7 +2372,7 @@
       "physical_name": "github-issue-to-pr",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2388,7 +2388,7 @@
       "physical_name": "github-issues",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2404,7 +2404,7 @@
       "physical_name": "github-pr-workflow",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2420,7 +2420,7 @@
       "physical_name": "github-repo-management",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2436,7 +2436,7 @@
       "physical_name": "godmode",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["security"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2459,7 +2459,7 @@
       "physical_name": "google-workspace",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2521,7 +2521,7 @@
       },
       "physical_name": "gpt-image-2-style-library",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "adeb28c1-fa35-491f-aac6-03ca73e95e21",
@@ -2545,7 +2545,7 @@
       },
       "physical_name": "grill-me",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
@@ -2553,7 +2553,7 @@
       "physical_name": "grounded-citations",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2570,7 +2570,7 @@
       "physical_name": "grpo-rl-training",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2586,7 +2586,7 @@
       "physical_name": "guidance",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2629,7 +2629,7 @@
       },
       "physical_name": "hallmark",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "92fee560-39ed-4eea-9d65-113d5a65fa27",
@@ -2637,7 +2637,7 @@
       "physical_name": "heartmula",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2653,7 +2653,7 @@
       "physical_name": "hermes-agent",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2670,7 +2670,7 @@
       "physical_name": "hermes-agent-2",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2693,7 +2693,7 @@
       "physical_name": "hermes-agent-skill-authoring",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2710,7 +2710,7 @@
       "physical_name": "huggingface-hub",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2727,7 +2727,7 @@
       "physical_name": "himalaya",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2772,7 +2772,7 @@
       },
       "physical_name": "hindsight-coding-agent",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
@@ -2791,7 +2791,7 @@
       },
       "physical_name": "humanizer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64",
@@ -2799,7 +2799,7 @@
       "physical_name": "humanizer-2",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["writing"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2827,7 +2827,7 @@
       },
       "physical_name": "humanizer-zh",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
@@ -2861,7 +2861,7 @@
       },
       "physical_name": "i-have-adhd",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
@@ -2894,7 +2894,7 @@
       },
       "physical_name": "idea-refine",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
@@ -2902,7 +2902,7 @@
       "physical_name": "imessage",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -2944,7 +2944,7 @@
       },
       "physical_name": "improve-animations",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "ab975519-debc-4602-8db5-2a124d4630c6",
@@ -2962,7 +2962,7 @@
       },
       "physical_name": "improve-codebase-architecture",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
@@ -2981,7 +2981,7 @@
       },
       "physical_name": "improve-skill",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
@@ -3000,7 +3000,7 @@
       },
       "physical_name": "incident-runbook",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
@@ -3033,7 +3033,7 @@
       },
       "physical_name": "incremental-implementation",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "2c55649e-e8f5-469d-a0c9-0aff32dda846",
@@ -3041,7 +3041,7 @@
       "physical_name": "inspecting-hermes-desktop-dom",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3069,7 +3069,7 @@
       },
       "physical_name": "internal-comms",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "a982f30d-38bd-4473-8d46-797c36cc3320",
@@ -3102,7 +3102,7 @@
       },
       "physical_name": "interview-me",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "618fcf8b-5ff3-4860-9e42-51542da59f4d",
@@ -3121,7 +3121,7 @@
       },
       "physical_name": "issue-gardener",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "c8bb26db-8615-4863-9262-0afc3a9f76ee",
@@ -3129,7 +3129,7 @@
       "physical_name": "jupyter-live-kernel",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["data-quant"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3163,7 +3163,7 @@
       },
       "physical_name": "jupyter-notebook",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
@@ -3180,7 +3180,7 @@
       },
       "physical_name": "knowledge-base",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
@@ -3199,7 +3199,7 @@
       },
       "physical_name": "knowledge-distillation-writer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "b6a81934-5cec-41b1-a317-962feea5fd1b",
@@ -3207,7 +3207,7 @@
       "physical_name": "llama-cpp",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3224,7 +3224,7 @@
       "physical_name": "llm-wiki",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3243,10 +3243,10 @@
         "cursor"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
-        "type": "import",
-        "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/local-mem0-memory",
+        "type": "local",
+        "ref": "/Users/yheng/projects/agent-memory/skills/local-mem0-memory",
         "subpath": null,
         "branch": null
       },
@@ -3257,9 +3257,9 @@
         "path_relative_to_HOME": ".cursor/skills/local-mem0-memory",
         "physical_package": "local-mem0-memory",
         "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 3651,
-        "entry_sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-        "ref_restore": "Do not reuse this host central-self import path on another HOME. Rebind the exact complete recorded package with the original same-ID native owner; preserve the historical import path as acquisition, not upstream authorship."
+        "entry_bytes": 3804,
+        "entry_sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+        "ref_restore": "Resolve the destination canonical agent-memory checkout and complete skills/local-mem0-memory package. Rebind the exact unchanged package ID through the original native install --local without sync, preserving the existing Cursor selection. The historical import path records acquisition, not current runtime source authority."
       }
     },
     {
@@ -3279,7 +3279,7 @@
       },
       "physical_name": "local-provenance-index",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
@@ -3296,7 +3296,7 @@
       },
       "physical_name": "mac-computer-use",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
@@ -3313,7 +3313,7 @@
       },
       "physical_name": "manage-skills",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
@@ -3330,7 +3330,7 @@
       },
       "physical_name": "managing-youtrack",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
@@ -3338,7 +3338,7 @@
       "physical_name": "manim-video",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3366,7 +3366,7 @@
       },
       "physical_name": "manual-csv-lane",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "c1c316a3-5296-4427-a744-609babc5ad3d",
@@ -3374,7 +3374,7 @@
       "physical_name": "maps",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3402,7 +3402,7 @@
       },
       "physical_name": "market-data-contract-test",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "fabb25ea-b874-42be-9799-552fdada36d6",
@@ -3419,7 +3419,7 @@
       },
       "physical_name": "marketplace-inventory-router",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
@@ -3438,7 +3438,7 @@
       },
       "physical_name": "mcp-builder",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "ac38c245-474f-4672-b11d-8190e623ab8a",
@@ -3446,7 +3446,7 @@
       "physical_name": "mcporter",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3463,7 +3463,7 @@
       "physical_name": "meeting-action-items",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3491,7 +3491,7 @@
       },
       "physical_name": "meeting-doc-writer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "1b599790-7325-42fa-9054-ac2be8b0057a",
@@ -3508,7 +3508,7 @@
       },
       "physical_name": "memory-curator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
@@ -3526,7 +3526,7 @@
       },
       "physical_name": "mermaid-design-review",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "a179dfbe-902e-4e66-b5ec-761caa198855",
@@ -3543,7 +3543,7 @@
       },
       "physical_name": "migrate-to-codex",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
@@ -3562,7 +3562,7 @@
       },
       "physical_name": "migration-buddy",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "7c6d6fce-8b0c-4e02-bf82-88646367bc38",
@@ -3570,7 +3570,7 @@
       "physical_name": "minecraft-modpack-server",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3612,7 +3612,7 @@
       },
       "physical_name": "mobile-native",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "78120178-0515-4d74-a8ec-095bbd070f61",
@@ -3620,7 +3620,7 @@
       "physical_name": "modal-serverless-gpu",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3640,7 +3640,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
@@ -3683,7 +3683,7 @@
       "physical_name": "native-mcp",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3709,7 +3709,7 @@
       },
       "physical_name": "nightly-runner",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "5dd0c2ea-bbbc-461d-b60f-5371141a4422",
@@ -3717,7 +3717,7 @@
       "physical_name": "node-inspect-debugger",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3734,7 +3734,7 @@
       "physical_name": "notion",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3757,7 +3757,7 @@
       },
       "physical_name": "notion-knowledge-capture",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
@@ -3772,7 +3772,7 @@
       },
       "physical_name": "notion-meeting-intelligence",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
@@ -3787,7 +3787,7 @@
       },
       "physical_name": "notion-research-documentation",
       "preset_ids": [],
-      "tags": []
+      "tags": ["research"]
     },
     {
       "id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
@@ -3802,7 +3802,7 @@
       },
       "physical_name": "notion-spec-to-implementation",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "b4289e2e-74cc-4ded-8726-5f1ef52c98ef",
@@ -3810,7 +3810,7 @@
       "physical_name": "obliteratus",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3858,7 +3858,7 @@
       },
       "physical_name": "observability-and-instrumentation",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
@@ -3877,7 +3877,7 @@
       },
       "physical_name": "observability-integrator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "9c53ce79-cd0e-4946-a1c0-ff7bf17640bb",
@@ -3885,7 +3885,7 @@
       "physical_name": "obsidian",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -3904,7 +3904,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents",
@@ -3940,7 +3940,7 @@
       },
       "physical_name": "onboarding-map",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
@@ -3972,7 +3972,7 @@
       },
       "physical_name": "open-code-review",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
@@ -4004,7 +4004,7 @@
       },
       "physical_name": "open-code-review-delegate",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
@@ -4012,7 +4012,7 @@
       "physical_name": "opencode",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4029,7 +4029,7 @@
       "physical_name": "openhue",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4075,7 +4075,7 @@
       },
       "physical_name": "openmontage",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "d4dd1013-80b4-4405-a8d3-fda87d034526",
@@ -4083,7 +4083,7 @@
       "physical_name": "outlines",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4101,7 +4101,7 @@
       "physical_name": "p5js",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4128,7 +4128,7 @@
       },
       "physical_name": "pdf",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
@@ -4136,7 +4136,7 @@
       "physical_name": "pdf-2",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/NousResearch/hermes-agent/tree/v0.22.2/skills/productivity/pdf",
@@ -4153,7 +4153,7 @@
       "physical_name": "peft-fine-tuning",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4196,7 +4196,7 @@
       },
       "physical_name": "performance-optimization",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
@@ -4206,7 +4206,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex",
@@ -4282,7 +4282,7 @@
       },
       "physical_name": "pick-ui-library",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
@@ -4292,7 +4292,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan",
@@ -4363,7 +4363,7 @@
       },
       "physical_name": "planning-and-task-breakdown",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
@@ -4380,7 +4380,7 @@
       },
       "physical_name": "planning-with-files",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "352e0129-fda1-420b-b32c-0268a367be26",
@@ -4399,7 +4399,7 @@
       },
       "physical_name": "playwright",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "068f86c8-b0e7-444c-9543-54c75ed00cf7",
@@ -4407,7 +4407,7 @@
       "physical_name": "pokemon-player",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4424,7 +4424,7 @@
       "physical_name": "polymarket",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["data-quant"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4451,7 +4451,7 @@
       },
       "physical_name": "ponytail-review",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "894118be-6403-4485-ab11-b51e3b8c7a66",
@@ -4459,7 +4459,7 @@
       "physical_name": "popular-web-designs",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4474,7 +4474,7 @@
       "physical_name": "powerpoint",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/NousResearch/hermes-agent",
@@ -4502,7 +4502,7 @@
       },
       "physical_name": "pptx-generator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["productivity"]
     },
     {
       "id": "9df84a07-7130-40f0-b719-bb5b01cc6452",
@@ -4521,7 +4521,7 @@
       },
       "physical_name": "pr-narrator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "dd7b0007-d527-4d12-8689-e368df5da5a5",
@@ -4529,7 +4529,7 @@
       "physical_name": "pretext",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4546,7 +4546,7 @@
       "physical_name": "product-price-monitor",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["data-quant"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4574,7 +4574,7 @@
       },
       "physical_name": "productivity-first-resource-governance",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "1ace5285-30c3-498e-802c-ac267327ced9",
@@ -4606,7 +4606,7 @@
       },
       "physical_name": "prompt-harness",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "df74065c-26e9-4971-aa6f-3f3452e89fed",
@@ -4625,7 +4625,7 @@
       },
       "physical_name": "prompt-red-team",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
@@ -4674,7 +4674,7 @@
       },
       "physical_name": "prototype",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "d95a420d-8688-4364-a801-04eaa559245c",
@@ -4693,7 +4693,7 @@
       },
       "physical_name": "public-market-data-ingestion",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
@@ -4701,7 +4701,7 @@
       "physical_name": "python-debugpy",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4718,7 +4718,7 @@
       "physical_name": "pytorch-fsdp",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4746,7 +4746,7 @@
       },
       "physical_name": "quant-data-lineage",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "51013244-753e-42a3-8f1e-d5b7f825c2fe",
@@ -4765,7 +4765,7 @@
       },
       "physical_name": "quant-experiment-admission",
       "preset_ids": [],
-      "tags": []
+      "tags": ["data-quant"]
     },
     {
       "id": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
@@ -4784,7 +4784,7 @@
       },
       "physical_name": "quant-research-writer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
@@ -4792,7 +4792,7 @@
       "physical_name": "reddit-reading",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4820,7 +4820,7 @@
       },
       "physical_name": "refactor-lens",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
@@ -4839,7 +4839,7 @@
       },
       "physical_name": "release-notes",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
@@ -4858,7 +4858,7 @@
       },
       "physical_name": "remotion-best-practices",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
@@ -4877,7 +4877,7 @@
       },
       "physical_name": "repo-cartographer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["architecture"]
     },
     {
       "id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
@@ -4885,7 +4885,7 @@
       "physical_name": "requesting-code-review",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["testing-review"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4900,7 +4900,7 @@
       "physical_name": "research-paper-writing",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["writing"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4926,7 +4926,7 @@
       },
       "physical_name": "research-synthesis-writer",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
@@ -4944,7 +4944,7 @@
       },
       "physical_name": "reverse-engineer-anything",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
@@ -4963,7 +4963,7 @@
       },
       "physical_name": "review-animations",
       "preset_ids": [],
-      "tags": []
+      "tags": ["media"]
     },
     {
       "id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
@@ -4982,7 +4982,7 @@
       },
       "physical_name": "review-router",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "7c642233-acd9-43d5-b4bb-682fcd132799",
@@ -5001,7 +5001,7 @@
       },
       "physical_name": "risk-aging-review",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
@@ -5020,7 +5020,7 @@
       },
       "physical_name": "risk-register",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba",
@@ -5039,7 +5039,7 @@
       },
       "physical_name": "router-benchmark-curator",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
@@ -5047,7 +5047,7 @@
       "physical_name": "rss-feeds",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5073,7 +5073,7 @@
       },
       "physical_name": "screenshot",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
@@ -5092,7 +5092,7 @@
       },
       "physical_name": "screenshot-qa",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
@@ -5100,7 +5100,7 @@
       "physical_name": "sdlc-review",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["testing-review"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5142,7 +5142,7 @@
       },
       "physical_name": "security-and-hardening",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
@@ -5161,7 +5161,7 @@
       },
       "physical_name": "security-best-practices",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
@@ -5180,7 +5180,7 @@
       },
       "physical_name": "security-ownership-map",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "8ba4bf31-31da-43d2-8605-5bb389b862fc",
@@ -5199,7 +5199,7 @@
       },
       "physical_name": "security-threat-model",
       "preset_ids": [],
-      "tags": []
+      "tags": ["security"]
     },
     {
       "id": "f06ea639-2b56-4464-be63-35be517d4615",
@@ -5207,7 +5207,7 @@
       "physical_name": "segment-anything-model",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5225,7 +5225,7 @@
       "physical_name": "serving-llms-vllm",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5244,7 +5244,7 @@
         "hermes"
       ],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["agent-tooling"],
       "source": {
         "type": "import",
         "ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian",
@@ -5290,7 +5290,7 @@
       },
       "physical_name": "ship-checklist",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "abace1d4-0732-49eb-b99d-101d87dc9441",
@@ -5323,7 +5323,7 @@
       },
       "physical_name": "shipping-and-launch",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
@@ -5341,7 +5341,7 @@
       },
       "physical_name": "show-me",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "1e92f9ab-e4e1-4694-8a27-1a3fec43d1b8",
@@ -5349,7 +5349,7 @@
       "physical_name": "simplify-code",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["engineering"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5366,7 +5366,7 @@
       "physical_name": "sketch",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["design"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5395,7 +5395,7 @@
       },
       "physical_name": "skill-stack-doctor",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
@@ -5403,7 +5403,7 @@
       "physical_name": "songsee",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5420,7 +5420,7 @@
       "physical_name": "songwriting-and-ai-music",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5462,7 +5462,7 @@
       },
       "physical_name": "source-driven-development",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
@@ -5481,7 +5481,7 @@
       },
       "physical_name": "source-grounded-research",
       "preset_ids": [],
-      "tags": []
+      "tags": ["research"]
     },
     {
       "id": "a380a022-7437-4a6b-87d7-a3984f9feb26",
@@ -5500,7 +5500,7 @@
       },
       "physical_name": "spec-aligner",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "8c782234-1c0c-412d-ad92-c20217d78929",
@@ -5533,7 +5533,7 @@
       },
       "physical_name": "spec-driven-development",
       "preset_ids": [],
-      "tags": []
+      "tags": ["planning"]
     },
     {
       "id": "a54f5ffb-1f01-47b4-b626-0fb173d7a698",
@@ -5541,7 +5541,7 @@
       "physical_name": "spike",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5558,7 +5558,7 @@
       "physical_name": "stable-diffusion-image-generation",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5576,7 +5576,7 @@
       "physical_name": "subagent-driven-development",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5593,7 +5593,7 @@
       "physical_name": "systematic-debugging",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["engineering"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5610,7 +5610,7 @@
       "physical_name": "teams-meeting-pipeline",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5638,7 +5638,7 @@
       },
       "physical_name": "technical-writing-architect",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
@@ -5655,7 +5655,7 @@
       },
       "physical_name": "terminal-sense",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
@@ -5688,7 +5688,7 @@
       },
       "physical_name": "test-driven-development",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
@@ -5696,7 +5696,7 @@
       "physical_name": "test-driven-development-2",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["testing-review"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5724,7 +5724,7 @@
       },
       "physical_name": "test-pilot",
       "preset_ids": [],
-      "tags": []
+      "tags": ["testing-review"]
     },
     {
       "id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
@@ -5743,7 +5743,7 @@
       },
       "physical_name": "theme-factory",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
@@ -5762,7 +5762,7 @@
       },
       "physical_name": "ui-ux-pro-max",
       "preset_ids": [],
-      "tags": []
+      "tags": ["design"]
     },
     {
       "id": "3cf8b722-fed8-492c-a6d5-021f32232aeb",
@@ -5770,7 +5770,7 @@
       "physical_name": "unsloth",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5811,7 +5811,7 @@
       },
       "physical_name": "using-agent-skills",
       "preset_ids": [],
-      "tags": []
+      "tags": ["agent-tooling"]
     },
     {
       "id": "d68589c1-2bcd-4910-a413-b27b6d869996",
@@ -5819,7 +5819,7 @@
       "physical_name": "webhook-subscriptions",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["operations"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5845,7 +5845,7 @@
       },
       "physical_name": "weekly-local-ops-sweep",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "ca9ae56f-af60-49c2-85f1-0a1b97292803",
@@ -5853,7 +5853,7 @@
       "physical_name": "weekly-review-planning",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5870,7 +5870,7 @@
       "physical_name": "weights-and-biases",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["machine-learning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5887,7 +5887,7 @@
       "physical_name": "whisper",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5914,7 +5914,7 @@
       },
       "physical_name": "worktree-guardian",
       "preset_ids": [],
-      "tags": []
+      "tags": ["operations"]
     },
     {
       "id": "c2903797-af14-4c1c-a1b0-07b8aebfcd57",
@@ -5947,7 +5947,7 @@
       },
       "physical_name": "write-swift",
       "preset_ids": [],
-      "tags": []
+      "tags": ["engineering"]
     },
     {
       "id": "42d9097e-5b76-437f-87a8-b053c015151d",
@@ -5966,7 +5966,7 @@
       },
       "physical_name": "writing-clearly-and-concisely",
       "preset_ids": [],
-      "tags": []
+      "tags": ["writing"]
     },
     {
       "id": "286d5460-6f29-4341-bd6a-c3bf864f89f7",
@@ -5974,7 +5974,7 @@
       "physical_name": "writing-plans",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["planning"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -5989,7 +5989,7 @@
       "physical_name": "xitter",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -6004,7 +6004,7 @@
       "physical_name": "xlsx",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["productivity"],
       "source": {
         "type": "git",
         "ref": "https://github.com/NousResearch/hermes-agent",
@@ -6021,7 +6021,7 @@
       "physical_name": "xurl",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -6037,7 +6037,7 @@
       "physical_name": "youtube-content",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["media"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -6054,7 +6054,7 @@
       "physical_name": "yuanbao",
       "agents": [],
       "preset_ids": [],
-      "tags": [],
+      "tags": ["research"],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

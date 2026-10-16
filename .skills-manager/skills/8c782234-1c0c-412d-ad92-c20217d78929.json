@@ -4,7 +4,9 @@
   "path": "spec-driven-development",
   "path_key": "spec-driven-development",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "planning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

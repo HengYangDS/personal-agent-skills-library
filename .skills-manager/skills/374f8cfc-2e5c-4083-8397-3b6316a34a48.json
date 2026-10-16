@@ -4,7 +4,9 @@
   "path": "p5js",
   "path_key": "p5js",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

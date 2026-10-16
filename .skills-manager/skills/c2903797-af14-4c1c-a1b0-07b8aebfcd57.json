@@ -4,7 +4,9 @@
   "path": "write-swift",
   "path_key": "write-swift",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

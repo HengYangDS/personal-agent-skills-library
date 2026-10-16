@@ -4,7 +4,9 @@
   "path": "animate-expo",
   "path_key": "animate-expo",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

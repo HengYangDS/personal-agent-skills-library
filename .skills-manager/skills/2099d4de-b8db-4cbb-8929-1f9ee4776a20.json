@@ -4,7 +4,9 @@
   "path": "security-best-practices",
   "path_key": "security-best-practices",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "security"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills.git",

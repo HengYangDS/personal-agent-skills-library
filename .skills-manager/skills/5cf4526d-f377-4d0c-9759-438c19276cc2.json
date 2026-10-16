@@ -4,7 +4,9 @@
   "path": "decision-log",
   "path_key": "decision-log",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "planning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

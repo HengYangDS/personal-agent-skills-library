@@ -4,7 +4,9 @@
   "path": "gh-address-comments",
   "path_key": "gh-address-comments",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills.git",

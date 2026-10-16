@@ -4,7 +4,9 @@
   "path": "sketch",
   "path_key": "sketch",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

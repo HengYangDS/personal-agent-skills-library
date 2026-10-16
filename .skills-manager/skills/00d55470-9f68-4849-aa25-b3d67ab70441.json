@@ -4,7 +4,9 @@
   "path": "nano-pdf",
   "path_key": "nano-pdf",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "import",
     "ref": null,

@@ -4,7 +4,9 @@
   "path": "modal-serverless-gpu",
   "path_key": "modal-serverless-gpu",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

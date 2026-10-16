@@ -4,7 +4,9 @@
   "path": "session-librarian",
   "path_key": "session-librarian",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "import",
     "ref": null,

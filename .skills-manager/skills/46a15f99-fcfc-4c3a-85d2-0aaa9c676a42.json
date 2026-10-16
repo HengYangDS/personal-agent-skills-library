@@ -4,7 +4,9 @@
   "path": "diagram-design",
   "path_key": "diagram-design",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cathrynlavery/diagram-design/diagram-design",

@@ -4,7 +4,9 @@
   "path": "capability-admission",
   "path_key": "capability-admission",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "ship-checklist",
   "path_key": "ship-checklist",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

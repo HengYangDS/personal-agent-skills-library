@@ -4,7 +4,9 @@
   "path": "llm-wiki",
   "path_key": "llm-wiki",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

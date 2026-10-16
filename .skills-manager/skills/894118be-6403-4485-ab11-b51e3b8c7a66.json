@@ -4,7 +4,9 @@
   "path": "popular-web-designs",
   "path_key": "popular-web-designs",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "open-code-review-delegate",
   "path_key": "open-code-review-delegate",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review-delegate",

@@ -4,7 +4,9 @@
   "path": "test-driven-development",
   "path_key": "test-driven-development",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

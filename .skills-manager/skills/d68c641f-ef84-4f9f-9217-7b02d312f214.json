@@ -4,7 +4,9 @@
   "path": "reverse-engineer-anything",
   "path_key": "reverse-engineer-anything",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "local",
     "ref": null,

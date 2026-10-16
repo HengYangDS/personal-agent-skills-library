@@ -9,7 +9,7 @@ Mem0 is the correctable, curated memory layer on this workstation. It is not a t
 
 ## Route by need
 
-- For the original wording of a past conversation, use Episodic Memory search/read and inspect the source.
+- For the original wording of a past conversation, read the harness's own transcripts: Claude Code's native session search, or `rg -z` over both `~/.codex/sessions` and `~/.codex/archived_sessions`.
 - For an existing repository's synthesized knowledge pages, use Hindsight when relevant.
 - For deliberately retained decisions, preferences, procedures, and facts that need exact correction or deletion, use the local `agent-memory` MCP tools.
 - For current Git, issue, database, policy, model, or deployment state, read the current owner instead of treating any memory result as proof.
@@ -22,7 +22,7 @@ Write only a compact fact the user explicitly asked to retain or a durable decis
 
 For an existing visible exact memory, repeating the same source, class, text, and expiration returns `UNCHANGED`. Changing `expires_on` preserves the ID and returns `UPDATE`; omitting or passing null clears its expiration. Do not replay inferred `memory_distill` as though it had exact-write idempotency.
 
-Use `memory_correct` for a known memory ID and pass the `revision` from its latest recall/list as `expected_revision` to refuse stale corrections. Reload rather than forcing a conflicting update. Use `memory_forget` for one ID, and `memory_revoke_source` when that source must no longer be recalled; pass the latest resolved `scope_id` as `expected_scope_id` to refuse namespace rebinding before deletion. Source revocation blocks later Mem0 re-ingestion and ID-based history, even if physical deletion is interrupted; retry only the exact source revocation to finish cleanup. It does not by itself remove copies in native agent sessions, Episodic Memory, or Hindsight; audit those owners separately when deletion scope requires it. Exact source strings are not content-wide erasure. Do not call broad reset or infer deletion permission from a search result.
+Use `memory_correct` for a known memory ID and pass the `revision` from its latest recall/list as `expected_revision` to refuse stale corrections. Reload rather than forcing a conflicting update. Use `memory_forget` for one ID, and `memory_revoke_source` when that source must no longer be recalled; pass the latest resolved `scope_id` as `expected_scope_id` to refuse namespace rebinding before deletion. Source revocation blocks later Mem0 re-ingestion and ID-based history, even if physical deletion is interrupted; retry only the exact source revocation to finish cleanup. It does not by itself remove copies in native agent sessions and their transcripts, including the retired Episodic Memory's cold export, or in Hindsight; audit those owners separately when deletion scope requires it. Exact source strings are not content-wide erasure. Do not call broad reset or infer deletion permission from a search result.
 
 ## Failure boundary
 

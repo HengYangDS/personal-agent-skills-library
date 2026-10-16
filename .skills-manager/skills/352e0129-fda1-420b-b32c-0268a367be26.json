@@ -4,7 +4,9 @@
   "path": "playwright",
   "path_key": "playwright",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills.git",

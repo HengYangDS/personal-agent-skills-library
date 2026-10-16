@@ -4,7 +4,9 @@
   "path": "evaluating-llms-harness",
   "path_key": "evaluating-llms-harness",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

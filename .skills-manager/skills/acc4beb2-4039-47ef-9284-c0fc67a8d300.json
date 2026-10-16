@@ -4,7 +4,9 @@
   "path": "knowledge-base",
   "path_key": "knowledge-base",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "codebase-design",
   "path_key": "codebase-design",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "architecture"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "api-stitcher",
   "path_key": "api-stitcher",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

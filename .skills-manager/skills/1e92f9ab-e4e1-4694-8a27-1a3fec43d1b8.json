@@ -4,7 +4,9 @@
   "path": "simplify-code",
   "path_key": "simplify-code",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

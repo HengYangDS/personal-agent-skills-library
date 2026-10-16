@@ -4,7 +4,9 @@
   "path": "ascii-art",
   "path_key": "ascii-art",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

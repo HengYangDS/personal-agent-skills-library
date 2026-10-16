@@ -4,7 +4,9 @@
   "path": "notion-knowledge-capture",
   "path_key": "notion-knowledge-capture",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",

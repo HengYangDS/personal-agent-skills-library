@@ -4,9 +4,11 @@
   "path": "local-mem0-memory",
   "path_key": "local-mem0-memory",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
-    "type": "import",
+    "type": "local",
     "ref": null,
     "subpath": null,
     "branch": null

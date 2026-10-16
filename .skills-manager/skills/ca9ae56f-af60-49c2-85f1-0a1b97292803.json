@@ -4,7 +4,9 @@
   "path": "weekly-review-planning",
   "path_key": "weekly-review-planning",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "planning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

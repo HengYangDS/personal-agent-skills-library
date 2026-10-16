@@ -4,7 +4,9 @@
   "path": "weights-and-biases",
   "path_key": "weights-and-biases",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

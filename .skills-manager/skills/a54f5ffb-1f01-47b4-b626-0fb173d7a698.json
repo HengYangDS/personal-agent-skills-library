@@ -4,7 +4,9 @@
   "path": "spike",
   "path_key": "spike",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "planning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

@@ -4,7 +4,9 @@
   "path": "docs-whisperer",
   "path_key": "docs-whisperer",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

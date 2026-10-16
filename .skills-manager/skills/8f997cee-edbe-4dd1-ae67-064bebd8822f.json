@@ -4,7 +4,9 @@
   "path": "petdex",
   "path_key": "petdex",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "import",
     "ref": null,

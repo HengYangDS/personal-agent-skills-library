@@ -4,7 +4,9 @@
   "path": "communication-preferences",
   "path_key": "communication-preferences",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "import",
     "ref": null,

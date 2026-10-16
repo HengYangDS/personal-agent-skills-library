@@ -4,7 +4,9 @@
   "path": "jupyter-notebook",
   "path_key": "jupyter-notebook",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",

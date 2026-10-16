@@ -4,7 +4,9 @@
   "path": "answer-me-with-html",
   "path_key": "answer-me-with-html",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/answer-me-with-html",

@@ -4,7 +4,9 @@
   "path": "quant-data-lineage",
   "path_key": "quant-data-lineage",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

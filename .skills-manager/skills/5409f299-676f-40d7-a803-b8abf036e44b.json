@@ -4,7 +4,9 @@
   "path": "data-cleaner",
   "path_key": "data-cleaner",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

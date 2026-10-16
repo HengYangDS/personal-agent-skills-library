@@ -4,7 +4,9 @@
   "path": "llama-cpp",
   "path_key": "llama-cpp",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

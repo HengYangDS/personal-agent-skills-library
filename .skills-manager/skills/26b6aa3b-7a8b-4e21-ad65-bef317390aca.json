@@ -4,7 +4,9 @@
   "path": "notion-research-documentation",
   "path_key": "notion-research-documentation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "research"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",

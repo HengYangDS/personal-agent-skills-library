@@ -4,7 +4,9 @@
   "path": "cli-hub-meta-skill",
   "path_key": "cli-hub-meta-skill",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

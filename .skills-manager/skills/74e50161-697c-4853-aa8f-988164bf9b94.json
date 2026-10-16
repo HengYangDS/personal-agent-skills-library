@@ -4,7 +4,9 @@
   "path": "yuanbao",
   "path_key": "yuanbao",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "research"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

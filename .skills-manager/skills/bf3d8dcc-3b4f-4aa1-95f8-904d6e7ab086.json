@@ -4,7 +4,9 @@
   "path": "xlsx",
   "path_key": "xlsx",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/NousResearch/hermes-agent",

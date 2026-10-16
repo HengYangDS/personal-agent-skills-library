@@ -4,7 +4,9 @@
   "path": "writing-clearly-and-concisely",
   "path_key": "writing-clearly-and-concisely",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",

@@ -4,7 +4,9 @@
   "path": "manual-csv-lane",
   "path_key": "manual-csv-lane",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

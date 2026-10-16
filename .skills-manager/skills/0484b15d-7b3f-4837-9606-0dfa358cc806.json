@@ -4,7 +4,9 @@
   "path": "hindsight-coding-agent",
   "path_key": "hindsight-coding-agent",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "local",
     "ref": null,

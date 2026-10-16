@@ -4,7 +4,9 @@
   "path": "songwriting-and-ai-music",
   "path_key": "songwriting-and-ai-music",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

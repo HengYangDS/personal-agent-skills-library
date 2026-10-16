@@ -4,7 +4,9 @@
   "path": "ocr-and-documents",
   "path_key": "ocr-and-documents",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "import",
     "ref": null,

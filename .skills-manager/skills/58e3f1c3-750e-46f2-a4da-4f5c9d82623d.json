@@ -4,7 +4,9 @@
   "path": "i-have-adhd",
   "path_key": "i-have-adhd",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",

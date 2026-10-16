@@ -4,7 +4,9 @@
   "path": "rss-feeds",
   "path_key": "rss-feeds",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "research"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

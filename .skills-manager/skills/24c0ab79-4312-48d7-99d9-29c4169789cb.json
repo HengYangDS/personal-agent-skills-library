@@ -4,7 +4,9 @@
   "path": "github-issues",
   "path_key": "github-issues",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "operations"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

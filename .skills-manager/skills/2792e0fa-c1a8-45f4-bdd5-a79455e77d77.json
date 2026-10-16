@@ -4,7 +4,9 @@
   "path": "blocked-page-recovery",
   "path_key": "blocked-page-recovery",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "research"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

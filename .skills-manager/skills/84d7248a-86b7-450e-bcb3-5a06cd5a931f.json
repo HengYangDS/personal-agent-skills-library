@@ -4,7 +4,9 @@
   "path": "gguf-quantization",
   "path_key": "gguf-quantization",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

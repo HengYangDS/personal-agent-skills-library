@@ -4,7 +4,9 @@
   "path": "humanizer",
   "path_key": "humanizer",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/blader/humanizer.git",

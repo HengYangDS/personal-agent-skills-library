@@ -4,7 +4,9 @@
   "path": "ideation",
   "path_key": "ideation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "design"
+  ],
   "source": {
     "type": "import",
     "ref": null,

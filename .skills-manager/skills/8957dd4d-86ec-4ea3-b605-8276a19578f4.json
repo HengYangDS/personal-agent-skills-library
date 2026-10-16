@@ -4,7 +4,9 @@
   "path": "requesting-code-review",
   "path_key": "requesting-code-review",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

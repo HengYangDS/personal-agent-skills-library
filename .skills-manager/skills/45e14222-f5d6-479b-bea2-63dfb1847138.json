@@ -4,7 +4,9 @@
   "path": "humanizer-zh",
   "path_key": "humanizer-zh",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "writing"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/op7418/Humanizer-zh.git",

@@ -4,7 +4,9 @@
   "path": "huggingface-hub",
   "path_key": "huggingface-hub",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "machine-learning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

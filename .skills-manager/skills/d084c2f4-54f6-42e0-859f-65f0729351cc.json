@@ -4,7 +4,9 @@
   "path": "framework-designer",
   "path_key": "framework-designer",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "architecture"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
