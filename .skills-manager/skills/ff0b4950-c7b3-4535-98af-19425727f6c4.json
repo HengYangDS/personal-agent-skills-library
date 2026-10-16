@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/incremental-implementation",
     "branch": null
   }
