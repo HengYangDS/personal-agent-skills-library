@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/obra/superpowers.git",
     "subpath": "skills/writing-plans",
-    "branch": null
+    "branch": "v7.0.0"
   }
 }

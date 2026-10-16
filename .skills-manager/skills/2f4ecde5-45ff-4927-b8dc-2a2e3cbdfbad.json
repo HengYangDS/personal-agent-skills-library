@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/huggingface-hub",
+    "ref": "https://github.com/huggingface/skills.git",
+    "subpath": "skills/hf-cli",
     "branch": null
   }
 }

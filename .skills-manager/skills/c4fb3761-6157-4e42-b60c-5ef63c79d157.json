@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/agent-reach",
-    "branch": null
+    "ref": "https://github.com/Panniantong/Agent-Reach.git",
+    "subpath": "agent_reach/skill",
+    "branch": "v1.5.0"
   }
 }

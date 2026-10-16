@@ -88,10 +88,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/agent-reach",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/Panniantong/Agent-Reach.git",
+        "subpath": "agent_reach/skill",
+        "branch": "v1.5.0",
+        "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
       },
       "physical_name": "agent-reach",
       "preset_ids": [],
@@ -150,10 +150,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/ai-sdk",
-        "branch": "skills-source-ai-sdk-7.0.128-notices-2026-10-13",
-        "selected_revision": "0d1bd060aaa137717f4799219500a4b3d4012c9d"
+        "ref": "https://github.com/vercel/ai.git",
+        "subpath": "skills/use-ai-sdk",
+        "branch": null,
+        "selected_revision": "f6c271de83a60c348cd023415d7fe8abd1b7b631"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; no content/source/selection change by this goal",
@@ -211,11 +211,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/airtable",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/airtable",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -256,7 +255,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/animate",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -289,7 +289,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/animate-expo",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -322,7 +323,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/animation-vocabulary",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -376,7 +378,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/api-and-interface-design",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -451,7 +454,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/apple-design",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -479,11 +483,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/apple-notes",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/apple/apple-notes",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -498,11 +501,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/apple-reminders",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/apple/apple-reminders",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -542,11 +544,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/architecture-diagram",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/architecture-diagram",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -561,11 +562,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/arxiv",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/research/arxiv",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -580,11 +580,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/ascii-art",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/ascii-art",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -599,11 +598,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/ascii-video",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/ascii-video",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -623,7 +621,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/ask-sonner",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -651,12 +650,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/audiocraft-audio-generation",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/audiocraft-audio-generation/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "18-multimodal/audiocraft",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -692,9 +689,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/axolotl",
-        "branch": null
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "03-fine-tuning/axolotl",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
@@ -710,10 +708,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/JimLiu/baoyu-skills.git",
         "subpath": "skills/baoyu-infographic",
-        "branch": null,
-        "selected_revision": "ccbfb42b282970d966fdd6bddec2b01809988c27"
+        "branch": "v2.5.2",
+        "selected_revision": "f490f7e5e347a356cbce30fee193766b7de792cf"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "historical_import_source": {
@@ -760,10 +758,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/blocked-page-recovery",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/web/blocked-page-recovery",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -779,9 +777,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/blogwatcher",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/research/blogwatcher",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
@@ -797,11 +796,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/box",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/box",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -821,7 +819,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/browser-testing-with-devtools",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -917,7 +916,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/ci-cd-and-automation",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -966,10 +966,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/claude-code",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/autonomous-ai-agents/claude-code",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -985,11 +985,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/claude-design",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/claude-design",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1089,10 +1088,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/clip",
-        "branch": null,
-        "selected_revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "18-multimodal/clip",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1106,10 +1105,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/getsentry/skills.git",
         "subpath": "skills/code-review",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "f57ada2d0b640406ea7e25b11d636c530e77c58b"
       },
       "physical_name": "code-review",
       "preset_ids": [],
@@ -1133,7 +1132,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/code-review-and-quality",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1166,7 +1166,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/code-simplification",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1205,10 +1206,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/codebase-design",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/mattpocock/skills.git",
+        "subpath": "skills/engineering/codebase-design",
+        "branch": "v1.3.1",
+        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
       },
       "physical_name": "codebase-design",
       "preset_ids": [],
@@ -1227,11 +1228,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/codebase-inspection",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/codebase-inspection",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1246,10 +1246,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/codex",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/autonomous-ai-agents/codex",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -1284,9 +1284,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/comfyui",
-        "branch": "main"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/comfyui",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1318,11 +1319,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/competitor-news-monitor",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/research/competitor-news-monitor",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1337,10 +1337,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/computer-use",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/autonomous-ai-agents/computer-use",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -1382,7 +1382,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/constraint-driven-development",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1415,7 +1416,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/context-engineering",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1512,10 +1514,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/cua-driver",
-        "branch": null,
-        "selected_revision": "6073cc0531f0a69db18b8b7bf01ce25992e2838c"
+        "ref": "https://github.com/trycua/cua.git",
+        "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+        "branch": "cua-driver-rs-v0.36.0",
+        "selected_revision": "6d6c734c127025fb39ad5d585a10382808b39dc1"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; content/version/selection unchanged",
@@ -1723,7 +1725,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/debugging-and-error-recovery",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1817,7 +1820,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/deprecation-and-migration",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1845,11 +1849,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/design-md",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/design-md",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1926,11 +1929,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/document-to-action-items",
-        "branch": null,
-        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/document-to-action-items",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -1950,7 +1952,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/documentation-and-adrs",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1978,10 +1981,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent",
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
         "subpath": "skills/productivity/docx",
-        "branch": null,
-        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -1997,11 +2000,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/dogfood",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/dogfood",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2027,10 +2029,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/domain-modeling",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/mattpocock/skills.git",
+        "subpath": "skills/engineering/domain-modeling",
+        "branch": "v1.3.1",
+        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
       },
       "physical_name": "domain-modeling",
       "preset_ids": [],
@@ -2054,7 +2056,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/doubt-driven-development",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2082,12 +2085,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/dspy",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/dspy/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "16-prompt-engineering/dspy",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2102,10 +2103,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/email-inbox-triage",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/email/email-inbox-triage",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -2126,7 +2127,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/emil-design-eng",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2154,11 +2156,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/evaluating-llms-harness",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/evaluation/evaluating-llms-harness",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2194,11 +2195,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/excalidraw",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/excalidraw",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2218,7 +2218,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/find-animation-opportunities",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2257,10 +2258,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/vercel-labs/skills.git",
         "subpath": "skills/find-skills",
-        "branch": null,
-        "selected_revision": "cd9906e59193613ddadba3655747decd56bd7f36"
+        "branch": "v1.7.2",
+        "selected_revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812"
       },
       "physical_name": "find-skills",
       "preset_ids": [],
@@ -2279,9 +2280,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/findmy",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/apple/findmy",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
@@ -2297,9 +2299,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/fine-tuning-with-trl",
-        "branch": null
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "06-post-training/trl-fine-tuning",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2340,7 +2343,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/frontend-ui-engineering",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2368,10 +2372,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/gguf-quantization",
-        "branch": null,
-        "selected_revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "10-optimization/gguf",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2407,11 +2411,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/gif-search",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/media/gif-search",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2431,7 +2434,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/git-workflow-and-versioning",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2459,119 +2463,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "4f7dda53-38be-4fc6-b25a-a33fa5ee76aa",
-      "name": "github-auth",
-      "physical_name": "github-auth",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-auth",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "0e3091a0-02bc-4425-83f1-20c506d0f032",
-      "name": "github-code-review",
-      "physical_name": "github-code-review",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "testing-review"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-code-review",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "51d0f6ae-20c5-466f-904d-4694db5fc34e",
-      "name": "github-issue-to-pr",
-      "physical_name": "github-issue-to-pr",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-issue-to-pr",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "24c0ab79-4312-48d7-99d9-29c4169789cb",
-      "name": "github-issues",
-      "physical_name": "github-issues",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-issues",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "b38c19e1-4478-4ed5-9af7-02370507a7bd",
-      "name": "github-pr-workflow",
-      "physical_name": "github-pr-workflow",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-pr-workflow",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "fbffd18c-9e17-408b-87aa-dcb11b1c4c51",
-      "name": "github-repo-management",
-      "physical_name": "github-repo-management",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/github-repo-management",
-        "branch": null,
-        "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/github",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2586,10 +2481,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/godmode",
-        "branch": null,
-        "selected_revision": "69558038bf631cea073ebab7b246f84fb7a34eb7"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/security/godmode",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "original_import_source": {
@@ -2611,10 +2506,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/google-workspace",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/google-workspace",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -2633,10 +2528,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/gpt-image-2-style-library",
+        "ref": "https://github.com/freestylefly/awesome-gpt-image-2.git",
+        "subpath": "agents/skills/gpt-image-2-style-library",
         "branch": null,
-        "selected_revision": "0d1bd060aaa137717f4799219500a4b3d4012c9d"
+        "selected_revision": "63e6176fa01be51c000108dacd72716d3e46784b"
       },
       "notice_maintenance": {
         "publisher_source_preimage": {
@@ -2709,10 +2604,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/grounded-citations",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/research/grounded-citations",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -2728,10 +2623,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/grpo-rl-training",
-        "branch": null,
-        "selected_revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "06-post-training/grpo-rl-training",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2746,12 +2641,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/guidance",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/guidance/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "16-prompt-engineering/guidance",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -2800,9 +2693,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/heartmula",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/heartmula",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
@@ -2818,10 +2712,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/hermes-agent",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/autonomous-ai-agents/hermes-agent",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -2837,10 +2731,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/hermes-agent-skill-authoring",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/hermes-agent-skill-authoring",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -2856,10 +2750,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/huggingface-hub",
+        "ref": "https://github.com/huggingface/skills.git",
+        "subpath": "skills/hf-cli",
         "branch": null,
-        "selected_revision": "81c0c2007150de039928b9f4114181d6368249ba"
+        "selected_revision": "c3ff942be3e07116b475253f0a8fc4f54682c1a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved."
@@ -2875,11 +2769,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/himalaya",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/email/himalaya",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3013,7 +2906,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/idea-refine",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3041,11 +2935,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/imessage",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/apple/imessage",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3065,7 +2958,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/improve-animations",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3091,10 +2985,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/improve-codebase-architecture",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/mattpocock/skills.git",
+        "subpath": "skills/engineering/improve-codebase-architecture",
+        "branch": "v1.3.1",
+        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
       },
       "physical_name": "improve-codebase-architecture",
       "preset_ids": [],
@@ -3160,7 +3054,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/incremental-implementation",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3188,10 +3083,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/inspecting-hermes-desktop-dom",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/inspecting-hermes-desktop-dom",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -3233,7 +3128,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/interview-me",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3270,33 +3166,6 @@
       "tags": [
         "operations"
       ]
-    },
-    {
-      "id": "c8bb26db-8615-4863-9262-0afc3a9f76ee",
-      "name": "jupyter-live-kernel",
-      "physical_name": "jupyter-live-kernel",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "data-quant"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/jupyter-live-kernel",
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "lineage": "provenance/jupyter-live-kernel/lineage.json",
-      "source_notice": {
-        "path": "LICENSE",
-        "bytes": 1070,
-        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
-        "upstream_repository": "https://github.com/NousResearch/hermes-agent",
-        "upstream_commit": "98db898c0bd4df0b09a5830b6a18a069c771e67c",
-        "upstream_notice_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
-        "original_procedure_and_resources_unchanged": true
-      }
     },
     {
       "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
@@ -3368,11 +3237,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/llama-cpp",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/inference/llama-cpp",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3387,11 +3255,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/llm-wiki",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/research/llm-wiki",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3494,11 +3361,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/manim-video",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/manim-video",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3534,11 +3400,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/maps",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/maps",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3614,11 +3479,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/mcporter",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mcp/mcporter",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3633,11 +3497,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/meeting-action-items",
-        "branch": null,
-        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/meeting-action-items",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3752,11 +3615,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/minecraft-modpack-server",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/gaming/minecraft-modpack-server",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3776,7 +3638,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/mobile-native",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3804,12 +3667,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/modal-serverless-gpu",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/modal-serverless-gpu/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "09-infrastructure/modal",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -3861,23 +3722,6 @@
       }
     },
     {
-      "id": "93f9d79e-ed3a-4e74-8c11-58b4328e9683",
-      "name": "native-mcp",
-      "physical_name": "native-mcp",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "agent-tooling"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/native-mcp",
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
       "id": "3db6fae4-5350-440a-910a-366bed1a0602",
       "name": "nightly-runner",
       "agents": [
@@ -3909,10 +3753,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/node-inspect-debugger",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/node-inspect-debugger",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -3928,9 +3772,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/notion",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/notion",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
@@ -4014,10 +3859,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/obliteratus",
-        "branch": null,
-        "selected_revision": "69558038bf631cea073ebab7b246f84fb7a34eb7"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/obliteratus",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "original_import_source": {
@@ -4044,7 +3889,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/observability-and-instrumentation",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -4093,11 +3939,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/obsidian",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/note-taking/obsidian",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4228,10 +4073,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/opencode",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/autonomous-ai-agents/opencode",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -4247,11 +4092,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/openhue",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/smart-home/openhue",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4304,12 +4148,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/outlines",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/outlines/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "16-prompt-engineering/outlines",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4324,10 +4166,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/p5js",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/p5js",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -4363,12 +4205,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/peft-fine-tuning",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/peft-fine-tuning/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "03-fine-tuning/peft",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4388,7 +4228,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/performance-optimization",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -4560,7 +4401,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/planning-and-task-breakdown",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -4628,11 +4470,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/pokemon-player",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/gaming/pokemon-player",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4647,9 +4488,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/polymarket",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/finance/polymarket",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
@@ -4686,9 +4528,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/popular-web-designs",
-        "branch": "main"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/popular-web-designs",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4703,10 +4546,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent",
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
         "subpath": "skills/productivity/powerpoint",
-        "branch": null,
-        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -4721,10 +4564,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/MiniMax-AI/skills.git",
         "subpath": "skills/pptx-generator",
         "branch": null,
-        "selected_revision": "aeb47a5fb1bd18808e563bc82472d533362d473c"
+        "selected_revision": "60aaae52bb2af8162732751a4332f62a5fef518b"
       },
       "physical_name": "pptx-generator",
       "preset_ids": [],
@@ -4764,11 +4607,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/pretext",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/pretext",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4783,11 +4625,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/product-price-monitor",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/product-price-monitor",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -4949,10 +4790,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/python-debugpy",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/python-debugpy",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -4968,11 +4809,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/pytorch-fsdp",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/pytorch-fsdp",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5050,10 +4890,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/reddit-reading",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/social-media/reddit-reading",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -5153,9 +4993,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/requesting-code-review",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/requesting-code-review",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5170,9 +5011,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/research-paper-writing",
-        "branch": "main"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/research/research-paper-writing",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5333,10 +5175,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/rss-feeds",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/research/rss-feeds",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -5392,11 +5234,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/sdlc-review",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/devops/sdlc-review",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5416,7 +5257,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/security-and-hardening",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5507,12 +5349,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/segment-anything-model",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/segment-anything-model/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "18-multimodal/segment-anything",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5527,11 +5367,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/serving-llms-vllm",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/inference/serving-llms-vllm",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5611,7 +5450,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/shipping-and-launch",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5637,10 +5477,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/show-me",
+        "ref": "https://github.com/humanlayer/skills.git",
+        "subpath": "plugins/show-me/skills/show-me",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "653b6411c1f70c275a18e37673b042ff99f67ceb"
       },
       "physical_name": "show-me",
       "preset_ids": [],
@@ -5659,11 +5499,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/simplify-code",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/simplify-code",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5678,11 +5517,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/sketch",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/creative/sketch",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5719,11 +5557,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/songsee",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/media/songsee",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5738,11 +5575,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/songwriting-and-ai-music",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/creative/songwriting-and-ai-music",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5762,7 +5598,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/source-driven-development",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5789,10 +5626,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/source-grounded-research",
-        "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "ref": "https://github.com/EgoistDeveloper/codex-skills-foundation.git",
+        "subpath": "plugins/engineering-foundation-core/skills/source-grounded-research",
+        "branch": "v0.2.1",
+        "selected_revision": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215"
       },
       "physical_name": "source-grounded-research",
       "preset_ids": [],
@@ -5837,7 +5674,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/spec-driven-development",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5865,11 +5703,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/spike",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/spike",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5884,12 +5721,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/stable-diffusion-image-generation",
-        "branch": null,
-        "selected_revision": "760c5d9cf380e6ce380859f88e3c7ea73d2c76e7",
-        "selected_revision_boundary": "Observed moving-ref revision, not an immutable user-selected pin.",
-        "provenance": "provenance/stable-diffusion-image-generation/lineage.json"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "18-multimodal/stable-diffusion",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5904,10 +5739,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/subagent-driven-development",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/software-development/subagent-driven-development",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -5923,11 +5758,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/systematic-debugging",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/software-development/systematic-debugging",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -5942,11 +5776,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/teams-meeting-pipeline",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/teams-meeting-pipeline",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -6006,7 +5839,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/test-driven-development",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6097,9 +5931,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/unsloth",
-        "branch": null
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "03-fine-tuning/unsloth",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
@@ -6120,7 +5955,8 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/using-agent-skills",
-        "branch": null
+        "branch": null,
+        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6136,23 +5972,6 @@
       "tags": [
         "agent-tooling"
       ]
-    },
-    {
-      "id": "d68589c1-2bcd-4910-a413-b27b6d869996",
-      "name": "webhook-subscriptions",
-      "physical_name": "webhook-subscriptions",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "operations"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/webhook-subscriptions",
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
     {
       "id": "2798114b-8714-4106-80fd-d1e98b89906e",
@@ -6186,11 +6005,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/weekly-review-planning",
-        "branch": null,
-        "selected_revision": "5bdaee1819881e38c64ad0a3c1933a5a176ace5f",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/weekly-review-planning",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -6205,11 +6023,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/weights-and-biases",
-        "branch": null,
-        "selected_revision": "db14a8330ba27f5d85f814073a99ba153a76092e",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/mlops/evaluation/weights-and-biases",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -6224,10 +6041,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/whisper",
-        "branch": null,
-        "selected_revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad"
+        "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+        "subpath": "18-multimodal/whisper",
+        "branch": "v1.7.2",
+        "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -6268,7 +6085,8 @@
         "type": "git",
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/write-swift",
-        "branch": null
+        "branch": null,
+        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6317,26 +6135,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "ref": "https://github.com/obra/superpowers.git",
         "subpath": "skills/writing-plans",
-        "branch": null
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
-    },
-    {
-      "id": "bcc291e2-4af9-4712-bef1-2775d892bd32",
-      "name": "xitter",
-      "physical_name": "xitter",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "research"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/xitter",
-        "branch": null
+        "branch": "v7.0.0",
+        "selected_revision": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
@@ -6351,10 +6153,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent",
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
         "subpath": "skills/productivity/xlsx",
-        "branch": null,
-        "selected_revision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2"
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -6370,9 +6172,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/xurl",
-        "branch": null
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/social-media/xurl",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
@@ -6388,10 +6191,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/youtube-content",
-        "branch": null,
-        "selected_revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "skills/media/youtube-content",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
@@ -6407,11 +6210,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "subpath": "skills/yuanbao",
-        "branch": null,
-        "selected_revision": "d3328137a34b7ab21cbc19d073373fcd248410c8",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+        "ref": "https://github.com/NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/yuanbao",
+        "branch": "v0.22.2",
+        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
     },
