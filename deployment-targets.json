@@ -6414,6 +6414,26 @@
         "selected_revision_evidence": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+    },
+    {
+      "id": "253ba9b7-4558-4597-b5a3-07c27603d4c1",
+      "name": "fireworks-tech-graph",
+      "agents": [
+        "claude_code",
+        "codex"
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
+        "subpath": "skills/fireworks-tech-graph",
+        "branch": "v1.2.0",
+        "historical_selected_revision": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3"
+      },
+      "physical_name": "fireworks-tech-graph",
+      "preset_ids": [],
+      "tags": [
+        "design"
+      ]
     }
   ],
   "custom_agent_recovery": [
