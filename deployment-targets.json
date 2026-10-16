@@ -79,7 +79,15 @@
         "entry_bytes": 7629,
         "entry_sha256": "f8b1a0cf2392a1da0d3890e1ebc6429b1edb83a8f076e104b8f7c8cb7465d1be",
         "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
-      }
+      },
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
@@ -104,6 +112,14 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+          "bytes": 1067,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -223,7 +239,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "22d74b77-5059-4d62-9d70-885d86896e86",
@@ -495,7 +519,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "8c61473e-4d95-4888-bafc-85df6492bc8c",
@@ -513,7 +545,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
@@ -556,7 +596,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Cocoon",
+          "sha256": "b9c8cd280ba143d733a73491e5bfa418f4b98a74d7700b81344a0981613126a1",
+          "bytes": 1066,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
@@ -574,7 +628,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "633ed496-4dd6-4180-844e-ce3361b6470a",
@@ -592,7 +654,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "2c8b0eef-816c-405f-9819-8858c4545d04",
@@ -610,7 +680,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "ec2494b1-8b8c-4b7f-8652-1acbb3a4c167",
@@ -662,7 +740,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
@@ -702,7 +788,15 @@
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "d4c5c5a5-42ba-4848-8335-aed4c7aa74f2",
@@ -727,7 +821,21 @@
         "subpath": null,
         "branch": null
       },
-      "maintenance": "Complete unchanged 50-file official stable Baoyu subtree plus two original MIT notices and unchanged historical port record; 47-file complete human import retained with same-ID native exact-reference rollback. No deployments or presets."
+      "maintenance": "Complete unchanged 50-file official stable Baoyu subtree plus two original MIT notices and unchanged historical port record; 47-file complete human import retained with same-ID native exact-reference rollback. No deployments or presets.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Baoyu",
+          "sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7",
+          "bytes": 1064,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
@@ -771,7 +879,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
@@ -790,7 +906,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "0919aa76-6966-4754-862e-4b146f5221ac",
@@ -808,7 +932,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "5eca554b-dcc7-47a3-a96f-d329766d23dc",
@@ -979,7 +1111,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "1d67dc76-7d26-4c7a-b366-ef283eaf507c",
@@ -997,7 +1137,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
@@ -1100,7 +1248,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "7af058f1-0027-4dba-801e-db4135bf7a82",
@@ -1121,6 +1277,14 @@
       "preset_ids": [],
       "tags": [
         "testing-review"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd",
+          "bytes": 10785,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -1222,6 +1386,14 @@
       "preset_ids": [],
       "tags": [
         "architecture"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "bytes": 1068,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -1240,7 +1412,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "7e70d4b3-6d91-42f6-990c-94fd8bf5e578",
@@ -1259,7 +1439,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
@@ -1296,7 +1484,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
@@ -1331,7 +1527,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "7b5f0c93-0fde-4470-aee8-738e5c59b848",
@@ -1350,7 +1554,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
@@ -1515,7 +1727,15 @@
         "entry_bytes": 10434,
         "entry_sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c",
         "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
-      }
+      },
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
@@ -1679,6 +1899,14 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.md",
+          "sha256": "c0779290c1d4783169aa3dbfb55feb505e563ef8a004bbf55298ceffcfbda8d9",
+          "bytes": 1069,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -1868,7 +2096,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
@@ -1948,7 +2184,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
@@ -2019,7 +2263,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
@@ -2052,6 +2304,14 @@
       "preset_ids": [],
       "tags": [
         "architecture"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "bytes": 1068,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -2104,7 +2364,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "23bf7721-8537-4c74-b78f-bc6b6098eb18",
@@ -2123,7 +2391,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
@@ -2175,7 +2451,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "f4b5440e-ca9a-463e-830a-ba42c1640648",
@@ -2214,7 +2504,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "34cc7d7a-c162-4924-935c-8398ba00671a",
@@ -2281,6 +2579,14 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+          "bytes": 1069,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -2300,7 +2606,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "972bf5cc-9f1c-4959-af0d-5d1b60e272b1",
@@ -2318,7 +2632,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "d084c2f4-54f6-42e0-859f-65f0729351cc",
@@ -2391,7 +2713,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
@@ -2430,7 +2760,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "63a2d1be-c2dd-473e-a271-873bd48f49ed",
@@ -2482,7 +2820,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "4a5a01f9-458c-45a3-9388-a9b5f7c06e3c",
@@ -2507,7 +2853,27 @@
         "subpath": null,
         "branch": null
       },
-      "maintenance_provenance": "Complete original historical Hermes package independently matched; latest stable complete publisher distribution and notices maintained at provenance/godmode/lineage.json. No original local authorship, automatic deployment or helper execution claim."
+      "maintenance_provenance": "Complete original historical Hermes package independently matched; latest stable complete publisher distribution and notices maintained at provenance/godmode/lineage.json. No original local authorship, automatic deployment or helper execution claim.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.G0DM0D3-L1B3RT4S",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+          "bytes": 34523,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "UPSTREAM-NOTICES.md",
+          "sha256": "61634af0b15c14815095037b4509d8ebcb840b55f696c3f8efdde2fbf006437d",
+          "bytes": 830,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "eaebde9e-c987-47c5-ba99-059e415534d4",
@@ -2526,7 +2892,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
@@ -2624,7 +2998,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
@@ -2642,7 +3024,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "2e530eba-ee18-4884-a9d4-0652128fb0d2",
@@ -2660,7 +3050,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
@@ -2713,7 +3111,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
@@ -2732,7 +3138,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
@@ -2751,7 +3165,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
@@ -2770,7 +3192,15 @@
         "selected_revision": "c3ff942be3e07116b475253f0a8fc4f54682c1a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved."
+      "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
@@ -2788,7 +3218,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
@@ -2954,7 +3392,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "1373fef8-317e-4130-835b-b317a06b5f23",
@@ -3008,6 +3454,14 @@
       "preset_ids": [],
       "tags": [
         "architecture"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "bytes": 1068,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -3103,7 +3557,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
@@ -3256,7 +3718,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "026cfabb-fcfa-42c2-83d8-01556802243a",
@@ -3274,7 +3750,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
@@ -3380,7 +3864,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
@@ -3419,7 +3911,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
@@ -3498,7 +3998,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "df7457e8-9386-4c0f-9969-e86444ec592f",
@@ -3516,7 +4024,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "5992284a-2c69-417f-a1c3-4b3a0c0df77b",
@@ -3634,7 +4150,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "fae0be56-0fe2-4239-871c-6f2152391432",
@@ -3686,7 +4210,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
@@ -3773,7 +4305,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
@@ -3792,7 +4332,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "7754d731-8853-4846-bed7-5be52fbba44c",
@@ -3885,7 +4433,15 @@
         "subpath": null,
         "branch": null
       },
-      "maintenance_provenance": "Complete original historical Hermes package independently matched; latest stable complete publisher distribution and notices maintained at provenance/obliteratus/lineage.json. No original local authorship, automatic deployment or helper execution claim."
+      "maintenance_provenance": "Complete original historical Hermes package independently matched; latest stable complete publisher distribution and notices maintained at provenance/obliteratus/lineage.json. No original local authorship, automatic deployment or helper execution claim.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
@@ -3958,7 +4514,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
@@ -4093,7 +4657,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "57ed9a83-e8fd-4234-91cb-c0ff09ff9197",
@@ -4111,7 +4683,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
@@ -4167,7 +4747,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "374f8cfc-2e5c-4083-8397-3b6316a34a48",
@@ -4186,7 +4774,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "cada786b-f74d-4764-abeb-1039e8466121",
@@ -4224,7 +4820,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
@@ -4489,7 +5093,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "6feef9aa-690a-4cd1-b24d-8ea61a043c6b",
@@ -4508,7 +5120,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
@@ -4547,7 +5167,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.VoltAgent",
+          "sha256": "6d4bdc9a9cf30e7beb593475fdcdbf29f981ea6bd7923f202866145409f87b44",
+          "bytes": 1066,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
@@ -4587,6 +5221,14 @@
       "preset_ids": [],
       "tags": [
         "productivity"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "eed4ccce37c2d24822da3bd9d5bee7bc12d494741de56ada513d0b97f537fcd0",
+          "bytes": 1064,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -4626,7 +5268,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "f58e9bda-7ca8-455b-8739-d68021bc7906",
@@ -4644,7 +5294,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "bc923687-eb76-4d4b-a4e2-361f768e5db6",
@@ -4810,7 +5468,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "ebb5bd6c-9a67-4072-8086-9f9ea7c89714",
@@ -4828,7 +5494,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
@@ -4910,7 +5590,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
@@ -5012,7 +5700,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Superpowers",
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "de90ea8c-d274-4c09-86b2-8ea3198c437b",
@@ -5030,7 +5732,27 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.LPPL-1.3c",
+          "sha256": "3d262cdf34dafa6955f703c634a8c238ec44109bc8dd6ef34fb7aa54809f7e66",
+          "bytes": 19102,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
@@ -5195,7 +5917,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "976adfdd-9067-4f02-8508-b2e099acdab0",
@@ -5253,7 +5983,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
@@ -5368,7 +6106,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "9df0a8c8-88da-434b-b976-f2237ae0846d",
@@ -5386,7 +6132,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
@@ -5500,6 +6260,14 @@
       "preset_ids": [],
       "tags": [
         "design"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
+          "bytes": 1067,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -5518,7 +6286,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "48072788-5380-4422-af1e-2c07644c7d28",
@@ -5536,7 +6312,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.GSD",
+          "sha256": "af0d31f2550b534c14251e14020f3378cf17bd21af7660e7d7b1a2ead4fcdfb4",
+          "bytes": 1075,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "f13af336-95bf-4127-8916-5085b9a4e086",
@@ -5576,7 +6366,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "e0b84866-5633-4c19-8793-4e4b01497878",
@@ -5594,7 +6392,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
@@ -5649,6 +6455,14 @@
       "preset_ids": [],
       "tags": [
         "research"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "cb6f1d29413fe97ffebac793766a68ce18301ef22626e7c786c117e0fba6fd44",
+          "bytes": 1072,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -5722,7 +6536,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.GSD",
+          "sha256": "af0d31f2550b534c14251e14020f3378cf17bd21af7660e7d7b1a2ead4fcdfb4",
+          "bytes": 1075,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "c2437025-5275-4a55-9bbb-123a5267519f",
@@ -5740,7 +6568,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "1ee6cdf0-cf06-4989-803b-50dfa2c28bf5",
@@ -5759,7 +6595,27 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.GSD",
+          "sha256": "af0d31f2550b534c14251e14020f3378cf17bd21af7660e7d7b1a2ead4fcdfb4",
+          "bytes": 1075,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Superpowers",
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "884c5c55-9627-42f5-9f50-ff5a9262f780",
@@ -5777,7 +6633,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Superpowers",
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "5063a2e1-db24-4fba-ba84-ac6d95646542",
@@ -5795,7 +6665,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
@@ -5951,7 +6829,15 @@
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
+      "selected_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "cda30d3f-86df-49a8-88a8-406959608fd7",
@@ -6024,7 +6910,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "26f942cd-709a-494e-8fe3-8fd981876f04",
@@ -6042,7 +6936,21 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
@@ -6060,7 +6968,15 @@
         "branch": "v1.7.2",
         "selected_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Orchestra",
+          "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+          "bytes": 1095,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
@@ -6154,7 +7070,15 @@
         "branch": "v7.0.0",
         "selected_revision": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Superpowers",
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "bf3d8dcc-3b4f-4aa1-95f8-904d6e7ab086",
@@ -6192,7 +7116,27 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+      "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.OpenClaw",
+          "sha256": "9efd316ecf1c4c60f6fd5d26433142fff2b6794d7d328e9bc6179b29bf9c82a4",
+          "bytes": 1076,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "LICENSE.OpenClaw.Original",
+          "sha256": "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667",
+          "bytes": 1074,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
@@ -6211,7 +7155,15 @@
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "74e50161-697c-4853-aa8f-988164bf9b94",
@@ -6229,7 +7181,15 @@
         "branch": "v0.22.2",
         "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
       },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship."
+      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "253ba9b7-4558-4597-b5a3-07c27603d4c1",
