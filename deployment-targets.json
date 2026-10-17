@@ -3326,11 +3326,9 @@
         "gemini_cli",
         "github_copilot",
         "jetbrains_codex",
-        "junie",
         "muse_code",
         "omp_agent",
         "opencode",
-        "qoder",
         "qwen_code",
         "trae_cn",
         "workbuddy"
@@ -3343,7 +3341,9 @@
         "selected_revision": "839872f9d1cd634fed642b4589ce7226199cc15f"
       },
       "consumer_policy_recovery": {
-        "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify."
+        "Hermes": "User approved temporary Hermes-only withdrawal on 2026-10-05 because original runtime does not enforce manual-only metadata. Keep full publisher source and all other consumers. Do not auto-restore until original Hermes support and exact native consumer transaction qualify.",
+        "Junie": "Withdrawn 2026-10-18 under the same policy as the user-approved 2026-10-05 Hermes withdrawal: the publisher marks this Skill manual-only (`disable-model-invocation: true`) and the user keeps ADHD a manual opt-in, but Junie CLI 3419.7 selects Skills automatically and has no manual-only mode (its bundled docs: skills are invoked automatically, and a disabled skill is also removed from `/<skill-name>`; no manual-only key in its 91,128 JAR entries). Original Manager `skills undeploy i-have-adhd --agent junie`; source, library copy and the other consumers unchanged. Do not auto-restore until Junie CLI enforces manual-only invocation; rollback is `skills deploy i-have-adhd --agent junie`.",
+        "Qoder": "Withdrawn 2026-10-18 under the same policy as the user-approved 2026-10-05 Hermes withdrawal: the publisher marks this Skill manual-only (`disable-model-invocation: true`) and the user keeps ADHD a manual opt-in, but Qoder IDE (Lingma 2.11.0 agent) selects Skills automatically and has no manual-only mode (its Lingma 2.11.0 agent prompt makes invoking a matching listed Skill a blocking requirement, and neither that binary nor the app bundle's SKILL.md loaders contain a manual-only key). Original Manager `skills undeploy i-have-adhd --agent qoder`; source, library copy and the other consumers unchanged. Do not auto-restore until Qoder IDE enforces manual-only invocation; rollback is `skills deploy i-have-adhd --agent qoder`."
       },
       "physical_name": "i-have-adhd",
       "preset_ids": [],
@@ -8709,7 +8709,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.1, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 695 explicit deployment pairs across 16 selected consumers (697 before the human-authorized 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
+  "count_boundary": "Original Manager 1.42.1, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 693 explicit deployment pairs across 16 selected consumers (697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
