@@ -2117,7 +2117,6 @@
       "id": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
       "name": "design-sync",
       "agents": [
-        "claude_code",
         "codex",
         "hermes"
       ],
@@ -2132,7 +2131,10 @@
       "preset_ids": [],
       "tags": [
         "design"
-      ]
+      ],
+      "consumer_policy_recovery": {
+        "Claude Code": "User decision 2026-10-17 19:52 Asia/Shanghai, executed by the Claude Code configuration session with the original `skills-manager-cli skills undeploy design-sync release-notes --agent claude_code`: withdraw from Claude Code only because the package name shadows a Claude Code bundled command (design-sync: Claude Design sync skill; release-notes: built-in /release-notes). Keep the complete source, the library copy and the Codex/Hermes selections. Do not auto-restore; rollback is `skills deploy design-sync release-notes --agent claude_code`."
+      }
     },
     {
       "id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
@@ -5763,7 +5765,6 @@
       "id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
       "name": "release-notes",
       "agents": [
-        "claude_code",
         "codex",
         "hermes"
       ],
@@ -5778,7 +5779,10 @@
       "preset_ids": [],
       "tags": [
         "writing"
-      ]
+      ],
+      "consumer_policy_recovery": {
+        "Claude Code": "User decision 2026-10-17 19:52 Asia/Shanghai, executed by the Claude Code configuration session with the original `skills-manager-cli skills undeploy design-sync release-notes --agent claude_code`: withdraw from Claude Code only because the package name shadows a Claude Code bundled command (design-sync: Claude Design sync skill; release-notes: built-in /release-notes). Keep the complete source, the library copy and the Codex/Hermes selections. Do not auto-restore; rollback is `skills deploy design-sync release-notes --agent claude_code`."
+      }
     },
     {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
@@ -8705,7 +8709,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.1, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 697 explicit deployment pairs across 16 selected consumers. Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
+  "count_boundary": "Original Manager 1.42.1, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 695 explicit deployment pairs across 16 selected consumers (697 before the human-authorized 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
