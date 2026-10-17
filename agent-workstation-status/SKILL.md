@@ -22,6 +22,12 @@ mismatch does not qualify as an update: leave the installation unchanged, report
 the mismatch and continue independent maintenance. A deliberate source or product
 migration is a separate authorized operation, not a registry update.
 
+For Python-based tools, the environment that counts is the one the running
+process loaded. Follow the launcher or shim to its interpreter, or read
+`lsof -p <pid>` for site-packages. A repo-local `venv`/`.venv` may be stale or
+test-only, and package operations there change nothing at runtime. Resolve
+this before any version report or upgrade.
+
 Distinguish installed version, channel evidence, project constraints and functional
 health. Local metadata or a successful command proves only its stated scope.
 For a Manager inventory of deployed Skills, resolve the consumer's managed

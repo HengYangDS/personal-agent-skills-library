@@ -41,7 +41,8 @@ pnpm and yarn projects use the same bulk query for step 1, and
 | --- | --- |
 | Does the name resolve? | `pip index versions <name>` · `curl -s https://pypi.org/pypi/<name>/json` (read `info.home_page`, `info.project_urls`, `info.license`, `info.requires_python`) |
 | What would installing add? | Only after scope/effect review in scratch, `pip install <name> --dry-run --report - --quiet --only-binary=:all:`; no source backend allowed. Failure means wheel-only resolution was unavailable, not permission to execute the sdist |
-| Already installed? | `pip show <name>` · `pipdeptree -p <name>` when present · `uv tree` / `poetry show --tree` |
+| Latest version | Read `info.version` from `https://pypi.org/pypi/<name>/json` itself. A configured mirror (`index-url`) can lag, so it cannot back a "latest" claim |
+| Already installed? | Against the interpreter the app actually loads (launcher/shim target, or `lsof -p <pid>` site-packages): `<python> -m pip show <name>` · `uv pip show --python <python> <name>` · `pipdeptree -p <name>` when present · `uv tree` / `poetry show --tree` |
 | Build-time code | A source distribution with no wheel for the platform runs its build backend at install time. Check the files list on the JSON API for wheels |
 | Known advisories | Before install: use existing `pip-audit` on an exact owned requirements file with resolver/backend controls, or the exact OSV query below. Without pip-audit, `curl -s -X POST https://api.osv.dev/v1/query -d '{"package":{"name":"<name>","ecosystem":"PyPI"},"version":"<version>"}'` |
 

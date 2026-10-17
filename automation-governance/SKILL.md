@@ -11,6 +11,8 @@ Use the current platform owner to review or manage an explicitly requested autom
 
 Read the full original governance procedure when deciding which work should be automated. Identify the requested outcome, current manual/native path, maturity, frequency, data sensitivity, external writes, benefit, failure cost and maintenance. Prefer no automation or partial automation when it is simpler or an effect cannot be safely owned. Do not fabricate saved time, frequency, scale or a numerical score.
 
+For this user, monitors and health checks default to: read-only (no auto-fix), deterministic (no LLM in the loop), local-only delivery, and silent unless a finding is new relative to an accepted baseline whose entries each carry a reason. An auto-fixing, LLM-driven or push-notifying check needs an explicit request.
+
 Record one explicit recommendation: `admit`, `pilot`, `on-demand`, `defer`, or `reject`, with the actual task/risk evidence. Publisher labels and a four-dimensional rubric are useful review prompts, not additional approval authority. Unknown owners/inputs/cadence remain unknown; a technically possible workflow is not requested automation.
 
 ## Resolve the native owner and exact state
@@ -31,7 +33,7 @@ Review successful input, invalid input, dependency refusal, duplicate delivery, 
 
 ## Apply and accept only the requested change
 
-For an authorized mutation, use the exact original ID/native transaction. Verify the returned state, effective schedule/timezone, enabled/paused state, complete relevant fields, preserved settings and exact destination. A created record is not proof that the job ran or that cancellation revoked all active consumers; qualify those separately through the native owner.
+For an authorized mutation, use the exact original ID/native transaction. Re-read the native store by the returned ID before reporting success — a create response alone is not proof the record persisted. Trigger one manual run in the real scheduler environment, which can differ from an interactive shell. Verify the returned state, effective schedule/timezone, enabled/paused state, complete relevant fields, preserved settings and exact destination. A created record is not proof that the job ran or that cancellation revoked all active consumers; qualify those separately through the native owner.
 
 Retain a reversible state/config preimage when safe; do not copy credentials or a whole private database. After withdrawal, verify native absence/refusal and any exact running-job lifecycle. Preserve user sessions and foreign jobs. Close the batch with facts, evidence, unproved execution/UI limits, next action and exact disposable cleanup.
 
