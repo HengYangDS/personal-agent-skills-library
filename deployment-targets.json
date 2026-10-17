@@ -409,7 +409,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/api-and-interface-design",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -958,7 +958,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/browser-testing-with-devtools",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1055,7 +1055,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/ci-cd-and-automation",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1303,7 +1303,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/code-review-and-quality",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1337,7 +1337,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/code-simplification",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1601,7 +1601,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/constraint-driven-development",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1635,7 +1635,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/context-engineering",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -1967,7 +1967,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/debugging-and-error-recovery",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -2062,7 +2062,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/deprecation-and-migration",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -2210,7 +2210,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/documentation-and-adrs",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -2330,7 +2330,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/doubt-driven-development",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -2679,7 +2679,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/frontend-ui-engineering",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -2786,7 +2786,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/git-workflow-and-versioning",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -3358,7 +3358,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/idea-refine",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -3522,7 +3522,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/incremental-implementation",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -3604,7 +3604,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/interview-me",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -4459,7 +4459,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/observability-and-instrumentation",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -4846,7 +4846,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/performance-optimization",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -5019,7 +5019,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/planning-and-task-breakdown",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6009,7 +6009,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/security-and-hardening",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6224,7 +6224,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/shipping-and-launch",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6418,7 +6418,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/source-driven-development",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6502,7 +6502,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/spec-driven-development",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6731,7 +6731,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/test-driven-development",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {
@@ -6855,7 +6855,7 @@
         "type": "git",
         "ref": "https://github.com/addyosmani/agent-skills.git",
         "subpath": "skills/using-agent-skills",
-        "branch": null,
+        "branch": "0.6.13",
         "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
       },
       "distribution_notice": {

@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/documentation-and-adrs",
-    "branch": null
+    "branch": "0.6.13"
   }
 }

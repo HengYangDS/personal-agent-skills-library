@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/browser-testing-with-devtools",
-    "branch": null
+    "branch": "0.6.13"
   }
 }
