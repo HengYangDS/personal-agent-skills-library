@@ -3772,7 +3772,16 @@
       "name": "local-mem0-memory",
       "physical_name": "local-mem0-memory",
       "agents": [
-        "cursor"
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "hermes",
+        "junie",
+        "omp_agent",
+        "opencode",
+        "pi",
+        "qwen_code"
       ],
       "preset_ids": [],
       "tags": [
@@ -3787,13 +3796,135 @@
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "historical_import_source_ref": "/Users/yheng/.cursor/skills/local-mem0-memory",
       "native_target_recovery": {
-        "agent": "cursor",
-        "path_relative_to_HOME": ".cursor/skills/local-mem0-memory",
+        "previous_cursor_startup_snapshot": {
+          "agent": "cursor",
+          "path_relative_to_HOME": ".cursor/skills/local-mem0-memory",
+          "physical_package": "local-mem0-memory",
+          "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+          "entry_bytes": 3804,
+          "entry_sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+          "ref_restore": "Resolve the destination canonical agent-memory checkout and complete skills/local-mem0-memory package. Rebind the exact unchanged package ID through the original native install --local without sync, preserving the existing Cursor selection. The historical import path records acquisition, not current runtime source authority."
+        },
+        "manager_version": "1.42.1",
+        "adoption": "Original startup backfill registered nine already-existing source-linked targets and preserved the prior Cursor pair. These are native adoption records, not nine new human selection decisions.",
+        "source_owner_relative_to_HOME": "projects/agent-memory/skills/local-mem0-memory",
+        "source_restore": "Resolve destination HOME and the actual canonical agent-memory checkout. Rebind the complete unchanged package through original install --local without sync, preserve this package ID and these exact existing consumers; source/runtime policy remains with the native memory owner.",
         "physical_package": "local-mem0-memory",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
-        "entry_bytes": 3804,
-        "entry_sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
-        "ref_restore": "Resolve the destination canonical agent-memory checkout and complete skills/local-mem0-memory package. Rebind the exact unchanged package ID through the original native install --local without sync, preserving the existing Cursor selection. The historical import path records acquisition, not current runtime source authority."
+        "targets": [
+          {
+            "agent": "claude_code",
+            "path_relative_to_HOME": ".claude/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "codex",
+            "path_relative_to_HOME": ".codex/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "cursor",
+            "path_relative_to_HOME": ".cursor/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "gemini_cli",
+            "path_relative_to_HOME": ".gemini/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "hermes",
+            "path_relative_to_HOME": ".hermes/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "junie",
+            "path_relative_to_HOME": ".junie/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "omp_agent",
+            "path_relative_to_HOME": ".omp/agent/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "opencode",
+            "path_relative_to_HOME": ".config/opencode/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "pi",
+            "path_relative_to_HOME": ".pi/agent/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          },
+          {
+            "agent": "qwen_code",
+            "path_relative_to_HOME": ".qwen/skills/local-mem0-memory",
+            "complete_entry": {
+              "type": "file",
+              "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+              "bytes": 3804,
+              "mode": 420
+            },
+            "native_session_refresh": "not verified"
+          }
+        ],
+        "preimage_boundary": "Eight source-to-central literal changes were captured; Pi was not in the pre-restart literal manifest and no unchanged-Pi assertion is made.",
+        "accepted_scope": "Complete central/native-source/ten selected alias reads and modes agree; not warm catalog, model memory use or native configuration refresh.",
+        "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
       }
     },
     {
@@ -8277,44 +8408,6 @@
       }
     },
     {
-      "name": "local-mem0-memory",
-      "path": "~/.claude/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
       "name": "remembering-conversations",
       "path": "~/.claude/skills/remembering-conversations",
       "source_package_id": null,
@@ -8343,82 +8436,6 @@
         "native_Qwen_oruser_session_refresh": "not verified",
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
       }
-    },
-    {
-      "name": "local-mem0-memory",
-      "path": "~/.codex/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
-      "name": "local-mem0-memory",
-      "path": "~/.config/opencode/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
     },
     {
       "name": "remembering-conversations",
@@ -8451,44 +8468,6 @@
       }
     },
     {
-      "name": "local-mem0-memory",
-      "path": "~/.cursor/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
       "name": "remembering-conversations",
       "path": "~/.cursor/skills/remembering-conversations",
       "source_package_id": null,
@@ -8517,44 +8496,6 @@
         "native_Qwen_oruser_session_refresh": "not verified",
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
       }
-    },
-    {
-      "name": "local-mem0-memory",
-      "path": "~/.gemini/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
     },
     {
       "name": "remembering-conversations",
@@ -8587,44 +8528,6 @@
       }
     },
     {
-      "name": "local-mem0-memory",
-      "path": "~/.hermes/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
       "name": "remembering-conversations",
       "path": "~/.hermes/skills/remembering-conversations",
       "source_package_id": null,
@@ -8653,44 +8556,6 @@
         "native_Qwen_oruser_session_refresh": "not verified",
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
       }
-    },
-    {
-      "name": "local-mem0-memory",
-      "path": "~/.junie/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
     },
     {
       "name": "remembering-conversations",
@@ -8723,44 +8588,6 @@
       }
     },
     {
-      "name": "local-mem0-memory",
-      "path": "~/.pi/agent/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
       "name": "remembering-conversations",
       "path": "~/.pi/agent/skills/remembering-conversations",
       "source_package_id": null,
@@ -8791,44 +8618,6 @@
       }
     },
     {
-      "name": "local-mem0-memory",
-      "path": "~/.qwen/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
-      "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
-      "previous_source_files_snapshot": {
-        "SKILL.md": {
-          "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
-          "bytes": 2699,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
-    },
-    {
       "name": "remembering-conversations",
       "path": "~/.qwen/skills/remembering-conversations",
       "source_package_id": null,
@@ -8857,39 +8646,6 @@
         "native_Qwen_oruser_session_refresh": "not verified",
         "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261003-143531-doctor-qwen-native-reference/final-native-episodic-owner-link-repair-acceptance.json"
       }
-    },
-    {
-      "name": "local-mem0-memory",
-      "path": "~/.omp/agent/skills/local-mem0-memory",
-      "source_package_id": null,
-      "owner": "Existing native agent-memory service/source",
-      "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
-      "source_files": {
-        "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
-          "mode": "0644"
-        }
-      },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "owner_observed_HEAD": "1474dbe8d02cb9f422967f4f11404ed3c2978885",
-      "owner_dirty_paths_preserved": 8,
-      "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
-      "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
-      "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion.",
-      "previous_source_binding_snapshot": {
-        "source_files": {
-          "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
-            "mode": "0644"
-          }
-        },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
-      },
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
     },
     {
       "name": "remembering-conversations",
@@ -8937,7 +8693,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.0, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 688 explicit deployment pairs across 15 selected consumers. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved; its integration is disabled. Package IDs, source bindings, tags, presets, native exceptions, recovery history and all current consumer choices are unchanged. Counts do not establish source authorship, current publisher currency, natural triggering or warm-session acceptance.",
+  "count_boundary": "Original Manager 1.42.1, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 697 explicit deployment pairs across 16 selected consumers. Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
@@ -12023,10 +11779,397 @@
       "active_alias_observed_absent": true,
       "restore_policy": "Do not automatically restore Kimi integrations, package target rows or the Multica compatibility alias. A later direct human request must first re-admit the native consumer and exact paths; no credential or history reconstruction.",
       "evidence_owner": "personal-agent-skills/provenance/skill-stack-doctor/native-task-category-organization-20261016.json#native_20261016_Kimi_consumer_retirement"
+    },
+    {
+      "consumer": "local-mem0-memory native projections adopted by original Manager",
+      "at_utc": "2026-10-17T09:34:12.359Z",
+      "disposition": "Historical native-direct reference snapshots only; active named targets are now Manager pairs with the unchanged native source owner. Do not restore both active Manager links and these predecessor direct-source links.",
+      "package_id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
+      "retired_projection_exceptions": [
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.claude/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.codex/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.config/opencode/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.cursor/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.gemini/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.hermes/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.junie/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.pi/agent/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.qwen/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "disposition": "Foreign current source-owned link preserved; native owner restores after exact source/runtime qualification. Not Manager explicit deployment or claimed new-host recovery.",
+          "recovery_boundary": "Resolve destination HOME and current native installation owner; do not copy credentials, broaden shared exposure, reimport, or take over source lifecycle.",
+          "previous_source_files_snapshot": {
+            "SKILL.md": {
+              "sha256": "12bee623271fe2b765ca114803aa391b4c307bfc2212b38449b7f814f91066e6",
+              "bytes": 2699,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        },
+        {
+          "name": "local-mem0-memory",
+          "path": "~/.omp/agent/skills/local-mem0-memory",
+          "source_package_id": null,
+          "owner": "Existing native agent-memory service/source",
+          "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+              "bytes": 3651,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+          "owner_observed_HEAD": "1474dbe8d02cb9f422967f4f11404ed3c2978885",
+          "owner_dirty_paths_preserved": 8,
+          "observed_at_utc": "2026-10-01T14:53:15.859271+00:00",
+          "disposition": "Foreign current source-owned OMP link preserved. Full original native file reader passed; not a Manager explicit deployment, memory-write admission, natural trigger or model-task claim.",
+          "recovery_boundary": "Resolve destination HOME and original native source/runtime owner; preserve whole package, no credential transfer, source takeover, database transplant or automatic deployment expansion.",
+          "previous_source_binding_snapshot": {
+            "source_files": {
+              "SKILL.md": {
+                "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+                "bytes": 3126,
+                "mode": "0644"
+              }
+            },
+            "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+            "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+          },
+          "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+          "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+        }
+      ],
+      "restore_automatically": false,
+      "current_recovery_owner": "skills entry native_target_recovery in this same file",
+      "current_native_session_acceptance": "not verified",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
     }
   ],
   "native_GUI_recovery": {
-    "owner": "Original Homebrew Skills Manager App 1.40.3 with matching App-published native CLI bridge",
+    "owner": "Original Homebrew Skills Manager App 1.42.1 with matching App-published native CLI bridge",
     "app": "/Applications/skills-manager.app",
     "native_bridge": "~/.skills-manager/bin/skills-manager-cli",
     "native_bridge_version": "~/.skills-manager/bin/.version",
@@ -12042,7 +12185,7 @@
       "preconditions": "Original installed App and published bridge version/signature/trust match; canonical physical library resolves to existing native state. Inspect PATH parent, current target, exact collisions and consumers before an atomic link-only cutover.",
       "restoration": "Only recreate the destination-relative native PATH link after preview and complete original bridge verification. Preserve all unrelated files, settings, secrets and Agent choices. If this is a CLI-only destination with no App, verify its separate native installation owner instead. Never transplant the host database or reinstall the retired standalone copies.",
       "broken_bridge": "Follow original manage-skills BRIDGE_BROKEN stop; do not invoke a standalone fallback or manually replace bridge bytes.",
-      "accepted_live_version": "1.40.3",
+      "accepted_live_version": "1.42.1",
       "retired_versions": [
         "1.40.1",
         "1.40.2"
@@ -12052,16 +12195,26 @@
       "live_exact_original_link_rollback": true,
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/path-link-cutover-acceptance.json",
       "preservation_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/post-cutover-full-preservation-acceptance.json",
-      "known_boundary": "Current originalHomebrewApp andstamped bridge both1.40.3. DatedPATHcutover wasqualified at1.40.2; exactrelativePATHowner retained. FullGUI/model/naturaltrigger/independent-host acceptance separate."
+      "known_boundary": "Original Homebrew App and stamped bridge both 1.42.1; same physical library and original relative PATH bridge link retained. Full-content GUI and warm Agent refresh remain unproved.",
+      "previous_accepted_version": "1.40.3"
     },
     "current_stable_owner": {
-      "version": "1.40.3",
+      "version": "1.42.1",
       "installation_owner": "original Homebrew cask",
-      "bridge": "original App-published stamped1.40.3",
-      "evidence": "provenance/agents-installed-2026-09-30.md#complete-official-promptfoo-redteam-capability-and-evidence-proportional-repair",
-      "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX",
+      "bridge": "original App-published stamped 1.42.1",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance",
+      "scope": "Matched five-file original CLI lifecycle and installed App-shipped CLI qualification, official Homebrew upgrade, ordinary background quit/relaunch, complete source/target checks. Not warm Agent lifecycle or complete GUI body reading.",
       "current_native_add_custom_command_available": true,
-      "no_live_registration_operation": true
+      "no_live_registration_operation": true,
+      "previous_snapshot": {
+        "version": "1.40.3",
+        "installation_owner": "original Homebrew cask",
+        "bridge": "original App-published stamped1.40.3",
+        "evidence": "provenance/agents-installed-2026-09-30.md#complete-official-promptfoo-redteam-capability-and-evidence-proportional-repair",
+        "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX",
+        "current_native_add_custom_command_available": true,
+        "no_live_registration_operation": true
+      }
     },
     "historical_owner_at_prior_recovery": "Original Homebrew Skills Manager GUI1.40.2 and native CLI bridge",
     "historical_native_stable_candidate_pre_cutover": {
@@ -12086,34 +12239,53 @@
       }
     },
     "current_background_content_read": {
-      "state": "partial-read-with-unrestored-view-hold",
-      "native_driver": "Original bundled @oai/sky 0.7.5 via native computer-use Skill and node_repl",
-      "desktop_App_version": "26.930.21537",
-      "user_authorized": "Temporary background viewing of doctor and Hindsight, then restore original Library view; no install/update/settings/foreground takeover.",
+      "state": "original-grid-view-restored-full-detail-hold",
+      "previous_snapshot": {
+        "state": "partial-read-with-unrestored-view-hold",
+        "native_driver": "Original bundled @oai/sky 0.7.5 via native computer-use Skill and node_repl",
+        "desktop_App_version": "26.930.21537",
+        "user_authorized": "Temporary background viewing of doctor and Hindsight, then restore original Library view; no install/update/settings/foreground takeover.",
+        "actual_read": [
+          "Dashboard",
+          "Library catalog",
+          "skill-stack-doctor rendered local headings and paragraphs including latest Hermes reload paragraph and final task-preflight section"
+        ],
+        "content_boundary": "Native AX node text is capped; screenshot covers visible top. Complete GUI byte/pixel equality and Hindsight GUI detail remain unproved.",
+        "aggregate_sortable_action_boundary": "Indexed grid aggregate click opened child menu; list aggregate click accidentally withdrew Hindsight from Claude. Exact original same-ID deploy restored it; never use aggregate cards as safe detail actions.",
+        "owned_error_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-hindsight-accidental-pair-restoration-acceptance.json",
+        "native_coordinate_scroll_result": "Computer Use server error -10005: noWindowsAvailable",
+        "later_Agent_page_AX": "Codex page screenshot renders; AX HTML root contains no content controls. No unchanged retry or bypass.",
+        "original_view": "tauri://localhost/my-skills; blank search; grid layout; expanded sidebar; multi-select off",
+        "final_view": "tauri://localhost/global-workspace/codex",
+        "original_view_restored": false,
+        "menus_cancelled_and_sidebar_expanded": true,
+        "temporary_library_layout_filter": "Original Library last set to list and Hindsight search before Agent navigation; restoration remains unproved.",
+        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-GUI-final-acceptance.json",
+        "source_and_selected_pairs_preserved": true,
+        "foreground_Raise_restart_credentials_memory_orvendorpatch_requested": false,
+        "limitations": [
+          "Hindsight full-content GUI",
+          "doctor complete-byte and whole-page-pixel equality",
+          "original Library view restoration",
+          "all-Agent runtime or model/natural-trigger acceptance"
+        ]
+      },
+      "native_driver": "Original mcp__cua_repl background App binding",
+      "app_version": "1.42.1",
       "actual_read": [
-        "Dashboard",
-        "Library catalog",
-        "skill-stack-doctor rendered local headings and paragraphs including latest Hermes reload paragraph and final task-preflight section"
+        "native library grid shows 262",
+        "settings selected root",
+        "earlier activation settings version 1.42.1"
       ],
-      "content_boundary": "Native AX node text is capped; screenshot covers visible top. Complete GUI byte/pixel equality and Hindsight GUI detail remain unproved.",
-      "aggregate_sortable_action_boundary": "Indexed grid aggregate click opened child menu; list aggregate click accidentally withdrew Hindsight from Claude. Exact original same-ID deploy restored it; never use aggregate cards as safe detail actions.",
-      "owned_error_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-hindsight-accidental-pair-restoration-acceptance.json",
-      "native_coordinate_scroll_result": "Computer Use server error -10005: noWindowsAvailable",
-      "later_Agent_page_AX": "Codex page screenshot renders; AX HTML root contains no content controls. No unchanged retry or bypass.",
-      "original_view": "tauri://localhost/my-skills; blank search; grid layout; expanded sidebar; multi-select off",
-      "final_view": "tauri://localhost/global-workspace/codex",
-      "original_view_restored": false,
-      "menus_cancelled_and_sidebar_expanded": true,
-      "temporary_library_layout_filter": "Original Library last set to list and Hindsight search before Agent navigation; restoration remains unproved.",
-      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-GUI-final-acceptance.json",
-      "source_and_selected_pairs_preserved": true,
-      "foreground_Raise_restart_credentials_memory_orvendorpatch_requested": false,
-      "limitations": [
-        "Hindsight full-content GUI",
-        "doctor complete-byte and whole-page-pixel equality",
-        "original Library view restoration",
-        "all-Agent runtime or model/natural-trigger acceptance"
-      ]
+      "complete_detail_rendering": "not verified",
+      "original_view": "tauri://localhost/my-skills; blank search; grid layout; multi-select off",
+      "final_view": "tauri://localhost/my-skills; blank search; grid layout; multi-select off",
+      "original_view_restored": true,
+      "menus_cancelled": true,
+      "native_coordinate_result": "Computer Use server error -10005: noWindowsAvailable",
+      "accidental_hindsight_withdrawal": "Restored immediately through same-ID original deploy with dry-run; exact full package/mode/literal target restored, link inode changed. Not planned refusal acceptance.",
+      "new_Raise_restart_credentials_or_vendor_patch": false,
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
     },
     "historical_Cua032_background_content_read": {
       "state": "hold",
@@ -12125,12 +12297,22 @@
       "unchanged_retry_or_bypass": false
     },
     "current_startup_backfill_boundary": {
-      "owner": "Original Skills Manager 1.41.0 startup lifecycle",
+      "owner": "Original Skills Manager 1.42.1 startup lifecycle",
       "official_commit": "73d6b8f77bba6719924885c1f3be56b828d5a192",
       "source": "src-tauri/src/commands/agent_workspace.rs:336-591 and src-tauri/src/lib.rs:874-892",
-      "effect": "Background startup may register previously imported exact-source targets and repoint import source refs after original complete-content/fresh-match checks. Native GUI app selection can launch an inactive app; it is not guaranteed read-only. Use the original CLI for inventory and preserve startup results.",
-      "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary",
-      "runtime_acceptance": "Full native CLI reads of the 13 entries are equal. Warm Hermes/Qwen refresh, retained-session effects and Manager full-body GUI/original-view restoration remain unproved."
-    }
+      "effect": "Fresh complete-source equality before native AdoptExisting registered nine source-linked Mem0 paths, rewrote eight captured literal links, preserved native source binding and prior Cursor pair. Pi preimage was not captured.",
+      "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance",
+      "runtime_acceptance": "Complete ten selected alias/source reads agree. Warm sessions/configuration/GUI detail remain unproved.",
+      "previous_snapshot": {
+        "owner": "Original Skills Manager 1.41.0 startup lifecycle",
+        "official_commit": "73d6b8f77bba6719924885c1f3be56b828d5a192",
+        "source": "src-tauri/src/commands/agent_workspace.rs:336-591 and src-tauri/src/lib.rs:874-892",
+        "effect": "Background startup may register previously imported exact-source targets and repoint import source refs after original complete-content/fresh-match checks. Native GUI app selection can launch an inactive app; it is not guaranteed read-only. Use the original CLI for inventory and preserve startup results.",
+        "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary",
+        "runtime_acceptance": "Full native CLI reads of the 13 entries are equal. Warm Hermes/Qwen refresh, retained-session effects and Manager full-body GUI/original-view restoration remain unproved."
+      },
+      "official_blob": "7b6e596dc9816c1a0959e88941ee5166c4a83001"
+    },
+    "historical_owner_before_20261017_upgrade": "Original Homebrew Skills Manager App 1.40.3 with matching App-published native CLI bridge"
   }
 }
