@@ -3825,10 +3825,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.42.0/skills/manage-skills",
+        "ref": "https://github.com/xingkongliang/skills-manager/tree/v1.42.1/skills/manage-skills",
         "subpath": "skills/manage-skills",
-        "branch": "v1.42.0",
-        "selected_revision": "e6dcedf968f3f0ebf62e24edf5d90ec8cbf23509"
+        "branch": "v1.42.1",
+        "selected_revision": "8949627f9020c010f4141bdb74350b5b1ee4267e"
       },
       "physical_name": "manage-skills",
       "preset_ids": [],
@@ -4603,10 +4603,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.0/plugins/open-code-review/skills/open-code-review",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review",
         "subpath": "plugins/open-code-review/skills/open-code-review",
-        "branch": "v1.13.0",
-        "selected_revision": "1672852136fc87748249d22bce0819f33419ea79"
+        "branch": "v1.13.1",
+        "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
       },
       "physical_name": "open-code-review",
       "preset_ids": [],
@@ -4636,10 +4636,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.0/plugins/open-code-review/skills/open-code-review-delegate",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review-delegate",
         "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
-        "branch": "v1.13.0",
-        "selected_revision": "1672852136fc87748249d22bce0819f33419ea79"
+        "branch": "v1.13.1",
+        "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
       },
       "physical_name": "open-code-review-delegate",
       "preset_ids": [],
