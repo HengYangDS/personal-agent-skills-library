@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "https://github.com/vercel/ai.git",
     "subpath": "skills/use-ai-sdk",
-    "branch": null
+    "branch": "ai@7.0.143"
   }
 }

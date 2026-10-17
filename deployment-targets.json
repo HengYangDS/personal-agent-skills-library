@@ -175,8 +175,8 @@
         "type": "git",
         "ref": "https://github.com/vercel/ai.git",
         "subpath": "skills/use-ai-sdk",
-        "branch": null,
-        "selected_revision": "f6c271de83a60c348cd023415d7fe8abd1b7b631"
+        "branch": "ai@7.0.143",
+        "selected_revision": "b7f6255acaae7724adc0fd37aac3dae3f3466578"
       },
       "native_owner_observation": {
         "owner": "independent authorized installer; no content/source/selection change by this goal",
