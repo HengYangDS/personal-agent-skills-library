@@ -8937,7 +8937,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager1.42.0:277 active IDs (264 Git,8 import,1 skills.sh and4 native-owner local bindings);686 explicit deployment pairs after the human-authorized Kimi CLI retirement. Original51 Kimi selections are withdrawn and the integration is disabled; shared package IDs, sources, tags, presets and all other consumer choices are preserved. Counts do not establish source authorship, natural triggering or warm-session acceptance.",
+  "count_boundary": "Original Manager 1.42.0, verified 17 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 688 explicit deployment pairs across 15 selected consumers. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved; its integration is disabled. Package IDs, source bindings, tags, presets, native exceptions, recovery history and all current consumer choices are unchanged. Counts do not establish source authorship, current publisher currency, natural triggering or warm-session acceptance.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
