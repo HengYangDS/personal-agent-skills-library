@@ -8347,8 +8347,8 @@
       "source_root": "~/projects/agent-memory/skills/local-mem0-memory",
       "source_files": {
         "SKILL.md": {
-          "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
-          "bytes": 3651,
+          "sha256": "7a0b5ba197f83d1d42883744ee9f0c322336bebd81657527963757232a2045e3",
+          "bytes": 3804,
           "mode": "0644"
         }
       },
@@ -8361,21 +8361,33 @@
           "mode": "0644"
         }
       },
-      "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
-      "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+      "source_commit": "d82356597b6ba11feb5536fb2af4b97b1ab059b3",
+      "source_change_boundary": "Current complete native source and existing shared .agents alias read equal at this observation. Preserve native ownership, exact literal reference and all predecessor snapshots. Recovery metadata only; no native service, source, settings, credential or link write.",
       "previous_source_binding_snapshot": {
         "source_files": {
           "SKILL.md": {
-            "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
-            "bytes": 3126,
+            "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4",
+            "bytes": 3651,
             "mode": "0644"
           }
         },
-        "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
-        "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
-        "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+        "source_commit": "c23ebbf9a6de12adbfc6b733239582c670974d11",
+        "source_change_boundary": "Independently committed native memory-source update; all existing 12 literal projections read current full source. Preserve native ownership and prior snapshots; no foreign service/setting/credential write or source rollback.",
+        "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json",
+        "previous_source_binding_snapshot": {
+          "source_files": {
+            "SKILL.md": {
+              "sha256": "fbdba0d8aa6eba8021a1f7c37a4158d0f9bacf475c26167e862c4306fc4c7f54",
+              "bytes": 3126,
+              "mode": "0644"
+            }
+          },
+          "source_commit": "0698ecf44428285d24b74ec5e37b5d48d47be490",
+          "source_change_boundary": "Independent foreign memory owner committed a new complete source; links unchanged, no takeover or rollback.",
+          "observed_source_age": "Prior recovery binding before current foreign native-source update; historical first snapshot remains separate."
+        }
       },
-      "current_source_observation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-owner-delta-20261002/dry-run.json"
+      "current_source_observation": "provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
     },
     {
       "name": "remembering-conversations",
