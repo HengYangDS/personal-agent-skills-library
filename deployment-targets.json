@@ -381,16 +381,23 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/answer-me-with-html",
+        "ref": "https://github.com/QingYunA/answer-me-with-html.git",
         "subpath": "skills/answer-me-with-html",
-        "branch": "main",
-        "selected_revision": "38bd4911ec05682b540c1c124dc7396a83dee3bd",
-        "selected_revision_evidence": "provenance/answer-me-with-html/lineage.json"
+        "branch": "v0.5.5",
+        "selected_revision": "bc3798a87c5721b296b2d0f464c8fc4a0bcea2a5"
       },
       "physical_name": "answer-me-with-html",
       "preset_ids": [],
       "tags": [
         "design"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+          "bytes": 1089,
+          "mode": "0644"
+        }
       ]
     },
     {
@@ -4596,10 +4603,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.0/plugins/open-code-review/skills/open-code-review",
         "subpath": "plugins/open-code-review/skills/open-code-review",
-        "branch": "v1.12.13",
-        "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
+        "branch": "v1.13.0",
+        "selected_revision": "1672852136fc87748249d22bce0819f33419ea79"
       },
       "physical_name": "open-code-review",
       "preset_ids": [],
@@ -4629,10 +4636,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review-delegate",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.0/plugins/open-code-review/skills/open-code-review-delegate",
         "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
-        "branch": "v1.12.13",
-        "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4"
+        "branch": "v1.13.0",
+        "selected_revision": "1672852136fc87748249d22bce0819f33419ea79"
       },
       "physical_name": "open-code-review-delegate",
       "preset_ids": [],
