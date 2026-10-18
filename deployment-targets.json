@@ -75,9 +75,9 @@
       "historical_import_source_ref": "/Users/yheng/.hermes/skills/autonomous-ai-agents/merge-reconciler",
       "native_target_recovery": {
         "agent": "hermes",
-        "path_relative_to_HOME": ".hermes/skills/autonomous-ai-agents/merge-reconciler",
+        "path_relative_to_HOME": ".hermes/skills/merge-reconciler",
         "physical_package": "merge-reconciler",
-        "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
+        "intent": "Original Manager 1.42.1 native deploy path since 2026-10-18. An undeploy/deploy that tried to make the Hermes link name equal the SKILL.md name replaced the categorized target autonomous-ai-agents/merge-reconciler adopted by the 1.41.0 startup backfill: the Manager names consumer links after the physical library directory, so the link stays merge-reconciler. Resolve destination HOME and the original physical library separately.",
         "entry_bytes": 7629,
         "entry_sha256": "f8b1a0cf2392a1da0d3890e1ebc6429b1edb83a8f076e104b8f7c8cb7465d1be",
         "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
@@ -7764,7 +7764,7 @@
         "skills/ai-sdk",
         "skills/cua-driver",
         "skills/productivity/nano-pdf",
-        "skills/autonomous-ai-agents/merge-reconciler",
+        "skills/merge-reconciler",
         "skills/creative/creative-ideation",
         "skills/diagram-design",
         "skills/productivity/ocr-and-documents",
@@ -8177,6 +8177,18 @@
         "Dashboard_GET_body_gate": "Unproved in this changed batch",
         "warm_user_conversation_loading": "Unproved; no reload or session restart",
         "earlier_acceptance_fields": "Preserved dated prior qualification, not upgraded to current evidence by this transaction."
+      },
+      "native_20261018_merge_reconciler_reference_transaction": {
+        "at_utc": "2026-10-18T08:37:28.749637+00:00",
+        "package_id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
+        "replaced_reference": "skills/autonomous-ai-agents/merge-reconciler",
+        "current_reference": "skills/merge-reconciler",
+        "native_writer": "hermes_cli.config.atomic_config_write with the complete raw mapping from require_readable_config_before_write",
+        "config_preimage_sha256": "45df9d22ee9dd61cc3a810f726b86e57009aeb7d0e1c09d14a8a8a0e7770eec6",
+        "config_postimage_sha256": "dee2ca081f690ed04f10ec685486c8c3bc133b758730b6bed267ef8ae5c0fa03",
+        "unrelated_representation_changes": "The writer re-rendered two personality strings (surfer, hype) from \\U escapes to literal emoji; their values are unchanged.",
+        "acceptance": "Manager DB target equals the actual link, the reference resolves, and `hermes skills list` shows agent-merge-conflict-arbiter enabled.",
+        "lesson": "Do not undeploy/redeploy an adopted native target to rename it: the Manager names links after the physical library directory and offers no same-ID rename."
       }
     },
     {
