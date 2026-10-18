@@ -6483,8 +6483,8 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/skill-stack-doctor",
         "branch": null,
-        "selected_revision": "1946e0c0db9b78aa921d1172aa51b6736d09afcd",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json#publication_and_live_update; original same-ID update at source 752a6ca and current exact-source no-difference dry-run at signed 1946e0c; moving-ref recovery observation, not an immutable source pin"
+        "selected_revision": "d04c43a66faec2448243dcd869c8c33bd3c53470",
+        "selected_revision_evidence": "provenance/skill-stack-doctor/retired-owner-reference-20261018.json#live_promotion; exact signed source publication, complete remote readback and original same-ID update accepted; moving-ref recovery observation, not an immutable pin"
       },
       "physical_name": "skill-stack-doctor",
       "preset_ids": [],
