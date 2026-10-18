@@ -2154,7 +2154,21 @@
         "ref": "cathrynlavery/diagram-design/diagram-design",
         "subpath": "skills/diagram-design",
         "branch": null
-      }
+      },
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29",
+          "bytes": 1071,
+          "mode": "0644"
+        },
+        {
+          "relative_path": "THIRD_PARTY_LICENSES.md",
+          "sha256": "ad931154e2f91bf545fc9c442666a2159aa56c0af3cca0b7246e02c6efeab6ba",
+          "bytes": 3143,
+          "mode": "0644"
+        }
+      ]
     },
     {
       "id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
