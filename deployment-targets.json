@@ -582,6 +582,7 @@
       "id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
       "name": "archify",
       "agents": [
+        "claude_code",
         "codex",
         "cursor",
         "gemini_cli",
@@ -600,10 +601,7 @@
       "preset_ids": [],
       "tags": [
         "design"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy archify --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
@@ -1222,7 +1220,9 @@
     {
       "id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
       "name": "cli-creator",
-      "agents": [],
+      "agents": [
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/openai/skills.git",
@@ -1234,10 +1234,7 @@
       "preset_ids": [],
       "tags": [
         "engineering"
-      ],
-      "consumer_policy_recovery": {
-        "Codex": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent codex`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Codex cut 132 of 133 library descriptions to about 26 characters in its skill catalog, and this package's SKILL.md was read in none of 779 normal Codex threads over 30 days (50 bulk-reading maintenance threads excluded). Kept in Codex: used, manual-only and under-14-day packages plus routing targets of kept packages; with skills.max_context_tokens = 10000 the catalog now shows about 210 characters per description. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy cli-creator --agent codex`."
-      }
+      ]
     },
     {
       "id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
@@ -1795,6 +1792,7 @@
       "id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
       "name": "cua-driver",
       "agents": [
+        "claude_code",
         "codex",
         "hermes",
         "omp_agent"
@@ -1960,10 +1958,7 @@
           "bytes": 1069,
           "mode": "0644"
         }
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy cua-driver --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "5409f299-676f-40d7-a803-b8abf036e44b",
@@ -2198,6 +2193,7 @@
       "name": "diagram-design",
       "physical_name": "diagram-design",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -2224,10 +2220,7 @@
           "bytes": 3143,
           "mode": "0644"
         }
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy diagram-design --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
@@ -2640,6 +2633,7 @@
       "id": "c8187960-7577-494e-b4b8-58902ae67968",
       "name": "find-skills",
       "agents": [
+        "claude_code",
         "codex",
         "cursor",
         "gemini_cli",
@@ -2674,10 +2668,7 @@
           "bytes": 1069,
           "mode": "0644"
         }
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy find-skills --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
@@ -3336,6 +3327,7 @@
       "id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
       "name": "hindsight-coding-agent",
       "agents": [
+        "claude_code",
         "codex",
         "cursor",
         "gemini_cli",
@@ -3366,15 +3358,13 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy hindsight-coding-agent --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
       "name": "humanizer",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -3389,15 +3379,13 @@
       "preset_ids": [],
       "tags": [
         "writing"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy humanizer --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "45e14222-f5d6-479b-bea2-63dfb1847138",
       "name": "humanizer-zh",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -3412,10 +3400,7 @@
       "preset_ids": [],
       "tags": [
         "writing"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy humanizer-zh --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
@@ -3766,7 +3751,9 @@
     {
       "id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
       "name": "jupyter-notebook",
-      "agents": [],
+      "agents": [
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
@@ -3778,10 +3765,7 @@
       "preset_ids": [],
       "tags": [
         "data-quant"
-      ],
-      "consumer_policy_recovery": {
-        "Codex": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent codex`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Codex cut 132 of 133 library descriptions to about 26 characters in its skill catalog, and this package's SKILL.md was read in none of 779 normal Codex threads over 30 days (50 bulk-reading maintenance threads excluded). Kept in Codex: used, manual-only and under-14-day packages plus routing targets of kept packages; with skills.max_context_tokens = 10000 the catalog now shows about 210 characters per description. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy jupyter-notebook --agent codex`."
-      }
+      ]
     },
     {
       "id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
@@ -4088,7 +4072,9 @@
     {
       "id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
       "name": "managing-youtrack",
-      "agents": [],
+      "agents": [
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/forketyfork/agentic-skills.git",
@@ -4100,10 +4086,7 @@
       "preset_ids": [],
       "tags": [
         "operations"
-      ],
-      "consumer_policy_recovery": {
-        "Codex": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent codex`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Codex cut 132 of 133 library descriptions to about 26 characters in its skill catalog, and this package's SKILL.md was read in none of 779 normal Codex threads over 30 days (50 bulk-reading maintenance threads excluded). Kept in Codex: used, manual-only and under-14-day packages plus routing targets of kept packages; with skills.max_context_tokens = 10000 the catalog now shows about 210 characters per description. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy managing-youtrack --agent codex`."
-      }
+      ]
     },
     {
       "id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
@@ -4206,7 +4189,9 @@
     {
       "id": "fabb25ea-b874-42be-9799-552fdada36d6",
       "name": "marketplace-inventory-router",
-      "agents": [],
+      "agents": [
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4218,10 +4203,7 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
-      ],
-      "consumer_policy_recovery": {
-        "Codex": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent codex`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Codex cut 132 of 133 library descriptions to about 26 characters in its skill catalog, and this package's SKILL.md was read in none of 779 normal Codex threads over 30 days (50 bulk-reading maintenance threads excluded). Kept in Codex: used, manual-only and under-14-day packages plus routing targets of kept packages; with skills.max_context_tokens = 10000 the catalog now shows about 210 characters per description. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy marketplace-inventory-router --agent codex`."
-      }
+      ]
     },
     {
       "id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
@@ -4363,7 +4345,9 @@
     {
       "id": "a179dfbe-902e-4e66-b5ec-761caa198855",
       "name": "migrate-to-codex",
-      "agents": [],
+      "agents": [
+        "codex"
+      ],
       "source": {
         "type": "git",
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
@@ -4375,10 +4359,7 @@
       "preset_ids": [],
       "tags": [
         "agent-tooling"
-      ],
-      "consumer_policy_recovery": {
-        "Codex": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent codex`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Codex cut 132 of 133 library descriptions to about 26 characters in its skill catalog, and this package's SKILL.md was read in none of 779 normal Codex threads over 30 days (50 bulk-reading maintenance threads excluded). Kept in Codex: used, manual-only and under-14-day packages plus routing targets of kept packages; with skills.max_context_tokens = 10000 the catalog now shows about 210 characters per description. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy migrate-to-codex --agent codex`."
-      }
+      ]
     },
     {
       "id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
@@ -5071,6 +5052,7 @@
       "id": "cada786b-f74d-4764-abeb-1039e8466121",
       "name": "pdf",
       "agents": [
+        "claude_code",
         "hermes"
       ],
       "source": {
@@ -5084,10 +5066,7 @@
       "preset_ids": [],
       "tags": [
         "productivity"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy pdf --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "96120396-6d44-4a7b-9201-3e966f1e2e5a",
@@ -5951,6 +5930,7 @@
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "name": "remotion-best-practices",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -5965,10 +5945,7 @@
       "preset_ids": [],
       "tags": [
         "media"
-      ],
-      "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy remotion-best-practices --agent claude_code`; redeploy when a Claude Code workflow needs it."
-      }
+      ]
     },
     {
       "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
@@ -8930,7 +8907,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 570 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 92 Claude Code and 31 Codex selections recorded per row in consumer_policy_recovery; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
+  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 584 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 83 Claude Code and 26 Codex selections recorded per row in consumer_policy_recovery, after the co-owner review restored nine required Claude Code capabilities and five packages that would otherwise have no consumer; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
