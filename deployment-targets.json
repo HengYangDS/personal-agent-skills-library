@@ -6657,8 +6657,8 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/skill-stack-doctor",
         "branch": null,
-        "selected_revision": "d04c43a66faec2448243dcd869c8c33bd3c53470",
-        "selected_revision_evidence": "provenance/skill-stack-doctor/retired-owner-reference-20261018.json#live_promotion; exact signed source publication, complete remote readback and original same-ID update accepted; moving-ref recovery observation, not an immutable pin"
+        "selected_revision": "8ea0972f6effa54df81e0cb538c96a5b6cd30f39",
+        "selected_revision_evidence": "provenance/agents-installed-2026-09-30.json#native_20261019_Manager_native_detail_and_doctor_reference_acceptance; signed full remote source, native same-ID update and complete native-show/three aliases; same running Manager detail displays added paragraph, not warm Hermes/Claude refresh"
       },
       "physical_name": "skill-stack-doctor",
       "preset_ids": [],
