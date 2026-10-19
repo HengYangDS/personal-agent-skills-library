@@ -3435,6 +3435,14 @@
       "preset_ids": [],
       "tags": [
         "productivity"
+      ],
+      "distribution_notices": [
+        {
+          "relative_path": "LICENSE",
+          "sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
+          "bytes": 1069,
+          "mode": "0644"
+        }
       ]
     },
     {
