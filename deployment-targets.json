@@ -3347,13 +3347,15 @@
       "source": {
         "type": "local",
         "package": "@vectorize-io/hindsight-coding-agents",
-        "version": "0.8.1",
+        "version": "0.8.2",
         "package_subpath": "skill",
-        "entry_sha256": "30d04263f840c03f6ad90293255165bac108db662754488343717ccb800580f5",
+        "entry_sha256": "dd3a78db3e533f5053fb3f478d8de5971d0a4473cc26b48ed1107630bea1ff27",
         "ref": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents/skill",
         "subpath": null,
         "branch": null,
-        "historical_dist_integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow=="
+        "historical_dist_integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==",
+        "dist_integrity": "sha512-MNBBXLQRFzFzIfR5tGgFSUDReJwEFzuu9szSiHqSL9EOy47VG96gcdffN6bCw59o6lLbTOjL5HjpNVNV2YccJg==",
+        "publisher_gitHead": "16df02aeeadb45d2cb7298b52f9785bc49544484"
       },
       "physical_name": "hindsight-coding-agent",
       "preset_ids": [],
