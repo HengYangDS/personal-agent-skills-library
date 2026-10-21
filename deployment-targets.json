@@ -1504,7 +1504,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/codex-thread-messaging",
         "branch": null,
-        "selected_revision": "b648c544e95e4c905a0e2fbf743113a2e61e83b0"
+        "selected_revision": "b52a8320a0fc497f129e1829c7555b6bc6101960"
       },
       "physical_name": "codex-thread-messaging",
       "preset_ids": [],

@@ -272,6 +272,8 @@ def main(argv: list[str] | None = None) -> int:
                 ).get("thread")
                 if not isinstance(data, dict):
                     raise AppServerError("thread/read schema is unsupported")
+                if data.get("id") != options.thread.lower():
+                    raise AppServerError("thread/read identity does not match the requested thread")
                 print(
                     json.dumps(
                         {key: data.get(key) for key in ("id", "name", "preview", "cwd", "source")},
