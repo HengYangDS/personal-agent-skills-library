@@ -85,7 +85,9 @@ an existing supported asynchronous execution facility if the wait must not
 block the sender; do not create a scheduler or unbounded watcher.
 
 Cleanup terminates the owned process group even if its leader has already
-exited. Descendants that deliberately leave that group are not covered.
+exited. CLI cancellation by SIGINT or SIGTERM also runs that cleanup and exits
+with status 130 or 143. SIGKILL and descendants that deliberately leave the
+owned group are not covered.
 
 ## Limits and maintenance
 
