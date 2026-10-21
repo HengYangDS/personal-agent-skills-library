@@ -124,13 +124,14 @@ class AppServer:
         try:
             if process.stdin is not None:
                 process.stdin.close()
-            if process.poll() is None:
-                self.signal_owned_group(process, signal.SIGTERM)
+            self.signal_owned_group(process, signal.SIGTERM)
             try:
                 process.wait(timeout=1)
             except subprocess.TimeoutExpired:
-                self.signal_owned_group(process, signal.SIGKILL)
-                process.wait()
+                pass
+            # An exited leader can leave descendants in its owned session.
+            self.signal_owned_group(process, signal.SIGKILL)
+            process.wait()
         finally:
             if process.stdout is not None:
                 process.stdout.close()

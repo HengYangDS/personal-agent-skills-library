@@ -84,6 +84,9 @@ request, that protocol timeout is exit 4, not a fabricated completion. Use
 an existing supported asynchronous execution facility if the wait must not
 block the sender; do not create a scheduler or unbounded watcher.
 
+Cleanup terminates the owned process group even if its leader has already
+exited. Descendants that deliberately leave that group are not covered.
+
 ## Limits and maintenance
 
 - This is a locally maintained integration created from a local handoff, not
