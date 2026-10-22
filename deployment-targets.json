@@ -7551,6 +7551,216 @@
       "tags": [
         "design"
       ]
+    },
+    {
+      "id": "2c5328cc-94b7-48bb-a751-c6073ff31627",
+      "name": "omh-agent-ops-review",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-agent-ops-review",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-agent-ops-review",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "d5a4ace9-7837-401b-93d3-600190777118",
+      "name": "omh-buzz",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-buzz",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-buzz",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "497e6616-62c5-415e-a0d6-84ad2c0d0c2a",
+      "name": "omh-cancel",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-cancel",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-cancel",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "b5992d53-d5a6-43ef-9bfc-c6a2185204ee",
+      "name": "omh-doctor",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-doctor",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-doctor",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "a12564b1-4770-41c7-967d-d020e9bd8062",
+      "name": "omh-executor-runtime-readiness",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-executor-runtime-readiness",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-executor-runtime-readiness",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "4685378d-6e22-4faf-8de0-62302cddcfc2",
+      "name": "omh-gateway-intent-card",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-gateway-intent-card",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-gateway-intent-card",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "7b5fef48-edb0-42b0-b558-0cb9d30140bb",
+      "name": "omh-ops-observability-card",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-ops-observability-card",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-ops-observability-card",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "dbd12118-1baf-4e2e-afbe-7b9b0d2b006e",
+      "name": "omh-plan",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-plan",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-plan",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "6c942654-0396-4bf5-8e84-126f9fb4c033",
+      "name": "omh-routing",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-routing",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-routing",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
+    },
+    {
+      "id": "cf207d53-88e4-468c-b082-2311df3dee50",
+      "name": "omh-skill",
+      "agents": [],
+      "source": {
+        "type": "local",
+        "ref": "~/projects/personal-agent-skills/skills/omh-skill",
+        "subpath": null,
+        "branch": null,
+        "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
+        "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+        "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+      },
+      "physical_name": "omh-skill",
+      "preset_ids": [],
+      "tags": [],
+      "consumer_policy_recovery": {
+        "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
+      }
     }
   ],
   "custom_agent_recovery": [
@@ -8919,7 +9129,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 584 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 83 Claude Code and 26 Codex selections recorded per row in consumer_policy_recovery, after the co-owner review restored nine required Claude Code capabilities and five packages that would otherwise have no consumer; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged. On 21 October 2026, the existing official manage-skills package gains one explicit Codex projection: 585 pairs; all other prior selections and package bytes are unchanged.",
+  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 584 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 83 Claude Code and 26 Codex selections recorded per row in consumer_policy_recovery, after the co-owner review restored nine required Claude Code capabilities and five packages that would otherwise have no consumer; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged. On 21 October 2026, the existing official manage-skills package gains one explicit Codex projection: 585 pairs; all other prior selections and package bytes are unchanged. On23 October2026, ten complete OMH4.0.1 core packages enter the original Manager library without deployment:272 IDs,585 pairs. Existing262 complete rows and selections are unchanged. The local maintained distribution adds only ten unchanged official MIT notices; Git source binding is unfinished after a public-clone fixture timeout. Existing OMH managed core3.0.0 pack is preserved.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
@@ -11539,7 +11749,27 @@
       "accepted_scope": "Complete three-file source/notice/modes/render and native Codex withdrawal/refusal/restoration; no Claude model invocation, Hermes projection, user-session refresh or always-on configuration claim."
     },
     "import_source_packages": 10,
-    "import_restore": "Preserve the current human-import IDs, complete original sources, physical/display names, tags/presets and explicit choices. Retired native IDs are not automatic restoration targets. Complete official replacements may preserve historical import refs; unchanged content and a current row do not prove automatic upstream tracking. Snapshot import refs are null; original same-ID local source reinstatement retains the exact source path but changes the maintenance label to local. Preserve complete rollback files/modes and historical labels in evidence, never force, restore the whole live library, deploy automatically or copy this host paths to another HOME."
+    "import_restore": "Preserve the current human-import IDs, complete original sources, physical/display names, tags/presets and explicit choices. Retired native IDs are not automatic restoration targets. Complete official replacements may preserve historical import refs; unchanged content and a current row do not prove automatic upstream tracking. Snapshot import refs are null; original same-ID local source reinstatement retains the exact source path but changes the maintenance label to local. Preserve complete rollback files/modes and historical labels in evidence, never force, restore the whole live library, deploy automatically or copy this host paths to another HOME.",
+    "omh_core_401_library_only": {
+      "names": [
+        "omh-agent-ops-review",
+        "omh-buzz",
+        "omh-cancel",
+        "omh-doctor",
+        "omh-executor-runtime-readiness",
+        "omh-gateway-intent-card",
+        "omh-ops-observability-card",
+        "omh-plan",
+        "omh-routing",
+        "omh-skill"
+      ],
+      "path": "~/projects/personal-agent-skills/skills/<name>",
+      "native_method": "Original `skills install --local <exact-package>` without --sync; source rebind only after full equal-content same-ID preview and rollback qualification.",
+      "complete_source_commit": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
+      "current_native_sources": "local",
+      "automatic_upstream_update": "Not qualified; do not claim Git tracking. Root owns pending safe public bindings.",
+      "preserve_runtime": "Existing native OMH and Hermes references; no deploy or unlink implied."
+    }
   },
   "package_mode_recovery": [
     {
