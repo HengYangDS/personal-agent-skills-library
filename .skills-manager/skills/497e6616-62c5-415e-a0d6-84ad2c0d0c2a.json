@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "497e6616-62c5-415e-a0d6-84ad2c0d0c2a",
+  "path": "omh-cancel",
+  "path_key": "omh-cancel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

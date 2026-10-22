@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf207d53-88e4-468c-b082-2311df3dee50",
+  "path": "omh-skill",
+  "path_key": "omh-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

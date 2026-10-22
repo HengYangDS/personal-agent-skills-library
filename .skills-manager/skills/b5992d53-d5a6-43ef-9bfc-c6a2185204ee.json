@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5992d53-d5a6-43ef-9bfc-c6a2185204ee",
+  "path": "omh-doctor",
+  "path_key": "omh-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

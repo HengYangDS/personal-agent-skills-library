@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c942654-0396-4bf5-8e84-126f9fb4c033",
+  "path": "omh-routing",
+  "path_key": "omh-routing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

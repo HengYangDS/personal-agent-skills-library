@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a12564b1-4770-41c7-967d-d020e9bd8062",
+  "path": "omh-executor-runtime-readiness",
+  "path_key": "omh-executor-runtime-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

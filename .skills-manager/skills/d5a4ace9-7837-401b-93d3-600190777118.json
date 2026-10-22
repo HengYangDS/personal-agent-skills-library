@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5a4ace9-7837-401b-93d3-600190777118",
+  "path": "omh-buzz",
+  "path_key": "omh-buzz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

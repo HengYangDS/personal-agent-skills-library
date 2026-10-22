@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b5fef48-edb0-42b0-b558-0cb9d30140bb",
+  "path": "omh-ops-observability-card",
+  "path_key": "omh-ops-observability-card",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

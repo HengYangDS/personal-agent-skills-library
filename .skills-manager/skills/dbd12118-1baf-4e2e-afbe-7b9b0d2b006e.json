@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbd12118-1baf-4e2e-afbe-7b9b0d2b006e",
+  "path": "omh-plan",
+  "path_key": "omh-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

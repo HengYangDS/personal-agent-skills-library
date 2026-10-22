@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c5328cc-94b7-48bb-a751-c6073ff31627",
+  "path": "omh-agent-ops-review",
+  "path_key": "omh-agent-ops-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

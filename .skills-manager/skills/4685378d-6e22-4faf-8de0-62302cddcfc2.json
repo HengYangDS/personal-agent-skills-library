@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4685378d-6e22-4faf-8de0-62302cddcfc2",
+  "path": "omh-gateway-intent-card",
+  "path_key": "omh-gateway-intent-card",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
