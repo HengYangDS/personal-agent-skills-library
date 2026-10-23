@@ -1249,7 +1249,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/cli-hub-meta-skill",
         "branch": null,
-        "selected_revision": "645d1f895046912761b7c111e5c4ede73e6b947c",
+        "selected_revision": "e3fb04daee7da5e63d04b2dab898a14af4ef69ea",
         "predecessor_capture": {
           "archive_HOME_relative_path": "Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources.tar.gz",
           "sha256": "c8d89b9f8507fc7ccf512e1d7b9fd233b37520b66f8fb159968f9bb9a0a8d6b9",
