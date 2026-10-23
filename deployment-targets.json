@@ -6098,8 +6098,7 @@
       "name": "review-animations",
       "agents": [
         "claude_code",
-        "codex",
-        "hermes"
+        "codex"
       ],
       "source": {
         "type": "git",
@@ -7894,7 +7893,6 @@
         "skills/release-notes",
         "skills/repo-cartographer",
         "skills/research-synthesis-writer",
-        "skills/review-animations",
         "skills/review-router",
         "skills/risk-aging-review",
         "skills/risk-register",
@@ -8049,7 +8047,6 @@
         "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
         "a5519297-dcf5-4b77-b1eb-012e532827cf",
         "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
-        "1e981cb0-b8b7-4238-a826-31e5c95e4376",
         "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
         "7c642233-acd9-43d5-b4bb-682fcd132799",
         "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
@@ -9129,7 +9126,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 584 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 83 Claude Code and 26 Codex selections recorded per row in consumer_policy_recovery, after the co-owner review restored nine required Claude Code capabilities and five packages that would otherwise have no consumer; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged. On 21 October 2026, the existing official manage-skills package gains one explicit Codex projection: 585 pairs; all other prior selections and package bytes are unchanged. On23 October2026, ten complete OMH4.0.1 core packages enter the original Manager library without deployment:272 IDs,585 pairs. Existing262 complete rows and selections are unchanged. The local maintained distribution adds only ten unchanged official MIT notices; Git source binding is unfinished after a public-clone fixture timeout. Existing OMH managed core3.0.0 pack is preserved.",
+  "count_boundary": "Original Manager 1.42.1, verified 18 October 2026: 262 active IDs (251 Git, six import, one skills.sh and four native-owner local bindings); 584 explicit deployment pairs across 16 selected consumers (693 before the 2026-10-18 usage-based withdrawal of 83 Claude Code and 26 Codex selections recorded per row in consumer_policy_recovery, after the co-owner review restored nine required Claude Code capabilities and five packages that would otherwise have no consumer; 697 before the human-authorized 2026-10-17 19:52 Claude Code-only withdrawal of design-sync and release-notes, which shadow bundled Claude Code commands, and the 2026-10-18 withdrawal of manual-only i-have-adhd from Junie and Qoder, which cannot enforce manual-only invocation). Native startup adopted nine existing Mem0 target paths; no new human selection or all-Agent runtime acceptance is inferred. The human-authorized Kimi CLI retirement and its 51 withdrawn selections remain preserved. IDs, complete sources, preset membership, disabled/manual-only choices and unaffected native references remain unchanged. On 21 October 2026, the existing official manage-skills package gains one explicit Codex projection: 585 pairs; all other prior selections and package bytes are unchanged. On23 October2026, ten complete OMH4.0.1 core packages enter the original Manager library without deployment:272 IDs,585 pairs. Existing262 complete rows and selections are unchanged. The local maintained distribution adds only ten unchanged official MIT notices; Git source binding is unfinished after a public-clone fixture timeout. Existing OMH managed core3.0.0 pack is preserved. On 24 October 2026, the original Manager withdraws review-animations only from Hermes, and the original complete config writer removes only skills/review-animations. Current recovery selection: 272 IDs, 584 pairs; Claude Code/Codex, all central package bytes and other fields remain unchanged. Native CLI full lookup and command invocation refuse the withdrawn package. Active Desktop refresh remains unaccepted.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
