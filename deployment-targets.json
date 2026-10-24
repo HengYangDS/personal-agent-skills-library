@@ -104,11 +104,11 @@
         "opencode"
       ],
       "source": {
-        "type": "git",
-        "ref": "https://github.com/Panniantong/Agent-Reach.git",
-        "subpath": "agent_reach/skill",
-        "branch": "v1.5.0",
-        "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
+        "type": "local",
+        "ref": "/Users/yheng/projects/personal-agent-skills/skills/agent-reach",
+        "subpath": null,
+        "branch": null,
+        "selected_revision": null
       },
       "physical_name": "agent-reach",
       "preset_ids": [],
@@ -122,7 +122,26 @@
           "bytes": 1067,
           "mode": "0644"
         }
-      ]
+      ],
+      "maintenance_recovery": {
+        "source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "source_subpath": "skills/agent-reach",
+        "live_skill_version": "1.5.0",
+        "source_candidate_version": "1.6.0",
+        "candidate_applied": false,
+        "publisher_version": "v1.6.0",
+        "publisher_revision": "beabda7486e9a666360b18cdb5c0e759c2c4d20f",
+        "binding_preimage": {
+          "type": "git",
+          "ref": "https://github.com/Panniantong/Agent-Reach.git",
+          "subpath": "agent_reach/skill",
+          "branch": "v1.5.0",
+          "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
+        },
+        "receipt": "provenance/agent-reach/native160-generated-maintenance-20261024.zip",
+        "next_action": "Original GUI single-package reimport of local source; approved six removals. No-force public Git rebind only after exact content-identical verification.",
+        "review_date": "2026-10-25"
+      }
     },
     {
       "id": "f4fb5de7-f396-4974-8526-0c69ccc9f111",
