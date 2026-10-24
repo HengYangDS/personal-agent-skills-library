@@ -8,9 +8,9 @@
     "agent-tooling"
   ],
   "source": {
-    "type": "git",
-    "ref": "https://github.com/Panniantong/Agent-Reach.git",
-    "subpath": "agent_reach/skill",
-    "branch": "v1.5.0"
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
   }
 }
