@@ -11858,7 +11858,7 @@
       "content_changed": false,
       "complete_entry_bytes": 17998,
       "rollback": "Original set-source --git-url https://github.com/xingkongliang/skills-manager/tree/v1.42.1/skills/manage-skills after equal-content dry-run, then original stable forward; no --force. All complete files, choices and native extras must stay equal.",
-      "evidence_owner": "https://github.com/HengYangDS/personal-agent-skills/blob/HEAD/provenance/manage-skills/native-stable-source-20261024.zip",
+      "evidence_owner": "personal-agent-skills/provenance/manage-skills/native-stable-source-20261024.zip; exact signed publication recorded in its sole consumer inventory",
       "limit": "Source-binding rollback and complete original Manager reads, not App1.43 activation, warm-Agent refresh, new capability or reliable network recovery."
     }
   },
