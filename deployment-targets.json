@@ -7556,14 +7556,22 @@
       "name": "omh-agent-ops-review",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-agent-ops-review",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-agent-ops-review",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-agent-ops-review",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-agent-ops-review",
       "preset_ids": [],
@@ -7577,14 +7585,22 @@
       "name": "omh-buzz",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-buzz",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-buzz",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-buzz",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-buzz",
       "preset_ids": [],
@@ -7598,14 +7614,22 @@
       "name": "omh-cancel",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-cancel",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-cancel",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-cancel",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-cancel",
       "preset_ids": [],
@@ -7619,14 +7643,22 @@
       "name": "omh-doctor",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-doctor",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-doctor",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-doctor",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-doctor",
       "preset_ids": [],
@@ -7640,14 +7672,22 @@
       "name": "omh-executor-runtime-readiness",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-executor-runtime-readiness",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-executor-runtime-readiness",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-executor-runtime-readiness",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-executor-runtime-readiness",
       "preset_ids": [],
@@ -7661,14 +7701,22 @@
       "name": "omh-gateway-intent-card",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-gateway-intent-card",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-gateway-intent-card",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-gateway-intent-card",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-gateway-intent-card",
       "preset_ids": [],
@@ -7682,14 +7730,22 @@
       "name": "omh-ops-observability-card",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-ops-observability-card",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-ops-observability-card",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-ops-observability-card",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-ops-observability-card",
       "preset_ids": [],
@@ -7703,14 +7759,22 @@
       "name": "omh-plan",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-plan",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-plan",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-plan",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-plan",
       "preset_ids": [],
@@ -7724,14 +7788,22 @@
       "name": "omh-routing",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-routing",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-routing",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-routing",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-routing",
       "preset_ids": [],
@@ -7745,14 +7817,22 @@
       "name": "omh-skill",
       "agents": [],
       "source": {
-        "type": "local",
-        "ref": "~/projects/personal-agent-skills/skills/omh-skill",
-        "subpath": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/omh-skill",
         "branch": null,
         "publisher_repository": "https://github.com/rlaope/oh-my-hermes",
         "publisher_revision": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
         "published_distribution_revision": "add7bb6cb7d6dff803ab5bfa2c34cbfca7610141",
-        "native_Git_binding_status": "One production dry-run content_changed=false; isolated public clone timed out. No apply; explicit native local source remains authoritative."
+        "native_Git_binding_status": "Original no-force same-ID content-identical binding accepted after isolated local rollback/forward and withdrawal/read-refusal/restoration. Process-only original Git transport, no persistent configuration; no new deployment. Tracks this required complete distribution, not the primary publisher.",
+        "previous_native_binding": {
+          "type": "local",
+          "ref": "~/projects/personal-agent-skills/skills/omh-skill",
+          "subpath": null,
+          "branch": null,
+          "rollback": "Original skills install --local <resolved source package directory>, without sync; same-ID local rollback qualified in original fixture"
+        },
+        "selected_revision": "999e781908382c957d1b3ae11d6c64fd825b00bc"
       },
       "physical_name": "omh-skill",
       "preset_ids": [],
