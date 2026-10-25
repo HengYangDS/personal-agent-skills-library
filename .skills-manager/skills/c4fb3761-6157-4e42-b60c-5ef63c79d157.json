@@ -8,9 +8,9 @@
     "agent-tooling"
   ],
   "source": {
-    "type": "local",
-    "ref": null,
-    "subpath": null,
-    "branch": null
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/agent-reach",
+    "branch": "main"
   }
 }
