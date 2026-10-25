@@ -8,9 +8,9 @@
     "machine-learning"
   ],
   "source": {
-    "type": "local",
-    "ref": null,
-    "subpath": null,
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/hf-cli",
     "branch": null
   }
 }

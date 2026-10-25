@@ -2224,10 +2224,11 @@
         "design"
       ],
       "source": {
-        "type": "skillssh",
-        "ref": "cathrynlavery/diagram-design/diagram-design",
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/diagram-design",
-        "branch": null
+        "branch": null,
+        "selected_revision": "b2ac690ad71e2ba243f874c7397c342254e8a53b"
       },
       "distribution_notices": [
         {
@@ -2242,7 +2243,14 @@
           "bytes": 3143,
           "mode": "0644"
         }
-      ]
+      ],
+      "maintenance_update_20261025": {
+        "publisher_commit": "0b9b10cab3dbf695642fa1a6c4b4f60df9083689",
+        "publisher_content_changes": [],
+        "full_native_read_and_choices_preserved": true,
+        "preimage_native_library_commit": "6355d2a610f63ecbc2d4bc749961e2d434806c3c",
+        "consumer_warm_refresh": "Not proved by this source maintenance; existing sole writers retain lifecycle acceptance."
+      }
     },
     {
       "id": "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
@@ -3191,12 +3199,12 @@
         "ref": "https://github.com/Nutlope/hallmark",
         "subpath": "skills/hallmark",
         "branch": null,
-        "selected_revision": "13ac0ec7e148655948100b6396439e481361d690"
+        "selected_revision": "7ec868225c6caa040558c321ee0fefa0e73f83a8"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
         "publisher": "https://github.com/Nutlope/hallmark",
-        "selected_revision": "13ac0ec7e148655948100b6396439e481361d690",
+        "selected_revision": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
         "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
         "bytes": 1078,
         "mode": "0644",
@@ -3209,6 +3217,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy hallmark --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "maintenance_update_20261025": {
+        "publisher_commit": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
+        "publisher_content_changes": [],
+        "full_native_read_and_choices_preserved": true,
+        "preimage_native_library_commit": "6355d2a610f63ecbc2d4bc749961e2d434806c3c",
+        "consumer_warm_refresh": "Not proved by this source maintenance; existing sole writers retain lifecycle acceptance."
       }
     },
     {
@@ -3303,10 +3318,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/huggingface/skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/hf-cli",
         "branch": null,
-        "selected_revision": "c3ff942be3e07116b475253f0a8fc4f54682c1a8"
+        "selected_revision": "b2ac690ad71e2ba243f874c7397c342254e8a53b"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved.",
@@ -3317,7 +3332,14 @@
           "bytes": 11357,
           "mode": "0644"
         }
-      ]
+      ],
+      "maintenance_update_20261025": {
+        "publisher_commit": "fabc634a893f62ad5c2039830397efa35fa62715",
+        "publisher_content_changes": [],
+        "full_native_read_and_choices_preserved": true,
+        "preimage_native_library_commit": "6355d2a610f63ecbc2d4bc749961e2d434806c3c",
+        "consumer_warm_refresh": "Not proved by this source maintenance; existing sole writers retain lifecycle acceptance."
+      }
     },
     {
       "id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
