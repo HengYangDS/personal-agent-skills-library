@@ -104,10 +104,10 @@
         "opencode"
       ],
       "source": {
-        "type": "local",
-        "ref": "/Users/yheng/projects/personal-agent-skills/skills/agent-reach",
-        "subpath": null,
-        "branch": null,
+        "type": "git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/agent-reach",
+        "branch": "main",
         "selected_revision": null
       },
       "physical_name": "agent-reach",
@@ -126,9 +126,9 @@
       "maintenance_recovery": {
         "source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
         "source_subpath": "skills/agent-reach",
-        "live_skill_version": "1.5.0",
+        "live_skill_version": "1.6.0",
         "source_candidate_version": "1.6.0",
-        "candidate_applied": false,
+        "candidate_applied": true,
         "publisher_version": "v1.6.0",
         "publisher_revision": "beabda7486e9a666360b18cdb5c0e759c2c4d20f",
         "binding_preimage": {
@@ -138,9 +138,11 @@
           "branch": "v1.5.0",
           "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
         },
-        "receipt": "provenance/agent-reach/native160-generated-maintenance-20261024.zip",
-        "next_action": "Original GUI single-package reimport of local source; approved six removals. No-force public Git rebind only after exact content-identical verification.",
-        "review_date": "2026-10-25"
+        "receipt": "provenance/agent-reach/native160-live-GUI-acceptance-20261025.json",
+        "next_action": "Fleet warm changed-body read and native lookup/invocation withdrawal/refusal/restoration; original GUI cutover and no-force Git binding accepted",
+        "review_date": "2026-10-26",
+        "applied_source_revision": "6ca831dc3ec6a56f2c5b94a06613573ac99a5e14",
+        "verified_at_utc": "2026-10-25T11:13:47.042954+00:00"
       }
     },
     {
