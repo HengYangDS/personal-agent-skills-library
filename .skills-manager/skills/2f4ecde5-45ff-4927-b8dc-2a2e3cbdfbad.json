@@ -8,9 +8,9 @@
     "machine-learning"
   ],
   "source": {
-    "type": "git",
-    "ref": "https://github.com/huggingface/skills.git",
-    "subpath": "skills/hf-cli",
+    "type": "local",
+    "ref": null,
+    "subpath": null,
     "branch": null
   }
 }

@@ -8,9 +8,9 @@
     "design"
   ],
   "source": {
-    "type": "skillssh",
-    "ref": "cathrynlavery/diagram-design/diagram-design",
-    "subpath": "skills/diagram-design",
+    "type": "local",
+    "ref": null,
+    "subpath": null,
     "branch": null
   }
 }
