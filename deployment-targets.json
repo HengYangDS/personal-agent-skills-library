@@ -1980,7 +1980,17 @@
           "bytes": 1069,
           "mode": "0644"
         }
-      ]
+      ],
+      "approved_complete_038_recovery": {
+        "owner": "Existing original Manager and four selected consumers",
+        "complete_036_package": "https://github.com/HengYangDS/personal-agent-skills/blob/aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9/provenance/cua-driver/native038-approved-originals-20261026.zip",
+        "baseline_members": "baseline/ (all12 files including LICENSE.md)",
+        "qualification": "https://github.com/HengYangDS/personal-agent-skills/blob/aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9/provenance/cua-driver/native038-approved-qualification-20261026.json",
+        "native_device_snapshot_commit": "74f165578bb1b321772fa37acc452f7cb2558ae0",
+        "signature_boundary": "The native device-local unsigned snapshot is retained unchanged; this recovery-map acceptance is signed forward using the configured maintainer identity.",
+        "exit_condition": "Retain complete baseline until warm-source update/rollback consumers release recovery",
+        "warm_lifecycle_accepted": false
+      }
     },
     {
       "id": "5409f299-676f-40d7-a803-b8abf036e44b",
