@@ -7639,7 +7639,9 @@
       },
       "physical_name": "omh-agent-ops-review",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "operations"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7668,7 +7670,9 @@
       },
       "physical_name": "omh-buzz",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "agent-tooling"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7697,7 +7701,9 @@
       },
       "physical_name": "omh-cancel",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "operations"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7726,7 +7732,9 @@
       },
       "physical_name": "omh-doctor",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "operations"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7755,7 +7763,9 @@
       },
       "physical_name": "omh-executor-runtime-readiness",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "agent-tooling"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7784,7 +7794,9 @@
       },
       "physical_name": "omh-gateway-intent-card",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "operations"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7813,7 +7825,9 @@
       },
       "physical_name": "omh-ops-observability-card",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "operations"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7842,7 +7856,9 @@
       },
       "physical_name": "omh-plan",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "planning"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7871,7 +7887,9 @@
       },
       "physical_name": "omh-routing",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "agent-tooling"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
@@ -7900,7 +7918,9 @@
       },
       "physical_name": "omh-skill",
       "preset_ids": [],
-      "tags": [],
+      "tags": [
+        "agent-tooling"
+      ],
       "consumer_policy_recovery": {
         "Hermes": "Not deployed from Manager; preserve existing native OMH core3.0.0 pack and references until Fleet qualifies same-connection full read/withdraw/refusal/restoration. Library presence is not migration or runtime acceptance."
       }
