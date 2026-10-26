@@ -4,7 +4,9 @@
   "path": "omh-ops-observability-card",
   "path_key": "omh-ops-observability-card",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "operations"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",

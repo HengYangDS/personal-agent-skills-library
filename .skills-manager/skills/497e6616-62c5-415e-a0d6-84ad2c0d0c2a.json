@@ -4,7 +4,9 @@
   "path": "omh-cancel",
   "path_key": "omh-cancel",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "operations"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
