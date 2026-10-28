@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-28T10:21:13.108343+00:00",
-  "library_head_before_snapshot": "84cd9f41ad7230e0f25a59b8f00c7737920fb812",
+  "captured_at_utc": "2026-10-28T10:55:31.803198+00:00",
+  "library_head_before_snapshot": "7e7a9cccb5dd1390f4ace6945a80f87e60410f30",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -4148,6 +4148,7 @@
       "id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
       "name": "manage-skills",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -7207,6 +7208,7 @@
       "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
       "name": "ui-ux-pro-max",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -7223,7 +7225,7 @@
         "design"
       ],
       "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy ui-ux-pro-max --agent claude_code`; redeploy when a Claude Code workflow needs it."
+        "Claude Code": "Restored 2026-10-28 through the original Manager for the user's five-consumer common-capability requirement. Complete 74-file package read/withdraw/refuse/restore qualified in an owned Manager fixture; production full byte/mode reads passed. Historical curation and original rollback: Git 7e7a9cccb5dd1390f4ace6945a80f87e60410f30:deployment-targets.json#/skills/246/consumer_policy_recovery. Warm Claude catalog fit and SkillTool invocation remain unproved; no source, policy, plugin, model or user session changed."
       }
     },
     {
@@ -7457,6 +7459,7 @@
       "id": "42d9097e-5b76-437f-87a8-b053c015151d",
       "name": "writing-clearly-and-concisely",
       "agents": [
+        "claude_code",
         "codex",
         "hermes"
       ],
@@ -7473,7 +7476,7 @@
         "writing"
       ],
       "consumer_policy_recovery": {
-        "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy writing-clearly-and-concisely --agent claude_code`; redeploy when a Claude Code workflow needs it."
+        "Claude Code": "Restored 2026-10-28 through the original Manager for the user's five-consumer common-capability requirement. Complete 74-file package read/withdraw/refuse/restore qualified in an owned Manager fixture; production full byte/mode reads passed. Historical curation and original rollback: Git 7e7a9cccb5dd1390f4ace6945a80f87e60410f30:deployment-targets.json#/skills/255/consumer_policy_recovery. Warm Claude catalog fit and SkillTool invocation remain unproved; no source, policy, plugin, model or user session changed."
       }
     },
     {
@@ -9309,7 +9312,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Native Manager snapshot: 272 package IDs, 588 deployment pairs across 16 consumers; 262 Git, 6 import and 4 native-owner local bindings. Four Claude Code capabilities restored after complete189-file native-Manager fixture recovery; all original584 pairs and package IDs/bindings are unchanged. The native Manager remains the deployment authority. Complete prior count/recovery constraints: Git 84cd9f41ad7230e0f25a59b8f00c7737920fb812:deployment-targets.json#/count_boundary. This is physical deployment/recovery acceptance, not warm-Agent/UI or all-source currency acceptance.",
+  "count_boundary": "Native Manager snapshot: 272 package IDs, 591 deployment pairs across 16 consumers; 262 Git, 6 import and 4 native-owner local bindings. Claude Code now selects 62 packages after three common-capability projections; all original588 choices and package IDs/bindings are preserved. The original Manager remains deployment authority. Complete prior count/recovery constraints: Git 7e7a9cccb5dd1390f4ace6945a80f87e60410f30:deployment-targets.json#/count_boundary. Complete74-file physical deployment/recovery acceptance does not prove warm-Agent/UI, natural triggering or all-source currency.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
