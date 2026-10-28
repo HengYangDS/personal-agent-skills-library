@@ -2241,7 +2241,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/diagram-design",
         "branch": null,
-        "selected_revision": "a1132e097c93cc512cd1d19d1729f70d783b8356"
+        "selected_revision": "bc76005c283642ba06183e80d395f57f3412fda8"
       },
       "distribution_notices": [
         {
@@ -2272,6 +2272,18 @@
         "removed_files": 0,
         "preimage_native_library_commit": "ce8df49c519e61e906c8bbef40925844209668a7",
         "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/diagram-design/native-primary-refresh-20261026.json",
+        "revision_boundary": "Observed maintained-source revision, not a new immutable branch or user pin.",
+        "consumer_warm_refresh": "Not proved by source maintenance; existing sole writers retain lifecycle acceptance."
+      },
+      "maintenance_update_20261028": {
+        "publisher_commit": "0cf73c3fcc56667ad91a9a04c439ac6ccfabc9d1",
+        "publisher_plugin_version": "2.6.136",
+        "complete_files": 292,
+        "modified_official_files": 15,
+        "added_files": 3,
+        "removed_files": 0,
+        "preimage_native_library_commit": "315c1636502adaa894523a6bba990b3f5cebc440",
+        "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/diagram-design/native-primary-refresh-20261028.json",
         "revision_boundary": "Observed maintained-source revision, not a new immutable branch or user pin.",
         "consumer_warm_refresh": "Not proved by source maintenance; existing sole writers retain lifecycle acceptance."
       }
