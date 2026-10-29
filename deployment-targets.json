@@ -3236,7 +3236,7 @@
         "ref": "https://github.com/Nutlope/hallmark",
         "subpath": "skills/hallmark",
         "branch": null,
-        "selected_revision": "6033bab2a8051b5454552d2e8e6cb8f27c483a42"
+        "selected_revision": "4f6a46c6dc325d40ab268c93e25c7b96676ebccd"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3276,6 +3276,22 @@
         "complete_live_native_rows_and_choices_unchanged": true,
         "warm_consumer_refresh": "Unqualified for changed references on existing sessions; no user session or runtime was restarted.",
         "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/hallmark-official-update-20261028.json"
+      },
+      "maintenance_update_20261030": {
+        "publisher_commit": "4f6a46c6dc325d40ab268c93e25c7b96676ebccd",
+        "version": "2.0.0",
+        "added_files": 1,
+        "changed_files": 3,
+        "removed_files": 0,
+        "complete_files": 183,
+        "entry_and_license_unchanged": true,
+        "fixture_original_update_rollback_restore": true,
+        "fixture_withdraw_refusal_scope": "Complete owned filesystem alias reads and native Manager; not warm Agent invocation",
+        "all272_IDs_and591choices_preserved": true,
+        "complete_seven_alias_read_files": 1281,
+        "preimage_native_library_commit": "08ca871dbb7a5fdf389faf2047a7032eaf0aeb4d",
+        "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/hallmark/lineage.json#native_20261030_official_200_maintenance_same_ID",
+        "warm_consumer_refresh": "Still unproved; no user session or runtime restart"
       }
     },
     {
