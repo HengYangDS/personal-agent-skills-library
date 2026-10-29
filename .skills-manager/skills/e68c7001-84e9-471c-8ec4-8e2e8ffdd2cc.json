@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review",
+    "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.3/plugins/open-code-review/skills/open-code-review",
     "subpath": "plugins/open-code-review/skills/open-code-review",
-    "branch": "v1.13.1"
+    "branch": "v1.13.3"
   }
 }

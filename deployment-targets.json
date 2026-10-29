@@ -4980,10 +4980,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.3/plugins/open-code-review/skills/open-code-review",
         "subpath": "plugins/open-code-review/skills/open-code-review",
-        "branch": "v1.13.1",
-        "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
+        "branch": "v1.13.3",
+        "selected_revision": "375f64cd6f67a48a135da83cfcf59c52669a09cb"
       },
       "physical_name": "open-code-review",
       "preset_ids": [],
@@ -4992,6 +4992,18 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy open-code-review --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "stable_source_recovery_20261030": {
+        "previous_source": {
+          "type": "git",
+          "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review",
+          "subpath": "plugins/open-code-review/skills/open-code-review",
+          "branch": "v1.13.1",
+          "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
+        },
+        "complete_source_bytes_and_modes": "Both tagged publisher packages and current selected packages equal; no files rewritten or removed.",
+        "native_recovery_receipt": "personal-agent-skills/provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
+        "rollback": "Original no-force skills set-source with previous ref after content-identical dry-run; isolated 1.13.1 -> 1.13.3 -> 1.13.1 -> 1.13.3 accepted. All deployment and native-reference choices stay unchanged."
       }
     },
     {
@@ -5015,10 +5027,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review-delegate",
+        "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.3/plugins/open-code-review/skills/open-code-review-delegate",
         "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
-        "branch": "v1.13.1",
-        "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
+        "branch": "v1.13.3",
+        "selected_revision": "375f64cd6f67a48a135da83cfcf59c52669a09cb"
       },
       "physical_name": "open-code-review-delegate",
       "preset_ids": [],
@@ -5027,6 +5039,18 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy open-code-review-delegate --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "stable_source_recovery_20261030": {
+        "previous_source": {
+          "type": "git",
+          "ref": "https://github.com/alibaba/open-code-review/tree/v1.13.1/plugins/open-code-review/skills/open-code-review-delegate",
+          "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
+          "branch": "v1.13.1",
+          "selected_revision": "8eb83340a487b1150af00701b94f01af97e4b4d6"
+        },
+        "complete_source_bytes_and_modes": "Both tagged publisher packages and current selected packages equal; no files rewritten or removed.",
+        "native_recovery_receipt": "personal-agent-skills/provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
+        "rollback": "Original no-force skills set-source with previous ref after content-identical dry-run; isolated 1.13.1 -> 1.13.3 -> 1.13.1 -> 1.13.3 accepted. All deployment and native-reference choices stay unchanged."
       }
     },
     {
