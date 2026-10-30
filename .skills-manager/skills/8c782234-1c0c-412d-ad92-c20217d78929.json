@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/addyosmani/agent-skills.git",
+    "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
     "subpath": "skills/spec-driven-development",
-    "branch": "0.6.13"
+    "branch": "main"
   }
 }
