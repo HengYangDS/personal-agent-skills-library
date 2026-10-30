@@ -443,10 +443,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/api-and-interface-design",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -464,6 +464,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy api-and-interface-design --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/api-and-interface-design",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -1108,10 +1115,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/ci-cd-and-automation",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1129,6 +1136,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy ci-cd-and-automation --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/ci-cd-and-automation",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -1674,10 +1688,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/constraint-driven-development",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1695,6 +1709,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy constraint-driven-development --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/constraint-driven-development",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -1710,10 +1731,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/context-engineering",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1731,6 +1752,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy context-engineering --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/context-engineering",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -2061,10 +2089,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/debugging-and-error-recovery",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2082,6 +2110,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy debugging-and-error-recovery --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/debugging-and-error-recovery",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -2158,10 +2193,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/deprecation-and-migration",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2179,6 +2214,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy deprecation-and-migration --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/deprecation-and-migration",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -2355,10 +2397,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/documentation-and-adrs",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2376,6 +2418,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy documentation-and-adrs --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/documentation-and-adrs",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -2832,10 +2881,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/frontend-ui-engineering",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2853,6 +2902,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy frontend-ui-engineering --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/frontend-ui-engineering",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -3580,10 +3636,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/idea-refine",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3601,6 +3657,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy idea-refine --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/idea-refine",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -5264,10 +5327,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/performance-optimization",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -5282,7 +5345,14 @@
       "preset_ids": [],
       "tags": [
         "engineering"
-      ]
+      ],
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/performance-optimization",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
+      }
     },
     {
       "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
@@ -6457,10 +6527,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/security-and-hardening",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6478,6 +6548,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy security-and-hardening --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/security-and-hardening",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -6878,10 +6955,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/source-driven-development",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6899,6 +6976,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy source-driven-development --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/source-driven-development",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -6964,10 +7048,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/spec-driven-development",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6985,6 +7069,13 @@
       ],
       "consumer_policy_recovery": {
         "Claude Code": "Withdrawn 2026-10-18 with the original Manager `skills undeploy --agent claude_code`, on the human instruction to complete the Skills/MCP retrospective follow-ups. Measured: Claude Code's skill listing showed 182 entries with only 82 descriptions (100 name-only) within its listing budget, and native /skill-doctor showed this package never invoked in Claude Code over its retained history (100+ days). Kept in Claude Code: invoked, manual-only, rule-referenced and under-14-day packages plus routing targets of kept packages. Source, library copy, ID and every other consumer are unchanged. Rollback: `skills deploy spec-driven-development --agent claude_code`; redeploy when a Claude Code workflow needs it."
+      },
+      "publisher_source": {
+        "repository": "https://github.com/addyosmani/agent-skills",
+        "subpath": "skills/spec-driven-development",
+        "stable": "0.6.14",
+        "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+        "adaptation": "No procedure edits; complete original root LICENSE is packaged."
       }
     },
     {
@@ -9922,11 +10013,11 @@
       "full_original_files": [
         {
           "publisher": "addyosmani/agent-skills",
-          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
           "source_path": "references/accessibility-checklist.md",
           "relative_to_library_parent": "references/accessibility-checklist.md",
-          "git_blob": "c8c61e5f3d5a010a0d0ecb918bfaffe6c76fca78",
-          "sha256": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac",
+          "git_blob": "18c97eff58d47a239cae66872a47e26e9fa8edbe",
+          "sha256": "4a5c7e182040335f0888ac7e4b08319b6747cbb2e71b3385bb73ef8e822c934a",
           "mode": "0o644",
           "library_relative_path": "shared-resources/references/accessibility-checklist.md"
         },
@@ -9962,11 +10053,11 @@
         },
         {
           "publisher": "addyosmani/agent-skills",
-          "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+          "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
           "source_path": "references/performance-checklist.md",
           "relative_to_library_parent": "references/performance-checklist.md",
-          "git_blob": "88b6f6a41be7561746c5580137a892583e5f0029",
-          "sha256": "fffc38b8f3b328a973aab8b1a2efdd72b65710d8f4b57f28f8374ddae7f8a88b",
+          "git_blob": "81f754909440211c3a925a770abccf2da6d1d0fc",
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
           "mode": "0o644",
           "library_relative_path": "shared-resources/references/performance-checklist.md"
         },
@@ -9982,11 +10073,11 @@
         },
         {
           "publisher": "addyosmani/agent-skills",
-          "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+          "selected_revision": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
           "source_path": "references/testing-patterns.md",
           "relative_to_library_parent": "references/testing-patterns.md",
-          "git_blob": "bc96e271ad241ca567f06d21c6ecc001455b80f1",
-          "sha256": "f0bf05acd0edcadc27297ad5b74f104c8103ccfedba1a05cd6d6ae4af8364c56",
+          "git_blob": "86abe519a60566535ec2b3092bf6a04a0f6722f7",
+          "sha256": "8607fda9150f639eae3097d322399e08c5978cce56fe3a3c6291553cb89edf88",
           "mode": "0o644",
           "library_relative_path": "shared-resources/references/testing-patterns.md"
         },
@@ -12026,6 +12117,30 @@
       "rollback": "Original set-source --git-url https://github.com/xingkongliang/skills-manager/tree/v1.42.1/skills/manage-skills after equal-content dry-run, then original stable forward; no --force. All complete files, choices and native extras must stay equal.",
       "evidence_owner": "personal-agent-skills/provenance/manage-skills/native-stable-source-20261024.zip; exact signed publication recorded in its sole consumer inventory",
       "limit": "Source-binding rollback and complete original Manager reads, not App1.43 activation, warm-Agent refresh, new capability or reliable network recovery."
+    },
+    "native_addy0614_complete_supply_20261030": {
+      "source_receipt": "39316699e6348e17dda6ee02639302bddb4b70f3:provenance/native-stable-supply-20261006.json#/native_20261030_official_addy0614_complete_supply",
+      "original_manifest_archive": "provenance/native-addon-complete-supply-20261030.zip#captures/complete-source-manifest.json",
+      "same13_IDs": [
+        "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
+        "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
+        "3580596c-84bd-46a0-a7e4-23d16e5fa500",
+        "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+        "5fbca808-7b15-4320-aa40-b93ca4530bf0",
+        "8c782234-1c0c-412d-ad92-c20217d78929",
+        "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+        "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+        "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+        "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+        "f0dc115c-e04b-405a-ace8-1826a4f08112",
+        "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+        "fc8caecf-682a-48ba-934a-9934d163c081"
+      ],
+      "full_publisher_LICENSE_modes_and_every_selected_alias": true,
+      "all272_IDs_and591_choices_preserved": true,
+      "baseline_recovery_commit": "5998a709dc9db442e91d3a15daf709daa1b51fc5",
+      "warm_Agent_and_live_source_snapshot_rollback": "not proved",
+      "source_version_binding": "Native no-force public Git binding; complete source version and observed revision are separate from warm runtime use."
     }
   },
   "package_mode_recovery": [
