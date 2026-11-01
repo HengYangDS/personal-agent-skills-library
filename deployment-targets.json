@@ -1,6 +1,6 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-11-01T12:28:45.830643+00:00",
+  "captured_at_utc": "2026-11-01T16:25:51.284330+00:00",
   "library_head_before_snapshot": "d02b16ea9a79ab57a3f0d68525a3ee0cb03f4522",
   "skills": [
     {
@@ -1465,10 +1465,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/mattpocock/skills.git",
-        "subpath": "skills/engineering/codebase-design",
-        "branch": "v1.3.1",
-        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design",
+        "subpath": "skills/codebase-design",
+        "branch": "main",
+        "selected_revision": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd"
       },
       "physical_name": "codebase-design",
       "preset_ids": [],
@@ -3735,10 +3735,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/mattpocock/skills.git",
-        "subpath": "skills/engineering/improve-codebase-architecture",
-        "branch": "v1.3.1",
-        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture",
+        "subpath": "skills/improve-codebase-architecture",
+        "branch": "main",
+        "selected_revision": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd"
       },
       "physical_name": "improve-codebase-architecture",
       "preset_ids": [],
