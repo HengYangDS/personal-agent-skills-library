@@ -127,11 +127,11 @@
       "maintenance_recovery": {
         "source_repository": "https://github.com/HengYangDS/personal-agent-skills.git",
         "source_subpath": "skills/agent-reach",
-        "live_skill_version": "1.6.0",
-        "source_candidate_version": "1.6.0",
+        "live_skill_version": "1.6.1",
+        "source_candidate_version": "1.6.1",
         "candidate_applied": true,
-        "publisher_version": "v1.6.0",
-        "publisher_revision": "beabda7486e9a666360b18cdb5c0e759c2c4d20f",
+        "publisher_version": "v1.6.1",
+        "publisher_revision": "7a38047acf26a729cbb27851e3cb81639da86b29",
         "binding_preimage": {
           "type": "git",
           "ref": "https://github.com/Panniantong/Agent-Reach.git",
@@ -139,11 +139,11 @@
           "branch": "v1.5.0",
           "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
         },
-        "receipt": "provenance/agent-reach/native160-live-GUI-acceptance-20261025.json",
-        "next_action": "Fleet warm changed-body read and native lookup/invocation withdrawal/refusal/restoration; original GUI cutover and no-force Git binding accepted",
-        "review_date": "2026-10-26",
-        "applied_source_revision": "6ca831dc3ec6a56f2c5b94a06613573ac99a5e14",
-        "verified_at_utc": "2026-10-25T11:13:47.042954+00:00"
+        "receipt": "provenance/native-stable-supply-20261006.json#/native_20261101_AgentReach161_complete_native_acceptance",
+        "next_action": "Fleet verifies original warm changed-body reads and native lookup/invocation withdrawal/refusal/restoration; reuse original six-file source and native UV rollback acceptance.",
+        "review_date": "2026-11-02",
+        "applied_source_revision": "a55c1784f216a8e03040cd0785557d768ca1e468",
+        "verified_at_utc": "2026-11-01T15:04:15.810528+00:00"
       }
     },
     {
