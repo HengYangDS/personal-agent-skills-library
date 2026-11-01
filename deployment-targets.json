@@ -3458,7 +3458,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/hf-cli",
         "branch": null,
-        "selected_revision": "b2ac690ad71e2ba243f874c7397c342254e8a53b"
+        "selected_revision": "d4cee8f4a911b00ea544327963c653a3257eb3be"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Full unchanged official Hugging Face hf-cli replacement, not historical restoration; exact import ID, physical basename, zero choices and predecessor recovery preserved.",
@@ -3476,6 +3476,17 @@
         "full_native_read_and_choices_preserved": true,
         "preimage_native_library_commit": "6355d2a610f63ecbc2d4bc749961e2d434806c3c",
         "consumer_warm_refresh": "Not proved by this source maintenance; existing sole writers retain lifecycle acceptance."
+      },
+      "maintenance_update_20261102": {
+        "publisher_commit": "25910b3d0ba31a2ba102f901cdc9e008c278a69c",
+        "generated_publisher_cli_version": "2.4.0",
+        "publisher_content_changes": [],
+        "native_full_read_bytes": 34197,
+        "full_files_modes_notices_equal": true,
+        "same_id_and_all_272_rows_and_choices_preserved": true,
+        "source_revision_boundary": "Recorded complete published source version, not an invented immutable branch pin.",
+        "recovery": "Original isolated same-ID upgrade/old-version rollback/remove/refusal/snapshot and content-identical source rebind/restoration passed.",
+        "consumer_boundary": "Zero selections preserved; no native Skill dispatch, model or warm-user-session claim."
       }
     },
     {
