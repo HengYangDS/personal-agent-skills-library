@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-10-29T11:28:55.577190+00:00",
-  "library_head_before_snapshot": "836f9df72818e9632f8dd81925231a24b3eb6dd9",
+  "captured_at_utc": "2026-11-01T12:28:45.830643+00:00",
+  "library_head_before_snapshot": "d02b16ea9a79ab57a3f0d68525a3ee0cb03f4522",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -1012,10 +1012,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/browser-testing-with-devtools",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1691,7 +1691,7 @@
         "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/constraint-driven-development",
         "branch": "main",
-        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -1734,7 +1734,7 @@
         "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/context-engineering",
         "branch": "main",
-        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2526,10 +2526,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/doubt-driven-development",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -2999,10 +2999,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/git-workflow-and-versioning",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6530,7 +6530,7 @@
         "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
         "subpath": "skills/security-and-hardening",
         "branch": "main",
-        "selected_revision": "39316699e6348e17dda6ee02639302bddb4b70f3"
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -6759,10 +6759,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/shipping-and-launch",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -7286,10 +7286,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/test-driven-development",
-        "branch": "0.6.13",
-        "selected_revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+        "branch": "main",
+        "selected_revision": "a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
