@@ -3395,13 +3395,13 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/autonomous-ai-agents/hermes-agent",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/hermes-agent",
+        "branch": null,
+        "selected_revision": "325a3523f4093067a8d38ed9f247336b83e490cd"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
+      "maintenance": "Complete unchanged Hermes official v0.22.5 subtree plus original root MIT notice; necessary single-package licensed distribution because the direct subtree omits the notice and native whole-directory updates cannot preserve it. Same ID and zero consumer choices remain unchanged.",
       "distribution_notices": [
         {
           "relative_path": "LICENSE.Hermes",
@@ -3409,7 +3409,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "primary_publisher": {
+        "repository": "https://github.com/NousResearch/hermes-agent",
+        "stable_tag": "v0.22.5",
+        "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+        "subpath": "skills/autonomous-ai-agents/hermes-agent"
+      }
     },
     {
       "id": "1dccc437-fe4a-4344-8315-65c1e240852b",

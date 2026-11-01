@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/NousResearch/hermes-agent.git",
-    "subpath": "skills/autonomous-ai-agents/hermes-agent",
-    "branch": "v0.22.2"
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/hermes-agent",
+    "branch": null
   }
 }
