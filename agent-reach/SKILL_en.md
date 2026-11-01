@@ -11,7 +11,7 @@ description: >
   Prefer your own tools for public content; Reach fills the gaps.
 metadata:
   homepage: https://github.com/Panniantong/Agent-Reach
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # Agent Reach
