@@ -8322,7 +8322,8 @@
         "skills/productivity/petdex",
         "skills/software-development/plan",
         "skills/productivity/session-librarian",
-        "skills/fireworks-tech-graph"
+        "skills/fireworks-tech-graph",
+        "skills/local-mem0-memory"
       ],
       "scope_control": "Exactly current Manager-selected profile-relative package links, plus preserved native-owner extra roots. Never expose the whole central library or directly persist dormant central packages.",
       "preserve_existing_settings": true,
@@ -8476,7 +8477,8 @@
         "8f997cee-edbe-4dd1-ae67-064bebd8822f",
         "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
         "6d195798-2fef-4187-8c6d-cd66733674dc",
-        "253ba9b7-4558-4597-b5a3-07c27603d4c1"
+        "253ba9b7-4558-4597-b5a3-07c27603d4c1",
+        "aa7345b3-2cc6-4165-b23a-bc0f253055ab"
       ],
       "preserved_native_external_dirs": [
         {
@@ -8739,6 +8741,18 @@
         "unrelated_representation_changes": "The writer re-rendered two personality strings (surfer, hype) from \\U escapes to literal emoji; their values are unchanged.",
         "acceptance": "Manager DB target equals the actual link, the reference resolves, and `hermes skills list` shows agent-merge-conflict-arbiter enabled.",
         "lesson": "Do not undeploy/redeploy an adopted native target to rename it: the Manager names links after the physical library directory and offers no same-ID rename."
+      },
+      "native_20261102_mem0_reference_transaction": {
+        "added_selected_package_id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
+        "added_profile_relative_ref": "skills/local-mem0-memory",
+        "selected_paths_and_IDs": 136,
+        "complete_native_external_refs_including_preserved_extras": 138,
+        "native_writer": "Original installed hermes_cli.config.atomic_config_replace",
+        "original_backend_instance": "535f0ff22ff947ec9ea4792c4308670d",
+        "accepted_scope": "Complete selected entry bodies and exact central source paths; original current-backend 200/404/200 and byte-exact whole-config rollback. Not warm logical-session/model or renderer acceptance.",
+        "evidence": "personal-agent-skills:provenance/skill-stack-doctor/hermes-selected-native136-20261102.json",
+        "native_receipt_SHA256": "28be41693c3212f1237e38aa3a013d719a6182cf8b3b740cc7ece8e7f086affa",
+        "recovery": "Use the existing complete-state merge/rollback policy with all136 exact selected profile-relative links and preserved native extras. Never restore the predecessor135-ID/137-ref state as current."
       }
     },
     {
