@@ -8,9 +8,9 @@
     "architecture"
   ],
   "source": {
-    "type": "git",
-    "ref": "https://github.com/mattpocock/skills.git",
-    "subpath": "skills/engineering/domain-modeling",
-    "branch": "v1.3.1"
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
   }
 }
