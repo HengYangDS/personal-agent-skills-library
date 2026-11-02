@@ -2494,10 +2494,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/mattpocock/skills.git",
-        "subpath": "skills/engineering/domain-modeling",
-        "branch": "v1.3.1",
-        "selected_revision": "24fe0ef7737efae15c87225755e9f6f5965e4888"
+        "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/domain-modeling",
+        "branch": null,
+        "observed_revision": "21471b34559649b9c09c41c6c6f5236c3f782fe6"
       },
       "physical_name": "domain-modeling",
       "preset_ids": [],
@@ -2511,7 +2511,13 @@
           "bytes": 1068,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/domain-modeling/lineage.json",
+        "pointer": "/native_Git_source_recovery_20261102",
+        "qualification": "Official mattpocock v1.3.2 bytes; existing Git delivery retains the unchanged root MIT notice. Observed revision is not a user-selected pin."
+      }
     },
     {
       "id": "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
