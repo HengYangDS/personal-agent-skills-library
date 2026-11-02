@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-11-01T16:25:51.284330+00:00",
-  "library_head_before_snapshot": "d02b16ea9a79ab57a3f0d68525a3ee0cb03f4522",
+  "captured_at_utc": "2026-11-02T20:40:48.014567+00:00",
+  "library_head_before_snapshot": "71cd046bd4e5ae7ac78e490652f2a4507e2c201d",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -3404,10 +3404,10 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/hermes-agent",
         "branch": null,
-        "selected_revision": "325a3523f4093067a8d38ed9f247336b83e490cd"
+        "selected_revision": "0cbea3b65010df2bff63c34b88858a77b21fbe37"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged Hermes official v0.22.5 subtree plus original root MIT notice; necessary single-package licensed distribution because the direct subtree omits the notice and native whole-directory updates cannot preserve it. Same ID and zero consumer choices remain unchanged.",
+      "maintenance": "Complete unchanged official Hermes v0.22.6 Skill v3.3.0 subtree plus original root MIT notice; necessary single-package licensed distribution. Original same-ID check/update after signed full publication; all24 files/modes equal, ID/source/tags and zero consumer/preset choices unchanged.",
       "distribution_notices": [
         {
           "relative_path": "LICENSE.Hermes",
@@ -3418,8 +3418,8 @@
       ],
       "primary_publisher": {
         "repository": "https://github.com/NousResearch/hermes-agent",
-        "stable_tag": "v0.22.5",
-        "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+        "stable_tag": "v0.22.6",
+        "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
         "subpath": "skills/autonomous-ai-agents/hermes-agent"
       }
     },
