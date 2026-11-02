@@ -6500,7 +6500,7 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/screenshot-qa",
         "branch": null,
-        "selected_revision": "98de21ef36f1bc85dfbbc77c590000fe93614a76"
+        "selected_revision": "65915d8e3c508535a071edc7169c739cd94e9780"
       },
       "physical_name": "screenshot-qa",
       "preset_ids": [],
