@@ -17,8 +17,12 @@ routing failures, not as product failures.
 2. Route repository, process, and host work through `exec_command`. Use Codex App
    tools only for an App-owned action. An unattached App terminal is not a
    blocker: continue through `exec_command` instead of probing it repeatedly.
-3. Before using an unfamiliar CLI subcommand or flag, read the nearest
-   `--help`. Cache that interface for the current source/runtime version.
+3. Resolve an unfamiliar CLI interface from version-matched documentation or
+   its shipped parser. Execute a help spelling only after verifying that it
+   returns before client creation, configuration writes or lifecycle effects;
+   use a verified parent help route otherwise. Cache that exact contract for
+   the current source/runtime version. A trailing `--help` is not an effect
+   boundary.
 4. On the first unsupported response, stop retrying that operation, record the
    rejected route or interface, select one supported route, and resume the
    original deliverable. Do not surface a recoverable routing mistake as a new
