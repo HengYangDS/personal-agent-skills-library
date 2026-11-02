@@ -13024,7 +13024,7 @@
     }
   ],
   "native_GUI_recovery": {
-    "owner": "Original Homebrew Skills Manager App 1.42.1 with matching App-published native CLI bridge",
+    "owner": "Original Homebrew Skills Manager App and App-published resolver; dated installed metadata1.43.2, observed 2026-11-02T21:29:47.864511+00:00",
     "app": "/Applications/skills-manager.app",
     "native_bridge": "~/.skills-manager/bin/skills-manager-cli",
     "native_bridge_version": "~/.skills-manager/bin/.version",
@@ -13040,7 +13040,7 @@
       "preconditions": "Original installed App and published bridge version/signature/trust match; canonical physical library resolves to existing native state. Inspect PATH parent, current target, exact collisions and consumers before an atomic link-only cutover.",
       "restoration": "Only recreate the destination-relative native PATH link after preview and complete original bridge verification. Preserve all unrelated files, settings, secrets and Agent choices. If this is a CLI-only destination with no App, verify its separate native installation owner instead. Never transplant the host database or reinstall the retired standalone copies.",
       "broken_bridge": "Follow original manage-skills BRIDGE_BROKEN stop; do not invoke a standalone fallback or manually replace bridge bytes.",
-      "accepted_live_version": "1.42.1",
+      "accepted_live_version": "1.43.2",
       "retired_versions": [
         "1.40.1",
         "1.40.2"
@@ -13050,25 +13050,32 @@
       "live_exact_original_link_rollback": true,
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/path-link-cutover-acceptance.json",
       "preservation_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-cli-owner-convergence-20261002/post-cutover-full-preservation-acceptance.json",
-      "known_boundary": "Original Homebrew App and stamped bridge both 1.42.1; same physical library and original relative PATH bridge link retained. Full-content GUI and warm Agent refresh remain unproved.",
-      "previous_accepted_version": "1.40.3"
+      "known_boundary": "Dated installed App bundle and published resolver stamp both1.43.2; same physical library and original relative PATH bridge retained. Current native repo status and complete catalog succeed. This is metadata/reader reconciliation, not newly replayed PATH rollback, warm-Agent lifecycle or complete GUI body proof.",
+      "previous_accepted_version": "1.42.1",
+      "previous_snapshot": {
+        "commit": "989fa98082e26664acdd7df0fa22bbeef5fa4a70",
+        "path": "deployment-targets.json",
+        "json_pointer": "/native_GUI_recovery/native_cli_installation_owner",
+        "canonical_JSON_SHA256": "00eed042b946b5a1122d5bb346c4f01a85700f322185c5d3f14e79a771f453b5",
+        "URL": "https://github.com/HengYangDS/personal-agent-skills-library/blob/989fa98082e26664acdd7df0fa22bbeef5fa4a70/deployment-targets.json",
+        "reason": "Complete predecessor retained by original signed Git; not relabeled as current runtime acceptance."
+      }
     },
     "current_stable_owner": {
-      "version": "1.42.1",
+      "version": "1.43.2",
+      "observed_at_utc": "2026-11-02T21:29:47.864511+00:00",
       "installation_owner": "original Homebrew cask",
-      "bridge": "original App-published stamped 1.42.1",
-      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance",
-      "scope": "Matched five-file original CLI lifecycle and installed App-shipped CLI qualification, official Homebrew upgrade, ordinary background quit/relaunch, complete source/target checks. Not warm Agent lifecycle or complete GUI body reading.",
-      "current_native_add_custom_command_available": true,
+      "bridge": "original App-published stamped1.43.2",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/c2da9233fc8d140905e0bac3b68bf1427039ce31/provenance/native-stable-supply-20261006.json",
+      "scope": "Fresh Homebrew current/installed metadata, actual App plist, native resolver stamp and complete native catalog/map reconciliation. No upgrade, native registration, source/deployment change, full-body GUI, warm refresh or new rollback qualification. Historical installation and lifecycle results keep their own exact versions.",
       "no_live_registration_operation": true,
       "previous_snapshot": {
-        "version": "1.40.3",
-        "installation_owner": "original Homebrew cask",
-        "bridge": "original App-published stamped1.40.3",
-        "evidence": "provenance/agents-installed-2026-09-30.md#complete-official-promptfoo-redteam-capability-and-evidence-proportional-repair",
-        "scope": "hidden/background original App startup plus exact bridge/policy/source preservation; not full interactive marketplace UX",
-        "current_native_add_custom_command_available": true,
-        "no_live_registration_operation": true
+        "commit": "989fa98082e26664acdd7df0fa22bbeef5fa4a70",
+        "path": "deployment-targets.json",
+        "json_pointer": "/native_GUI_recovery/current_stable_owner",
+        "canonical_JSON_SHA256": "4d80fd6d3f4ed237fa675a9e535df965a15ccdce65f46535ba6723e8c1f4c080",
+        "URL": "https://github.com/HengYangDS/personal-agent-skills-library/blob/989fa98082e26664acdd7df0fa22bbeef5fa4a70/deployment-targets.json",
+        "reason": "Complete predecessor retained by original signed Git; not relabeled as current runtime acceptance."
       }
     },
     "historical_owner_at_prior_recovery": "Original Homebrew Skills Manager GUI1.40.2 and native CLI bridge",
@@ -13094,53 +13101,38 @@
       }
     },
     "current_background_content_read": {
-      "state": "original-grid-view-restored-full-detail-hold",
-      "previous_snapshot": {
-        "state": "partial-read-with-unrestored-view-hold",
-        "native_driver": "Original bundled @oai/sky 0.7.5 via native computer-use Skill and node_repl",
-        "desktop_App_version": "26.930.21537",
-        "user_authorized": "Temporary background viewing of doctor and Hindsight, then restore original Library view; no install/update/settings/foreground takeover.",
-        "actual_read": [
-          "Dashboard",
-          "Library catalog",
-          "skill-stack-doctor rendered local headings and paragraphs including latest Hermes reload paragraph and final task-preflight section"
+      "state": "off-current-Space-partial-AX-read-hold",
+      "native_driver": "Original Cua Driver0.38.0 CLI",
+      "app_version": "1.43.2",
+      "observed_at_utc": "2026-11-02T21:29:47.864511+00:00",
+      "exact_target": {
+        "pid": 34116,
+        "window_id": 20260,
+        "title": "Skills Manager",
+        "space_ids": [
+          702
         ],
-        "content_boundary": "Native AX node text is capped; screenshot covers visible top. Complete GUI byte/pixel equality and Hindsight GUI detail remain unproved.",
-        "aggregate_sortable_action_boundary": "Indexed grid aggregate click opened child menu; list aggregate click accidentally withdrew Hindsight from Claude. Exact original same-ID deploy restored it; never use aggregate cards as safe detail actions.",
-        "owned_error_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-hindsight-accidental-pair-restoration-acceptance.json",
-        "native_coordinate_scroll_result": "Computer Use server error -10005: noWindowsAvailable",
-        "later_Agent_page_AX": "Codex page screenshot renders; AX HTML root contains no content controls. No unchanged retry or bypass.",
-        "original_view": "tauri://localhost/my-skills; blank search; grid layout; expanded sidebar; multi-select off",
-        "final_view": "tauri://localhost/global-workspace/codex",
-        "original_view_restored": false,
-        "menus_cancelled_and_sidebar_expanded": true,
-        "temporary_library_layout_filter": "Original Library last set to list and Hindsight search before Agent navigation; restoration remains unproved.",
-        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0059-native-computer-use-manager-GUI/native-GUI-final-acceptance.json",
-        "source_and_selected_pairs_preserved": true,
-        "foreground_Raise_restart_credentials_memory_orvendorpatch_requested": false,
-        "limitations": [
-          "Hindsight full-content GUI",
-          "doctor complete-byte and whole-page-pixel equality",
-          "original Library view restoration",
-          "all-Agent runtime or model/natural-trigger acceptance"
-        ]
+        "on_current_space": false
       },
-      "native_driver": "Original mcp__cua_repl background App binding",
-      "app_version": "1.42.1",
-      "actual_read": [
-        "native library grid shows 262",
-        "settings selected root",
-        "earlier activation settings version 1.42.1"
+      "actual_read": [],
+      "complete_detail_rendering": "not verified; both original1000ms and suggested5000ms AX reads truncate before Hindsight; no absence claim",
+      "original_view": "Unknown from incomplete AX payload; no input/navigation sent",
+      "final_view": "No Root input/navigation sent; underlying user view not inferred",
+      "original_view_restored": null,
+      "named_runs_ended": [
+        "root-manager-state-20261103",
+        "root-manager-state-20261103-followup"
       ],
-      "complete_detail_rendering": "not verified",
-      "original_view": "tauri://localhost/my-skills; blank search; grid layout; multi-select off",
-      "final_view": "tauri://localhost/my-skills; blank search; grid layout; multi-select off",
-      "original_view_restored": true,
-      "menus_cancelled": true,
-      "native_coordinate_result": "Computer Use server error -10005: noWindowsAvailable",
-      "accidental_hindsight_withdrawal": "Restored immediately through same-ID original deploy with dry-run; exact full package/mode/literal target restored, link inode changed. Not planned refusal acceptance.",
       "new_Raise_restart_credentials_or_vendor_patch": false,
-      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
+      "evidence": "Original Root tool journal of thread019f746f-26be-7f11-965a-4f75e4a8e257 on2026-11-03, snapshots s000000b1/s000000b2 and both end_session active=false",
+      "previous_snapshot": {
+        "commit": "989fa98082e26664acdd7df0fa22bbeef5fa4a70",
+        "path": "deployment-targets.json",
+        "json_pointer": "/native_GUI_recovery/current_background_content_read",
+        "canonical_JSON_SHA256": "f033f349d393c6734626c9c29dc31d7fdf673ceb60032ab597dc8682ae5b09b7",
+        "URL": "https://github.com/HengYangDS/personal-agent-skills-library/blob/989fa98082e26664acdd7df0fa22bbeef5fa4a70/deployment-targets.json",
+        "reason": "Complete predecessor retained by original signed Git; not relabeled as current runtime acceptance."
+      }
     },
     "historical_Cua032_background_content_read": {
       "state": "hold",
