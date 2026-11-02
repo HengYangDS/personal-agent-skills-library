@@ -315,7 +315,7 @@
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/animate",
         "branch": null,
-        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -413,8 +413,8 @@
         "type": "git",
         "ref": "https://github.com/QingYunA/answer-me-with-html.git",
         "subpath": "skills/answer-me-with-html",
-        "branch": "v0.5.5",
-        "selected_revision": "bc3798a87c5721b296b2d0f464c8fc4a0bcea2a5"
+        "branch": "v0.5.10",
+        "selected_revision": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f"
       },
       "physical_name": "answer-me-with-html",
       "preset_ids": [],
@@ -2623,7 +2623,7 @@
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/emil-design-eng",
         "branch": null,
-        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
@@ -3732,7 +3732,7 @@
         "ref": "https://github.com/emilkowalski/skills.git",
         "subpath": "skills/improve-animations",
         "branch": null,
-        "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
       },
       "distribution_notice": {
         "relative_path": "LICENSE",
