@@ -13066,7 +13066,7 @@
       "observed_at_utc": "2026-11-02T21:29:47.864511+00:00",
       "installation_owner": "original Homebrew cask",
       "bridge": "original App-published stamped1.43.2",
-      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/c2da9233fc8d140905e0bac3b68bf1427039ce31/provenance/native-stable-supply-20261006.json",
+      "evidence": "Original Root thread019f746f-26be-7f11-965a-4f75e4a8e257 tool journal on2026-11-03: dated Homebrew installed/current metadata, actual /Applications/skills-manager.app Info.plist, published .version stamp and complete native repo/catalog/map reconciliation. Historical supply source and lifecycle acceptance retain their exact versions; this record does not cite old source as new GUI proof.",
       "scope": "Fresh Homebrew current/installed metadata, actual App plist, native resolver stamp and complete native catalog/map reconciliation. No upgrade, native registration, source/deployment change, full-body GUI, warm refresh or new rollback qualification. Historical installation and lifecycle results keep their own exact versions.",
       "no_live_registration_operation": true,
       "previous_snapshot": {
