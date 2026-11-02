@@ -9019,7 +9019,7 @@
           "mode": 420
         },
         "DESIGN-IT-TWICE.md": {
-          "sha256": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010",
+          "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
           "mode": 420
         },
         "LICENSE": {
@@ -9037,40 +9037,14 @@
       },
       "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
       "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
-      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
-    },
-    {
-      "consumer": "DataSpell GitLab Duo",
-      "package_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
-      "name": "domain-modeling",
-      "target": "~/.gitlab/duo/skills/domain-modeling",
-      "source": "current Manager central package by exact ID/name",
-      "method": "skills-manager-cli skills export <name> --dest <resolved-native-target>",
-      "file_manifest": {
-        "ADR-FORMAT.md": {
-          "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
-          "mode": 420
-        },
-        "CONTEXT-FORMAT.md": {
-          "sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
-          "mode": 420
-        },
-        "LICENSE": {
-          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-          "mode": 420
-        },
-        "SKILL.md": {
-          "sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
-          "mode": 420
-        },
-        "agents/openai.yaml": {
-          "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
-          "mode": 420
-        }
-      },
-      "reason": "Current GitLab LSP 9.15.0 rejects central-directory symlink targets outside canonical trusted roots. Complete physical native exports preserve that trust policy.",
-      "update_policy": "Resolve destination paths, verify preimage/no foreign modifications, stage native no-force export, compare all files/modes, exact withdraw/restore, then fresh native readback. No broad --force or automatic overwrite.",
-      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified."
+      "limits": "Derived export, not Manager deployed_to link. Offline source loading accepted; authenticated IDE/model task and natural trigger remain unverified.",
+      "current_source_update_20261102": {
+        "record": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/duo-continuation-correction-20261028.json#/native_20261102_current_export_and_withdrawn_selection",
+        "publisher_stable": "v1.3.2",
+        "original_no_force_complete_export_and_exact_directory_rollback": true,
+        "full_five_file_bytes_modes_owners_equal": true,
+        "warm_native_body_use_or_invocation_accepted": false
+      }
     },
     {
       "consumer": "DataSpell GitLab Duo",
@@ -13031,6 +13005,22 @@
       "current_recovery_owner": "skills entry native_target_recovery in this same file",
       "current_native_session_acceptance": "not verified",
       "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance"
+    },
+    {
+      "consumer": "DataSpell GitLab Duo",
+      "scope": "Historical physical export only; the official central package and its fifteen selected Agent links remain active.",
+      "name": "domain-modeling",
+      "package_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+      "target": "~/.gitlab/duo/skills/domain-modeling",
+      "restore_automatically": false,
+      "disposition": "The target is absent and the accepted original 2026-10-22 resolver transaction explicitly preserved that absence. This historical export is not an active recovery target; do not recreate it during ordinary current-state restoration.",
+      "complete_predecessor": {
+        "commit": "afda4856456601f7e3c712fc3be13b53093c7765",
+        "path": "deployment-targets.json",
+        "pointer": "/native_export_recovery/1",
+        "canonical_JSON_sha256": "d84d9991cfdfe0e5308d615653285343fe3e188ad926651b5968eff5cf96f304"
+      },
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/duo-continuation-correction-20261028.json#/native_20261102_current_export_and_withdrawn_selection"
     }
   ],
   "native_GUI_recovery": {
