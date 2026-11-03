@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-11-02T20:40:48.014567+00:00",
-  "library_head_before_snapshot": "71cd046bd4e5ae7ac78e490652f2a4507e2c201d",
+  "captured_at_utc": "2026-11-03T16:07:51.039206+00:00",
+  "library_head_before_snapshot": "9919242bcaff1149b39fa81bcc0dd60c0113ec59",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2500,7 +2500,7 @@
     },
     {
       "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
-      "name": "docx",
+      "name": "microsoft-office",
       "physical_name": "docx",
       "agents": [],
       "preset_ids": [],
@@ -2509,13 +2509,13 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/productivity/docx",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:NousResearch/hermes-agent.git",
+        "subpath": "skills/productivity/microsoft-office",
+        "branch": "v0.22.6",
+        "selected_revision": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
+      "maintenance": "Complete unmodified official Office2.0.0 successor; original docx ID and physical storage key retained. Native update and direct-source recovery qualified; no deployed consumer or warm-use claim."
     },
     {
       "id": "01dab3bb-282a-4c90-b2eb-c8e887787e92",
@@ -5833,25 +5833,6 @@
       }
     },
     {
-      "id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
-      "name": "powerpoint",
-      "physical_name": "powerpoint",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "productivity"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/productivity/powerpoint",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
-    },
-    {
       "id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
       "name": "pptx-generator",
       "agents": [
@@ -7832,25 +7813,6 @@
       ]
     },
     {
-      "id": "bf3d8dcc-3b4f-4aa1-95f8-904d6e7ab086",
-      "name": "xlsx",
-      "physical_name": "xlsx",
-      "agents": [],
-      "preset_ids": [],
-      "tags": [
-        "productivity"
-      ],
-      "source": {
-        "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/productivity/xlsx",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
-      },
-      "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved."
-    },
-    {
       "id": "8376f338-57d3-4bec-b890-407bc25d65a1",
       "name": "xurl",
       "physical_name": "xurl",
@@ -9626,7 +9588,7 @@
       "limits": "Native full-rule file availability only; not assembledmodelcontext, oldtrial acceptance or runninguserreload."
     }
   ],
-  "count_boundary": "Native Manager snapshot: 272 package IDs, 591 deployment pairs across 16 consumers; 262 Git, 6 import and 4 native-owner local bindings. Claude Code now selects 62 packages after three common-capability projections; all original588 choices and package IDs/bindings are preserved. The original Manager remains deployment authority. Complete prior count/recovery constraints: Git 7e7a9cccb5dd1390f4ace6945a80f87e60410f30:deployment-targets.json#/count_boundary. Complete74-file physical deployment/recovery acceptance does not prove warm-Agent/UI, natural triggering or all-source currency.",
+  "count_boundary": "Native Manager:270 package IDs /591 explicit deployment pairs across16 consumers;260 Git,6 import and4 native-owner local bindings. Original docx UUID carries complete official microsoft-office2.0.0; two undeployed predecessors are human-approved retired packages with complete history and native recovery. All591 choices and269 unaffected complete packages preserved. Complete predecessor count/recovery: Git9919242bcaff1149b39fa81bcc0dd60c0113ec59:deployment-targets.json#/count_boundary. This does not establish warm consumer use/triggering or whole-source currency.",
   "native_root_alias_recovery": [],
   "source_recovery": {
     "purpose": "Portable recovery data only; native Manager SQLite/commands remain runtime owners. Source paths resolve on the destination, never copy this host DB/config or credentials. This thread requires an isolated update/withdraw/restore rehearsal and local/remote closeout; independent physical-host or offsite recovery is not a mandatory goal gate. Per-rehearsal exclusions describe only the scope of measured evidence.",
@@ -13187,6 +13149,38 @@
         "canonical_JSON_sha256": "d84d9991cfdfe0e5308d615653285343fe3e188ad926651b5968eff5cf96f304"
       },
       "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/duo-continuation-correction-20261028.json#/native_20261102_current_export_and_withdrawn_selection"
+    },
+    {
+      "consumer": "Central Skills Manager library",
+      "scope": "Two human-approved undeployed Office predecessors; not current deployment or automatic restoration targets.",
+      "name": "powerpoint",
+      "package_id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
+      "restore_automatically": false,
+      "successor_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+      "successor_name": "microsoft-office",
+      "complete_predecessor": {
+        "commit": "9919242bcaff1149b39fa81bcc0dd60c0113ec59",
+        "path": "deployment-targets.json",
+        "pointer": "/skills/184"
+      },
+      "recovery": "Original Manager snapshot restored and native reindex/full bytes/modes/ID/refusal verified in unexposed fixture. Do not restore the whole live library or reinstall with a new ID.",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_Office2_same_ID_and_two_authorized_retirements"
+    },
+    {
+      "consumer": "Central Skills Manager library",
+      "scope": "Two human-approved undeployed Office predecessors; not current deployment or automatic restoration targets.",
+      "name": "xlsx",
+      "package_id": "bf3d8dcc-3b4f-4aa1-95f8-904d6e7ab086",
+      "restore_automatically": false,
+      "successor_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+      "successor_name": "microsoft-office",
+      "complete_predecessor": {
+        "commit": "9919242bcaff1149b39fa81bcc0dd60c0113ec59",
+        "path": "deployment-targets.json",
+        "pointer": "/skills/257"
+      },
+      "recovery": "Original Manager snapshot restored and native reindex/full bytes/modes/ID/refusal verified in unexposed fixture. Do not restore the whole live library or reinstall with a new ID.",
+      "evidence": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_Office2_same_ID_and_two_authorized_retirements"
     }
   ],
   "native_GUI_recovery": {

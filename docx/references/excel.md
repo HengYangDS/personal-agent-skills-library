@@ -1,18 +1,7 @@
----
-name: xlsx
-description: Create, read, edit Excel .xlsx workbooks and CSVs.
-version: 1.1.0
-author: Nous Research
-license: MIT
-platforms: [linux, macos, windows]
-metadata:
-  hermes:
-    tags: [excel, spreadsheet, xlsx, csv, openpyxl, productivity]
-    category: productivity
-    related_skills: [docx, pdf, powerpoint]
----
+# Excel (.xlsx, .csv)
 
-# Xlsx Skill
+Run the helpers with `"$PY"` from the Prerequisites block in `SKILL.md`, from the
+skill directory.
 
 Work with Excel .xlsx workbooks using Python and openpyxl: build styled
 multi-sheet workbooks with formulas and charts, inspect or dump existing
@@ -36,28 +25,21 @@ scripts are argparse CLIs that print JSON and use explicit UTF-8 I/O.
 - Not for the legacy .xls binary format (use LibreOffice to convert
   first: `soffice --headless --convert-to xlsx old.xls`).
 
-## Prerequisites
-
-- Python 3.10+ with `openpyxl` (`pip install openpyxl`). No other
-  third-party packages are needed; everything else is stdlib.
-- Optional: LibreOffice (`soffice`) for headless recalculation or
-  format conversion.
-
 ## How to Run
 
 Run the helper scripts with the `terminal` tool from this skill's
 `scripts/` directory (every script supports `--help`):
 
 ```bash
-python scripts/xlsx_create.py spec.json report.xlsx   # build from JSON spec
-python scripts/xlsx_read.py report.xlsx --sheets      # inventory
-python scripts/xlsx_read.py report.xlsx --json --sheet Data
-python scripts/xlsx_read.py report.xlsx --formulas
-python scripts/xlsx_edit.py report.xlsx --sheet Data --set B2=42 --recalc
-python scripts/xlsx_restructure.py report.xlsx --sheet Data --insert-rows 3:2
-python scripts/xlsx_recalc.py report.xlsx
-python scripts/csv_to_xlsx.py data.csv out.xlsx --encoding utf-8
-python scripts/xlsx_to_csv.py report.xlsx out.csv --sheet Data
+"$PY" scripts/xlsx_create.py spec.json report.xlsx   # build from JSON spec
+"$PY" scripts/xlsx_read.py report.xlsx --sheets      # inventory
+"$PY" scripts/xlsx_read.py report.xlsx --json --sheet Data
+"$PY" scripts/xlsx_read.py report.xlsx --formulas
+"$PY" scripts/xlsx_edit.py report.xlsx --sheet Data --set B2=42 --recalc
+"$PY" scripts/xlsx_restructure.py report.xlsx --sheet Data --insert-rows 3:2
+"$PY" scripts/xlsx_recalc.py report.xlsx
+"$PY" scripts/csv_to_xlsx.py data.csv out.xlsx --encoding utf-8
+"$PY" scripts/xlsx_to_csv.py report.xlsx out.csv --sheet Data
 ```
 
 Author the JSON spec with `write_file`, inspect script JSON output with
@@ -137,20 +119,6 @@ Author the JSON spec with `write_file`, inspect script JSON output with
    dates and blank strings for empty cells. Both default to UTF-8 and
    accept `--encoding` (e.g. `utf-8-sig` for Excel-friendly BOM,
    `cp1252` for legacy Windows exports).
-
-## Converting to PDF
-
-LibreOffice converts headlessly (also works for CSV export of a single
-sheet):
-
-```bash
-soffice --headless --convert-to pdf report.xlsx --outdir out/
-soffice --headless --convert-to csv report.xlsx --outdir out/  # 1st sheet only
-```
-
-Only the first sheet lands in a CSV; for other sheets use
-`xlsx_to_csv.py --sheet NAME`. If `soffice` is missing, install
-LibreOffice or hand the file to the user unconverted.
 
 ## Pitfalls
 

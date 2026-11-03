@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/NousResearch/hermes-agent.git",
-    "subpath": "skills/productivity/docx",
-    "branch": "v0.22.2"
+    "ref": "git@github.com:NousResearch/hermes-agent.git",
+    "subpath": "skills/productivity/microsoft-office",
+    "branch": "v0.22.6"
   }
 }
