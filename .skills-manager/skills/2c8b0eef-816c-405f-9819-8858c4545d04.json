@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/NousResearch/hermes-agent.git",
-    "subpath": "skills/creative/ascii-video",
-    "branch": "v0.22.2"
+    "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/ascii-video",
+    "branch": "main"
   }
 }
