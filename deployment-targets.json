@@ -12293,6 +12293,13 @@
       "source_publication": "41c2050ae5461148ed150f57946e5a2d6ceb0f03",
       "qualification": "Original native unsigned snapshot preserved; forward maintenance record is signed without changing device backup identity or history. Complete ten-package source updates preserve272 IDs/591 choices; no runtime or session acceptance.",
       "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_remaining_complete_updates"
+    },
+    "native_20261103_two_relocated_Hermes_updates": {
+      "native_snapshot_tag": "sm-v-20261103-122616-9193ee1",
+      "native_snapshot_commit": "9193ee19f50dd54dc2921c97be2752133c638381",
+      "source_publication": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
+      "qualification": "Original native snapshot remains untouched. Normal signed forward maintenance record preserves device backup identity/history, complete sources/notices and272 IDs/591 choices; no runtime or user-session acceptance.",
+      "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_two_relocated_complete_updates"
     }
   },
   "package_mode_recovery": [
