@@ -12273,6 +12273,13 @@
       "baseline_recovery_commit": "5998a709dc9db442e91d3a15daf709daa1b51fc5",
       "warm_Agent_and_live_source_snapshot_rollback": "not proved",
       "source_version_binding": "Native no-force public Git binding; complete source version and observed revision are separate from warm runtime use."
+    },
+    "native_20261103_ten_complete_Hermes_updates": {
+      "native_snapshot_tag": "sm-v-20261103-115412-77c2e87",
+      "native_snapshot_commit": "77c2e878a4cf35b70ceeedd1588ff7789fd717db",
+      "source_publication": "41c2050ae5461148ed150f57946e5a2d6ceb0f03",
+      "qualification": "Original native unsigned snapshot preserved; forward maintenance record is signed without changing device backup identity or history. Complete ten-package source updates preserve272 IDs/591 choices; no runtime or session acceptance.",
+      "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_remaining_complete_updates"
     }
   },
   "package_mode_recovery": [
