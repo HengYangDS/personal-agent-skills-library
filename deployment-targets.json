@@ -1206,10 +1206,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/creative/claude-design",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/claude-design",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -1219,7 +1219,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/claude-design/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
@@ -1567,10 +1573,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/creative/comfyui",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/comfyui",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -1580,7 +1586,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/comfyui/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
@@ -2397,10 +2409,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/productivity/document-to-action-items",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/document-to-action-items",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -2410,7 +2422,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/document-to-action-items/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
@@ -2485,10 +2503,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/software-development/dogfood",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/dogfood",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -2498,7 +2516,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/dogfood/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
@@ -3435,10 +3459,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/creative/heartmula",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/heartmula",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "selected_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
@@ -3449,7 +3473,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/heartmula/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
@@ -4954,10 +4984,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/mlops/obliteratus",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/obliteratus",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "original_import_source": {
@@ -4974,7 +5004,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/obliteratus/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
@@ -5738,10 +5774,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/creative/popular-web-designs",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/popular-web-designs",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -5757,7 +5793,13 @@
           "bytes": 1066,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/popular-web-designs/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
@@ -5869,10 +5911,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/productivity/product-price-monitor",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/product-price-monitor",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -5882,7 +5924,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/product-price-monitor/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "bc923687-eb76-4d4b-a4e2-361f768e5db6",
@@ -6174,10 +6222,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/social-media/reddit-reading",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/reddit-reading",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
@@ -6188,7 +6236,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/reddit-reading/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
@@ -6931,10 +6985,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/creative/sketch",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/sketch",
+        "branch": "main",
+        "observed_revision": "41c2050ae5461148ed150f57946e5a2d6ceb0f03"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "distribution_notices": [
@@ -6950,7 +7004,13 @@
           "bytes": 1075,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/sketch/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_ten_package_maintenance",
+        "qualification": "Complete unmodified official Hermes v0.22.6 subtree with retained original ancestor/attributed notices; necessary existing distribution, not original authorship or a user-selected immutable pin."
+      }
     },
     {
       "id": "f13af336-95bf-4127-8916-5085b9a4e086",
