@@ -1656,6 +1656,16 @@
         "path": "provenance/computer-use/lineage.json",
         "pointer": "/native_20261103_complete_official0226_maintenance",
         "qualification": "Complete unchanged official Hermes v0.22.6 subtree plus identical root MIT notice; existing necessary licensed distribution, not local authorship. Observed revision is not a user-selected pin."
+      },
+      "maintenance_update_20261103": {
+        "publisher_stable_tag": "v0.22.6",
+        "publisher_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+        "source_publication": "befe601b281aeb71f2a9f36163c07a69f3935420",
+        "native_backup_snapshot": "sm-v-20261103-111940-299d62c",
+        "original_ID_and_zero_selections_preserved": true,
+        "complete_files_modes_and_notices_equal": true,
+        "rollback_scope": "Original isolated full old/new content and ID rollback plus local-source rebind; exact live old Git-binding rollback remains unproved.",
+        "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json"
       }
     },
     {
@@ -3258,6 +3268,16 @@
         "path": "provenance/grounded-citations/lineage.json",
         "pointer": "/native_20261103_complete_official0226_maintenance",
         "qualification": "Complete unchanged official Hermes v0.22.6 subtree plus identical root MIT notice; existing necessary licensed distribution, not local authorship. Observed revision is not a user-selected pin."
+      },
+      "maintenance_update_20261103": {
+        "publisher_stable_tag": "v0.22.6",
+        "publisher_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+        "source_publication": "befe601b281aeb71f2a9f36163c07a69f3935420",
+        "native_backup_snapshot": "sm-v-20261103-111940-299d62c",
+        "original_ID_and_zero_selections_preserved": true,
+        "complete_files_modes_and_notices_equal": true,
+        "rollback_scope": "Original isolated full old/new content and ID rollback plus local-source rebind; exact live old Git-binding rollback remains unproved.",
+        "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json"
       }
     },
     {
