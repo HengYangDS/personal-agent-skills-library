@@ -61,10 +61,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/merge-reconciler",
+        "branch": "main",
+        "selected_revision": "0b7d243cb8d03ceb441619abaceea2555a37236d"
       },
       "original_import_source": {
         "type": "import",
@@ -81,7 +81,7 @@
         "intent": "Original Manager 1.42.1 native deploy path since 2026-10-18. An undeploy/deploy that tried to make the Hermes link name equal the SKILL.md name replaced the categorized target autonomous-ai-agents/merge-reconciler adopted by the 1.41.0 startup backfill: the Manager names consumer links after the physical library directory, so the link stays merge-reconciler. Resolve destination HOME and the original physical library separately.",
         "entry_bytes": 7629,
         "entry_sha256": "f8b1a0cf2392a1da0d3890e1ebc6429b1edb83a8f076e104b8f7c8cb7465d1be",
-        "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
+        "ref_restore": "Use original same-ID no-force set-source to this complete notice-preserving distribution at its observed installed revision. Preserve the recorded original Hermes target; Manager physical names differ from frontmatter names. Revision is not an invented user pin."
       },
       "distribution_notices": [
         {
@@ -90,7 +90,16 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "complete_primary_source_maintenance": {
+        "publisher": "NousResearch/hermes-agent",
+        "release": "v0.22.6",
+        "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+        "full_body_resources_and_root_notice_unchanged": true,
+        "reason": "Original publisher subdirectory omits root MIT notice; original direct stable source preview requires destructive replacement. Existing complete-distribution route preserves that notice without force.",
+        "source_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_selected_two_complete_notice_source_routes",
+        "runtime_boundary": "Full source maintenance accepted; warm Hermes read/use/trigger/withdrawal/refusal/restoration remains open with the original consumer writer."
+      }
     },
     {
       "id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
@@ -1851,10 +1860,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "optional-skills/creative/creative-ideation",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ideation",
+        "branch": "main",
+        "selected_revision": "0b7d243cb8d03ceb441619abaceea2555a37236d"
       },
       "original_import_source": {
         "type": "import",
@@ -1871,7 +1880,7 @@
         "intent": "Preserve the existing native target adopted by original Manager 1.41.0 startup backfill; not a new automatic deployment choice. Resolve destination HOME and the original physical library separately.",
         "entry_bytes": 10434,
         "entry_sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c",
-        "ref_restore": "Restore with the original Manager's same-ID set-source to the recorded official Git source and selected revision. The historical import path is acquisition history, not an update binding; never reuse a host absolute path on another HOME."
+        "ref_restore": "Use original same-ID no-force set-source to this complete notice-preserving distribution at its observed installed revision. Preserve the recorded original Hermes target; Manager physical names differ from frontmatter names. Revision is not an invented user pin."
       },
       "distribution_notices": [
         {
@@ -1880,7 +1889,16 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "complete_primary_source_maintenance": {
+        "publisher": "NousResearch/hermes-agent",
+        "release": "v0.22.6",
+        "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+        "full_body_resources_and_root_notice_unchanged": true,
+        "reason": "Original publisher subdirectory omits root MIT notice; original direct stable source preview requires destructive replacement. Existing complete-distribution route preserves that notice without force.",
+        "source_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_selected_two_complete_notice_source_routes",
+        "runtime_boundary": "Full source maintenance accepted; warm Hermes read/use/trigger/withdrawal/refusal/restoration remains open with the original consumer writer."
+      }
     },
     {
       "id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
@@ -10660,7 +10678,7 @@
         "runtime_package_manifest_source": "Verified original Birdview package.json under restored canonical library, notanother duplicated source",
         "runtime_package_manifest_sha256": "4faf2d2aa69de8adaa61ae38b40a9a700724f8e0153ba5bd151b31d4d7fd8c07",
         "publisher_package_lock_sha256": "d2ecaf21b0da74123554ec0ba2aaaae9bc6c81d6d1a65494010ecdc61abd9fe9",
-        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7\u21923.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
+        "source_andruntime_lock_scope": "Keep complete publisher original unchanged. Current installer lock differs only at fast-uri3.1.7→3.1.8, an existing vulnerability repair; do not downgrade ormodify publisher lock.",
         "native_install_owner": "Original npm ci in exact destination runtime directory, scripts/browser downloads disabled",
         "recovery": "Resolve destination HOME, canonical restored Skill path and native Node/npm owner. Verify original source commit/package manifest plus exact retained current runtime lock. Stage current runtime package.json from the original package and retained package-lock.json in an owned destination only; run original npm audit, then npm ci --ignore-scripts --no-audit --no-fund with a fresh caller-owned cache and no private/global npm config. Stop at any identity/integrity/advisory mismatch. Resolve existing node_modules reference and active users before exposing the restored runtime; do not overwrite another runtime or follow stale host paths.",
         "runtime_link": "The package-only Git clone preserves historical host-absolute birdview/node_modules text, not its target. Before exposing a relocated/other-host package, replace only that exact qualified derived reference with the resolved destination runtime; no canonical Skill source/pin orextraAgentlinks change.",
