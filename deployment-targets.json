@@ -1636,10 +1636,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/autonomous-ai-agents/computer-use",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/computer-use",
+        "branch": "main",
+        "observed_revision": "befe601b281aeb71f2a9f36163c07a69f3935420"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
@@ -1650,7 +1650,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/computer-use/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_maintenance",
+        "qualification": "Complete unchanged official Hermes v0.22.6 subtree plus identical root MIT notice; existing necessary licensed distribution, not local authorship. Observed revision is not a user-selected pin."
+      }
     },
     {
       "id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
@@ -3232,10 +3238,10 @@
       ],
       "source": {
         "type": "git",
-        "ref": "https://github.com/NousResearch/hermes-agent.git",
-        "subpath": "skills/research/grounded-citations",
-        "branch": "v0.22.2",
-        "selected_revision": "d923a5eb487a17c0a68801bba9ef0f56c81040a8"
+        "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/grounded-citations",
+        "branch": "main",
+        "observed_revision": "befe601b281aeb71f2a9f36163c07a69f3935420"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unchanged current Hermes stable distribution and full original notices; exact human-import ID, physical basename, predecessor and zero choices preserved.",
@@ -3246,7 +3252,13 @@
           "bytes": 1070,
           "mode": "0644"
         }
-      ]
+      ],
+      "publisher_lineage": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "path": "provenance/grounded-citations/lineage.json",
+        "pointer": "/native_20261103_complete_official0226_maintenance",
+        "qualification": "Complete unchanged official Hermes v0.22.6 subtree plus identical root MIT notice; existing necessary licensed distribution, not local authorship. Observed revision is not a user-selected pin."
+      }
     },
     {
       "id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
