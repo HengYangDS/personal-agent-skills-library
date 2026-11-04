@@ -1570,7 +1570,9 @@
         "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "subpath": "skills/codex-thread-messaging",
         "branch": null,
-        "selected_revision": "b52a8320a0fc497f129e1829c7555b6bc6101960"
+        "selected_revision": null,
+        "verified_content_revision": "2d45e33648eede58443ba271e720d830728a930c",
+        "selected_revision_boundary": "Current native backup omits external DB revision; not proved and not a user pin. Verified content revision is complete immutable source/remote/package parity, not a selected branch."
       },
       "physical_name": "codex-thread-messaging",
       "preset_ids": [],
@@ -12280,6 +12282,21 @@
       "source_publication": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
       "qualification": "Original native snapshot remains untouched. Normal signed forward maintenance record preserves device backup identity/history, complete sources/notices and272 IDs/591 choices; no runtime or user-session acceptance.",
       "receipt": "https://github.com/HengYangDS/personal-agent-skills/blob/main/provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_two_relocated_complete_updates"
+    },
+    "codex_thread_messaging_host_channel_20261104": {
+      "source_commit": "2d45e33648eede58443ba271e720d830728a930c",
+      "source_record": "provenance/codex-thread-messaging/host-channel-20261104/qualification.json",
+      "native_metadata": ".skills-manager/skills/94e457b1-186e-4059-a6c5-6876ad1891d7.json",
+      "native_binding_and_selection_preserved": true,
+      "prior_map": {
+        "commit": "a7b2acbf5496d6817edbfc684c8a125ce6709fe2",
+        "path": "deployment-targets.json",
+        "pointer": "/skills/51",
+        "selected_revision_observation": "b52a8320a0fc497f129e1829c7555b6bc6101960",
+        "boundary": "Historical observation, not current external DB state or a user pin."
+      },
+      "same_ID_recovery": "Use the qualified complete source/preimage with original Manager update/rollback; reconcile the exact Claude alias and0700 helpers. Do not change DB or infer a SHA branch. Withdrawing this package does not withdraw separately owned host Hook/runtime.",
+      "actual_original_Claude_and_hook_lifecycle": "Unfinished; isolated no-model fixture and package/alias parity do not prove warm use or native Stop delivery."
     }
   },
   "package_mode_recovery": [
@@ -12297,6 +12314,22 @@
       "sha256": "cb0558445251fc1087a99dd85b445b83565a98aef6d3e0874641000f7e89e253",
       "git_blob": "898aaa979e0b144a337d0f0c21787efbeab5cf1d",
       "evidence": "provenance/restore-file-modes.json; preserved stricter imported mode, not official Git 0600"
+    },
+    {
+      "package": "codex-thread-messaging",
+      "path": "scripts/agent-channel/claude-outbox.py",
+      "mode": "0700",
+      "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+      "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
+      "evidence": "Exact own helper restriction after native Git executable0755 normalization; preserve body/ID/source/selection."
+    },
+    {
+      "package": "codex-thread-messaging",
+      "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
+      "mode": "0700",
+      "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
+      "git_blob": "020644456c6c1a2678d7b8f2e09a82ae6f8e3165",
+      "evidence": "Exact own helper restriction after native Git executable0755 normalization; preserve body/ID/source/selection."
     }
   ],
   "preset_recovery": {
