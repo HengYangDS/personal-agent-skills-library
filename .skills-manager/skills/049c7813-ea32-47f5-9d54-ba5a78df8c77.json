@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "git@github.com:NousResearch/hermes-agent.git",
     "subpath": "skills/productivity/microsoft-office",
-    "branch": "v0.22.6"
+    "branch": "v0.22.7"
   }
 }

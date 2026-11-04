@@ -1,7 +1,7 @@
 {
   "purpose": "Portable recovery snapshot of Skills Manager deployment targets; native Manager remains the runtime owner.",
-  "captured_at_utc": "2026-11-03T16:07:51.039206+00:00",
-  "library_head_before_snapshot": "9919242bcaff1149b39fa81bcc0dd60c0113ec59",
+  "captured_at_utc": "2026-11-04T06:03:12.180805+00:00",
+  "library_head_before_snapshot": "593591b73882e267c678dfe9f69af894a67b268d",
   "skills": [
     {
       "id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
@@ -2511,8 +2511,8 @@
         "type": "git",
         "ref": "git@github.com:NousResearch/hermes-agent.git",
         "subpath": "skills/productivity/microsoft-office",
-        "branch": "v0.22.6",
-        "selected_revision": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
+        "branch": "v0.22.7",
+        "selected_revision": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
       "maintenance": "Complete unmodified official Office2.0.0 successor; original docx ID and physical storage key retained. Native update and direct-source recovery qualified; no deployed consumer or warm-use claim."
