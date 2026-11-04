@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00489558-89e9-493b-a292-1e623d6af75a",
+  "path": "nous-pdf-update-qualification",
+  "path_key": "nous-pdf-update-qualification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
