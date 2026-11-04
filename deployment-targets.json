@@ -2515,7 +2515,7 @@
         "selected_revision": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa"
       },
       "acquisition": "Human manual import in original Skills Manager; source type is maintenance state, not authorship.",
-      "maintenance": "Complete unmodified official Office2.0.0 successor; original docx ID and physical storage key retained. Native update and direct-source recovery qualified; no deployed consumer or warm-use claim."
+      "maintenance": "Complete unmodified official Office2.0.0 at v0.22.7; original docx ID and physical key retained. Source-only v0.22.6 -> v0.22.7 -> v0.22.6 -> v0.22.7 qualified: complete30 file bytes, modes, owners and inodes unchanged; exact old native metadata restored. Native recovery snapshot sm-v-20261104-060417-a97b20d at a97b20dd5f8f9e86e6ebb5e48beeecffffe01e66. Zero deployments/presets preserved; actual consumer/warm/crash use remains unproved."
     },
     {
       "id": "01dab3bb-282a-4c90-b2eb-c8e887787e92",
