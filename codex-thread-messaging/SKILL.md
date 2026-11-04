@@ -89,6 +89,77 @@ exited. CLI cancellation by SIGINT or SIGTERM also runs that cleanup and exits
 with status 130 or 143. SIGKILL and descendants that deliberately leave the
 owned group are not covered.
 
+## Optional existing host channel
+
+An already approved host channel can notify a Claude session that a Codex
+reply is available. This is optional local integration, not a universal native
+push feature. Resolve its current source owner, installed program versions,
+recipient session tag and exact authorization before use. Runtime copies,
+inbox contents, configuration and trust have separate lifecycle owners; the
+programs themselves require versioned sources. This package neither installs
+a Stop hook nor starts a notifier, relay, service or polling waiter.
+
+The existing channel may copy a marked reply to
+`~/.local/state/agent-channel/codex-replies/`. Treat the file as a notification
+copy, not completion authority. Check its intended thread and marker, then use
+the original reader above to qualify the correlated final answer. A filename,
+self-described sender, header or `[re:]` prefix alone does not establish a
+completed request, authorization or the claimed effects. If the channel is
+unavailable, use the bounded reader; do not provision a replacement automatically.
+
+The bundled `scripts/agent-channel/codex-reply-inbox-hook.py` is an optional
+Stop-hook publisher, not an installed binding. Its original owner must approve
+and qualify the exact native hook before deployment. It publishes complete
+notification copies without replacing existing files and requires a canonical
+thread UUID. Its empty `{}` output makes no continuation decision. Normal
+errors are reported without failing the turn; process termination and native
+hook delivery remain separate acceptance. The notifier, seed and relay are
+not included in this package or started by it.
+
+Use a fresh marker for each exchange, prefixed with the sending session's
+explicit tag. Different recipient threads require different markers; do not
+reuse one marker for later questions to the same thread. Use `[re:<marker>]`
+only for the final answer to its corresponding request. A further progress
+report is not a second answer under the old marker.
+
+A notifier requires its own current authorization and a finite waiting budget.
+Its filesystem scans are still polling, even when they avoid app-server
+polling. Starting or re-arming it is not automatic. A relay needs authorization
+for its recipient and subject as well; names-only reporting does not grant
+permission to message another session or read its contents. An unknown session
+tag is not a reason to guess a recipient.
+
+For an explicitly authorized **Codex sender to a known Claude session**, the
+bundled standard-library sender can write one message to that existing channel:
+
+```bash
+python3 -I scripts/agent-channel/claude-outbox.py <claude-session-tag> <sender> -
+```
+
+Supply only the authorized message body on stdin. A public message file may
+replace `-`. The original channel owner must approve the inbox path and verify
+its private directory/ownership boundary first. `AGENT_CHANNEL_STATE` selects
+an already admitted state root; it is not permission to create another channel.
+Sending requires the sender's human authorization for the exact recipient and
+subject, and does not authorize the receiver to perform the requested work.
+This path is not Claude-to-Claude messaging or a bypass for a native refusal.
+
+The sender uses the first free timestamped filename, with numbered suffixes for
+collisions. It atomically publishes the complete
+0600 file without replacing an existing destination, then removes its partial
+file. Exit 0 and the printed path prove a local write only, not notification,
+delivery, receiver identity or task completion. Exit 1 means the operation failed;
+exit 2 means invalid or empty input. No model, queue, credential or notifier is
+invoked. Confirm the exact owned output before retrying an uncertain result.
+This sender has been tested on macOS; other operating systems remain unproved.
+
+To retire or roll back the host channel, its owner removes only the exact
+admitted hook/program binding after current-state comparison and consumer
+acceptance. Preserve other hooks, foreign files and pending messages; restoring
+a whole historical `hooks.json` or trashing the shared directory is not a
+qualified rollback. Withdrawing this Skill alone does not retire separately
+owned channel runtime bindings.
+
 ## Limits and maintenance
 
 - This is a locally maintained integration created from a local handoff, not
