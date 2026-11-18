@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/computer-use",
-    "branch": "main"
+    "branch": null
   }
 }
