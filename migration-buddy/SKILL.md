@@ -5,7 +5,7 @@ description: "Use when planning or executing framework, schema, API, runtime, co
 
 # Migration Buddy — Complete Migration Architect Source
 
-Host integration: complete `alirezarezvani/claude-skills` stable `v2.12.0`, `migration-architect` at `437f321c8cadf9f68ba0d8440ef02dc21ebb3d72`, including all 20 original package files, MIT notice and unchanged existing UI. Every original helper remains unmodified. [Original entry](references/upstream-SKILL.md) and the exact source/patch are retained; this is a same-task forward replacement, not historical ancestry.
+Host integration: complete `alirezarezvani/claude-skills` stable `v2.14.14`, `migration-architect` at `f8593c4941210a621a6629ce1da9e07897976d5f`, including all 20 original package files, MIT notice and unchanged existing UI. Every original helper remains unmodified. [Original entry](references/upstream-SKILL.md) and the exact source/patch are retained; this is a same-task forward replacement, not historical ancestry.
 
 ## The actual migration controls the plan
 
@@ -438,3 +438,11 @@ resource "aws_instance" "green_environment" {
 ```
 
 This Migration Architect skill provides a comprehensive framework for planning, executing, and validating complex system migrations while minimizing business impact and technical risk. The combination of automated tools, proven patterns, and detailed procedures enables organizations to confidently undertake even the most complex migration projects.
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/data_reconciliation_strategies.md](references/data_reconciliation_strategies.md) — Data Reconciliation Strategies
+- [references/migration_patterns_catalog.md](references/migration_patterns_catalog.md) — Migration Patterns Catalog
+- [references/zero_downtime_techniques.md](references/zero_downtime_techniques.md) — Zero-Downtime Migration Techniques
