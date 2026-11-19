@@ -4,7 +4,7 @@ description: "Use when a multi-session task needs a persistent file-based plan a
 license: MIT
 allowed-tools: "Read Write Edit Bash Glob Grep"
 metadata:
-  version: "3.23.0"
+  version: "3.28.1"
   host_adaptation: "codex-no-hooks"
 ---
 
@@ -59,8 +59,9 @@ When a persistent file plan is actually needed:
 
 1. **Select the exact task directory.** Reuse the user-selected plan or its existing task binding. For a new plan, inspect the project root and proposed `.planning/<task>/` parent, source files and preserved siblings before creating anything. An existing OpenSpec/ETHOS/native goal ledger takes precedence.
 2. **Create missing planning files natively.** Read the relevant complete bundled templates and use the Agent's native create/write tools for only the confirmed directory and missing files. Replace template placeholders with this task's real goal, phases, evidence and next action. Preserve existing files, `.active_plan` and every other task; read back full output. No initializer, attestation, Shell/PowerShell controller or automatic mode is needed.
-3. **Re-read the selected plan before decisions.** Update it after meaningful phase transitions and verify affected files after writes.
-4. **Assign one plan owner.** Workers report through their own ledgers or assigned files; they do not rewrite the shared planning files.
+3. **Keep the template's phase structure.** For a new plan, keep `### Phase N: Name` headings with one `**Status:** pending`, `**Status:** in_progress`, or `**Status:** complete` line per phase. Read back the filled plan before starting and after changing its phase structure. When resuming, preserve the existing plan's conventions and surface any ambiguity to its owner before changing them.
+4. **Re-read the selected plan before decisions.** Update it after meaningful phase transitions and verify affected files after writes.
+5. **Assign one plan owner.** Workers report through their own ledgers or assigned files; they do not rewrite the shared planning files.
 
 > **Note:** Planning files go in the selected task directory inside your project, not the skill installation folder.
 
@@ -179,6 +180,11 @@ active pointer. Preserve outside links without following them, unrelated files
 and concurrent plans. On Windows the same workflow requires that consumer's
 native file tools; no Bash/PowerShell installation or Windows execution claim
 is implied.
+
+The publisher's [plan inventory reference](references/plan-inventory.md)
+documents the optional listing schema and archive/restore helpers for its own
+runtime. Treat candidate paths and reported phase counts as discovery evidence.
+Only archive or restore a named plan when the user asks for that specific move.
 
 ## Advanced Topics
 
