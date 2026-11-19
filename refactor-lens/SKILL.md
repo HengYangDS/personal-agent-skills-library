@@ -5,7 +5,7 @@ description: Use when planning or reviewing refactors, simplifications, module s
 
 # Refactor Lens
 
-This source-mapped host package replaces the former thin workflow with complete `refactor-plan` from `github/awesome-copilot` at `143a3d976b3c1603cc8932984d5e1f28501cb5fc` and `code-simplification` from Addy Osmani's stable `0.6.11`, commit `2686b620fc1fed2e8f60c704839c766b8594c6b6`. Both full original procedures and MIT notices are retained, unchanged, inside this package. This is a role-matched forward replacement/adaptation, not proof of the old card's publisher ancestry.
+This source-mapped host package replaces the former thin workflow with complete `refactor-plan` from `github/awesome-copilot` at `143a3d976b3c1603cc8932984d5e1f28501cb5fc` and `code-simplification` from Addy Osmani's stable `0.6.17`, commit `8c99fa36d90068c82d547f7c12a9d67a3e95f4ee`. Both full original procedures and MIT notices are retained, unchanged, inside this package. This is a role-matched forward replacement/adaptation, not proof of the old card's publisher ancestry.
 
 ## Select the full procedure
 
