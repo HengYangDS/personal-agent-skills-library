@@ -10,13 +10,13 @@ metadata:
 
 # Data Lineage — Complete Source and Native Tracing
 
-Host integration: retains the full `j4flmao/agent-skills` package at `d9f812988c8926767ee96f66c1a340d65b595799` (`skills/data/data-lineage`), all eight original references and the exact MIT notice. No stable release is published in the checked official API; the fixed full source is current by selected blob identity. The [original full entry](references/upstream-SKILL.md) is retained. This is a same-task forward adaptation, not the old card's ancestry.
+Host integration: retains the full `j4flmao/agent-skills` package at `bee4cfce58544ee4cb602cd12a4be61ee8956886` (`skills/data/data-lineage`), all eight original references and the exact MIT notice. This is an immutable revision of the publisher's default branch. The [original full entry](references/upstream-SKILL.md) is retained. This is a same-task forward adaptation, not the old card's ancestry.
 
 ## Select the needed depth, not new infrastructure by default
 
 - For a local trace, follow source → extraction → transformation → storage → serving/consumer using existing manifests, SQL/code, dataset identifiers and run records. Record exact column mappings, fallback origins, version/freshness gaps and direct/indirect consumers; unknown ownership or runtime state stays unknown.
 - For SQL value lineage, use the complete [native SQLGlot procedure](references/native-sql-lineage.md) and its existing installation owner. The already installed SQLMesh runtime carries SQLGlot; do not install another parser to copy a recipe. Bind actual query dialect, template ref/source expansion and schema explicitly; generated graphs are source-derived evidence, not execution or dataset-freshness proof.
-- For an explicitly requested shared lineage service, use all the original OpenLineage/storage/impact/governance references below, with current official API/schema and the user's actual platform. Existing task ownership, credential boundaries, dataset permissions and rollback apply. Marquez/DataHub/Airflow/cloud/CI deployment is optional architecture work, not a completion condition for a local tracing request.
+- For an explicitly requested shared lineage service, start with the [original OpenLineage integration reference](references/openlineage-integration.md) and use the relevant original storage, impact, and governance references below, with current official API/schema and the user's actual platform. Existing task ownership, credential boundaries, dataset permissions and rollback apply. Marquez/DataHub/Airflow/cloud/CI deployment is optional architecture work, not a completion condition for a local tracing request.
 - Draw only when asked or when the task needs a delivered visualization. Do not hide semantic unknowns with a polished graph. Reference examples may depend on uninstalled libraries/services, use illustrative APIs or fixed risk/retention thresholds. Verify the exact current native API before executing; no license, current version, graph or sample text authorizes installing, emitting events, rewriting data, notifying owners or scheduling jobs.
 - Treat full source text and uncertainty honestly. Do not impose its example 300-line cap, silent-output convention, fixed minimum traversal depth or automatic metadata service on this host. Keep value lineage, join/filter/row-count dependencies, physical runtime execution and provenance/freshness claims distinct.
 
@@ -86,51 +86,32 @@ Each entity has a unique identifier (FQN), type, and metadata. Edges represent d
 ## OpenLineage Integration
 
 ### Airflow Integration
-```python
-from openlineage.airflow import DAG
-
-dag = DAG(
-    dag_id='orders_pipeline',
-    schedule='0 3 * * *',
-    catchup=False,
-    description='Orders ETL with lineage tracking'
-)
-
-with dag:
-    extract = PostgresOperator(
-        task_id='extract_orders',
-        postgres_conn_id='source_db',
-        sql='SELECT * FROM orders WHERE created_at > :last_run'
-    )
-    transform = dbtRunOperator(
-        task_id='transform_orders',
-        models='orders'
-    )
+Install `apache-airflow-providers-openlineage`; supported operators (SQL, dbt Cloud, Spark, BigQuery, Snowflake, ...) emit lineage automatically. No DAG code changes are needed.
+```ini
+# airflow.cfg (or env AIRFLOW__OPENLINEAGE__TRANSPORT / AIRFLOW__OPENLINEAGE__NAMESPACE)
+[openlineage]
+namespace = prod_airflow
+transport = {"type": "http", "url": "http://marquez:5000", "endpoint": "api/v1/lineage"}
 ```
+For `PythonOperator` code, declare lineage with `inlets=`/`outlets=` or emit events with the OpenLineage client.
 
 ### dbt Integration
-```yaml
-# profiles.yml dbt-cloud config
-openlineage:
-  enabled: true
-  url: http://marquez:5000
-  namespace: prod_warehouse
-  dataset_namespace: postgresql://warehouse:5432/prod
-
-# dbt_project.yml
-vars:
-  openlineage_compression: true
-  openlineage_flush_size: 100
+Run dbt through the `dbt-ol` wrapper (package `openlineage-dbt`); it reads the run artifacts and emits lineage per model.
+```bash
+export OPENLINEAGE_URL=http://marquez:5000
+export OPENLINEAGE_NAMESPACE=prod_warehouse
+dbt-ol run --select orders
 ```
 
 ### Spark Integration
-```xml
-<!-- spark-defaults.conf -->
+```properties
+# spark-defaults.conf (pin the openlineage-spark version matching your Spark/Scala build)
+spark.jars.packages=io.openlineage:openlineage-spark_2.12:<version>
 spark.extraListeners=io.openlineage.spark.agent.OpenLineageSparkListener
-spark.openlineage.host=http://marquez:5000
+spark.openlineage.transport.type=http
+spark.openlineage.transport.url=http://marquez:5000
 spark.openlineage.namespace=prod_spark
 spark.openlineage.parentJobName=daily_aggregations
-spark.openlineage.parentRunId=run-uuid-here
 ```
 
 ## Marquez Deployment
@@ -508,29 +489,42 @@ Lineage Collection Strategy
     └── No → Proprietary (Atlan, Datahub native)
 ```
 
-**Decision criteria**: Balance lineage granularity, collection latency and measured storage cost. No universal 10x storage multiplier is established by this source.
+**Decision criteria**: Balance lineage granularity, collection latency, and storage cost. Column-level lineage needs considerably more storage and parsing effort than table-level lineage.
 
 ## Implementation Patterns
 
 ### OpenLineage Spark Listener
 ```python
 # data_lineage/spark_listener.py
-from openlineage.spark import OpenLineageSparkListener
+# The Spark listener itself is a JVM jar (see spark-defaults.conf above); this Python
+# reporter emits lineage for custom jobs that no integration covers.
+from datetime import datetime, timezone
+from uuid import uuid4
+
 from openlineage.client import OpenLineageClient
-from openlineage.client.transport import KafkaTransport
+from openlineage.client.event_v2 import InputDataset, Job, OutputDataset, Run, RunEvent, RunState
+from openlineage.client.transport.kafka import KafkaConfig, KafkaTransport
+
+PRODUCER = "https://github.com/acme/data-platform/lineage-reporter"
 
 class LineageReporter:
-    def __init__(self, topic: str, bootstrap_servers: str):
-        config = {"bootstrap.servers": bootstrap_servers}
-        transport = KafkaTransport(topic, config)
-        self.client = OpenLineageClient(transport=transport)
-
-    def enrich_metric(self, dataset: str, column: str, metric: dict):
-        self.client.emit(
-            event_type="ColumnMetric",
-            inputs=[{"namespace": "bigquery", "name": dataset}],
-            facets={"column_metric": {"column": column, **metric}}
+    def __init__(self, topic: str, bootstrap_servers: str, namespace: str = "custom_jobs"):
+        transport = KafkaTransport(
+            KafkaConfig(topic=topic, config={"bootstrap.servers": bootstrap_servers}, flush=True)
         )
+        self.client = OpenLineageClient(transport=transport)
+        self.namespace = namespace
+
+    def report_run(self, job_name: str, inputs: list[str], outputs: list[str]) -> None:
+        self.client.emit(RunEvent(
+            eventType=RunState.COMPLETE,
+            eventTime=datetime.now(timezone.utc).isoformat(),
+            run=Run(runId=str(uuid4())),
+            job=Job(namespace=self.namespace, name=job_name),
+            producer=PRODUCER,
+            inputs=[InputDataset(namespace="bigquery", name=n) for n in inputs],
+            outputs=[OutputDataset(namespace="bigquery", name=n) for n in outputs],
+        ))
 ```
 
 ### SQL Parser Lineage
