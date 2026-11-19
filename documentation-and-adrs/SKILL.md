@@ -1,6 +1,6 @@
 ---
 name: documentation-and-adrs
-description: Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.
+description: Records decisions and documentation, and checks documented claims against current behavior. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working out which module docs are still accurate, or when setting up a check so docs cannot silently go out of date again.
 ---
 
 # Documentation and ADRs
@@ -265,6 +265,25 @@ After checking the technical content, review the prose for the people who will u
 2. Replace stock introductions, promotional adjectives, and repeated summaries with the concrete information the reader needs. Do not replace an unsupported claim with an invented example or a stronger guarantee. Keep necessary technical repetition and the project's established terminology.
 3. Compare the edited document with the original and its sources. Restore any lost qualifier or caveat, verify command and code examples still work as documented, and explain any unresolved factual question rather than polishing it away.
 
+## Documentation Drift
+
+Use Git history to identify code and documentation changes worth reviewing. Inspect the commits that touched the relevant paths:
+
+```bash
+git log -1 --format=%H -- src/rate-limiter.js
+git log -1 --format=%H -- docs/rate-limiter.md
+```
+
+For each claim, identify the code, configuration, or public contract that controls the current behavior. Use the project's tests or a bounded reproduction when the behavior depends on runtime inputs or defaults. Record the revision and the evidence for each verdict.
+
+- **Verified:** The current behavior agrees with the documented claim in the checked environment.
+- **Stale:** Evidence shows a specific difference between the claim and current behavior.
+- **Unverified:** The relevant behavior or source could not be established. Record the missing evidence.
+
+A newer or shared documentation commit can still contain a wrong claim. An older document can still be accurate after a comment-only code change. When history is missing, shallow, or divergent, inspect the available current sources and qualify what remains unknown.
+
+Follow the project's existing changelog policy. When it preserves a chronological decision record, append the reason for a correction and retain prior entries.
+
 ## Common Rationalizations
 
 | Rationalization | Reality |
@@ -274,6 +293,7 @@ After checking the technical content, review the prose for the people who will u
 | "Nobody reads docs" | Agents do. Future engineers do. Your 3-months-later self does. |
 | "ADRs are overhead" | A 10-minute ADR prevents a 2-hour debate about the same decision six months later. |
 | "Comments get outdated" | Comments on *why* are stable. Comments on *what* get outdated — that's why you only write the former. |
+| "I'll tidy the change log while I'm in here" | Preserve decision history according to the project changelog policy and record the reason for a correction. |
 
 ## Red Flags
 
@@ -284,6 +304,8 @@ After checking the technical content, review the prose for the people who will u
 - TODO comments that have been there for weeks
 - No ADRs in a project with significant architectural choices
 - Documentation that restates the code instead of explaining intent
+- A changelog edit that discards historical decisions or their rationale
+- A freshness verdict based only on commit order
 
 ## Verification
 
@@ -296,3 +318,5 @@ After documenting:
 - [ ] No commented-out code remains
 - [ ] Rules files (CLAUDE.md etc.) are current and accurate
 - [ ] Prose edits preserve source details, decision trade-offs, and qualifiers without adding unsupported guarantees
+- [ ] Changelog edits follow the project policy and preserve historical rationale
+- [ ] Each documentation drift verdict cites concrete current behavior or records the missing evidence
