@@ -21,6 +21,11 @@ The user and current project own permissions and acceptance requirements. This p
 4. Apply the full publisher verification procedure below. A local same-path Add, matching hash or short-entry threshold does not establish original authorship or content sufficiency. A test that never loads a Skill cannot attribute a benefit or failure to it.
 5. Report facts, precise evidence, unproved limits and the next bounded action. If the claim exceeds the evidence, narrow the claim, not the user's required outcome. Preserve failures and incomplete work; do not mark a full goal complete from a successful subset.
 
+Two failure modes this gate exists to catch, both of which read as precision:
+
+- **Carried numbers.** A figure quoted from an earlier turn, a compacted context summary or a handoff is a citation of past evidence, not present evidence. Re-derive it from the artifact before repeating it; a summary can carry your own earlier arithmetic error forward with full confidence.
+- **Wrong-quantity metrics.** Before quoting a ratio, name the quantity it measures and check that it is the quantity the claim is about — a preallocated file's length is not bytes transferred, a checkout's file count is not deployed content, a command's exit code is not a passing check. When the metric answers a different question than the claim, saying so and giving no number beats giving a confident one.
+
 ## Full publisher verification procedure
 
 The following body is byte-for-byte the publisher Markdown body after its YAML frontmatter. Publisher examples and recommendations are subordinate to the exact current task and authority boundary above; they do not authorize an unrelated test, agent, commit or service.
