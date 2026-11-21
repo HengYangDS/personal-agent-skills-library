@@ -90,13 +90,16 @@ one.
 
 Auditing something a consumer loads means hashing what the consumer loads, not
 the checkout that claims to publish it. The install is usually reached through a
-link, so resolve it and inventory the whole package rather than one file:
+link, so resolve its root and inventory the package's regular files:
 
 ```bash
-ls -ld <deployed-path>                        # link target, or no link at all
-find -L <deployed-path> -type f | sort        # every file behind the link
-for f in $(find -L <deployed-path> -type f | sort); do shasum -a 256 "$f"; done
+ls -ld "$DEPLOYED_PATH"
+package_root=$(cd -P -- "$DEPLOYED_PATH" && pwd -P) &&
+  find -P "$package_root" -type f -exec shasum -a 256 {} +
 ```
+
+Record nested symlink targets separately. The inventory above stays within
+the resolved directory and does not follow nested links.
 
 Compare the inventory as well as the bytes. A source tree and an install can
 agree on every shared file and still differ in file count, and the extra file is
