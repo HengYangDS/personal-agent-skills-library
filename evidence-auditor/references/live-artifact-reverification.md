@@ -1,9 +1,10 @@
 # Live artifact re-verification
 
-Depth for the moved-artifact, object-identity, content-hash and post-patch
-checks in the evidence gate, including how to tell a deployed copy from the
-source that claims to publish it. All commands are read-only unless a step says
-otherwise.
+Depth for the moved-artifact, object-identity, reachability, content-hash,
+count-reconciliation and post-patch checks in the evidence gate, including how
+to tell a deployed copy from the source that claims to publish it and whether a
+pinned snapshot still matches what is installed. All commands are read-only
+unless a step says otherwise.
 
 ## A reader returned a snapshot, not the disk
 
@@ -34,6 +35,23 @@ git rev-parse HEAD               # commit id
 
 If a receipt calls a 40-character hash a commit and `git cat-file -t` says
 tree, that is a wrong-kind reference, not an off-by-one.
+
+## Reachability is not presence
+
+A named commit proves the object is present, not that any branch reaches it. A
+publication clone often holds a signed snapshot as a loose object while the
+branch above it carries only backup commits, so a history count silently
+excludes the snapshot you are about to cite:
+
+```bash
+git --git-dir=<bare> cat-file -t <sha>                      # present at all
+git --git-dir=<bare> merge-base --is-ancestor <sha> HEAD    # exit 0 = on the branch
+git --git-dir=<bare> rev-list --count HEAD                  # excludes it when that exits 1
+```
+
+When the ancestry test fails, say "reachable from no ref" and keep the two
+claims apart: the clone contains the commit, and the branch you counted does
+not lead to it.
 
 ## Staged, committed, published
 
@@ -86,6 +104,36 @@ a content SHA-256 covers the content alone. Reproduce the flavour the receipt
 names before calling it wrong, and name the flavour you computed when you report
 one.
 
+## Count the set, not the total
+
+Several "how many files" figures for one artifact can each be correct and still
+disagree, because each counted a different filter. Name the filter first:
+
+- `git ls-tree -r` lists tree entries, so directories, symlinks (mode `120000`)
+  and any shared parent resource pool in the tree are included.
+- `find -type f` counts regular files only — no symlinks, no directories.
+- A manifest's per-package records count neither: they can hold generated files
+  that exist only in a working copy and omit symlinks that exist only in the
+  tree, so a record count and a tree count can coincide while describing
+  different sets.
+- A distinct-blob count is a fourth quantity: many files collapse to one blob, so
+  it always sits below any file count and means "unique content", not "files".
+
+Reconcile with path lists, never with totals:
+
+```bash
+git --git-dir=<bare> ls-tree -r --name-only <rev> | sort > /tmp/tree.txt
+# one path per line from the record set, then
+comm -23 /tmp/tree.txt /tmp/rec.txt   # in tree, not recorded
+comm -13 /tmp/tree.txt /tmp/rec.txt   # recorded, not in tree
+```
+
+Two totals that agree while either list is non-empty describe different file
+sets; infer nothing from the matching number. Where two snapshots differ, split
+the delta into removed, added and content-changed paths and read all three lists
+— a net delta that happens to match a claim is not evidence of the mechanism
+behind it.
+
 ## A deployed copy is not its source
 
 Auditing something a consumer loads means hashing what the consumer loads, not
@@ -120,6 +168,22 @@ or whether a release produced it — do not upgrade a timestamp to provenance. A
 the copy a session loaded at startup can be older than the copy on disk now:
 re-read the body before claiming what the instructions say, and name the digest
 you read.
+
+## A pin says where, not what
+
+"The replay is pinned to input X" answers which snapshot recovery reads, never
+whether X still matches production. Hash the pinned snapshot's records for each
+package under audit and compare them with the live install:
+
+```bash
+git --git-dir=<bare> cat-file blob <rev>:<path> | shasum -a 256
+```
+
+Differing digests mean the pin restores bytes production no longer has, and
+every record count taken from the pin describes the older set. Report that as an
+open recovery gap with an owner, kept separate from the wording fix that makes a
+stale "current hash" sentence true: correcting the sentence closes no gap, and a
+pin named correctly is still a pin of the wrong content.
 
 ## After a patch
 
