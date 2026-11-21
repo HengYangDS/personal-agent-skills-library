@@ -1,10 +1,9 @@
 # Live artifact re-verification
 
-Depth for the moved-artifact, object-identity, reachability, content-hash,
-count-reconciliation and post-patch checks in the evidence gate, including how
-to tell a deployed copy from the source that claims to publish it and whether a
-pinned snapshot still matches what is installed. All commands are read-only
-unless a step says otherwise.
+Depth for the moved-artifact, object-identity, content-hash and post-patch
+checks in the evidence gate, including how to tell a deployed copy from the
+source that claims to publish it. All commands are read-only unless a step says
+otherwise.
 
 ## A reader returned a snapshot, not the disk
 
@@ -36,22 +35,21 @@ git rev-parse HEAD               # commit id
 If a receipt calls a 40-character hash a commit and `git cat-file -t` says
 tree, that is a wrong-kind reference, not an off-by-one.
 
-## Reachability is not presence
+## Check reachability from the claimed ref
 
-A named commit proves the object is present, not that any branch reaches it. A
-publication clone often holds a signed snapshot as a loose object while the
-branch above it carries only backup commits, so a history count silently
-excludes the snapshot you are about to cite:
+Use exact object IDs or ref names. Check that the commit object is available,
+then check the specific ref named in the claim.
 
 ```bash
-git --git-dir=<bare> cat-file -t <sha>                      # present at all
-git --git-dir=<bare> merge-base --is-ancestor <sha> HEAD    # exit 0 = on the branch
-git --git-dir=<bare> rev-list --count HEAD                  # excludes it when that exits 1
+git cat-file -t "$REV"
+git merge-base --is-ancestor "$REV" "$TIP"
+git for-each-ref --contains "$REV" --format='%(refname)'
 ```
 
-When the ancestry test fails, say "reachable from no ref" and keep the two
-claims apart: the clone contains the commit, and the branch you counted does
-not lead to it.
+For the ancestry check, exit 0 means the commit is reachable from the supplied
+tip and exit 1 means it is outside that tip's history. A higher exit status
+means the check failed. The ref listing covers local refs. Verify the
+specific ref on the forge separately when publication is the claim.
 
 ## Staged, committed, published
 
@@ -104,35 +102,25 @@ a content SHA-256 covers the content alone. Reproduce the flavour the receipt
 names before calling it wrong, and name the flavour you computed when you report
 one.
 
-## Count the set, not the total
+## Compare inventory members
 
-Several "how many files" figures for one artifact can each be correct and still
-disagree, because each counted a different filter. Name the filter first:
+`git ls-tree -r` lists descendant leaves by default, including symlinks and
+Git links. Add `-t` when directory entries matter. A count of distinct blobs
+deduplicates object IDs of entries with type `blob`. A manifest may describe a
+different path set because it excludes links or retains generated files.
+Name the filter and the source for each count.
 
-- `git ls-tree -r` lists tree entries, so directories, symlinks (mode `120000`)
-  and any shared parent resource pool in the tree are included.
-- `find -type f` counts regular files only — no symlinks, no directories.
-- A manifest's per-package records count neither: they can hold generated files
-  that exist only in a working copy and omit symlinks that exist only in the
-  tree, so a record count and a tree count can coincide while describing
-  different sets.
-- A distinct-blob count is a fourth quantity: many files collapse to one blob, so
-  it always sits below any file count and means "unique content", not "files".
-
-Reconcile with path lists, never with totals:
+To compare two Git snapshots, use the raw diff. Each row carries the two modes
+and object IDs. A modified path may change its content, its mode, or both.
 
 ```bash
-git --git-dir=<bare> ls-tree -r --name-only <rev> | sort > /tmp/tree.txt
-# one path per line from the record set, then
-comm -23 /tmp/tree.txt /tmp/rec.txt   # in tree, not recorded
-comm -13 /tmp/tree.txt /tmp/rec.txt   # recorded, not in tree
+git diff --raw --no-abbrev --no-renames --no-ext-diff "$OLDER" "$NEWER" -- "$PACKAGE_PATH"
 ```
 
-Two totals that agree while either list is non-empty describe different file
-sets; infer nothing from the matching number. Where two snapshots differ, split
-the delta into removed, added and content-changed paths and read all three lists
-— a net delta that happens to match a claim is not evidence of the mechanism
-behind it.
+For a machine comparison with a manifest, use NUL-delimited Git output
+(`git ls-tree -rz` or `git diff --raw -z`) and compare the literal path sets.
+Then compare the file mode and digest on common paths. Capture each side
+against its exact snapshot or live readback.
 
 ## A deployed copy is not its source
 
@@ -169,21 +157,10 @@ the copy a session loaded at startup can be older than the copy on disk now:
 re-read the body before claiming what the instructions say, and name the digest
 you read.
 
-## A pin says where, not what
-
-"The replay is pinned to input X" answers which snapshot recovery reads, never
-whether X still matches production. Hash the pinned snapshot's records for each
-package under audit and compare them with the live install:
-
-```bash
-git --git-dir=<bare> cat-file blob <rev>:<path> | shasum -a 256
-```
-
-Differing digests mean the pin restores bytes production no longer has, and
-every record count taken from the pin describes the older set. Report that as an
-open recovery gap with an owner, kept separate from the wording fix that makes a
-stale "current hash" sentence true: correcting the sentence closes no gap, and a
-pin named correctly is still a pin of the wrong content.
+A pinned snapshot identifies the recovery input. To claim it matches the
+current installation, compare its package inventory, bytes and modes with
+fresh deployed reads. An older pin can remain valid for rollback after
+production moves on.
 
 ## After a patch
 

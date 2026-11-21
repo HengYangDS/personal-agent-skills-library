@@ -23,6 +23,8 @@ A retired local Python checker and an obsolete IDE profile are not current healt
 
 Report facts, evidence, unverified limits, and next action. Format alone does not prove source fidelity, task benefit, or UI loading. Keep useful capabilities unless duplicate behavior, broken routing, or safety and privacy risk is demonstrated.
 
+For Manager backup and recovery claims, use the [snapshot claim audit](references/snapshot-claim-audit.md) to compare the declared map, original Manager records and native consumer results.
+
 ## Effective entry and diagnostic boundaries
 
 Inventory compatibility/shared roots and native plugins as distinct consumers, not additional Manager deployment pairs. For one source reachable at several paths, count physical package, explicit link and effective catalog entry separately. Preserve native service/plugin Skill owners and their versioned sources rather than copying them into a parallel library. Record each foreign or newly arrived entry's exact path, source HEAD/package hash, effect risk and observed reader scope; a changing foreign repository does not grant cleanup authority.
