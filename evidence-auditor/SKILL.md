@@ -21,10 +21,16 @@ The user and current project own permissions and acceptance requirements. This p
 4. Apply the full publisher verification procedure below. A local same-path Add, matching hash or short-entry threshold does not establish original authorship or content sufficiency. A test that never loads a Skill cannot attribute a benefit or failure to it.
 5. Report facts, precise evidence, unproved limits and the next bounded action. If the claim exceeds the evidence, narrow the claim, not the user's required outcome. Preserve failures and incomplete work; do not mark a full goal complete from a successful subset.
 
-Two failure modes this gate exists to catch, both of which read as precision:
+Four failure modes this gate exists to catch, all of which read as precision:
 
 - **Carried numbers.** A figure quoted from an earlier turn, a compacted context summary or a handoff is a citation of past evidence, not present evidence. Re-derive it from the artifact before repeating it; a summary can carry your own earlier arithmetic error forward with full confidence.
 - **Wrong-quantity metrics.** Before quoting a ratio, name the quantity it measures and check that it is the quantity the claim is about — a preallocated file's length is not bytes transferred, a checkout's file count is not deployed content, a command's exit code is not a passing check. When the metric answers a different question than the claim, saying so and giving no number beats giving a confident one.
+- **Moved artifacts.** A file read earlier in the session is not present state, and a concurrent agent can rewrite or append to it between your read and your write. Before writing to or quoting it, re-stat it and compare byte size and line count against what the reader returned; on any drift, re-read and scope the claim to the version you now hold.
+- **Stale pointers.** Line numbers drift as a shared evidence file grows, so cite another author's passage by its quoted sentence, not its line. A pointer that no longer lands is itself a false receipt.
+
+When a later observation contradicts a claim already stated, mark the superseded sentence, name the artifact that proves the correction, and say plainly that the earlier inference is withdrawn — do not quietly restate the corrected version, which leaves two incompatible records. Correct your own text in place; supersede another author's section with a dated note that quotes the sentence at issue, so the record keeps both the original and the reversal.
+
+Object identity, staged-versus-committed state, content-hash and post-patch checks are in [`references/live-artifact-reverification.md`](references/live-artifact-reverification.md).
 
 ## Full publisher verification procedure
 
