@@ -1,3 +1,3 @@
 # Source and license
 
-Complete official distribution from `remotion-dev/skills` commit `1441a11e95db35443bd76bb318386c0d3ca00053`, package version `4.0.536`. This publisher repository distributes complete in-package references rather than the monorepo sibling links. The stable runtime license is retained in `LICENSE.md`; company-production licensing remains separate. Root metadata, quiet-host execution and the bounded observed Headless Shell render preference are explicitly adapted; all publisher references remain unchanged.
+Complete publisher subtree from `remotion-dev/skills` at `6f55706d1069e512430582ad86e4e57dc07afe1b`. The package declares 4.0.545. The publisher distributes it from the default branch without a separate release tag. The full runtime license in `LICENSE.md` is from Remotion v4.0.545. The root entry preserves the host’s preview, browser and credential boundaries. All publisher resources retain their original bytes and modes.

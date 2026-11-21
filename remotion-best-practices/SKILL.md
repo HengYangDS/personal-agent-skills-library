@@ -2,7 +2,7 @@
 name: remotion-best-practices
 description: Create, edit, review and export Remotion videos, animated explainers, captions or motion graphics; not a default Studio launch or cloud rendering request.
 metadata:
-  version: "4.0.536"
+  version: "4.0.545"
 ---
 
 ## Host execution, preview and license boundary
@@ -14,6 +14,8 @@ For unattended exports on this host, prefer an existing Chrome Headless Shell wi
 Resolve the existing Node, package manager, browser and project lockfile before dependency/scaffold examples. Prefer an official project-local, stable runtime; never install a second global manager or modify vendor code. Keep every complete referenced workflow. Automatic captions, remote map tiles, transcription, cloud rendering, paid models and SaaS deployment require their own data/authorization contract; a local video request does not authorize them. Use local original/authorized assets and preserve caption text, numbers, source claims and uncertainty.
 
 The official Remotion License is retained in `LICENSE.md`. Its evaluation/noncommercial eligibility does not establish that a large for-profit employer may use the runtime commercially for free. Verify the legal entity and applicable company license before such production; no payment, account or upload is authorized by this package. Installation/format checks, a rendered frame and a model task are separate acceptance claims.
+
+Read the map and render credentials in the complete publisher examples as placeholders. Supply authorized MapTiler and Google Maps credentials at runtime through the project’s existing secret configuration. Keep real values out of source, example files, logs and shell history. For Remotion license keys, follow the runtime’s documented input and keep private keys on the server or local render process. Use the free-license sentinel only when the legal entity qualifies.
 
 ## Preserve user changes
 
@@ -41,15 +43,16 @@ For static maps, animated routes and markers, geographic explainers, Mapbox, Map
 
 For achieving multimedia tasks in the browser, such as trimming, cropping videos, or getting metadata from them, load [Remotion Multimedia](./remotion-multimedia/REFERENCE.md)
 
-## Improving Interactivity
+For video matting, background removal, or placing content behind a subject,
+load [Remotion Markup](./remotion-markup/REFERENCE.md).
 
-By structuring the Remotion markup well, we can allow users to interactively change things in the Studio and write back to code. If relevant: [Interactivity Best Practices](./remotion-interactivity/REFERENCE.md)
+## Interactivity
+
+New markup is editable in Studio by default. When writing or restructuring markup, load [Interactivity Best Practices](./remotion-interactivity/REFERENCE.md).
 
 ## Open the preview
 
-If the user asks to "make" a video, "create" a video, etc.
-Don't render the video by default unless they are very explicit. They want to instead see an interactive preview.
-As soon as the project can run, start Studio and open the preview in the browser before building or editing the composition. Keep it open while you work so the user can watch progress and steer.
+When creating or editing a video, you SHOULD open Studio once the project can run, so the user can preview changes and steer.
 
 ### If you are using Cursor
 
@@ -114,6 +117,10 @@ Use the [Remotion SaaS skill](./remotion-saas/REFERENCE.md) for knowledge about 
 ## Looking up Remotion APIs and documentation
 
 To find and read current Remotion documentation, load [Remotion Docs](./remotion-docs/REFERENCE.md).
+
+## Licensing
+
+For Remotion license information, FAQs, terms, or buying a license, load [Remotion License](./remotion-license/REFERENCE.md).
 
 ## Upgrading
 
