@@ -1,8 +1,8 @@
 {
   "purpose": "Exact private native Skills Manager recovery map. Manager remains the runtime library and deployment owner.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-20T13:26:22.526734+00:00",
-  "library_head_before_snapshot": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
+  "captured_at_utc": "2026-11-21T04:14:28Z",
+  "library_head_before_snapshot": "f4d285eb97e7f9c227574b67684d3f995edb5d57",
   "manager_version": "1.44.0",
   "skills": [
     {
@@ -6261,17 +6261,6 @@
       ],
       "deployments": [
         {
-          "agent": "claude_code",
-          "path": "/Users/yheng/.claude/skills/fireworks-tech-graph",
-          "agent_root": "/Users/yheng/.claude/skills",
-          "link_text": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/fireworks-tech-graph",
-          "canonical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/fireworks-tech-graph",
-          "kind": "central_symlink",
-          "installed": true,
-          "globally_enabled": true,
-          "files_equal_to_library": true
-        },
-        {
           "agent": "codex",
           "path": "/Users/yheng/.codex/skills/fireworks-tech-graph",
           "agent_root": "/Users/yheng/.codex/skills",
@@ -6295,7 +6284,6 @@
         }
       ],
       "agents": [
-        "claude_code",
         "codex",
         "hermes"
       ]
@@ -19071,20 +19059,20 @@
       "files": [
         {
           "path": "LICENSE.md",
-          "sha256": "bd65083b940f61904f6ef298aade918a7cad72a3e35bc406e36fab365844b673",
-          "bytes": 2823,
+          "sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
+          "bytes": 2849,
           "mode": "0o644"
         },
         {
           "path": "SKILL.md",
-          "sha256": "0d9b6fa6e9a3cd4c93e04aecb00579a5e3fdfb4f3b167e0d688c76175cb905b8",
-          "bytes": 6563,
+          "sha256": "2e1c58a03019d58ca9aefa5bc2c37f901bcc11e1ae02b6773a81dc22fd9ce990",
+          "bytes": 7009,
           "mode": "0o644"
         },
         {
           "path": "SOURCE.md",
-          "sha256": "3b1cc67d9899ef15a465e776e30a34ce83aaca29a1eded21018923b03b8bc391",
-          "bytes": 531,
+          "sha256": "cb76e9bab2fa04f762d28c6c25d82b9a876585f1d78244afe000b4dd1c14cca5",
+          "bytes": 451,
           "mode": "0o644"
         },
         {
@@ -19101,8 +19089,8 @@
         },
         {
           "path": "remotion-captions/REFERENCE.md",
-          "sha256": "f8b204bafd5d234289141f9a206a06a3247226f604284ed96361f25a0a81aef4",
-          "bytes": 1152,
+          "sha256": "cc78c6bd5c48e8aabb92fe7f153606c5dc9c1be63cfc340325ec0eacad3647e4",
+          "bytes": 1153,
           "mode": "0o644"
         },
         {
@@ -19119,8 +19107,8 @@
         },
         {
           "path": "remotion-captions/display-captions.md",
-          "sha256": "12676a7250f33f126a8ccb0a2b28de22f5ccc9cad0d5baab53a736e205690a17",
-          "bytes": 5940,
+          "sha256": "6acb392ab757ec620602a8f520a737e312d52093decfcdcf98228cbb321c6df0",
+          "bytes": 5951,
           "mode": "0o644"
         },
         {
@@ -19137,8 +19125,8 @@
         },
         {
           "path": "remotion-create/REFERENCE.md",
-          "sha256": "f5ba0061f1b6a2ca7166e64e8a43bd58e1e02fca47e5430a7d844d1047ba35c2",
-          "bytes": 2973,
+          "sha256": "6b34ea07d61bb6f5a15dcd220645be86281e32158dc860c91478c24d8e0dbb30",
+          "bytes": 3023,
           "mode": "0o644"
         },
         {
@@ -19167,7 +19155,7 @@
         },
         {
           "path": "remotion-docs/REFERENCE.md",
-          "sha256": "2b896a4b0f252af2a47514f06f195d8adeff4722291cb4d0c37bce8862096da2",
+          "sha256": "98cfe66606342e79532776b2274cce3805178a67e0a34e3a560014c375c8da65",
           "bytes": 1355,
           "mode": "0o644"
         },
@@ -19185,8 +19173,8 @@
         },
         {
           "path": "remotion-interactivity/REFERENCE.md",
-          "sha256": "57f60292d314e5a49df25e3692a0f6ca7b598de029e5745a1fb7ce9863cc68c6",
-          "bytes": 17974,
+          "sha256": "f5b2ea5c9bec42309ac72bb4e2fbabb676d14d3dc0497c54bc1ae23f08637ef3",
+          "bytes": 14500,
           "mode": "0o644"
         },
         {
@@ -19209,13 +19197,31 @@
         },
         {
           "path": "remotion-interactivity/timeline-structure.md",
-          "sha256": "e3a747829f1b167447310a4265a17e55844ef387d7f0f02c590d82efe19bcfea",
-          "bytes": 4140,
+          "sha256": "e75a122d41f51f2f049a3c4c69653f3fd4bbd3e5540ffc117e16291ed1d30dfa",
+          "bytes": 7016,
+          "mode": "0o644"
+        },
+        {
+          "path": "remotion-license/REFERENCE.md",
+          "sha256": "88005f5c8f3e6088ecfbfd22341e0bccb78a36ac6f47568f98a8cc087f80d40f",
+          "bytes": 498,
+          "mode": "0o644"
+        },
+        {
+          "path": "remotion-license/agents/openai.yaml",
+          "sha256": "4dee64ca8039a03b64a64ec3430c2520990976391390be2779659489c5aec499",
+          "bytes": 300,
+          "mode": "0o644"
+        },
+        {
+          "path": "remotion-license/assets/remotion-icon.svg",
+          "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+          "bytes": 1303,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/REFERENCE.md",
-          "sha256": "b6973344c4319e6570a8e56fa93f33452cefa9428b6d6dc5e55864e1c6186e56",
+          "sha256": "824be87abaa41015e8e2eec531e0f1abbc1db9deb6dea53ffd7043bb9eb349fb",
           "bytes": 1030,
           "mode": "0o644"
         },
@@ -19233,14 +19239,14 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/TECHNIQUE.md",
-          "sha256": "09057e77b67dcda23eed8ddbf1b5bd44541a952f380913a00b3bfddaa39ab675",
-          "bytes": 3909,
+          "sha256": "352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18",
+          "bytes": 4044,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
-          "sha256": "4d4a90e373176e840ae76ae91533fcd9dc445407693b17091c376bb597dbcb10",
-          "bytes": 8912,
+          "sha256": "b4945c2c632cc9052d95af0629b0fedff2277ae1dce9dbff3246b0cf72d92899",
+          "bytes": 8376,
           "mode": "0o644"
         },
         {
@@ -19263,8 +19269,8 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/flight-path.ts",
-          "sha256": "fab65d2d9cc0c4ca56f8a1422494d178c0e57f92a048a4720358d236ced980f0",
-          "bytes": 1240,
+          "sha256": "140f7cb81f42045616e75f9074922de4a16ee543cabd82d67577bc78950d4f25",
+          "bytes": 1268,
           "mode": "0o644"
         },
         {
@@ -19275,14 +19281,14 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
-          "sha256": "23ac1acc576d49d599b33c812dc697b264ebe28849088c04e9827cb47b95275f",
-          "bytes": 1451,
+          "sha256": "8bb1b1a4bb1236c9b1be4db165be7c6f860db3374bff0ace300bc6b48b7a5ab4",
+          "bytes": 1622,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
-          "sha256": "09e1891cec991a246eec60dbcf76c4ea84c52e0bee14321471197703395d0a91",
-          "bytes": 7887,
+          "sha256": "ef5e639352effffb6ae80764c5bfd885ef8e1697a6d5bc932c622df12fa03459",
+          "bytes": 7954,
           "mode": "0o644"
         },
         {
@@ -19299,8 +19305,8 @@
         },
         {
           "path": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "sha256": "8c434f680988a7212a9443ef9be0f62ef734f3d92af4dc47c11dad184677eec9",
-          "bytes": 13128,
+          "sha256": "d16c8e0445e4da4511d728d764c25f2818fb16f8952c138f01490206be278268",
+          "bytes": 12981,
           "mode": "0o644"
         },
         {
@@ -19323,80 +19329,26 @@
         },
         {
           "path": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "sha256": "72896873e63d675caaab765941dbb8d668f2790090a63b94e165f254b77ef887",
-          "bytes": 4518,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
-          "sha256": "6be8c7d5b3435c8d933f05394ce5e807da5fc9fe0565db94ccaee6ac049df137",
-          "bytes": 1849,
+          "sha256": "909619e19e977206202a3b7c1d189b631ef60f5eb29727cfe7a977d368d5fb7c",
+          "bytes": 3603,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
-          "sha256": "c8137792824323b9db997a88c3b923e8072cf2886cd90c38d84fdbbaad8258ed",
-          "bytes": 2183,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
-          "sha256": "c3091e23dfd80178788d05c0bc43b17aee12aa4236d658f1a97c5acfb29a0f92",
-          "bytes": 10830,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/example-Root.tsx",
-          "sha256": "e53677a7a207e37cbc04693eca8ccbab5f5f040efdc67a8b5c030c3913895e83",
-          "bytes": 1039,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
-          "sha256": "470a76cc5a45e58e7e1702cd80f74fcacf9d6e8b1ef7b05011f69853a999ba7b",
-          "bytes": 333134,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
-          "sha256": "73a99e77a2ce31cb3ac39be8fe4775d53ecf127a56137b587fca090067dfbb96",
-          "bytes": 13082,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/assets/tokens.ts",
-          "sha256": "29ae05eedb4988b5b8f2eb44d241b9c472533fb6ed05d4b33df3e71e0eabc71c",
-          "bytes": 1256,
+          "sha256": "25bb02194ef5f9e565f086814fe5c5f9123f5751b18e5171c7acd7f8e818c8d9",
+          "bytes": 1535,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/techniques/maptiler/references/map-data-sources.md",
-          "sha256": "b99680cbda8e7d70dc2cb1a8823f66247a21fc59d10c6dae0dd9ba24d2f15b80",
-          "bytes": 4798,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
-          "sha256": "e09de8a4d00ea9a82b992918ec4d0302ee18979b73e6c777d584a9743092344f",
-          "bytes": 6871,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/references/map-geo-prep.md",
-          "sha256": "a97b1913f06195601889d4e090ad056db2fffb7b83918924c8cd92847b3829ef",
-          "bytes": 4098,
+          "sha256": "6e7c7e7666087287ce40398fb4d319816bf928a05fea6a4ed939347be04e32ca",
+          "bytes": 4697,
           "mode": "0o644"
         },
         {
           "path": "remotion-maps/techniques/maptiler/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
-          "sha256": "8265f56bd7c27a7d1a5fa528a77bbe1b29c6acc0e6730233583ca53e2632d490",
-          "bytes": 7553,
           "mode": "0o644"
         },
         {
@@ -19413,14 +19365,20 @@
         },
         {
           "path": "remotion-markup/REFERENCE.md",
-          "sha256": "1afa4c51a81f7336a08f289471b0b3484d04b394c23e1bacaeb5051046f83048",
-          "bytes": 17601,
+          "sha256": "796f42b68f35d93db2fabb785bca0af1cece4201487adf371ec370f43789ad4f",
+          "bytes": 13766,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/agents/openai.yaml",
           "sha256": "79e440561b613adf930f61b9f2ececc3284dfd92d06c4c282b73b461ffd16cb6",
           "bytes": 310,
+          "mode": "0o644"
+        },
+        {
+          "path": "remotion-markup/arabic-text.md",
+          "sha256": "e062dc1e589275d98dd21d32ab08211cd85c2111b36a6fb522203a2ad1347922",
+          "bytes": 4540,
           "mode": "0o644"
         },
         {
@@ -19437,8 +19395,8 @@
         },
         {
           "path": "remotion-markup/audio.md",
-          "sha256": "857bf47188c6de8936f51e862f670da7e1cafa38aea8e1ae4a4920789f224077",
-          "bytes": 4121,
+          "sha256": "99013f3935bd96e8e9372583e1a2a39ff1f45160388eb412ea3c565d653a78d5",
+          "bytes": 4638,
           "mode": "0o644"
         },
         {
@@ -19449,8 +19407,8 @@
         },
         {
           "path": "remotion-markup/color-correction.md",
-          "sha256": "0cab0efa3cc9bce42f136e4f22f58d7f332ba229997bb8b79dbdb923b5bb59f9",
-          "bytes": 4396,
+          "sha256": "d3cf205d54a75b8f484746b5049dd13461c1a6bad5afb15aaa0464402ba24b9d",
+          "bytes": 7476,
           "mode": "0o644"
         },
         {
@@ -19461,8 +19419,8 @@
         },
         {
           "path": "remotion-markup/connected-compositions.md",
-          "sha256": "49a64e5de329b593663bb226b3ab62bc0c1b63f51c3c4597e994070346c5af2b",
-          "bytes": 1356,
+          "sha256": "b3319698a63a9ecadb266d29820cdca51a35c090214bd9c25c72e9ce4d6d3a8e",
+          "bytes": 3511,
           "mode": "0o644"
         },
         {
@@ -19473,8 +19431,8 @@
         },
         {
           "path": "remotion-markup/effects.md",
-          "sha256": "9c4efc0ae7d3e31e9681a26e91e94bca8556bc8be2622d8290e8737bcf7009da",
-          "bytes": 10809,
+          "sha256": "02ba183684b9acecc6e48cae47c2e69c28ba132b3e2a1d0bc8716970f3f7fea7",
+          "bytes": 10900,
           "mode": "0o644"
         },
         {
@@ -19503,8 +19461,8 @@
         },
         {
           "path": "remotion-markup/html-in-canvas.md",
-          "sha256": "9b896dab368f8d9aec41114f8d0b96c1fbee981419b7077d6fd61621a0a54be4",
-          "bytes": 2976,
+          "sha256": "28a0a7a794d67b105f7c2311eb02eca99d8c607f2e74b954319adc770a35ea1e",
+          "bytes": 2664,
           "mode": "0o644"
         },
         {
@@ -19521,8 +19479,8 @@
         },
         {
           "path": "remotion-markup/local-fonts.md",
-          "sha256": "fcad2a2e3a05419d4555c59a75454c4891455dbea91ad596c1095e2887d26a11",
-          "bytes": 1533,
+          "sha256": "d6725b548cc81c2d977a9ef27defa0992670ae533fe45baa6cbea7ef64efb7f9",
+          "bytes": 2570,
           "mode": "0o644"
         },
         {
@@ -19545,25 +19503,25 @@
         },
         {
           "path": "remotion-markup/motion-blur.md",
-          "sha256": "bc7559c9d0e56dffef72dcc4fb2d89d42c587ec2204ac21d33ae0c583d59632d",
-          "bytes": 2039,
+          "sha256": "40791d4e59e6bb2f4f46da1e8fd7b29def211333688f852351f9a881ac7d20c9",
+          "bytes": 4128,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/multi-scene-video.md",
-          "sha256": "89be77fbfc10e53bf25ee48dee667df1f8be6b7dd757788af96c0b2b4a6542e1",
-          "bytes": 1236,
+          "sha256": "9d4abe6b0c22e86f378871b34539ed15f4f16d3d8814fafefbc672bd8d3ce3cf",
+          "bytes": 1035,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/parameters.md",
-          "sha256": "b002ac9959105b2b91da5786bcb20aa6ff4c6632ed37074b32711f248867dff0",
-          "bytes": 2403,
+          "sha256": "efe6f4565519d2d33112d500c69a1794794c3eba981d8b559a700a4fe3f9f7ec",
+          "bytes": 2544,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/REFERENCE.md",
-          "sha256": "b6973344c4319e6570a8e56fa93f33452cefa9428b6d6dc5e55864e1c6186e56",
+          "sha256": "824be87abaa41015e8e2eec531e0f1abbc1db9deb6dea53ffd7043bb9eb349fb",
           "bytes": 1030,
           "mode": "0o644"
         },
@@ -19581,14 +19539,14 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
-          "sha256": "09057e77b67dcda23eed8ddbf1b5bd44541a952f380913a00b3bfddaa39ab675",
-          "bytes": 3909,
+          "sha256": "352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18",
+          "bytes": 4044,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
-          "sha256": "4d4a90e373176e840ae76ae91533fcd9dc445407693b17091c376bb597dbcb10",
-          "bytes": 8912,
+          "sha256": "b4945c2c632cc9052d95af0629b0fedff2277ae1dce9dbff3246b0cf72d92899",
+          "bytes": 8376,
           "mode": "0o644"
         },
         {
@@ -19611,8 +19569,8 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts",
-          "sha256": "fab65d2d9cc0c4ca56f8a1422494d178c0e57f92a048a4720358d236ced980f0",
-          "bytes": 1240,
+          "sha256": "140f7cb81f42045616e75f9074922de4a16ee543cabd82d67577bc78950d4f25",
+          "bytes": 1268,
           "mode": "0o644"
         },
         {
@@ -19623,14 +19581,14 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md",
-          "sha256": "23ac1acc576d49d599b33c812dc697b264ebe28849088c04e9827cb47b95275f",
-          "bytes": 1451,
+          "sha256": "8bb1b1a4bb1236c9b1be4db165be7c6f860db3374bff0ace300bc6b48b7a5ab4",
+          "bytes": 1622,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
-          "sha256": "09e1891cec991a246eec60dbcf76c4ea84c52e0bee14321471197703395d0a91",
-          "bytes": 7887,
+          "sha256": "ef5e639352effffb6ae80764c5bfd885ef8e1697a6d5bc932c622df12fa03459",
+          "bytes": 7954,
           "mode": "0o644"
         },
         {
@@ -19647,8 +19605,8 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "sha256": "8c434f680988a7212a9443ef9be0f62ef734f3d92af4dc47c11dad184677eec9",
-          "bytes": 13128,
+          "sha256": "d16c8e0445e4da4511d728d764c25f2818fb16f8952c138f01490206be278268",
+          "bytes": 12981,
           "mode": "0o644"
         },
         {
@@ -19671,80 +19629,26 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "sha256": "72896873e63d675caaab765941dbb8d668f2790090a63b94e165f254b77ef887",
-          "bytes": 4518,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
-          "sha256": "6be8c7d5b3435c8d933f05394ce5e807da5fc9fe0565db94ccaee6ac049df137",
-          "bytes": 1849,
+          "sha256": "909619e19e977206202a3b7c1d189b631ef60f5eb29727cfe7a977d368d5fb7c",
+          "bytes": 3603,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
-          "sha256": "c8137792824323b9db997a88c3b923e8072cf2886cd90c38d84fdbbaad8258ed",
-          "bytes": 2183,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
-          "sha256": "c3091e23dfd80178788d05c0bc43b17aee12aa4236d658f1a97c5acfb29a0f92",
-          "bytes": 10830,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
-          "sha256": "e53677a7a207e37cbc04693eca8ccbab5f5f040efdc67a8b5c030c3913895e83",
-          "bytes": 1039,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
-          "sha256": "470a76cc5a45e58e7e1702cd80f74fcacf9d6e8b1ef7b05011f69853a999ba7b",
-          "bytes": 333134,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
-          "sha256": "73a99e77a2ce31cb3ac39be8fe4775d53ecf127a56137b587fca090067dfbb96",
-          "bytes": 13082,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/tokens.ts",
-          "sha256": "29ae05eedb4988b5b8f2eb44d241b9c472533fb6ed05d4b33df3e71e0eabc71c",
-          "bytes": 1256,
+          "sha256": "25bb02194ef5f9e565f086814fe5c5f9123f5751b18e5171c7acd7f8e818c8d9",
+          "bytes": 1535,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md",
-          "sha256": "b99680cbda8e7d70dc2cb1a8823f66247a21fc59d10c6dae0dd9ba24d2f15b80",
-          "bytes": 4798,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
-          "sha256": "e09de8a4d00ea9a82b992918ec4d0302ee18979b73e6c777d584a9743092344f",
-          "bytes": 6871,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
-          "sha256": "a97b1913f06195601889d4e090ad056db2fffb7b83918924c8cd92847b3829ef",
-          "bytes": 4098,
+          "sha256": "6e7c7e7666087287ce40398fb4d319816bf928a05fea6a4ed939347be04e32ca",
+          "bytes": 4697,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
-        },
-        {
-          "path": "remotion-markup/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
-          "sha256": "8265f56bd7c27a7d1a5fa528a77bbe1b29c6acc0e6730233583ca53e2632d490",
-          "bytes": 7553,
           "mode": "0o644"
         },
         {
@@ -19755,8 +19659,8 @@
         },
         {
           "path": "remotion-markup/sequencing.md",
-          "sha256": "d7fe788a39d1cca99718fceb58a517e0e2bc8319524b1f28699c140becdfad60",
-          "bytes": 1946,
+          "sha256": "59f2349b125314188506cca8ea8d1386db0fa5031594569577bf1b4a555696c8",
+          "bytes": 1293,
           "mode": "0o644"
         },
         {
@@ -19791,25 +19695,25 @@
         },
         {
           "path": "remotion-markup/transitions.md",
-          "sha256": "ab1f33f5ecbca6c12c5dbb3c2845189a036fdf782e13a820d28780bd18dd0707",
-          "bytes": 8798,
+          "sha256": "2234c4f2f38288f0232b852527820c0484e586509cfb7857e86735456e482c2b",
+          "bytes": 9139,
           "mode": "0o644"
         },
         {
           "path": "remotion-markup/video-editing.md",
-          "sha256": "d77460afe7fbfcc1d7e7879475f3d9137888c0a25574b59e76d09f2976306dfd",
-          "bytes": 6392,
+          "sha256": "0a53c43004570fb9727f6092b9ee39cc77c9c76690975bff94d078cddea29a58",
+          "bytes": 5739,
           "mode": "0o644"
         },
         {
-          "path": "remotion-markup/voiceover.md",
-          "sha256": "c310b9425559fac09c4ac660ae18243621565a00fb2aa052fd6e73ef34c57c7f",
-          "bytes": 3642,
+          "path": "remotion-markup/video-matting.md",
+          "sha256": "b90d95debe27ab99b1d678d0236c2cabf5a4e19865cdab2dd0b6f27349e00415",
+          "bytes": 3385,
           "mode": "0o644"
         },
         {
           "path": "remotion-multimedia/REFERENCE.md",
-          "sha256": "56605add808a2b71e1f987843dc734a2c436e8f3e201b0941d08223dcdd3aa67",
+          "sha256": "9ee2d91ba9e19b9472b3bbb197a3ba4f783b2ffc7b2c35f3eaf372d5790b866c",
           "bytes": 705,
           "mode": "0o644"
         },
@@ -19845,8 +19749,8 @@
         },
         {
           "path": "remotion-render/REFERENCE.md",
-          "sha256": "f986a1d12807b1279ca54194ac6f154e97795d71ce66ddd9484bbe034977af7f",
-          "bytes": 711,
+          "sha256": "6c444be7cfbf1dc455701c968b44e3083a073a5a72d6488c4d7ebbc612487090",
+          "bytes": 3014,
           "mode": "0o644"
         },
         {
@@ -19862,6 +19766,12 @@
           "mode": "0o644"
         },
         {
+          "path": "remotion-render/opentimeline.md",
+          "sha256": "7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6",
+          "bytes": 19794,
+          "mode": "0o644"
+        },
+        {
           "path": "remotion-render/transparent-videos.md",
           "sha256": "394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4",
           "bytes": 2267,
@@ -19869,7 +19779,7 @@
         },
         {
           "path": "remotion-saas/REFERENCE.md",
-          "sha256": "6aacd9f08d7602be06dba51c0a8f6c88901ce9f400ecef8b986487787f6463c5",
+          "sha256": "b3b2d3bf14a20b5c0e110ae69eff4704daf663a560d637381821ae784252df3f",
           "bytes": 1053,
           "mode": "0o644"
         },
@@ -19899,14 +19809,14 @@
         },
         {
           "path": "remotion-saas/rendering.md",
-          "sha256": "b2f30b53e0191ef9e7f2da7360b36c0c5448ab5bdcf55575e1f7e55c5bbd257f",
-          "bytes": 3343,
+          "sha256": "bdc43fc571887f1200b062ac7d132623fd7e559a3246c5790e8a9481f759b70f",
+          "bytes": 4247,
           "mode": "0o644"
         },
         {
           "path": "remotion-studio/REFERENCE.md",
-          "sha256": "d6fa60691f3f4ce094caac9904698470b240f7aedc17a311f9d47b964ad11dbd",
-          "bytes": 1611,
+          "sha256": "08b7a94d56a0a7dc9ef104164d70664ddf446343ee43f6dcd5cc4bb7ca7c34b5",
+          "bytes": 1537,
           "mode": "0o644"
         },
         {
@@ -19923,8 +19833,8 @@
         },
         {
           "path": "remotion-upgrade/REFERENCE.md",
-          "sha256": "4fd2300d8b6e1fdfad35883587c1718e813ddac7f782b669d4d9af0da2545cf2",
-          "bytes": 1930,
+          "sha256": "35b20f9b42566ec898b51963a4fdda1eedd6de734510a3bf047f50e2f9e270ee",
+          "bytes": 1947,
           "mode": "0o644"
         },
         {
@@ -29846,8 +29756,14 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "96f274111504d479e020395f7d45220cc4fb11cc9a96a272381a0bbadefae79a",
-          "bytes": 7109,
+          "sha256": "ea6780a43adbffda0555e98d80202a26ed5332e36d8af3d9dce037614e0d4bb6",
+          "bytes": 8305,
+          "mode": "0o644"
+        },
+        {
+          "path": "references/live-artifact-reverification.md",
+          "sha256": "7b175495a28d3d343c6f59e70117fdc6c534873590722c6588ab3c1d06527956",
+          "bytes": 4167,
           "mode": "0o644"
         }
       ],
@@ -30706,6 +30622,13 @@
       "path": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json",
       "pointer": "/integrated_native_source_replay_20261120"
     },
-    "evidence_auditor_binding_rollback_sha256": "31abdffe75dfcba97714bc625abf475dc4777ee5dd6f159f169dbb8291fd5afd"
-  }
+    "evidence_auditor_binding_rollback_sha256": "31abdffe75dfcba97714bc625abf475dc4777ee5dd6f159f169dbb8291fd5afd",
+    "current_native_readback": {
+      "manager_git_head": "f4d285eb97e7f9c227574b67684d3f995edb5d57",
+      "captured_at_utc": "2026-11-21T04:14:28Z",
+      "remotion_manifest": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-recovery-map-20261118/remotion-current-files-20261121.json",
+      "evidence_auditor_manifest": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-recovery-map-20261118/evidence-auditor-current-files-20261121.json"
+    }
+  },
+  "scope": "Current native Manager readback: 271 package IDs and 479 explicit deployment pairs; owner-intent retained by user decision; machine-local evidence map, not Manager runtime authority."
 }
