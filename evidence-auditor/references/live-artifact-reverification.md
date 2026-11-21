@@ -1,7 +1,9 @@
 # Live artifact re-verification
 
-Depth for the moved-artifact, object-identity and post-patch checks in the
-evidence gate. All commands are read-only unless a step says otherwise.
+Depth for the moved-artifact, object-identity, content-hash and post-patch
+checks in the evidence gate, including how to tell a deployed copy from the
+source that claims to publish it. All commands are read-only unless a step says
+otherwise.
 
 ## A reader returned a snapshot, not the disk
 
@@ -75,6 +77,46 @@ git cat-file blob <rev>:<path> | shasum -a 256
 A bare `shasum` of the worktree answers a different question and will disagree
 whenever local edits exist — that disagreement is the finding, not proof the
 receipt is wrong.
+
+The same bytes also yield three different digests, so a mismatch may mean the
+receipt measured a different flavour rather than that the content differs: the
+git blob id is SHA-1 over `blob <len>\0` plus the content (`git rev-parse
+<rev>:<path>`), a framed SHA-256 is taken over those same `blob …\0` bytes, and
+a content SHA-256 covers the content alone. Reproduce the flavour the receipt
+names before calling it wrong, and name the flavour you computed when you report
+one.
+
+## A deployed copy is not its source
+
+Auditing something a consumer loads means hashing what the consumer loads, not
+the checkout that claims to publish it. The install is usually reached through a
+link, so resolve it and inventory the whole package rather than one file:
+
+```bash
+ls -ld <deployed-path>                        # link target, or no link at all
+find -L <deployed-path> -type f | sort        # every file behind the link
+for f in $(find -L <deployed-path> -type f | sort); do shasum -a 256 "$f"; done
+```
+
+Compare the inventory as well as the bytes. A source tree and an install can
+agree on every shared file and still differ in file count, and the extra file is
+often the one a relative link in the body points at.
+
+Two findings this produces, both reportable as facts:
+
+- The recorded source no longer reproduces the deployed bytes. Either the
+  install was edited in place or the source lags it. State which side you hashed
+  and that the source-ref claim no longer holds; do not assume the source is
+  authoritative because it is a checkout.
+- The body's relative links resolve only inside the install. A reader working
+  from the source hits a dangling path even though the install is
+  self-consistent.
+
+A file's mtime under the install says when it was written, never who wrote it
+or whether a release produced it — do not upgrade a timestamp to provenance. And
+the copy a session loaded at startup can be older than the copy on disk now:
+re-read the body before claiming what the instructions say, and name the digest
+you read.
 
 ## After a patch
 
