@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/tt-a1i/archify/tree/v3.3.0/archify",
+    "ref": "https://github.com/tt-a1i/archify/tree/v3.3.1/archify",
     "subpath": "archify",
-    "branch": "v3.3.0"
+    "branch": "v3.3.1"
   }
 }
