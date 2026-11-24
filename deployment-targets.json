@@ -1,7 +1,7 @@
 {
-  "purpose": "Reconcile the tested recovery map with the verified Archify v3.3.1 package and its existing Manager identity and five selections.",
+  "purpose": "Reconcile the tested recovery map with the signed Remotion 4.0.547 same-ID update.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-24T15:17:21.679959+00:00",
+  "captured_at_utc": "2026-11-24T20:09:26.451719+00:00",
   "library_head_before_snapshot": "f4c0fb8745d69685f11eba298883b923246edbf4",
   "manager_version": "1.44.0",
   "skills": [
@@ -21428,8 +21428,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "b67b51791dbc98c51499fecceeef27a83b7daf8f",
-        "recorded_remote_revision": "b67b51791dbc98c51499fecceeef27a83b7daf8f"
+        "recorded_source_revision": "14d37e831fd3832f180d013c0c734170ba14282c",
+        "recorded_remote_revision": "14d37e831fd3832f180d013c0c734170ba14282c"
       },
       "native_metadata_sha256": "297e7fcdd55613ca16b797d734f315b8aaf1e8bace23eaf00d65c20ee7603815",
       "files": [
@@ -21437,793 +21437,811 @@
           "path": "LICENSE.md",
           "sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
           "bytes": 2849,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "SKILL.md",
-          "sha256": "2e1c58a03019d58ca9aefa5bc2c37f901bcc11e1ae02b6773a81dc22fd9ce990",
-          "bytes": 7009,
-          "mode": "0o644"
+          "sha256": "cc032705834d3dce7293511e52434f3ef2be0238ae1d5dab4d923d395d6f976c",
+          "bytes": 7216,
+          "mode": "0o600"
         },
         {
           "path": "SOURCE.md",
-          "sha256": "cb76e9bab2fa04f762d28c6c25d82b9a876585f1d78244afe000b4dd1c14cca5",
+          "sha256": "6ea7f45ee934ae3ed5b4664136104ae889c3a929f5c3da24100e4f8bd69e5c14",
           "bytes": 451,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "agents/openai.yaml",
           "sha256": "752b402c013ba6f02bd827a7cc56d19e8facb159b52e2e3cecaf2d0229fdefb3",
           "bytes": 311,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/REFERENCE.md",
-          "sha256": "cc78c6bd5c48e8aabb92fe7f153606c5dc9c1be63cfc340325ec0eacad3647e4",
+          "sha256": "e91ccc755e5068a59e1ffd637d921e51bc49e7333c78ba003e0e1d6f496fc74c",
           "bytes": 1153,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/agents/openai.yaml",
           "sha256": "3b39a48bd00251cf124e80090fe1b792b73020bee858c5d48b5629256cc5f045",
           "bytes": 305,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/display-captions.md",
-          "sha256": "6acb392ab757ec620602a8f520a737e312d52093decfcdcf98228cbb321c6df0",
-          "bytes": 5951,
-          "mode": "0o644"
+          "sha256": "97b9df5de1649bac9db15feb407c353028ff889581c8306bdbf0dcb25cd13f13",
+          "bytes": 6531,
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/import-srt-captions.md",
           "sha256": "e328b6845babd08ed2a747f82c59796fd1d7b85140c8eb4d36e41639779473ad",
           "bytes": 2231,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-captions/transcribe-captions.md",
           "sha256": "0830184ed1f634a6912536768a3aabc0092313db22796c4455e8b46dad874803",
           "bytes": 5533,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-create/REFERENCE.md",
-          "sha256": "6b34ea07d61bb6f5a15dcd220645be86281e32158dc860c91478c24d8e0dbb30",
+          "sha256": "fdd18e418b0bca14c67869b6ce06989840d1d1566bde605a5ac4af7458f37d2a",
           "bytes": 3023,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-create/agents/openai.yaml",
           "sha256": "ff3b357b492da1791c672e18ae401a23c31bd1e6f1fa6f98c5efabbb3124bd9c",
           "bytes": 310,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-create/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-create/tailwind.md",
           "sha256": "3ef07d3225d212af6a5076e62797a04d22d394434dcdbe2c050dab0d92806f36",
           "bytes": 386,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-create/video-layout.md",
           "sha256": "7ad94c22e3ad87671292ebb9b22f234c544d6c7fed13f8cb112b84b0f7077d4c",
           "bytes": 498,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-docs/REFERENCE.md",
-          "sha256": "98cfe66606342e79532776b2274cce3805178a67e0a34e3a560014c375c8da65",
+          "sha256": "1949949d20c8de64f73adb5a5451bfe5b32c398f846cfba450002dd8c59dc431",
           "bytes": 1355,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-docs/agents/openai.yaml",
           "sha256": "ab02cb3008e6fc0702d7a601bfdd2f332e1224fda3c37de0265c24311c00d456",
           "bytes": 307,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-docs/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
+        },
+        {
+          "path": "remotion-elements/REFERENCE.md",
+          "sha256": "94600ce0bbbf6fccdaf5d1a40c0cb690aeb435f76c864e419e50bd21a8cea246",
+          "bytes": 5466,
+          "mode": "0o600"
+        },
+        {
+          "path": "remotion-elements/agents/openai.yaml",
+          "sha256": "773b99dcbee346d76ecb7ad4bc4430b67e69879e5e01d65a70ab951332dca20d",
+          "bytes": 289,
+          "mode": "0o600"
+        },
+        {
+          "path": "remotion-elements/assets/remotion-icon.svg",
+          "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+          "bytes": 1303,
+          "mode": "0o600"
         },
         {
           "path": "remotion-interactivity/REFERENCE.md",
-          "sha256": "f5b2ea5c9bec42309ac72bb4e2fbabb676d14d3dc0497c54bc1ae23f08637ef3",
+          "sha256": "60462fc1ea3b722379b2511db4113ff20579c02a952928c2b9fb313c0a4f6710",
           "bytes": 14500,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-interactivity/agents/openai.yaml",
           "sha256": "84cd86b0b10e1f8b5be97bbd46677d5f618304303d922f1016ce0ea6a015d4b9",
           "bytes": 320,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-interactivity/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-interactivity/inline-effects.md",
           "sha256": "e2204691164855f195ffefc88706785089153a1e97dae06781841575892a30a6",
           "bytes": 993,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-interactivity/timeline-structure.md",
           "sha256": "e75a122d41f51f2f049a3c4c69653f3fd4bbd3e5540ffc117e16291ed1d30dfa",
           "bytes": 7016,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-license/REFERENCE.md",
-          "sha256": "88005f5c8f3e6088ecfbfd22341e0bccb78a36ac6f47568f98a8cc087f80d40f",
+          "sha256": "8a8cd18d2c8f2d25cdecdbdef85caf4c450f5f0b2a55e39e92beaa50bb7d6dd0",
           "bytes": 498,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-license/agents/openai.yaml",
           "sha256": "4dee64ca8039a03b64a64ec3430c2520990976391390be2779659489c5aec499",
           "bytes": 300,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-license/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/REFERENCE.md",
-          "sha256": "824be87abaa41015e8e2eec531e0f1abbc1db9deb6dea53ffd7043bb9eb349fb",
+          "sha256": "c2f762df21cf0fab80412138aa1918ddfcb4216dc7ef14c8c47d605a6bf19475",
           "bytes": 1030,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/agents/openai.yaml",
           "sha256": "9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee",
           "bytes": 293,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/TECHNIQUE.md",
           "sha256": "352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18",
           "bytes": 4044,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
           "sha256": "b4945c2c632cc9052d95af0629b0fedff2277ae1dce9dbff3246b0cf72d92899",
           "bytes": 8376,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/cesium-path.json",
           "sha256": "329621928df19d115f93c472a0b7ddbd2463cad502a10722d3c23579a7441d44",
           "bytes": 12329,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/city-path.json",
           "sha256": "3bb420736d196f726b856420b319e21a8d7fc24bca7e626d67e8b00b0544e630",
           "bytes": 223,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/example-Root.tsx",
           "sha256": "51c2df109015adc992b66b62f1ffc9801ad13f3dc47e4290de40cbe1b8e7809e",
           "bytes": 923,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/flight-path.ts",
           "sha256": "140f7cb81f42045616e75f9074922de4a16ee543cabd82d67577bc78950d4f25",
           "bytes": 1268,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/assets/sample-river.geojson",
           "sha256": "2c9f6dd35ac4aed56580078046941235ed7e1a5d432a6549dbf7fea4e8d1e9be",
           "bytes": 6409,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
           "sha256": "8bb1b1a4bb1236c9b1be4db165be7c6f860db3374bff0ace300bc6b48b7a5ab4",
           "bytes": 1622,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
           "sha256": "ef5e639352effffb6ae80764c5bfd885ef8e1697a6d5bc932c622df12fa03459",
           "bytes": 7954,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
           "sha256": "c803fe443f5bab1a50408f1f6aa6aded7913577eaefcb586b320c5a96c391bf2",
           "bytes": 6741,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
           "sha256": "6dbb4d1ae3f5fef9f3f6eb23e2a6d58622750714bb847b088ff58a3533839463",
           "bytes": 5561,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
           "sha256": "d16c8e0445e4da4511d728d764c25f2818fb16f8952c138f01490206be278268",
           "bytes": 12981,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/mapbox/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maplibre/TECHNIQUE.md",
           "sha256": "8a13debcd2abfce415b5c8b7f323420ec77092d81ceb935853171ca9697b902c",
           "bytes": 13843,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maplibre/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "sha256": "909619e19e977206202a3b7c1d189b631ef60f5eb29727cfe7a977d368d5fb7c",
+          "sha256": "adb461c94c0102c9490316f144559071c43bcbad3fcf427aba3015c76d252634",
           "bytes": 3603,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
           "sha256": "25bb02194ef5f9e565f086814fe5c5f9123f5751b18e5171c7acd7f8e818c8d9",
           "bytes": 1535,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maptiler/references/map-data-sources.md",
           "sha256": "6e7c7e7666087287ce40398fb4d319816bf928a05fea6a4ed939347be04e32ca",
           "bytes": 4697,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/maptiler/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-maps/techniques/static-map/TECHNIQUE.md",
           "sha256": "1d2b15f2e09cbb2b2ba0d5a6ec54ecf619b6696acced0b7bec7e010fbe1f1f03",
           "bytes": 1151,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/3d.md",
           "sha256": "42cef6d68fb4a266ab495d35df0c60e03672b0d85c043f9b567f6aa7ff00dd0d",
           "bytes": 2292,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/REFERENCE.md",
-          "sha256": "796f42b68f35d93db2fabb785bca0af1cece4201487adf371ec370f43789ad4f",
+          "sha256": "0e0c16d29661b0fb78a756ff371e6c86955534d6821194546d6ab32b0347cfa9",
           "bytes": 13766,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/agents/openai.yaml",
           "sha256": "79e440561b613adf930f61b9f2ececc3284dfd92d06c4c282b73b461ffd16cb6",
           "bytes": 310,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/arabic-text.md",
           "sha256": "e062dc1e589275d98dd21d32ab08211cd85c2111b36a6fb522203a2ad1347922",
           "bytes": 4540,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/audio-visualization.md",
           "sha256": "0f4043de86639b6390e5ab888eaa66a24a10a8bd540f1443327cb88107eae1e9",
           "bytes": 4892,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/audio.md",
           "sha256": "99013f3935bd96e8e9372583e1a2a39ff1f45160388eb412ea3c565d653a78d5",
           "bytes": 4638,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/calculate-metadata.md",
           "sha256": "711743642a475970dcadddb71805939dd6ee8f348825818cc8897b6a01e1eef0",
           "bytes": 3498,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/color-correction.md",
           "sha256": "d3cf205d54a75b8f484746b5049dd13461c1a6bad5afb15aaa0464402ba24b9d",
           "bytes": 7476,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/compositions.md",
           "sha256": "2b09427165c8708510153c83add50c0f03992bf968962bfd5e3c373860d3853c",
           "bytes": 5134,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/connected-compositions.md",
           "sha256": "b3319698a63a9ecadb266d29820cdca51a35c090214bd9c25c72e9ce4d6d3a8e",
           "bytes": 3511,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/cropping.md",
           "sha256": "e775c020c44261ceb11e8aec83233b8d0dcc00517e512d30eb88fe955d6b64cd",
           "bytes": 1324,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/effects.md",
           "sha256": "02ba183684b9acecc6e48cae47c2e69c28ba132b3e2a1d0bc8716970f3f7fea7",
           "bytes": 10900,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/embedding-videos.md",
           "sha256": "3b0484bc92cd1d54fd6c9a54bc75c4f837054c90bb35e5e8959701d320c6a551",
           "bytes": 3725,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/ffmpeg.md",
           "sha256": "1d83085dfb63724f374acc5f01967f6c18f3aa7df62146438262a4061a839770",
           "bytes": 1112,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/gifs.md",
           "sha256": "91e17126f7f0d57efdbdbaf34e0c234f874bd6aa66ec7854b80f17b0e32c3b22",
           "bytes": 3783,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/google-fonts.md",
           "sha256": "fff29cf692ccab0cda263cd85255cf634dbb4d1d2d99e8372b01d9fedbd6cbfd",
           "bytes": 1714,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/html-in-canvas.md",
           "sha256": "28a0a7a794d67b105f7c2311eb02eca99d8c607f2e74b954319adc770a35ea1e",
           "bytes": 2664,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/images.md",
           "sha256": "0e6c2af8ad73483ebbc761237f230c8c0db1bd9db6b60d01d48a24b8a4059284",
           "bytes": 1568,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/light-leaks.md",
           "sha256": "531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b",
           "bytes": 3148,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/local-fonts.md",
           "sha256": "d6725b548cc81c2d977a9ef27defa0992670ae533fe45baa6cbea7ef64efb7f9",
           "bytes": 2570,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/lottie.md",
           "sha256": "666268c8151d91042162f9efe3f02fe8c62b4c45053614eb1a9325c169428826",
           "bytes": 1806,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/measuring-dom-nodes.md",
           "sha256": "a677b976eaf1cbc3cdd29cf29a3fd546c557b9a31e6b1fd70e473fde7e828733",
           "bytes": 995,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/measuring-text.md",
           "sha256": "4bed81d1ea818db3975f878152dc24ecbc17e163117dcab10761dc8690c33f0c",
           "bytes": 2801,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/motion-blur.md",
           "sha256": "40791d4e59e6bb2f4f46da1e8fd7b29def211333688f852351f9a881ac7d20c9",
           "bytes": 4128,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/multi-scene-video.md",
           "sha256": "9d4abe6b0c22e86f378871b34539ed15f4f16d3d8814fafefbc672bd8d3ce3cf",
           "bytes": 1035,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/parameters.md",
           "sha256": "efe6f4565519d2d33112d500c69a1794794c3eba981d8b559a700a4fe3f9f7ec",
           "bytes": 2544,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/REFERENCE.md",
-          "sha256": "824be87abaa41015e8e2eec531e0f1abbc1db9deb6dea53ffd7043bb9eb349fb",
+          "sha256": "c2f762df21cf0fab80412138aa1918ddfcb4216dc7ef14c8c47d605a6bf19475",
           "bytes": 1030,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/agents/openai.yaml",
           "sha256": "9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee",
           "bytes": 293,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
           "sha256": "352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18",
           "bytes": 4044,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
           "sha256": "b4945c2c632cc9052d95af0629b0fedff2277ae1dce9dbff3246b0cf72d92899",
           "bytes": 8376,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json",
           "sha256": "329621928df19d115f93c472a0b7ddbd2463cad502a10722d3c23579a7441d44",
           "bytes": 12329,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json",
           "sha256": "3bb420736d196f726b856420b319e21a8d7fc24bca7e626d67e8b00b0544e630",
           "bytes": 223,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx",
           "sha256": "51c2df109015adc992b66b62f1ffc9801ad13f3dc47e4290de40cbe1b8e7809e",
           "bytes": 923,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts",
           "sha256": "140f7cb81f42045616e75f9074922de4a16ee543cabd82d67577bc78950d4f25",
           "bytes": 1268,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/assets/sample-river.geojson",
           "sha256": "2c9f6dd35ac4aed56580078046941235ed7e1a5d432a6549dbf7fea4e8d1e9be",
           "bytes": 6409,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md",
           "sha256": "8bb1b1a4bb1236c9b1be4db165be7c6f860db3374bff0ace300bc6b48b7a5ab4",
           "bytes": 1622,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
           "sha256": "ef5e639352effffb6ae80764c5bfd885ef8e1697a6d5bc932c622df12fa03459",
           "bytes": 7954,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
           "sha256": "c803fe443f5bab1a50408f1f6aa6aded7913577eaefcb586b320c5a96c391bf2",
           "bytes": 6741,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
           "sha256": "6dbb4d1ae3f5fef9f3f6eb23e2a6d58622750714bb847b088ff58a3533839463",
           "bytes": 5561,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
           "sha256": "d16c8e0445e4da4511d728d764c25f2818fb16f8952c138f01490206be278268",
           "bytes": 12981,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md",
           "sha256": "8a13debcd2abfce415b5c8b7f323420ec77092d81ceb935853171ca9697b902c",
           "bytes": 13843,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "sha256": "909619e19e977206202a3b7c1d189b631ef60f5eb29727cfe7a977d368d5fb7c",
+          "sha256": "adb461c94c0102c9490316f144559071c43bcbad3fcf427aba3015c76d252634",
           "bytes": 3603,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
           "sha256": "25bb02194ef5f9e565f086814fe5c5f9123f5751b18e5171c7acd7f8e818c8d9",
           "bytes": 1535,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md",
           "sha256": "6e7c7e7666087287ce40398fb4d319816bf928a05fea6a4ed939347be04e32ca",
           "bytes": 4697,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md",
           "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
           "bytes": 3639,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md",
           "sha256": "6fcb61a66084f4037a2fa0deb988500dd18e4ae7fa3c6923fb1142c1e521e9be",
           "bytes": 1138,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/sequencing.md",
           "sha256": "59f2349b125314188506cca8ea8d1386db0fa5031594569577bf1b4a555696c8",
           "bytes": 1293,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/sfx.md",
           "sha256": "1f72e2d8858505ae2d31fa89231432714f8bc34c36164d3c0cc43a290b3f826a",
           "bytes": 1823,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/silence-detection.md",
           "sha256": "7e777b141e339ade03bbdc1d002390e849781ebd3059183f60e1b24a91210f14",
           "bytes": 2593,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/text-highlights.md",
           "sha256": "70773952286e1aec2ba02f2f54d2d776dad7799d87744df03b0c75637ebfb21f",
           "bytes": 1851,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/timing-props.md",
           "sha256": "9401cb2bb5754af3c4868cb4e5c02a98f19bfcf7d8e74802377be8c9686894ba",
           "bytes": 3368,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/timing.md",
           "sha256": "48047e758b96aea519916479ede62b832bf51f982924978e091c37f569ab4bac",
           "bytes": 3315,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/transitions.md",
           "sha256": "2234c4f2f38288f0232b852527820c0484e586509cfb7857e86735456e482c2b",
           "bytes": 9139,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/video-editing.md",
           "sha256": "0a53c43004570fb9727f6092b9ee39cc77c9c76690975bff94d078cddea29a58",
           "bytes": 5739,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-markup/video-matting.md",
           "sha256": "b90d95debe27ab99b1d678d0236c2cabf5a4e19865cdab2dd0b6f27349e00415",
           "bytes": 3385,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/REFERENCE.md",
-          "sha256": "9ee2d91ba9e19b9472b3bbb197a3ba4f783b2ffc7b2c35f3eaf372d5790b866c",
+          "sha256": "dc195ee6e8cbcb6aff814248709d4331038db1a713cd2ee611a6e5689343cc9e",
           "bytes": 705,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/agents/openai.yaml",
           "sha256": "74e07a383bbf02808320ede199873d00a5fc976cb99d407056456b9abdfb0cb7",
           "bytes": 317,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/get-audio-duration.md",
           "sha256": "53b2e2ff232cae14ff9c0f7bb3ddf95c6137f7f1804cdaf50f7fe742befe0fd0",
           "bytes": 1507,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/get-video-dimensions.md",
           "sha256": "9d4cd07f11ce8fabda258b4d826e7c9b3d6827e87ee036a2c4c8a7a5aca7db76",
           "bytes": 1797,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-multimedia/get-video-duration.md",
           "sha256": "6df955602cf7fb591ecb3f529fa9740d26ec1a4893a816aa08ea9b780379a8a0",
           "bytes": 1469,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-render/REFERENCE.md",
-          "sha256": "6c444be7cfbf1dc455701c968b44e3083a073a5a72d6488c4d7ebbc612487090",
+          "sha256": "8bc3359748edfeb27c7a04700f4d85ce046e666af20cc73b60e5e69e1e43127a",
           "bytes": 3014,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-render/agents/openai.yaml",
           "sha256": "386699c32fdc63840ce7ff7412953831095dc4cdf60368648378c32895281290",
           "bytes": 286,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-render/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-render/opentimeline.md",
           "sha256": "7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6",
           "bytes": 19794,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-render/transparent-videos.md",
           "sha256": "394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4",
           "bytes": 2267,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/REFERENCE.md",
-          "sha256": "b3b2d3bf14a20b5c0e110ae69eff4704daf663a560d637381821ae784252df3f",
+          "sha256": "c8ab1de21645e4068a29ac679ae2f409dc0ff6511957765510c191e3c699b49a",
           "bytes": 1053,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/agents/openai.yaml",
           "sha256": "66be5403b3d10194c99e886372bbc1f4bdb2994fe560278bc7a39b4fbe7753a2",
           "bytes": 283,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/framework.md",
           "sha256": "5e35ca3306ac15ad1df189789642cefbc62c59f4929372ffc10a67165d7b04b5",
           "bytes": 908,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/player.md",
           "sha256": "cc2f2944f1158d6ff1ddfc421a6a790f99ae86f54bbe0f0b18ef8bc7485e1b05",
           "bytes": 942,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-saas/rendering.md",
           "sha256": "bdc43fc571887f1200b062ac7d132623fd7e559a3246c5790e8a9481f759b70f",
           "bytes": 4247,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-studio/REFERENCE.md",
-          "sha256": "08b7a94d56a0a7dc9ef104164d70664ddf446343ee43f6dcd5cc4bb7ca7c34b5",
+          "sha256": "b6ffe3b9b7266f2fb1136db4ef37a11b512964e1333a4199d336ecba874b45ef",
           "bytes": 1537,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-studio/agents/openai.yaml",
           "sha256": "43afba3c8088614ece62949e33a7c8350092e76436bad87ad41e1a1ccaebea5d",
           "bytes": 237,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-studio/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-upgrade/REFERENCE.md",
-          "sha256": "35b20f9b42566ec898b51963a4fdda1eedd6de734510a3bf047f50e2f9e270ee",
-          "bytes": 1947,
-          "mode": "0o644"
+          "sha256": "0b72207a71a90000fc88ed4f38397e9e013305a8c441eeea5a391412581a1ca4",
+          "bytes": 1965,
+          "mode": "0o600"
         },
         {
           "path": "remotion-upgrade/agents/openai.yaml",
           "sha256": "3f3bc995d3531cfb5a714fd8f951954e118909b749217cc8418a235326d003cb",
           "bytes": 282,
-          "mode": "0o644"
+          "mode": "0o600"
         },
         {
           "path": "remotion-upgrade/assets/remotion-icon.svg",
           "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
           "bytes": 1303,
-          "mode": "0o644"
+          "mode": "0o600"
         }
       ],
       "deployments": [
@@ -32991,7 +33009,7 @@
       "content": "Ug4NCgAAAABw6c9qiRkAAOMAAAAAAAAAAAAAAAADAAAAAAAAAfPMAAAAgAAAAFEAcwBdAFEBSARHAnMCHQBdAFAHSAxzA10AUAdIEHMEXQBQB0gUcwVdAFECSBhHB3MHHQBRA3MIURVRBBUAUQUVAGsQawFzCVEVUQYVAFEHFQBrEGsBcwpRCBUAUQkVAGsQcwtRChUAUQsVAGsQcwxRDBUAUQ0VAGsQcw1RFlEOFQBRDxUAaxBrAXMOURAVAFERFQBrEHMPURIVAFETFQBrEHMQXBFRFDZYAABjCgAAGgBcEB8AMgAAAAAAAAAdAFAHIQBQByEAKRdhPAEAAApGZXRjaCBhbGwgUFIgY29udmVyc2F0aW9uIGNvbW1lbnRzICsgcmV2aWV3cyArIHJldmlldyB0aHJlYWRzIChpbmxpbmUgdGhyZWFkcykKZm9yIHRoZSBQUiBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnQgZ2l0IGJyYW5jaCwgYnkgc2hlbGxpbmcgb3V0IHRvOgoKICBnaCBhcGkgZ3JhcGhxbAoKUmVxdWlyZXM6CiAgLSBgZ2ggYXV0aCBsb2dpbmAgYWxyZWFkeSBzZXQgdXAKICAtIGN1cnJlbnQgYnJhbmNoIGhhcyBhbiBhc3NvY2lhdGVkIChvcGVuKSBQUgoKVXNhZ2U6CiAgcHl0aG9uIGZldGNoX2NvbW1lbnRzLnB5ID4gcHJfY29tbWVudHMuanNvbgopAdoLYW5ub3RhdGlvbnMpAdoDQW55YeQFAABxdWVyeSgKICAkb3duZXI6IFN0cmluZyEsCiAgJHJlcG86IFN0cmluZyEsCiAgJG51bWJlcjogSW50ISwKICAkY29tbWVudHNDdXJzb3I6IFN0cmluZywKICAkcmV2aWV3c0N1cnNvcjogU3RyaW5nLAogICR0aHJlYWRzQ3Vyc29yOiBTdHJpbmcKKSB7CiAgcmVwb3NpdG9yeShvd25lcjogJG93bmVyLCBuYW1lOiAkcmVwbykgewogICAgcHVsbFJlcXVlc3QobnVtYmVyOiAkbnVtYmVyKSB7CiAgICAgIG51bWJlcgogICAgICB1cmwKICAgICAgdGl0bGUKICAgICAgc3RhdGUKCiAgICAgICMgVG9wLWxldmVsICJDb252ZXJzYXRpb24iIGNvbW1lbnRzIChpc3N1ZSBjb21tZW50cyBvbiB0aGUgUFIpCiAgICAgIGNvbW1lbnRzKGZpcnN0OiAxMDAsIGFmdGVyOiAkY29tbWVudHNDdXJzb3IpIHsKICAgICAgICBwYWdlSW5mbyB7IGhhc05leHRQYWdlIGVuZEN1cnNvciB9CiAgICAgICAgbm9kZXMgewogICAgICAgICAgaWQKICAgICAgICAgIGJvZHkKICAgICAgICAgIGNyZWF0ZWRBdAogICAgICAgICAgdXBkYXRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIFJldmlldyBzdWJtaXNzaW9ucyAoQXBwcm92ZSAvIFJlcXVlc3QgY2hhbmdlcyAvIENvbW1lbnQpLCB3aXRoIGJvZHkgaWYgcHJlc2VudAogICAgICByZXZpZXdzKGZpcnN0OiAxMDAsIGFmdGVyOiAkcmV2aWV3c0N1cnNvcikgewogICAgICAgIHBhZ2VJbmZvIHsgaGFzTmV4dFBhZ2UgZW5kQ3Vyc29yIH0KICAgICAgICBub2RlcyB7CiAgICAgICAgICBpZAogICAgICAgICAgc3RhdGUKICAgICAgICAgIGJvZHkKICAgICAgICAgIHN1Ym1pdHRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIElubGluZSByZXZpZXcgdGhyZWFkcyAoZ3JvdXBlZCksIGluY2x1ZGVzIHJlc29sdmVkIHN0YXRlCiAgICAgIHJldmlld1RocmVhZHMoZmlyc3Q6IDEwMCwgYWZ0ZXI6ICR0aHJlYWRzQ3Vyc29yKSB7CiAgICAgICAgcGFnZUluZm8geyBoYXNOZXh0UGFnZSBlbmRDdXJzb3IgfQogICAgICAgIG5vZGVzIHsKICAgICAgICAgIGlkCiAgICAgICAgICBpc1Jlc29sdmVkCiAgICAgICAgICBpc091dGRhdGVkCiAgICAgICAgICBwYXRoCiAgICAgICAgICBsaW5lCiAgICAgICAgICBkaWZmU2lkZQogICAgICAgICAgc3RhcnRMaW5lCiAgICAgICAgICBzdGFydERpZmZTaWRlCiAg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"
     }
   },
-  "predecessor_backup": "e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880",
+  "predecessor_backup": "585d02ba727697cd295938b14d2f5af59b07f523",
   "recovery_evidence": {
     "source_map_sha256": "6ebffd0f4eb62551533adc400b64cd9cb943b2e0cebf70bd2b635a082035a57c",
     "earlier_full_replay": {
@@ -33055,7 +33073,15 @@
       "native_source_reapply_sha256": "3d17da41bc16bf4ee9e9793220fdfb0f47a618f9f54f8046229f7f27e191f0d8",
       "native_rollback_sha256": "59a181bf08875d02260b9cbfdc4602edd7825948e9334cdff90f11b4fab17746",
       "native_task_sha256": "1340df66644a9eadd703f47f74d1cf7625f2f05764d189d213cb5f255bcebc9f"
+    },
+    "remotion_4_0_547": {
+      "signed_distribution": "14d37e831fd3832f180d013c0c734170ba14282c",
+      "production_update_sha256": "5b4031dcf39c84a2b7f7747403811e95a9fcf9dfa51370b934b601e4aa162996",
+      "native_replay_sha256": "5b4031dcf39c84a2b7f7747403811e95a9fcf9dfa51370b934b601e4aa162996",
+      "package_files": 135,
+      "file_mode": "0o600",
+      "receipt": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json#/remotion_elements_candidate_20261125"
     }
   },
-  "scope": "Production recovery candidate after the isolated Archify v3.3.1 rollback and reapply. It retains 271 package IDs, 479 literal target rows, six categorized Hermes paths and 3,347 package files."
+  "scope": "The original Manager update changed one package. Production matches 271 IDs, 479 explicit deployment paths, 3350 package file bodies and POSIX modes and all native metadata records. The six categorized Hermes paths and both disabled clients retain the accepted predecessor configuration."
 }
