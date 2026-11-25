@@ -12900,8 +12900,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "8c2612cd00b91dfc676f9ee3a2ddf8d3c300ae7a",
-        "recorded_remote_revision": "8c2612cd00b91dfc676f9ee3a2ddf8d3c300ae7a"
+        "recorded_source_revision": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c",
+        "recorded_remote_revision": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c"
       },
       "native_metadata_sha256": "a22670c4d63d09431dd22cd10f9b153dbc16e68fa22e05fed595e98d48f98451",
       "files": [
