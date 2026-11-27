@@ -38,8 +38,8 @@ ocr delegate preview --format json [--from <ref> [--to <ref>]] [--commit <hash>]
 
 With `--from` and no `--to`, both delegate subcommands default to `HEAD`. Range review compares the merge-base to the target commit and excludes staged, unstaged, and untracked changes. Omit range/commit flags for workspace mode; range and commit flags are mutually exclusive.
 
-OCR 1.14.3 resolves repository rules and exclusions from the checkout it
-opens. Resolve the commit or both range endpoints in the caller's
+OCR 1.14.3 and 1.14.4 resolve repository rules and exclusions from the
+checkout they open. Resolve the commit or both range endpoints in the caller's
 repository before making a temporary checkout. For a range without
 `--to`, resolve the caller's `HEAD` as the target. Create a detached Git
 worktree at the target commit. Pass its absolute path as `--repo` to

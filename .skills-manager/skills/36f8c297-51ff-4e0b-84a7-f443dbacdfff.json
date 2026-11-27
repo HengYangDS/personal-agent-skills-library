@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/open-code-review-delegate",
-    "branch": "skills-source-open-code-review-delegate-1.14.3-target-checkout"
+    "branch": "skills-source-open-code-review-delegate-1.14.4-target-checkout"
   }
 }
