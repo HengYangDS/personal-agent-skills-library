@@ -1,8 +1,8 @@
 {
-  "purpose": "Record box brought to hermes-agent v0.23.4.",
+  "purpose": "Record eight more Hermes packages brought to hermes-agent v0.23.4.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-27T16:23:57+00:00",
-  "library_head_before_snapshot": "945b921be8439c80d096c537dc228eafcfa1973a",
+  "captured_at_utc": "2026-11-27T16:38:54+00:00",
+  "library_head_before_snapshot": "162378264ceae81ead8339e298ba5f425c248984",
   "manager_version": "1.44.0",
   "skills": [
     {
@@ -5183,8 +5183,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "76c7c2661c2ea6d17ee41ab51e5bea6b593eb2fcd2b9b176c682ae185bd130f4",
       "files": [
@@ -5196,8 +5196,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "9cf9b448e9272335d90dc8552126b4d82022ae0cdc783a6d206a657c7254ae54",
-          "bytes": 35175,
+          "sha256": "5a5cc2dca7d600700c7c182c5b54a2e427c5d1ec37f70ca84a28d28c83cb44ac",
+          "bytes": 35959,
           "mode": "0o644"
         }
       ],
@@ -7259,8 +7259,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "a40c25ab64874821785dafc1b28e7908600a699ad6afbb910584e42f6178c69c",
       "files": [
@@ -7272,8 +7272,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "8dfdcf2fe3797beec4297ce629e62395d7a69ec2691fc00ef25bc6273139cbc4",
-          "bytes": 6250,
+          "sha256": "0990cae15d6ce8b88b8340ca061842cf3868b70d04c5b054feb445d9b4f53bb7",
+          "bytes": 6258,
           "mode": "0o644"
         }
       ],
@@ -7479,8 +7479,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "0030939237bcd2067607eb38b3e0ce1d25b443e56d17d93fc99a1cc40e4eaeda",
       "files": [
@@ -7510,32 +7510,32 @@
         },
         {
           "path": "references/configuration.md",
-          "sha256": "60e98213eda62521ec21fdc10dc916fb30858025de34e52437482ef68a2fcfe1",
-          "bytes": 5087,
+          "sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2",
+          "bytes": 5114,
           "mode": "0o644"
         },
         {
           "path": "references/contributor-guide.md",
-          "sha256": "c92ea1a35fff35a665bfd19618198960d3afac10dab793f9372e16fb45895059",
-          "bytes": 5931,
+          "sha256": "57d8bc73e9026c6c8ed5c078f400d5c372345ec7c94cfee620014363be4ff613",
+          "bytes": 6057,
           "mode": "0o644"
         },
         {
           "path": "references/delegate-task-concurrency-diagnosis.md",
-          "sha256": "41019dd37c0c048b002d3639fe01455513b5c9aba142a21ff9c3bd4c7718a77b",
-          "bytes": 4660,
+          "sha256": "62033f7cc2b0f8c588fb5dc7117190c0682842d7659bb3475e94102a42728957",
+          "bytes": 4858,
           "mode": "0o644"
         },
         {
           "path": "references/desktop-plugins.md",
-          "sha256": "5f043c22ee1fc72cac041c3ef060b5bb6b6cc6dc36de0040319ad2107d493fe7",
-          "bytes": 15157,
+          "sha256": "23d08d2f3f7ba865890557ff5e70ff6238dbe13167f3193c909ae3779563f8bb",
+          "bytes": 15158,
           "mode": "0o644"
         },
         {
           "path": "references/native-mcp.md",
-          "sha256": "ded08718d2eb141262a31b323f8e66eeb40f35e074e1f0e70abb76860891ec92",
-          "bytes": 12581,
+          "sha256": "1143ce44e511c13376200a961697c7eb197f0adc9b83bccaa7f24b2d8150f09d",
+          "bytes": 12844,
           "mode": "0o644"
         },
         {
@@ -7576,8 +7576,8 @@
         },
         {
           "path": "references/slash-commands.md",
-          "sha256": "690dc6c2543dfa028bbf2918c229f27f4962e9d897fce25ebb1de67d56f3b822",
-          "bytes": 5379,
+          "sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0",
+          "bytes": 5394,
           "mode": "0o644"
         },
         {
@@ -7588,8 +7588,8 @@
         },
         {
           "path": "references/troubleshooting.md",
-          "sha256": "41be52557d43230ff64d78a57c41c592fbd178cab6072ee3a436940d4a078306",
-          "bytes": 3807,
+          "sha256": "14218d9990091694cf421f75ae6331de5ed9664bd5c2ae2d258a561c9d444a32",
+          "bytes": 4000,
           "mode": "0o644"
         },
         {
@@ -7600,8 +7600,8 @@
         },
         {
           "path": "references/webhooks.md",
-          "sha256": "f668c57d1900e249cb4b54e5d624e9aacb399ecf1452f9b258a1bf857ffa8a42",
-          "bytes": 8466,
+          "sha256": "0fbf8b1dd05fd9d7fce7c3ddfad9153ad35269809cc3070ff24b01966d16a428",
+          "bytes": 9418,
           "mode": "0o644"
         },
         {
@@ -8418,8 +8418,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "b2968f02ff459880c8af16d33939587ce60f2e607ab4a3199376bee31104e23b",
       "files": [
@@ -8461,8 +8461,8 @@
         },
         {
           "path": "references/export-pipeline.md",
-          "sha256": "b88e7236c5a674c2541d664c1c1f7cdf2eea0ef7da43c047ac2d45e3fd239667",
-          "bytes": 15611,
+          "sha256": "be16035b2564eaf4bd4a7764753d8682473c18a9b7169300190c3f22ad982b76",
+          "bytes": 16295,
           "mode": "0o644"
         },
         {
@@ -8503,8 +8503,8 @@
         },
         {
           "path": "scripts/export-frames.js",
-          "sha256": "b1de46c977c9edfcc71fc045422f78722f12744c4f8b3d80e0fa6b2681a1dd05",
-          "bytes": 5398,
+          "sha256": "90ecf6cda1cc775444ba0bd7ae342e969379060e6a5a4f717057b4bd6da4c743",
+          "bytes": 9371,
           "mode": "0o755"
         },
         {
@@ -11752,8 +11752,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "d6ba3afdc1ff08825b4d8348cf7f54368b0d5587c385d7fdb5182cb2314a71e5",
       "files": [
@@ -11771,8 +11771,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "f68b2f329580f40bad1af024af884530e77f098eeddbfeefc2b00b1016e2ab9d",
-          "bytes": 20239,
+          "sha256": "ab9c1beb335cd950403f9d5df9419f08898658ec527e1e896dbfd84da34131a8",
+          "bytes": 20480,
           "mode": "0o644"
         },
         {
@@ -13407,8 +13407,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "bed85329c0473ff043dab49b16c72fea6da449df0555017fc69e111db0db82c0",
       "files": [
@@ -13420,8 +13420,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "422eed9a0997182c5b197a8879ab194647799d69e573000e53b65b8708cf3a77",
-          "bytes": 11065,
+          "sha256": "a6f45d5ebb7e2669743943759ab17513acc844a187f7ea17e8efa79ee26109d8",
+          "bytes": 11066,
           "mode": "0o644"
         }
       ],
@@ -25913,8 +25913,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "fcf6bc943a2cd73ca91b27d23ecbe91a53ad3ac03bcc330371a7dc15ebaed7e0",
       "files": [
@@ -25926,8 +25926,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "cb1b8b0795a56fa0fd79f80f3363f1ad79d404a6757d6cf547971cf89f21155e",
-          "bytes": 14984,
+          "sha256": "387414fdc6db25168a87c93a74856aa4c66fbf052d9e1419ea4ba452d1a7a652",
+          "bytes": 15008,
           "mode": "0o644"
         }
       ],
@@ -31743,8 +31743,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe",
+        "recorded_remote_revision": "f858493ad205ce134643bc8dd525fe894f7e0abe"
       },
       "native_metadata_sha256": "a763e8dd81ac448fc21b9ece9a49eedc26dc2d5f0ff3ceb94a48dd07850c94ec",
       "files": [
@@ -31779,21 +31779,27 @@
           "mode": "0o644"
         },
         {
+          "path": "scripts/_secure_storage.py",
+          "sha256": "c8489e540902c0b466785d81e870cf6e102eb5e873050e27d21190b39e84e9be",
+          "bytes": 1155,
+          "mode": "0o644"
+        },
+        {
           "path": "scripts/google_api.py",
-          "sha256": "7e21f8b277fce049ab833b90b2e3421a40db09e57c3fca39d102905330a30fc8",
-          "bytes": 47034,
+          "sha256": "17e32dcdb384a8ecf58d5abfe22ed35265bd899a612aede6bc09c8d084269e6e",
+          "bytes": 47016,
           "mode": "0o644"
         },
         {
           "path": "scripts/gws_bridge.py",
-          "sha256": "dcc1541980b60c1b32b65da91e14900d7757cc53b1e3dc1cf8bbf6df721f5d94",
-          "bytes": 4336,
+          "sha256": "68a29c117236d7ddb623d51857c1cf59337bf8ad3ad1e4239636267150554658",
+          "bytes": 4338,
           "mode": "0o755"
         },
         {
           "path": "scripts/setup.py",
-          "sha256": "a5ba2941cca7e90d452ec08fb5ab8f5ed4bc5b50111f94acb7f56c6452c33f67",
-          "bytes": 17414,
+          "sha256": "5b066d38e0120cb919a30c1ed7e8ee2f6c2917a84bc3ffe7d31dec7fcc7c1dd7",
+          "bytes": 17253,
           "mode": "0o644"
         }
       ],
@@ -33140,7 +33146,7 @@
       "content": "Ug4NCgAAAABw6c9qiRkAAOMAAAAAAAAAAAAAAAADAAAAAAAAAfPMAAAAgAAAAFEAcwBdAFEBSARHAnMCHQBdAFAHSAxzA10AUAdIEHMEXQBQB0gUcwVdAFECSBhHB3MHHQBRA3MIURVRBBUAUQUVAGsQawFzCVEVUQYVAFEHFQBrEGsBcwpRCBUAUQkVAGsQcwtRChUAUQsVAGsQcwxRDBUAUQ0VAGsQcw1RFlEOFQBRDxUAaxBrAXMOURAVAFERFQBrEHMPURIVAFETFQBrEHMQXBFRFDZYAABjCgAAGgBcEB8AMgAAAAAAAAAdAFAHIQBQByEAKRdhPAEAAApGZXRjaCBhbGwgUFIgY29udmVyc2F0aW9uIGNvbW1lbnRzICsgcmV2aWV3cyArIHJldmlldyB0aHJlYWRzIChpbmxpbmUgdGhyZWFkcykKZm9yIHRoZSBQUiBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnQgZ2l0IGJyYW5jaCwgYnkgc2hlbGxpbmcgb3V0IHRvOgoKICBnaCBhcGkgZ3JhcGhxbAoKUmVxdWlyZXM6CiAgLSBgZ2ggYXV0aCBsb2dpbmAgYWxyZWFkeSBzZXQgdXAKICAtIGN1cnJlbnQgYnJhbmNoIGhhcyBhbiBhc3NvY2lhdGVkIChvcGVuKSBQUgoKVXNhZ2U6CiAgcHl0aG9uIGZldGNoX2NvbW1lbnRzLnB5ID4gcHJfY29tbWVudHMuanNvbgopAdoLYW5ub3RhdGlvbnMpAdoDQW55YeQFAABxdWVyeSgKICAkb3duZXI6IFN0cmluZyEsCiAgJHJlcG86IFN0cmluZyEsCiAgJG51bWJlcjogSW50ISwKICAkY29tbWVudHNDdXJzb3I6IFN0cmluZywKICAkcmV2aWV3c0N1cnNvcjogU3RyaW5nLAogICR0aHJlYWRzQ3Vyc29yOiBTdHJpbmcKKSB7CiAgcmVwb3NpdG9yeShvd25lcjogJG93bmVyLCBuYW1lOiAkcmVwbykgewogICAgcHVsbFJlcXVlc3QobnVtYmVyOiAkbnVtYmVyKSB7CiAgICAgIG51bWJlcgogICAgICB1cmwKICAgICAgdGl0bGUKICAgICAgc3RhdGUKCiAgICAgICMgVG9wLWxldmVsICJDb252ZXJzYXRpb24iIGNvbW1lbnRzIChpc3N1ZSBjb21tZW50cyBvbiB0aGUgUFIpCiAgICAgIGNvbW1lbnRzKGZpcnN0OiAxMDAsIGFmdGVyOiAkY29tbWVudHNDdXJzb3IpIHsKICAgICAgICBwYWdlSW5mbyB7IGhhc05leHRQYWdlIGVuZEN1cnNvciB9CiAgICAgICAgbm9kZXMgewogICAgICAgICAgaWQKICAgICAgICAgIGJvZHkKICAgICAgICAgIGNyZWF0ZWRBdAogICAgICAgICAgdXBkYXRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIFJldmlldyBzdWJtaXNzaW9ucyAoQXBwcm92ZSAvIFJlcXVlc3QgY2hhbmdlcyAvIENvbW1lbnQpLCB3aXRoIGJvZHkgaWYgcHJlc2VudAogICAgICByZXZpZXdzKGZpcnN0OiAxMDAsIGFmdGVyOiAkcmV2aWV3c0N1cnNvcikgewogICAgICAgIHBhZ2VJbmZvIHsgaGFzTmV4dFBhZ2UgZW5kQ3Vyc29yIH0KICAgICAgICBub2RlcyB7CiAgICAgICAgICBpZAogICAgICAgICAgc3RhdGUKICAgICAgICAgIGJvZHkKICAgICAgICAgIHN1Ym1pdHRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIElubGluZSByZXZpZXcgdGhyZWFkcyAoZ3JvdXBlZCksIGluY2x1ZGVzIHJlc29sdmVkIHN0YXRlCiAgICAgIHJldmlld1RocmVhZHMoZmlyc3Q6IDEwMCwgYWZ0ZXI6ICR0aHJlYWRzQ3Vyc29yKSB7CiAgICAgICAgcGFnZUluZm8geyBoYXNOZXh0UGFnZSBlbmRDdXJzb3IgfQogICAgICAgIG5vZGVzIHsKICAgICAgICAgIGlkCiAgICAgICAgICBpc1Jlc29sdmVkCiAgICAgICAgICBpc091dGRhdGVkCiAgICAgICAgICBwYXRoCiAgICAgICAgICBsaW5lCiAgICAgICAgICBkaWZmU2lkZQogICAgICAgICAgc3RhcnRMaW5lCiAgICAgICAgICBzdGFydERpZmZTaWRlCiAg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"
     }
   },
-  "predecessor_backup": "945b921be8439c80d096c537dc228eafcfa1973a",
+  "predecessor_backup": "162378264ceae81ead8339e298ba5f425c248984",
   "recovery_evidence": {
     "source_map_sha256": "bd0e671d5e2a38866aaeefa57e43f79eb109de6eaa43e1161c61c79525d0c87e",
     "earlier_full_replay": {
@@ -33388,7 +33394,22 @@
       ],
       "rehearsal": "personal-agent-skills build/runtime/work/takeover-20261127/rehearsal-box.json (all ok)",
       "deployments": 0
+    },
+    "hermes_eight_more_v0234_20261128": {
+      "personal_agent_skills_commit": "f858493",
+      "ids": [
+        "21f1ba62-1eef-43c0-878e-9730b9550801",
+        "2c55649e-e8f5-469d-a0c9-0aff32dda846",
+        "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+        "374f8cfc-2e5c-4083-8397-3b6316a34a48",
+        "4a5a01f9-458c-45a3-9388-a9b5f7c06e3c",
+        "5dd0c2ea-bbbc-461d-b60f-5371141a4422",
+        "c63cab5a-f7ed-4d67-8f13-0debad48e524",
+        "eaebde9e-c987-47c5-ba99-059e415534d4"
+      ],
+      "rehearsal": "personal-agent-skills build/runtime/work/takeover-20261127/rehearsal-h8.json and rehearsal-gws-removal-reversed.json (all ok)",
+      "deployments": 0
     }
   },
-  "scope": "One Skill updated in place (same ID, no deployments): box, three publisher files from optional-skills/productivity/box. Seven other moved or dropped Hermes packages needed no file change. 270 IDs, 478 literal deployments."
+  "scope": "Eight Skills updated in place (same IDs, no deployments): claude-code, inspecting-hermes-desktop-dom, hermes-agent, p5js, node-inspect-debugger, python-debugpy, google-workspace, godmode. 270 IDs, 478 literal deployments."
 }
