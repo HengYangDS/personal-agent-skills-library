@@ -1,8 +1,8 @@
 {
-  "purpose": "Record three adapted packages whose embedded publisher texts were refreshed.",
+  "purpose": "Record prompt-red-team's promptfoo skills refreshed to 0.126.0.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-27T16:53:11+00:00",
-  "library_head_before_snapshot": "68b29c2a55da7ed9577ebd6668c00f623c592d5a",
+  "captured_at_utc": "2026-11-27T17:01:50+00:00",
+  "library_head_before_snapshot": "7b41988126b13b83b9c5b71a1a2ef1ff0c2912cc",
   "manager_version": "1.44.0",
   "skills": [
     {
@@ -72,8 +72,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1363ac13e3070d7a3b88eae07566187d4a51ec4bbddfb1d29c63645a0da0fad3",
       "files": [
@@ -237,8 +237,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "6a6acbf4db4275c7a3f72ddc4ea2a79ea130f0787be63a2ee25efc5050a58a1e",
       "files": [
@@ -286,8 +286,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "23fa23a1ed3d68c182e5a7562dbc77036060162a5ccbc0a36d0bf69474b201d7",
       "files": [
@@ -323,8 +323,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "bc394053d588a0a51b201ffb78d1bfb10f49ceccfff4b503cde42911d06f90e8",
       "files": [
@@ -754,8 +754,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "7332f3633b713f3904dfb350b4797c17a2312712b0c149c7ec35d7816cbff997",
       "files": [
@@ -2211,8 +2211,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "639c061ab29b741467e60308d8844e5b86abbdd55f00a108d1b06b896f9d00a1",
       "files": [
@@ -2395,8 +2395,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "673878e3481235b5c165661b53d46b6518070afc1365345e41cec614777778d6",
       "files": [
@@ -2464,8 +2464,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "2ab1830d3df712961f88319b85a334b48f35c1ed907cbd03b419c66a2aed42fc",
       "files": [
@@ -2636,8 +2636,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "941e2ed5526b28272c80b5cfac35431f71cce77b38f5895cbfc730a7fb06ed36",
       "files": [
@@ -3462,8 +3462,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "8b61722b706a59a1ca391e5c5edbe2dee26452dfc7b559482a09866c050d388c",
       "files": [
@@ -3561,8 +3561,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fea884a1a3902401bb79e30476b6935be0750070c8e36ef6f2467d2d73f2b388",
       "files": [
@@ -4014,8 +4014,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "72a2679304f7615baffa03f6d4c4450c5d21079fc90ee6d9a096a98375382690",
       "files": [
@@ -4170,8 +4170,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e7dc6b4c47068d3c62be6dcf41295e73f70375c81d13c36ef5574203eee1e17a",
       "files": [
@@ -4245,8 +4245,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "b75afb7fe77240bae8226f43e305f0f890ce83b7e8ccee5caac4bebe7788e8d9",
       "files": [
@@ -4351,8 +4351,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "33a7c66bc385f13288e8fe9113485c390bd1bebad1d6c6000da335a9ef535b8a",
       "files": [
@@ -4388,8 +4388,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "911396bc76b3a001d021be1a173b37a8ebafbe4bfcc6ceb073309b5687506d4b",
       "files": [
@@ -4581,8 +4581,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1303b370a59e8d9a62eb34edcbf0c62dff4446f4ad51bd5d4239a6ac49a5ee01",
       "files": [
@@ -4642,8 +4642,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fc4d5fa8aa92cedab57e782f31b77be57bb7246c4fa018f9d0cd2039585e8539",
       "files": [
@@ -4855,8 +4855,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ac369f79d0af6a0a3495a1ce59465bf892c4ab031f4cc0d66257bae6d45bf1a4",
       "files": [
@@ -4892,8 +4892,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "be4267977554bf1e15f484d79cd12f3792c73e7b6d3a488f352f03b329729c6b",
       "files": [
@@ -5096,8 +5096,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "3b820cfaf4a2570c7e687135f5aedcf8cd08096e1a59dd1b5eb2a8562e74428d",
       "files": [
@@ -5220,8 +5220,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "0430c9f43e66fffc3aadff279953bfbc1bd5e68d969358be6bc6c1e0b1708246",
       "files": [
@@ -5307,8 +5307,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "22f22d3616e20c8836b7289dc5ce6bb5c7ee006e4f1bb0a02a037fceec395290",
       "files": [
@@ -5344,8 +5344,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "c19c3bde2b481f65d7e59769a0931d365f5938821cf377ea5785d9ebe768b438",
       "files": [
@@ -5473,8 +5473,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "39092f79f36fea8cf491f865e141fd6079022c416d0b313bd8fd5fef576ef501",
       "files": [
@@ -6400,8 +6400,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "facf2396a16efe9e63523dac9b7a3baa1454bd7ac54469359b959b6b812ccfe4",
       "files": [
@@ -6656,8 +6656,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e3183c71c68d21cc583c69af2f59c07bcd9d583984159537996499213838dc4b",
       "files": [
@@ -6717,8 +6717,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "dbe5652cc27289f373b2ac84161646433f84f1bf7645952ac29b281cd3d6069c",
       "files": [
@@ -6760,8 +6760,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1d618697214bc8aca56a11e8a067413d98f89922a459f3a0584f3cb02937b981",
       "files": [
@@ -7028,8 +7028,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "91aec6edb319a442737b76a76c6512e41101ce898861832089e4c753f5c9bf4c",
       "files": [
@@ -7216,8 +7216,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "23337b63243699e054a5cbeefafcfa0d763e889a7a2010a51671cb219427bb67",
       "files": [
@@ -7296,8 +7296,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "892fc2e485fe7e2ab692fcff93f4905117da9a3b3a3f0e5c4d6d2506eca768c6",
       "files": [
@@ -7442,8 +7442,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "323da11299c28c860dcebe60895ff4592e44c9556ba92f51d3ad65a547b3a147",
       "files": [
@@ -7648,8 +7648,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1fffdef851fa31bfde2d823d0711287f1a4b2c30b282746f4e830cf6e8402fc1",
       "files": [
@@ -7950,8 +7950,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "73b003528d281ec096c3119dbe5da6e8fbe7ebd417274e2370e12063c96148ff",
       "files": [
@@ -8037,8 +8037,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "c3fa5b9961623f1407a2c7471f11767e75a2e1d1b836e9a41ba3da9a64fce274",
       "files": [
@@ -8729,8 +8729,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "f6fa2a9087c560221ddee7237eda1708e8fc5c7a1834a7813b483b41e82d137d",
       "files": [
@@ -8792,8 +8792,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "56482ea096e8e37aedcce15ad2e5a3b64a9fdf78e7fa0251c375c32b2ff69645",
       "files": [
@@ -8853,8 +8853,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "d5947becc6a227bd59bc983f1df0bc2465c349fac2f15359d5c04c1b376be1ee",
       "files": [
@@ -9195,8 +9195,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a338a7a8a544d44035eb1bd88cf1bf44a45b7af04015b1d63b8f05855fd4f8c0",
       "files": [
@@ -9232,8 +9232,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ff8bb458cbfb19826262f5dd1df2b6b78961a795a52a4a8fb132333ac7b0cd82",
       "files": [
@@ -9313,8 +9313,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ac1e42273ba33ca12a873de3c3eee4e7ac09bed7ba1cd6cf88a59ca016085cbd",
       "files": [
@@ -9505,8 +9505,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "9306208be3734e4be6a78fdee8cafc0ad8b9fffd09db290d9cfc7cb52ce30b79",
       "files": [
@@ -9542,8 +9542,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "c9bd38aba66098172edec88def93ec533ef410fb2b14abbefa66fde7423df35d",
       "files": [
@@ -11543,8 +11543,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "45688fb8ac506e2f0acad95079843ae1b69df3e057e11dbcb0aa0dc7be70bf13",
       "files": [
@@ -11709,8 +11709,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "cc37e344772c65bcb4bc531a1a53dc0cee50046d5889f872ff9e644deefb4bc1",
       "files": [
@@ -12059,8 +12059,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "2868049c0acfc3be8a1365d1d56c3b7cc89c1fe583ed3c4277df4f318e66cb23",
       "files": [
@@ -12096,8 +12096,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "4eab6401e3ab47f56fe980be8e2d39e9b6fb261ebdb62389c0e5d317010ec5f8",
       "files": [
@@ -12225,8 +12225,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "40d304157a37ec8a70f3dcf5af9257dde5fff7bd5493bfa6881503600a394e27",
       "files": [
@@ -12393,8 +12393,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "954e3d435db8f13f22695cc1bd9070789cae181bb727856e2be386e8354ee8b7",
       "files": [
@@ -12553,8 +12553,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1decd1f10889447d1063a428d423baad8c71e2e083ec2f60d6ee36eb664d4ab7",
       "files": [
@@ -12590,8 +12590,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "be81742b25128e9d3d3bdc602dd002d4aa0ce2bed0be209de719a17b2131d393",
       "files": [
@@ -12798,8 +12798,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "92828a259bd3c2d23f841c721c1e6f3ec479ae92c6d70676a5b2ade924e89f16",
       "files": [
@@ -12903,8 +12903,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "42dce362351828da5dae6a2d25b839743ec0712427367aec299d8a5c00df4e13",
       "files": [
@@ -12990,8 +12990,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a22670c4d63d09431dd22cd10f9b153dbc16e68fa22e05fed595e98d48f98451",
       "files": [
@@ -13197,8 +13197,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "aec83f08ecd0c314b06eb71ad08ccb2a4dbccd50b4c743e8671a0e2d2e84274d",
       "files": [
@@ -13308,8 +13308,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "8d044b94c0f49ddc02f53d6bc1146b1bc771be1a6224fd927e3e59420c53ea72",
       "files": [
@@ -13438,8 +13438,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "5c137ca7247a314082d9b13271a9cefbefdcae6122630f52ec43316e18e986f3",
       "files": [
@@ -13525,8 +13525,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "5f7d259a8ae2e8f557cad633cecaf0c1cdee4acb330550d1aa77f44eef252a4a",
       "files": [
@@ -13612,8 +13612,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "78d69b68a847259478b9eecd10bdcbf23fa3181824217f65feeea3df31936001",
       "files": [
@@ -13699,8 +13699,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "48467f9f28554e70e06369308f42fc72359d97e65ce9d8b9bf4cee0b4760a4dd",
       "files": [
@@ -13756,8 +13756,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "424c96dd003fa1fcd9a05cdff4626d79b5a7adf72edd3588a16d6f7572920dd7",
       "files": [
@@ -13793,8 +13793,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "b4e5f1743db042df51926dc1f74a7cbf0d828ed5e3fd5c067d222b9b6a7e9f10",
       "files": [
@@ -13923,8 +13923,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1fdee75f074705cac20b434b04ac4f8f7435366da1acab746705b9f39ddb367b",
       "files": [
@@ -14136,8 +14136,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "830d11a2040439d6c6118b5fe70ed764968186de27a4fcf46343b71a7a6835cd",
       "files": [
@@ -14242,8 +14242,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e8a0458927b4192391d99f5d176648f76ce18c2fd38d41b6a03ef8c0cb852c23",
       "files": [
@@ -14396,8 +14396,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "3f4a79204ac70dd38130f70197fb16b681e33519576337b72aca2c86c0b3338a",
       "files": [
@@ -14445,8 +14445,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "9beb32ba216f22c62c1402c8547ac1ab371b8e59c829e2203403dcea6a6b0671",
       "files": [
@@ -14482,8 +14482,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "3e8b46b44e33fce74b35b8e8fae8b46ef75ed91d87188cf9e865914f957e1260",
       "files": [
@@ -14676,8 +14676,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "54cb12717ba13b1ee4ab1d63acfd2b6ee52cd13fe6d6ca75823580ae34ebaab3",
       "files": [
@@ -14930,8 +14930,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "9a7c167846bdc399559b0c09c14690341cc5662ab13a9704f01be42997410adc",
       "files": [
@@ -14967,8 +14967,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "99bab973925d7df63d5c5f31cd191541f81e5c9e551811268df00ea0661a7e6d",
       "files": [
@@ -15004,8 +15004,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "dbee523a3f7a962c8c5764c572ccb85ca8b748d176daedc313c628d61a0a9426",
       "files": [
@@ -15073,8 +15073,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "43c802ce6ca89b3118728b644b32be3c7b208119bb6ac28ec00103ee0bbd2a1a",
       "files": [
@@ -15236,8 +15236,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "198b6f62d29e5189373c241b8f20fa9f5499e736be45c9d4e23d6cd0dd60a939",
       "files": [
@@ -15335,8 +15335,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "2a2195e5b7020261b062dbf9f010fbc3d9321f4088890f2daed9fc487d0eb8ee",
       "files": [
@@ -15372,8 +15372,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "52fd6344dd2b8f1ee9890fc93cb15bfdc0bf27e0b808231f49c1d146eee5ca69",
       "files": [
@@ -15579,8 +15579,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a7954b711283167931b12ab908e9b2d9b8dae2db362e2cbdaaca4f152481bbce",
       "files": [
@@ -15628,8 +15628,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "f851f9f11c2f812d76c3dfa703d046a1b2a84d19998bcdddccd89819cefe5476",
       "files": [
@@ -15827,8 +15827,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "83626d328d7ea80f8090b4f37372ee660d4bb87f708f09464a2b72cf09b0bde7",
       "files": [
@@ -15870,8 +15870,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fb4866ab4f3702a2ea2f137cfa9eecdf036beedbf13aed9ac90810ad4dc0b444",
       "files": [
@@ -16237,8 +16237,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e9b6905c5fa51f3877d5f8f629091c54d6da9245aeeed33978ed8cc275f88a7c",
       "files": [
@@ -16280,8 +16280,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e24caae9bb4bfcfe15a31940d6955d36f96c306ba3a56b2cf38939632ff6efff",
       "files": [
@@ -16343,8 +16343,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "edd09af5015184b73bf656153eccf8bd5d3285395a1b7594887f963a189e2d40",
       "files": [
@@ -16541,8 +16541,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "014c1756134fc18e3379ff72709eeba1e3437b0226dd13e0434d507e7a63eda8",
       "files": [
@@ -16628,8 +16628,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "0acf442418a662740c18134b0cbc94687477ed891d59153641ddd756dcebf900",
       "files": [
@@ -16665,8 +16665,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "3fc3964900e3f1cf699e9f7d9a3011eae3964ee22fef290a30a2a410b8147902",
       "files": [
@@ -16752,8 +16752,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ced981d0038466c34239de6b36bed0b5a169f8b38327e3be29d25a011e0e9088",
       "files": [
@@ -20547,8 +20547,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1d3ea10206d086161f2ddcf0c0bc86f87e6b89414bb3bde35d98da2df36d53fd",
       "files": [
@@ -20614,8 +20614,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "264f794c0727928519cd6d44ee354a0272b1e6ed02045e3301674db3ea88b777",
       "files": [
@@ -20651,8 +20651,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "7972356ae62d96f6b60c839f7be2e719484202221b5f7abc85ad358a1802bc2d",
       "files": [
@@ -20714,8 +20714,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "17acb0cfcbf5e8779fd0645a2c8806c91c106f9b3252d5dd788d542785099326",
       "files": [
@@ -20992,8 +20992,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "33ff57c36ddc272452d82b588062297ae5f057a10abd1b6c7a52f20303a5220e",
       "files": [
@@ -21122,8 +21122,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "2b3100f3f7d9588aa052333150fb8fd922208516640598e6337e5d9123cc25d3",
       "files": [
@@ -21270,8 +21270,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ca2909d7d771869c58c47ef3557fc716171478ea3d3ac7f6d6aac6e1a3dd292b",
       "files": [
@@ -21412,8 +21412,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "dab58e490eff715e606616f9e426d21546c63619c5946c05b19d670ff03a63c1",
       "files": [
@@ -21499,8 +21499,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "2ca131055ae94edbe73b63aab897e69fdc5cf769eb3dbfc1429080eae2b27571",
       "files": [
@@ -21536,8 +21536,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "297e7fcdd55613ca16b797d734f315b8aaf1e8bace23eaf00d65c20ee7603815",
       "files": [
@@ -22409,8 +22409,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "824548ca2b92b167bbff7b00e36ae9f3ed4f75b73c8ad56567e7429d35130910",
       "files": [
@@ -22446,8 +22446,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "43ea7e408438d0114a421bc2b715b630a705ffa444027cd0dac8fd90f14a7022",
       "files": [
@@ -22605,8 +22605,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "b5a19b83bd0a6fcffd964f56af7ae9526add670cc3a7060bb20d0c2240de9615",
       "files": [
@@ -22686,8 +22686,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fa35266d12a3e85e79199b2bb50eb0ba87b79c3dc95d959ee87138d2dabf1907",
       "files": [
@@ -22767,8 +22767,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "412468f2f8e18927dfdfd3d281153501121850950cb425e743975ea086b0d462",
       "files": [
@@ -23074,8 +23074,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a2bf20b565e4322129b23c392052c98b334b71676bd777e9ee1b979f0eabc7b6",
       "files": [
@@ -23198,8 +23198,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "049f94472baae0dc1aa28a601b0ae597d7937b113f07b3dd690e81f8a4b62baa",
       "files": [
@@ -23285,8 +23285,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "3b8740af6d6783dfecb40a51d3465a0b47f8a8af1b8f0d4d12728976ef784963",
       "files": [
@@ -23484,8 +23484,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a6197a0541e051fb872bb9674fc1b663d8ef14ada3d4bdd0bc6f3ba4ab8d60d5",
       "files": [
@@ -23559,8 +23559,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "71a57d4078b3089c5491fe910c934e30410eba11388793b521b635634d1e7c69",
       "files": [
@@ -23670,8 +23670,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e2f2ed9a0e89b3552c607cd3543ba5d3735ad1a481f2b4150667ad7a292411d3",
       "files": [
@@ -23707,8 +23707,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "abdd970fbf670a9cbc019e5a29639e3e256423bc04b0b283b4cb62259a2e2524",
       "files": [
@@ -23752,8 +23752,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1885cd191b6b719352efbb8241be5f3c92b657677c667ea116f1bb3f5d54c424",
       "files": [
@@ -24110,8 +24110,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "9df7dc167b2384371db7b6bf37f5b32702582ae4ce264654a84c96b7e13e1e57",
       "files": [
@@ -24215,8 +24215,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "94cac2beb8dd1dd1ffd79b1c64baffe146b9389b06a88525165a08a0ae10c880",
       "files": [
@@ -24545,8 +24545,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "76d2d1ac1f36f4ef1bc18daf1b6868c30a15b49fd4d60ae707684b68f6153c14",
       "files": [
@@ -24612,8 +24612,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "d1d5bf42e142907eae4b8b1eaa2b06861d0416aaa5409221eef6635094f8818f",
       "files": [
@@ -24699,8 +24699,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "6d6741f78b9969d3acbf13395cb1d5efd8a4694933ea1ca795997cc740d05c9e",
       "files": [
@@ -24736,8 +24736,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "569a24b61e5d54cf6ff600a4f16b0e2883a3ea5a522a4e61c01c8773b2cbb201",
       "files": [
@@ -24815,8 +24815,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "18d91bb4f3aaa722b38f30f22f610bbe3326e7495b12219d997ab150309693be",
       "files": [
@@ -24902,8 +24902,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a7f85e77ef9f0dfad19ef7f6fb25cead0ff0a52dffce22c446498841ee1b4541",
       "files": [
@@ -24989,8 +24989,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "af5fabe00308d431d1d316b4ba4ede6c3640fa60679130398388bfb4e16b4d6b",
       "files": [
@@ -25026,8 +25026,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "c57e475de3f884d8ebba11a10dbe28c45a4475d8f7eae6abef4621446c4eaaee",
       "files": [
@@ -25095,8 +25095,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "8450643048a5675036e81b57f30092f94df73b0573d418452da4a5de658b2738",
       "files": [
@@ -25194,8 +25194,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "12c118754c0cf38f3bab3e4368cb152771f658141d784224db7f9e302798ae15",
       "files": [
@@ -25237,8 +25237,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "210525b09da60e44f6322d4e3b6b4d92f04744b3727782d34e89132e6900a824",
       "files": [
@@ -25417,8 +25417,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "29cb52dbcfbac9ccf2aee8013d3990b1f34b2a20d1957fcd16803f85f6695cc3",
       "files": [
@@ -25511,8 +25511,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a01116eb379f7b29caec5efc360b99e754c77cb28d79655b3cb6c39a30650410",
       "files": [
@@ -25672,8 +25672,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "0bba4a2375ba383e6d841e1f17277023758ab214c48f926e6c23aa17655ba832",
       "files": [
@@ -25864,8 +25864,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "73ede704bcfb83c559fb705cf7a2ac452ecfb3c7aaa982b4300ea490849e41ac",
       "files": [
@@ -26226,8 +26226,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "1571098d5786b43bc18510ea59f3613aa04c9bfc3d76dc9b635c7353399604ff",
       "files": [
@@ -26277,8 +26277,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "07c8b3069cfb7bb344a07549362ad9a50c66b0a343d0e935034c5c2e051718c1",
       "files": [
@@ -26377,8 +26377,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "6973523c1942d63f36bb31a1f5e1806d025b25c6c1c4ff00f4fb4432eb44b7ed",
       "files": [
@@ -26485,8 +26485,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "0612f58f13f0ed413fd3122edd6a817643ea38af35831a57ed79770d72e03f22",
       "files": [
@@ -26974,8 +26974,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "54cdaadc17caeb3bd030be6f306fe5a01b7302944b4e021fcaf8a82ee68c9abd",
       "files": [
@@ -27110,8 +27110,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "65aa61ab2d8291a8225e1073d22a8e912352ec076fdd6892236dc65e949477e8",
       "files": [
@@ -27215,8 +27215,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "883194733c4889378223c769e8e0d3033a88b5436b019870068fa0b9ac6981ad",
       "files": [
@@ -27350,8 +27350,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "e26ad9c539f0b84c4ff7c71e34f31bf22cff9a12ec63ec6791dda0602942e7a8",
       "files": [
@@ -27520,8 +27520,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "6710cfa620556c161c9767a55b56e1e7ee8acbcdd4fc6a5649b9f6ebf63c9d45",
       "files": [
@@ -28164,8 +28164,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a738a70c19501cc68a507eafdc47f37977e8a2533ba731b1bb3221395ec9bf38",
       "files": [
@@ -28324,8 +28324,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fc5ce27b86e58b505b04f814f3aa85d95806129c0c09a21738e736af7c903cb5",
       "files": [
@@ -28471,8 +28471,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "0a5b5dc278f0ae88ee9f442d31add0322fc1070931be5a92a0d2f50af03e5f69",
       "files": [
@@ -28718,8 +28718,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "f9b7c821f58789cb87a6c633e8e82dfabcc7ba8454cbba73657fdef34d8574c5",
       "files": [
@@ -28804,8 +28804,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "6f39a718ea8f6ed947a3490bc17a22b2edeafdc255ebf3a3158c91dd56ffda64",
       "files": [
@@ -29238,8 +29238,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "1a08823996cc406ebd3750e993d8549aab4bb6c3",
+        "recorded_remote_revision": "1a08823996cc406ebd3750e993d8549aab4bb6c3"
       },
       "native_metadata_sha256": "ef2dc4e2e0fe477e734d494613e5113816c2a2ee2f01dca116399a8cb1cf42a8",
       "files": [
@@ -29299,8 +29299,8 @@
         },
         {
           "path": "references/promptfoo/plugins/promptfoo/skills/promptfoo-evals/references/eval-patterns.md",
-          "sha256": "96813515b954c59cb259a0b8ecf365fab8ca20e81c3cc10adb81a2d57b54fb0c",
-          "bytes": 6680,
+          "sha256": "6a546f974d815ad4420ab40884284bf7853b5cdfcdad7c398280be61db7e0f26",
+          "bytes": 6678,
           "mode": "0o644"
         },
         {
@@ -29322,9 +29322,15 @@
           "mode": "0o644"
         },
         {
+          "path": "references/promptfoo/plugins/promptfoo/skills/promptfoo-provider-setup/scripts/openapi-helpers.mjs",
+          "sha256": "19af1a9216174e14a9f53978ea226a3f40e92cdd1750e1a4f6105259ef0ff79e",
+          "bytes": 26605,
+          "mode": "0o644"
+        },
+        {
           "path": "references/promptfoo/plugins/promptfoo/skills/promptfoo-provider-setup/scripts/openapi-operation-to-config.mjs",
-          "sha256": "2138c6a9032a341355219e19976182ad0afad86014d25f14fbf6d1fe0598b357",
-          "bytes": 30778,
+          "sha256": "edf684937469be6361b8e775e40042a595e17176cee4d3ebbf67e7feb96c5b80",
+          "bytes": 7160,
           "mode": "0o644"
         },
         {
@@ -29383,8 +29389,8 @@
         },
         {
           "path": "references/promptfoo/plugins/promptfoo/skills/promptfoo-redteam-setup/scripts/openapi-operation-to-redteam-config.mjs",
-          "sha256": "540f61b56218e00c7755a4e72b25edcaa9e494ede5eaef494df58cd70401aca1",
-          "bytes": 34214,
+          "sha256": "73896e229e6a809ca91f03a6cea97f4c2252c2e5852063fb298da917cd0aa8c9",
+          "bytes": 10723,
           "mode": "0o644"
         }
       ],
@@ -29458,8 +29464,8 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "24cce5287836fe1b38a92813630cd79ecfec9b81a10786e3f160759f2e5117e6",
       "files": [
@@ -29551,8 +29557,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "26aca9bba03e6706ad45ec9fac9064b85cdcdaa09d5b522a9c63edf76b1ffdf5",
       "files": [
@@ -29608,8 +29614,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "8f8c6c593adb1d96baf3f18d035414afb9e0b1962f49a40bf2868d35c014d01b",
       "files": [
@@ -30854,8 +30860,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "260a5feb38cef4dda647c9a25c4053e5fdb5609454c1fe82714c00921ac3273c",
       "files": [
@@ -30929,8 +30935,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "5c2556315032d44aa83d8ac797389517341def1c334b11f7d851ada939cf02c1",
       "files": [
@@ -31242,8 +31248,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a270d745d96a576304f74a32740fe65844cc1b2322e9b10f633ff2a19de42e95",
       "files": [
@@ -31329,8 +31335,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "eea3ca088edef9a4178454ddc30524c14739d320cfcc2451cb491f01982d5623",
       "files": [
@@ -31816,8 +31822,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "8b19e949d5a0bb4e7828bbb00d3765a3c9d35d8bb7c5e29ad4378cc7dd210229",
       "files": [
@@ -31952,8 +31958,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "fd46f06654184abc9c983d9e9544f26951049e95048184e2bab3305302f10125",
       "files": [
@@ -32100,8 +32106,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a5199995642053c13b5e46014004c373c56b8df74ea36902f036d8d9c9011b0b",
       "files": [
@@ -32193,8 +32199,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "44995ddd267e3d979fb9fe9422f7e50c32879bc30905b78926efe80df8a47c5d",
       "files": [
@@ -32268,8 +32274,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "032a47367b0c18e04a2c0d13e5a1d1a07534edcc1d19a2e9540252949387e716",
       "files": [
@@ -32349,8 +32355,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "db3208ed4d175e1ae8cd40f75689e1d7ee4d25d72d2b8b96c654cc7c00a5206d",
       "files": [
@@ -32394,8 +32400,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "ad2ee57b907ca9baca65c9f9e6a6f1b7792f8ddf19ab9264aa37c8ed8cf0dc41",
       "files": [
@@ -32505,8 +32511,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "aa19e32d15687226f89c3886e1ac3e239c5d6a2a00129bbae7b979794236ea07",
       "files": [
@@ -32542,8 +32548,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "33447337040e104bc016090e4bc459ad222c2ac4057a6275d37be89c28f46c25",
       "files": [
@@ -32686,8 +32692,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "a25515ed97eab69756ae2c33f251310f3a23c3ce1dcee3a9aa03fa81ae2de2c1",
       "files": [
@@ -32773,8 +32779,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "893315071e20203ac4fb04cb474b171ed5dff42d1c0cbdebc98d31eed75815f4",
       "files": [
@@ -32860,8 +32866,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656",
-        "recorded_remote_revision": "35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656"
+        "recorded_source_revision": "38f43dd968dd34988939ecff901fe96271214c05",
+        "recorded_remote_revision": "38f43dd968dd34988939ecff901fe96271214c05"
       },
       "native_metadata_sha256": "35ebc9699ad1e7f7405ea979f00c2cd7919f8f736f72ee72a37adba693981c18",
       "files": [
@@ -33140,7 +33146,7 @@
       "content": "Ug4NCgAAAABw6c9qiRkAAOMAAAAAAAAAAAAAAAADAAAAAAAAAfPMAAAAgAAAAFEAcwBdAFEBSARHAnMCHQBdAFAHSAxzA10AUAdIEHMEXQBQB0gUcwVdAFECSBhHB3MHHQBRA3MIURVRBBUAUQUVAGsQawFzCVEVUQYVAFEHFQBrEGsBcwpRCBUAUQkVAGsQcwtRChUAUQsVAGsQcwxRDBUAUQ0VAGsQcw1RFlEOFQBRDxUAaxBrAXMOURAVAFERFQBrEHMPURIVAFETFQBrEHMQXBFRFDZYAABjCgAAGgBcEB8AMgAAAAAAAAAdAFAHIQBQByEAKRdhPAEAAApGZXRjaCBhbGwgUFIgY29udmVyc2F0aW9uIGNvbW1lbnRzICsgcmV2aWV3cyArIHJldmlldyB0aHJlYWRzIChpbmxpbmUgdGhyZWFkcykKZm9yIHRoZSBQUiBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnQgZ2l0IGJyYW5jaCwgYnkgc2hlbGxpbmcgb3V0IHRvOgoKICBnaCBhcGkgZ3JhcGhxbAoKUmVxdWlyZXM6CiAgLSBgZ2ggYXV0aCBsb2dpbmAgYWxyZWFkeSBzZXQgdXAKICAtIGN1cnJlbnQgYnJhbmNoIGhhcyBhbiBhc3NvY2lhdGVkIChvcGVuKSBQUgoKVXNhZ2U6CiAgcHl0aG9uIGZldGNoX2NvbW1lbnRzLnB5ID4gcHJfY29tbWVudHMuanNvbgopAdoLYW5ub3RhdGlvbnMpAdoDQW55YeQFAABxdWVyeSgKICAkb3duZXI6IFN0cmluZyEsCiAgJHJlcG86IFN0cmluZyEsCiAgJG51bWJlcjogSW50ISwKICAkY29tbWVudHNDdXJzb3I6IFN0cmluZywKICAkcmV2aWV3c0N1cnNvcjogU3RyaW5nLAogICR0aHJlYWRzQ3Vyc29yOiBTdHJpbmcKKSB7CiAgcmVwb3NpdG9yeShvd25lcjogJG93bmVyLCBuYW1lOiAkcmVwbykgewogICAgcHVsbFJlcXVlc3QobnVtYmVyOiAkbnVtYmVyKSB7CiAgICAgIG51bWJlcgogICAgICB1cmwKICAgICAgdGl0bGUKICAgICAgc3RhdGUKCiAgICAgICMgVG9wLWxldmVsICJDb252ZXJzYXRpb24iIGNvbW1lbnRzIChpc3N1ZSBjb21tZW50cyBvbiB0aGUgUFIpCiAgICAgIGNvbW1lbnRzKGZpcnN0OiAxMDAsIGFmdGVyOiAkY29tbWVudHNDdXJzb3IpIHsKICAgICAgICBwYWdlSW5mbyB7IGhhc05leHRQYWdlIGVuZEN1cnNvciB9CiAgICAgICAgbm9kZXMgewogICAgICAgICAgaWQKICAgICAgICAgIGJvZHkKICAgICAgICAgIGNyZWF0ZWRBdAogICAgICAgICAgdXBkYXRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIFJldmlldyBzdWJtaXNzaW9ucyAoQXBwcm92ZSAvIFJlcXVlc3QgY2hhbmdlcyAvIENvbW1lbnQpLCB3aXRoIGJvZHkgaWYgcHJlc2VudAogICAgICByZXZpZXdzKGZpcnN0OiAxMDAsIGFmdGVyOiAkcmV2aWV3c0N1cnNvcikgewogICAgICAgIHBhZ2VJbmZvIHsgaGFzTmV4dFBhZ2UgZW5kQ3Vyc29yIH0KICAgICAgICBub2RlcyB7CiAgICAgICAgICBpZAogICAgICAgICAgc3RhdGUKICAgICAgICAgIGJvZHkKICAgICAgICAgIHN1Ym1pdHRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIElubGluZSByZXZpZXcgdGhyZWFkcyAoZ3JvdXBlZCksIGluY2x1ZGVzIHJlc29sdmVkIHN0YXRlCiAgICAgIHJldmlld1RocmVhZHMoZmlyc3Q6IDEwMCwgYWZ0ZXI6ICR0aHJlYWRzQ3Vyc29yKSB7CiAgICAgICAgcGFnZUluZm8geyBoYXNOZXh0UGFnZSBlbmRDdXJzb3IgfQogICAgICAgIG5vZGVzIHsKICAgICAgICAgIGlkCiAgICAgICAgICBpc1Jlc29sdmVkCiAgICAgICAgICBpc091dGRhdGVkCiAgICAgICAgICBwYXRoCiAgICAgICAgICBsaW5lCiAgICAgICAgICBkaWZmU2lkZQogICAgICAgICAgc3RhcnRMaW5lCiAgICAgICAgICBzdGFydERpZmZTaWRlCiAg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"
     }
   },
-  "predecessor_backup": "68b29c2a55da7ed9577ebd6668c00f623c592d5a",
+  "predecessor_backup": "7b41988126b13b83b9c5b71a1a2ef1ff0c2912cc",
   "recovery_evidence": {
     "source_map_sha256": "bd0e671d5e2a38866aaeefa57e43f79eb109de6eaa43e1161c61c79525d0c87e",
     "earlier_full_replay": {
@@ -33422,7 +33428,175 @@
         "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21"
       ],
       "rehearsal": "personal-agent-skills build/runtime/work/takeover-20261127/rehearsal-e2.json, rehearsal-rbc-removal.json (all ok)"
+    },
+    "prompt_red_team_promptfoo_01260_20261128": {
+      "personal_agent_skills_commit": "1a08823",
+      "ids": [
+        "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+        "01dab3bb-282a-4c90-b2eb-c8e887787e92",
+        "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
+        "026cfabb-fcfa-42c2-83d8-01556802243a",
+        "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
+        "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
+        "0dcc465b-1c74-4964-a94e-34eb75b23adb",
+        "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
+        "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
+        "1849af9b-ab78-45b5-89eb-19e9d7c86cb1",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "1bbb083e-06f6-4435-9464-9091d431a3ad",
+        "1cdb6375-786a-4761-8d71-75434a46c4d3",
+        "1d67dc76-7d26-4c7a-b366-ef283eaf507c",
+        "1dccc437-fe4a-4344-8315-65c1e240852b",
+        "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
+        "1ee6cdf0-cf06-4989-803b-50dfa2c28bf5",
+        "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+        "1fc17d58-1a46-4971-b626-1dbe5e275403",
+        "1fd00fef-a127-4f94-bfc6-5d3b513c93db",
+        "2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1",
+        "22d74b77-5059-4d62-9d70-885d86896e86",
+        "23bf7721-8537-4c74-b78f-bc6b6098eb18",
+        "23c17ab3-d458-4f52-8dc4-7a77d536df96",
+        "23d94777-544e-4367-b7ed-7e1fc0d306c4",
+        "254e260f-228b-4eb6-b8fc-c6fc7ed54683",
+        "26f942cd-709a-494e-8fe3-8fd981876f04",
+        "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
+        "2798114b-8714-4106-80fd-d1e98b89906e",
+        "29fe7a01-923d-42e2-ac90-62fcb57d1349",
+        "2c5328cc-94b7-48bb-a751-c6073ff31627",
+        "2c8b0eef-816c-405f-9819-8858c4545d04",
+        "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+        "306eed69-f96c-4f20-95a6-4d5683c091b7",
+        "3580596c-84bd-46a0-a7e4-23d16e5fa500",
+        "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
+        "3db6fae4-5350-440a-910a-366bed1a0602",
+        "3dc89633-6093-4477-aecd-ee1f8b3a316f",
+        "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
+        "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
+        "43bc9ef7-0823-4eea-ba6e-b92ca22b764a",
+        "44e1ad84-764c-410f-8e61-a701657be9fb",
+        "4685378d-6e22-4faf-8de0-62302cddcfc2",
+        "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+        "48072788-5380-4422-af1e-2c07644c7d28",
+        "497e6616-62c5-415e-a0d6-84ad2c0d0c2a",
+        "5063a2e1-db24-4fba-ba84-ac6d95646542",
+        "51013244-753e-42a3-8f1e-d5b7f825c2fe",
+        "5409f299-676f-40d7-a803-b8abf036e44b",
+        "55d74b11-a52d-4e34-868a-2e81ba2e2137",
+        "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
+        "57ed9a83-e8fd-4234-91cb-c0ff09ff9197",
+        "5992284a-2c69-417f-a1c3-4b3a0c0df77b",
+        "59ce281d-695c-415d-b49c-f29c71acb1b4",
+        "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
+        "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+        "5cf4526d-f377-4d0c-9759-438c19276cc2",
+        "5eca554b-dcc7-47a3-a96f-d329766d23dc",
+        "5fbca808-7b15-4320-aa40-b93ca4530bf0",
+        "618fcf8b-5ff3-4860-9e42-51542da59f4d",
+        "6267bfcd-752c-40f8-8852-ad9c4dd076dd",
+        "633ed496-4dd6-4180-844e-ce3361b6470a",
+        "63a2d1be-c2dd-473e-a271-873bd48f49ed",
+        "654e9c47-19fb-471f-b819-3400d5bec4e4",
+        "65f48988-1450-4c2f-89ef-13cfb4b780bf",
+        "6c942654-0396-4bf5-8e84-126f9fb4c033",
+        "6feef9aa-690a-4cd1-b24d-8ea61a043c6b",
+        "74e50161-697c-4853-aa8f-988164bf9b94",
+        "74ebdae0-dea5-414a-9baa-440bc0951439",
+        "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+        "7b5f0c93-0fde-4470-aee8-738e5c59b848",
+        "7b5fef48-edb0-42b0-b558-0cb9d30140bb",
+        "7be67091-3f9b-4946-a937-2755087a6d7a",
+        "7c642233-acd9-43d5-b4bb-682fcd132799",
+        "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
+        "7e70d4b3-6d91-42f6-990c-94fd8bf5e578",
+        "8304e46d-5f0d-4701-9256-3a790cee0d10",
+        "8376f338-57d3-4bec-b890-407bc25d65a1",
+        "842017eb-e9ff-401b-9742-8d6fc5e74f15",
+        "884c5c55-9627-42f5-9f50-ff5a9262f780",
+        "894118be-6403-4485-ab11-b51e3b8c7a66",
+        "8957dd4d-86ec-4ea3-b605-8276a19578f4",
+        "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
+        "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
+        "8ba4bf31-31da-43d2-8605-5bb389b862fc",
+        "8c61473e-4d95-4888-bafc-85df6492bc8c",
+        "8c782234-1c0c-412d-ad92-c20217d78929",
+        "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
+        "8fb1fc76-dcc0-4315-ba95-c9f8d658ade8",
+        "92fee560-39ed-4eea-9d65-113d5a65fa27",
+        "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
+        "94e457b1-186e-4059-a6c5-6876ad1891d7",
+        "9980e8d5-5cae-4197-bc22-9eb7acde3085",
+        "9c53ce79-cd0e-4946-a1c0-ff7bf17640bb",
+        "9d277ef7-7770-4b94-9b1e-5b3c93c13d12",
+        "9df84a07-7130-40f0-b719-bb5b01cc6452",
+        "9f35d6f1-c918-42db-9a94-0dfe93980a82",
+        "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+        "a12564b1-4770-41c7-967d-d020e9bd8062",
+        "a179dfbe-902e-4e66-b5ec-761caa198855",
+        "a1bd5736-8314-4caf-a374-72e8b8ea465d",
+        "a380a022-7437-4a6b-87d7-a3984f9feb26",
+        "a54f5ffb-1f01-47b4-b626-0fb173d7a698",
+        "a7203f53-c18e-4278-999a-899949666b9f",
+        "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+        "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
+        "ab975519-debc-4602-8db5-2a124d4630c6",
+        "abace1d4-0732-49eb-b99d-101d87dc9441",
+        "ac38c245-474f-4672-b11d-8190e623ab8a",
+        "acc4beb2-4039-47ef-9284-c0fc67a8d300",
+        "acec04bc-5040-48bb-ada9-b7d9579a9638",
+        "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+        "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
+        "b4289e2e-74cc-4ded-8726-5f1ef52c98ef",
+        "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
+        "b5992d53-d5a6-43ef-9bfc-c6a2185204ee",
+        "b6a81934-5cec-41b1-a317-962feea5fd1b",
+        "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+        "b7fef1d4-05b9-455f-b512-ee487453b4b7",
+        "bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0",
+        "bc923687-eb76-4d4b-a4e2-361f768e5db6",
+        "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+        "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
+        "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+        "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
+        "c1c316a3-5296-4427-a744-609babc5ad3d",
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "c55393c1-e3ee-4a84-bb07-13d620db94d5",
+        "c9a7fd91-103a-45b2-a333-c1dd633ea837",
+        "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
+        "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
+        "cc7a1808-f812-49d7-b86b-22c0a5268f25",
+        "ccd08202-b1dc-455c-9b65-363da00a29a0",
+        "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
+        "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
+        "cf207d53-88e4-468c-b082-2311df3dee50",
+        "d084c2f4-54f6-42e0-859f-65f0729351cc",
+        "d5a4ace9-7837-401b-93d3-600190777118",
+        "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+        "d95a420d-8688-4364-a801-04eaa559245c",
+        "dbd12118-1baf-4e2e-afbe-7b9b0d2b006e",
+        "dd7b0007-d527-4d12-8689-e368df5da5a5",
+        "df74065c-26e9-4971-aa6f-3f3452e89fed",
+        "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
+        "df8581e4-289e-4857-8398-9f4ec32a15ab",
+        "e0b84866-5633-4c19-8793-4e4b01497878",
+        "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
+        "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+        "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+        "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
+        "ebb5bd6c-9a67-4072-8086-9f9ea7c89714",
+        "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+        "f0dc115c-e04b-405a-ace8-1826a4f08112",
+        "f13af336-95bf-4127-8916-5085b9a4e086",
+        "f4b5440e-ca9a-463e-830a-ba42c1640648",
+        "f4fb5de7-f396-4974-8526-0c69ccc9f111",
+        "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+        "f58e9bda-7ca8-455b-8739-d68021bc7906",
+        "fabb25ea-b874-42be-9799-552fdada36d6",
+        "fb57dc32-60ab-48ca-99c3-9e5e38b0210b",
+        "fc8caecf-682a-48ba-934a-9934d163c081",
+        "febd588b-dde3-4dcc-9eaa-2da92756ae5a"
+      ],
+      "rehearsal": "personal-agent-skills build/runtime/work/takeover-20261127/rehearsal-prt.json, rehearsal-prt-removal-reversed.json (all ok)"
     }
   },
-  "scope": "Three Skills updated in place (same IDs, deployments unchanged): quant-data-lineage, ponytail-review (now a full quality review, as its publisher redefined it), router-benchmark-curator. 270 IDs, 478 literal deployments."
+  "scope": "One Skill updated in place (same ID, Hermes deployment unchanged): prompt-red-team. 270 IDs, 478 literal deployments. 161 entries carry only the Manager's newer recorded source revision (no file change)."
 }
