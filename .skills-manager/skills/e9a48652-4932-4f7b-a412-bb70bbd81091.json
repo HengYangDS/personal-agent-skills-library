@@ -11,6 +11,6 @@
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/answer-me-with-html",
-    "branch": "skills-source-answer-me-with-html-0.6.1"
+    "branch": "skills-source-answer-me-with-html-0.6.4"
   }
 }

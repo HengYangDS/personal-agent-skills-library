@@ -2,7 +2,7 @@
 name: remotion-best-practices
 description: Create, edit, review and export Remotion videos, animated explainers, captions or motion graphics; not a default Studio launch or cloud rendering request.
 metadata:
-  version: "4.0.545"
+  version: "4.0.547"
 ---
 
 ## Host execution, preview and license boundary
@@ -34,6 +34,11 @@ If no Remotion project currently exists, load [Create a new Remotion project](./
 ## React Markup Best Practices
 
 If you are writing Remotion React Markup, load [Remotion Markup Best Practices](./remotion-markup/REFERENCE.md)
+
+## Elements
+
+To install Elements, reusable video components from Element libraries, load [Elements](./remotion-elements/REFERENCE.md).
+Also load it when given an Element page URL or an Element library URL.
 
 ## Maps
 
