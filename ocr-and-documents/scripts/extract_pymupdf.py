@@ -67,32 +67,35 @@ def show_metadata(path):
     }, indent=2))
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if not args or args[0] in {"-h", "--help"}:
-        print(__doc__)
-        sys.exit(0)
+    import argparse
 
-    path = args[0]
+    parser = argparse.ArgumentParser(
+        description="Extract text/tables/images/metadata from documents using pymupdf (lightweight, no models)."
+    )
+    parser.add_argument("path", help="Document to read")
+    parser.add_argument("--pages", help="Page selection: N or START-END (0-indexed)")
+    parser.add_argument("--markdown", action="store_true", help="Markdown output via pymupdf4llm")
+    parser.add_argument("--tables", action="store_true", help="Extract tables as markdown")
+    parser.add_argument("--images", nargs="?", const="./images", metavar="OUTPUT_DIR",
+                        help="Extract embedded images to OUTPUT_DIR (default ./images)")
+    parser.add_argument("--metadata", action="store_true", help="Show document metadata as JSON")
+    args = parser.parse_args()
+
     pages = None
-
-    if "--pages" in args:
-        idx = args.index("--pages")
-        p = args[idx + 1]
-        if "-" in p:
-            start, end = p.split("-")
+    if args.pages:
+        if "-" in args.pages:
+            start, end = args.pages.split("-")
             pages = list(range(int(start), int(end) + 1))
         else:
-            pages = [int(p)]
+            pages = [int(args.pages)]
 
-    if "--metadata" in args:
-        show_metadata(path)
-    elif "--tables" in args:
-        extract_tables(path)
-    elif "--images" in args:
-        idx = args.index("--images")
-        output_dir = args[idx + 1] if idx + 1 < len(args) else "./images"
-        extract_images(path, output_dir)
-    elif "--markdown" in args:
-        extract_markdown(path, pages=pages)
+    if args.metadata:
+        show_metadata(args.path)
+    elif args.tables:
+        extract_tables(args.path)
+    elif args.images is not None:
+        extract_images(args.path, args.images)
+    elif args.markdown:
+        extract_markdown(args.path, pages=pages)
     else:
-        extract_text(path, pages=pages)
+        extract_text(args.path, pages=pages)

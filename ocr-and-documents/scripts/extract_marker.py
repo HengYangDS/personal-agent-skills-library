@@ -62,26 +62,27 @@ def check_requirements():
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if not args or args[0] in {"-h", "--help"}:
-        print(__doc__)
-        sys.exit(0)
+    import argparse
 
-    if args[0] == "--check":
+    parser = argparse.ArgumentParser(
+        description="Extract text from documents using marker-pdf (high-quality OCR + layout analysis)."
+    )
+    parser.add_argument("path", nargs="?", help="Document to convert (PDF, DOCX, PPTX, XLSX, HTML, EPUB, image)")
+    parser.add_argument("--output_dir", help="Directory to save extracted images")
+    parser.add_argument("--json", action="store_true", help="Structured JSON output instead of markdown")
+    parser.add_argument("--use_llm", action="store_true", help="LLM-boosted accuracy")
+    parser.add_argument("--check", action="store_true", help="Check disk space requirements and exit")
+    args = parser.parse_args()
+
+    if args.check:
         check_requirements()
         sys.exit(0)
+    if not args.path:
+        parser.error("path is required unless --check is given")
 
-    path = args[0]
-    output_dir = None
-    output_format = "markdown"
-    use_llm = False
-
-    if "--output_dir" in args:
-        idx = args.index("--output_dir")
-        output_dir = args[idx + 1]
-    if "--json" in args:
-        output_format = "json"
-    if "--use_llm" in args:
-        use_llm = True
-
-    convert(path, output_dir=output_dir, output_format=output_format, use_llm=use_llm)
+    convert(
+        args.path,
+        output_dir=args.output_dir,
+        output_format="json" if args.json else "markdown",
+        use_llm=args.use_llm,
+    )
