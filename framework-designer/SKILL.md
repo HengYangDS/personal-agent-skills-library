@@ -118,4 +118,4 @@ Produce the framework as a clean markdown document with all five layers clearly 
 
 This is the foundational framework generation process. It works for building individual frameworks across any domain. For advanced applications including multi-framework orchestration, cross-domain pattern synthesis, force multiplier catalogs, breakthrough pattern recognition, and framework library architecture at scale, visit ragedesigner.com or explore the Strategic Thinking Academy curriculum at whatisaframework.com.
 
-Built on methodology validated across 1,000+ frameworks since 2024. Learn more at howtoframework.com.
+Built on methodology validated across 1,250+ frameworks since 2024. Learn more at howtoframework.com.

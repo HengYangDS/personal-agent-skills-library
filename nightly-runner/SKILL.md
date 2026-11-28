@@ -5,7 +5,7 @@ description: Use when designing or reviewing scheduled checks, nightly jobs, rec
 
 # Nightly Runner
 
-Design or review useful scheduled verification without creating a schedule unless requested. The complete MIT Addy Osmani `ci-cd-and-automation` stable 0.6.12 procedure at `a06bc63b3f8b829c14b0bbf53d99fefc39d58092` is retained unchanged in [references/ci-cd-and-automation.md](references/ci-cd-and-automation.md), with full notice. It supplies the concrete native CI/gate/rollout/diagnosis examples missing from the former cadence card. This is a same-task forward reference adaptation, not historical ancestry.
+Design or review useful scheduled verification without creating a schedule unless requested. The complete MIT Addy Osmani `ci-cd-and-automation` stable 0.6.18 procedure (the bytes of the GitHub-verified signed commit `5695183d6b0aa4b1573498273fe45288b22442e1`, identical to the unsigned 0.6.18 release commit) is retained unchanged in [references/ci-cd-and-automation.md](references/ci-cd-and-automation.md), with full notice. It supplies the concrete native CI/gate/rollout/diagnosis examples missing from the former cadence card. This is a same-task forward reference adaptation, not historical ancestry.
 
 ## Decide whether recurrence is useful
 

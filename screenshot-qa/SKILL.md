@@ -5,7 +5,7 @@ description: Use when reviewing screenshots for visual regressions, layout fit, 
 
 # Screenshot QA
 
-Review supplied images as evidence, without inferring hidden behavior. For paired design/before/after comparison, this package preserves the complete `TerminalSkills/skills` `image-compare` v2.0.0 at commit `2b499e1159ed201c7f2a40a52556c483c9786ca2`: [the full original procedure](references/image-compare/image-compare.md), metadata and Apache-2.0 notice. The publisher's complete first Python example is extracted verbatim to `scripts/imgdiff.py`; it is not a homemade comparator or vendor patch. `pyproject.toml` and the native `uv.lock` provide the reviewed Python 3.12 runtime separately from the original. This is a same-task forward extension/adaptation, not historical ancestry proof of the former card.
+Review supplied images as evidence, without inferring hidden behavior. For paired design/before/after comparison, this package preserves the complete `TerminalSkills/skills` `image-compare` v2.1.0 at commit `42289059901710441bfa8081c08c3a9f36b93f9c`: [the full original procedure](references/image-compare/image-compare.md), metadata and Apache-2.0 notice. The publisher's complete first Python example is extracted verbatim to `scripts/imgdiff.py`; it is not a homemade comparator or vendor patch. `pyproject.toml` and the native `uv.lock` provide the reviewed Python 3.12 runtime separately from the original. This is a same-task forward extension/adaptation, not historical ancestry proof of the former card.
 
 ## Select the evidence mode
 
