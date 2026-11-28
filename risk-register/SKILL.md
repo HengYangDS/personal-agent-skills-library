@@ -13,7 +13,7 @@ This skill produces a complete risk register for a project, programme, or produc
 
 ## Required Inputs
 
-Derive these from the request, current source and existing owner. Ask only when a missing decision materially changes scope or substance; otherwise mark it unknown or unassigned rather than inventing it:
+Derive these from the request, current source and existing owner. Ask only when a missing decision materially changes scope or substance; otherwise still produce the register, mark the gap unknown or unassigned rather than inventing it, and list those gaps and any stated assumptions at the end, marked *(assumed, confirm)*:
 - **Project or product name**
 - **Project stage** (discovery / delivery / launch / live / programme-level)
 - **Key objectives** — what is the project trying to achieve?

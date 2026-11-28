@@ -11,7 +11,7 @@ This skill produces a structured accessibility audit based on WCAG 2.2 guideline
 
 ## Required Inputs
 
-Resolve these from the request and exact target first; ask only for material missing information:
+Resolve these from the request and exact target first. If any other item is missing, still produce the complete audit: fill the gap with a reasonable assumption marked *(assumed, confirm)* and list those assumptions at the end. Ask first only when the audited target itself is missing:
 - **What is being audited** (screen, component, full product, design spec)
 - **Description or image** of the UI
 - **Target WCAG version and level** (A / AA / AAA — use WCAG 2.2 AA as a technical review baseline only when none is specified; applicable legal obligations need their actual jurisdiction and contract)

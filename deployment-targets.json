@@ -1,8 +1,8 @@
 {
-  "purpose": "Record the retirement of airtable, weights-and-biases and notion and the document-to-action-items reference cleanup.",
+  "purpose": "Record four packages brought to releases that passed the 24-hour wait.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-28T00:07:28+00:00",
-  "library_head_before_snapshot": "b1291659bf5ea189cc198d5cd61b3b973633f8f4",
+  "captured_at_utc": "2026-11-28T00:13:35+00:00",
+  "library_head_before_snapshot": "b300b51c45b6cd8952811682807e794108a6bc6f",
   "manager_version": "1.44.0",
   "skills": [
     {
@@ -4170,8 +4170,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2",
-        "recorded_remote_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2"
+        "recorded_source_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049",
+        "recorded_remote_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049"
       },
       "native_metadata_sha256": "e7dc6b4c47068d3c62be6dcf41295e73f70375c81d13c36ef5574203eee1e17a",
       "files": [
@@ -4183,8 +4183,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "63f4b82301c8be53ef5e7857149425a5c8610e8e48f5e4f592d433bc99178133",
-          "bytes": 12360,
+          "sha256": "ac6d8c923358c429101791ea59851df98f54f0446ae84106dd3a047d5b121ca2",
+          "bytes": 12548,
           "mode": "0o644"
         }
       ],
@@ -9481,8 +9481,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2",
-        "recorded_remote_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2"
+        "recorded_source_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049",
+        "recorded_remote_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049"
       },
       "native_metadata_sha256": "c9bd38aba66098172edec88def93ec533ef410fb2b14abbefa66fde7423df35d",
       "files": [
@@ -9494,8 +9494,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "0f8159717762225aad4f8aec9162ffecd1ad19f12f41157c5874dfc047017cc1",
-          "bytes": 32880,
+          "sha256": "1a197a0adf91872df000de734166fcfaefe31ae428811a970ea363efa99f4600",
+          "bytes": 33377,
           "mode": "0o644"
         },
         {
@@ -10084,6 +10084,24 @@
           "path": "assets/example-gantt.html",
           "sha256": "4e017a543771aec9338e15df3be5f9278fa4883e306373c4ea0555b65c7c43a4",
           "bytes": 10072,
+          "mode": "0o644"
+        },
+        {
+          "path": "assets/example-git-graph-dark.html",
+          "sha256": "6b7334c101f6c626706d020eece580c44acd7ce8c9e66d0de96286de575faa2a",
+          "bytes": 7045,
+          "mode": "0o644"
+        },
+        {
+          "path": "assets/example-git-graph-full.html",
+          "sha256": "702a368f8a46d28dbb2a69d3bb710d1fb434b0081877a17e2f8fcc9b7257e6ec",
+          "bytes": 10007,
+          "mode": "0o644"
+        },
+        {
+          "path": "assets/example-git-graph.html",
+          "sha256": "ea63cd687bd0cf1789e187469778f85ef06dbbb2daaa4c8f46849148933d8813",
+          "bytes": 7009,
           "mode": "0o644"
         },
         {
@@ -10922,8 +10940,8 @@
         },
         {
           "path": "assets/index.html",
-          "sha256": "934f9c3278efe136519f0fc67a538bb479cc473efc82d3e9ecdc6bf7d9a27476",
-          "bytes": 28386,
+          "sha256": "9519552a59e3b47cce9c6ab025fe3b8f9ba6526a5e71a00ccd58604da5414211",
+          "bytes": 28506,
           "mode": "0o644"
         },
         {
@@ -10958,8 +10976,8 @@
         },
         {
           "path": "references/animation.md",
-          "sha256": "f68388e400f8e11968c7f69ea4c980fe8c01df384b17bddc9e5bf47e6e5eff67",
-          "bytes": 12437,
+          "sha256": "32c42b24832bfea8a5ee8a7e44b2fec0a9243bb7b8afe408caa379ad5f74774a",
+          "bytes": 12967,
           "mode": "0o644"
         },
         {
@@ -10976,8 +10994,8 @@
         },
         {
           "path": "references/export.md",
-          "sha256": "356aae225112e81a22c3bda90a6c3dfd9ace1c987ec3f02bd01441cabc184266",
-          "bytes": 31981,
+          "sha256": "4f111808798f936960f6e53fadcca60a243345ebd8822eee7beff537f89a1bcb",
+          "bytes": 33775,
           "mode": "0o644"
         },
         {
@@ -10994,8 +11012,8 @@
         },
         {
           "path": "references/import-mermaid.md",
-          "sha256": "90afc8a43511f9e2f92f7347b13b31145f14d35f55e25dd9a2e2687a55c91473",
-          "bytes": 15982,
+          "sha256": "3ba424b788c5723789bd290bbb4dc0081988b439e10f26ba87dc2f064bd9ef84",
+          "bytes": 16199,
           "mode": "0o644"
         },
         {
@@ -11006,20 +11024,20 @@
         },
         {
           "path": "references/layout-budget.md",
-          "sha256": "daa613c1d7e1f6fc59664587869f4114d47a6a9f8e4ee299a25e4360e7faefb6",
-          "bytes": 5552,
+          "sha256": "7c737e95195e002a0f92a04e2e8671548e8c634f0ee183a4c22b7ed6db5c25a4",
+          "bytes": 5609,
           "mode": "0o644"
         },
         {
           "path": "references/onboarding.md",
-          "sha256": "b420037953cfca24d406db1589f1ec28bc3b518c651dbb28caef5a20fd499276",
-          "bytes": 16931,
+          "sha256": "9bce76eaa8a5111967fe614133ced2f583cbd33ac9b6494758e3061466428c7f",
+          "bytes": 17104,
           "mode": "0o644"
         },
         {
           "path": "references/output-spec.md",
-          "sha256": "12dc0eed3514e387328651652604ef4fba1a76bce1823a79f4da2993336d1e69",
-          "bytes": 19200,
+          "sha256": "c4f47cbe340cd6020ced888c1bf1a96a91c975b78fe4704564ff89bfa6667d24",
+          "bytes": 19340,
           "mode": "0o644"
         },
         {
@@ -11060,7 +11078,7 @@
         },
         {
           "path": "references/semantic-patterns.md",
-          "sha256": "be3e828fbbf0479f2cd651dc08413481ba695eb9f249a5cf9af72b7860e364db",
+          "sha256": "b41e138be01ed274d2d360e1dc0b7eaadb4628ca6ceca0327f60abb8174a9b08",
           "bytes": 16679,
           "mode": "0o644"
         },
@@ -11164,6 +11182,12 @@
           "path": "references/type-gantt.md",
           "sha256": "3580a844aadd48d36e5190485fb9a2f369f592a26184eadb964eb916dbc0e42a",
           "bytes": 2629,
+          "mode": "0o644"
+        },
+        {
+          "path": "references/type-git-graph.md",
+          "sha256": "ebfd6b561fe25f20a7550bdca895350438568e81f6e6fb112da15f9b9737de3a",
+          "bytes": 12773,
           "mode": "0o644"
         },
         {
@@ -11389,6 +11413,12 @@
           "mode": "0o644"
         },
         {
+          "path": "scripts/export_pdf.py",
+          "sha256": "1d51c6864d19e77b4b92c22102df133b748ed18aa36605c815f5df78cb4c298b",
+          "bytes": 12621,
+          "mode": "0o644"
+        },
+        {
           "path": "scripts/export_png.py",
           "sha256": "430ddcc2d39441808bd4217fbdeb944dbb6de0be281782705a81747986d7d348",
           "bytes": 3682,
@@ -11402,8 +11432,8 @@
         },
         {
           "path": "scripts/mermaid_extract.py",
-          "sha256": "5788098ca6fcbe329b42ff279d2e22e90303ee4850e3489619d746d84b6444ac",
-          "bytes": 79230,
+          "sha256": "c358c5114c3c15e712f505113f96826449a812c0d2864b5721dd64f358042927",
+          "bytes": 79531,
           "mode": "0o644"
         },
         {
@@ -11420,8 +11450,8 @@
         },
         {
           "path": "scripts/verify_geometry.py",
-          "sha256": "e87c22d2720bfe354b595940d2cf93b555fb5176c823ed3ea46c31a68a10ffd3",
-          "bytes": 28175,
+          "sha256": "68cd839a90965a12d27741d765b64d14fd1004b3c8367926b0550d2e69c44933",
+          "bytes": 28185,
           "mode": "0o644"
         }
       ],
@@ -26173,8 +26203,8 @@
         "branch": null,
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2",
-        "recorded_remote_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2"
+        "recorded_source_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049",
+        "recorded_remote_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049"
       },
       "native_metadata_sha256": "07c8b3069cfb7bb344a07549362ad9a50c66b0a343d0e935034c5c2e051718c1",
       "files": [
@@ -26186,8 +26216,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "af2b638117debfc60d8fcec8b458649d279de3ea3ee4f1f367385c3ab8060245",
-          "bytes": 12889,
+          "sha256": "13e1b01104df16354301ca09fd98f2da030897c824ab7baefdeb0357601a2365",
+          "bytes": 13010,
           "mode": "0o644"
         }
       ],
@@ -28220,21 +28250,21 @@
         "branch": "main",
         "live_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
         "live_ref_resolved": "https://github.com/HengYangDS/personal-agent-skills.git",
-        "recorded_source_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2",
-        "recorded_remote_revision": "9d4a0b03cfb739a96fe421a2ad207fc764269ed2"
+        "recorded_source_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049",
+        "recorded_remote_revision": "8ff19516b7e5422dff53a30c31fdc0b4afa43049"
       },
       "native_metadata_sha256": "fc5ce27b86e58b505b04f814f3aa85d95806129c0c09a21738e736af7c903cb5",
       "files": [
         {
           "path": "BROWSER.md",
-          "sha256": "b008c6bfef08beaf030304adee72a297ddc0df436af32ee8fa643c0dff77efbf",
-          "bytes": 29207,
+          "sha256": "903bc153552302bcbc0f7a8328ae92767f58ee338d6e16eefee04e4e6bb289ab",
+          "bytes": 33313,
           "mode": "0o644"
         },
         {
           "path": "EMBEDDING.md",
-          "sha256": "c015a13bfbd6a5102a4984091824215e5e84a868c6f99e504fee794d0a5a3a17",
-          "bytes": 35443,
+          "sha256": "61fcd3da03b9fd60e0a4763565ebdacb5bf22e0b0938a0a4b74827113330144d",
+          "bytes": 37836,
           "mode": "0o644"
         },
         {
@@ -28245,56 +28275,56 @@
         },
         {
           "path": "LINUX.md",
-          "sha256": "286f3eae22b70c1dcba90ebb1d0c789546ab5f819baeb3f53c94b2b6588afa7b",
-          "bytes": 27678,
+          "sha256": "430aef6aa68400adc6a739950f21abb61ea09cd92fe41ddece7c8303456667bd",
+          "bytes": 38145,
           "mode": "0o644"
         },
         {
           "path": "MACOS.md",
-          "sha256": "a02c45ab38daeb72e39ba504db2a43f8243146bcde2b957e38139cb4a525d2d4",
-          "bytes": 57708,
+          "sha256": "f07839d9cb77aa0456c449311c19f58e440222d78dfb9cb3415a0e43b4fd8489",
+          "bytes": 60292,
           "mode": "0o644"
         },
         {
           "path": "README.md",
-          "sha256": "7b561c189ec2f2c38eed3bc7981935ba45c0a3ae03db4788565e3528efc19e3b",
-          "bytes": 4809,
+          "sha256": "ac61b12f47f6578741b50ebc38bd472e32a06490a2f486578a2aa49cb5e35ec6",
+          "bytes": 4782,
           "mode": "0o644"
         },
         {
           "path": "RECORDING.md",
-          "sha256": "6d1d5f8ff192f37bd9c67efcda59154f3242b0fae72e86ba7e2ba5a4899fd248",
-          "bytes": 7260,
+          "sha256": "2eee60dc1b0f93bfa6fb55a9b5dc1545af0b39f6f4d41f253f16e59894dfaf54",
+          "bytes": 8356,
           "mode": "0o644"
         },
         {
           "path": "RUNTIME.md",
-          "sha256": "b62dd42b3628792bc30e17b8052ece4b8442160d4e71893e927d0d3d996c6509",
-          "bytes": 10310,
+          "sha256": "8468827630a48ed991a6ba1aefa4c93dfb1da78ccda88f5ee399b91d5efa7b3c",
+          "bytes": 11172,
           "mode": "0o644"
         },
         {
           "path": "SKILL.md",
-          "sha256": "f771345ea9656ce7e2ace7a5940ef325e8eea3e4eada316cbeeea62747d540fd",
-          "bytes": 13421,
+          "sha256": "28e46ccb9169b544777ec0db6e7e0d53c3b583cab2b74a0e54feba1bdc5d4761",
+          "bytes": 12833,
           "mode": "0o644"
         },
         {
           "path": "VISUAL.md",
-          "sha256": "66aa0fadd643ee4cd0deda751af1f3ebc2cec0b77607eec61c9b2a4ee7d4a256",
-          "bytes": 6225,
+          "sha256": "46e4bc53ba678f7922f4b809d7515405ca1b19a8aaf52df1d9ae59893ef7be6b",
+          "bytes": 6421,
           "mode": "0o644"
         },
         {
           "path": "WINDOWS.md",
-          "sha256": "5f34a974d2463e371a1c78133dcae330fa59e27b31af3bf1896348cadcc2995b",
-          "bytes": 48395,
+          "sha256": "08e89d25a8830d5573132c2953c0661555378fa031a11dfb34eac77feb07a84b",
+          "bytes": 48121,
           "mode": "0o644"
         },
         {
           "path": "WORKFLOW.md",
-          "sha256": "1e3d2ed4751af6983ce0858d176db0acb977fe0cf02f3e38bcad5a3568b91be8",
-          "bytes": 25727,
+          "sha256": "c0279e828c9935c30b4a23ccb820adc42c63bdf37cf49b653ef0c8dc8db60f13",
+          "bytes": 26350,
           "mode": "0o644"
         }
       ],
@@ -33005,7 +33035,7 @@
       "content": "Ug4NCgAAAABw6c9qiRkAAOMAAAAAAAAAAAAAAAADAAAAAAAAAfPMAAAAgAAAAFEAcwBdAFEBSARHAnMCHQBdAFAHSAxzA10AUAdIEHMEXQBQB0gUcwVdAFECSBhHB3MHHQBRA3MIURVRBBUAUQUVAGsQawFzCVEVUQYVAFEHFQBrEGsBcwpRCBUAUQkVAGsQcwtRChUAUQsVAGsQcwxRDBUAUQ0VAGsQcw1RFlEOFQBRDxUAaxBrAXMOURAVAFERFQBrEHMPURIVAFETFQBrEHMQXBFRFDZYAABjCgAAGgBcEB8AMgAAAAAAAAAdAFAHIQBQByEAKRdhPAEAAApGZXRjaCBhbGwgUFIgY29udmVyc2F0aW9uIGNvbW1lbnRzICsgcmV2aWV3cyArIHJldmlldyB0aHJlYWRzIChpbmxpbmUgdGhyZWFkcykKZm9yIHRoZSBQUiBhc3NvY2lhdGVkIHdpdGggdGhlIGN1cnJlbnQgZ2l0IGJyYW5jaCwgYnkgc2hlbGxpbmcgb3V0IHRvOgoKICBnaCBhcGkgZ3JhcGhxbAoKUmVxdWlyZXM6CiAgLSBgZ2ggYXV0aCBsb2dpbmAgYWxyZWFkeSBzZXQgdXAKICAtIGN1cnJlbnQgYnJhbmNoIGhhcyBhbiBhc3NvY2lhdGVkIChvcGVuKSBQUgoKVXNhZ2U6CiAgcHl0aG9uIGZldGNoX2NvbW1lbnRzLnB5ID4gcHJfY29tbWVudHMuanNvbgopAdoLYW5ub3RhdGlvbnMpAdoDQW55YeQFAABxdWVyeSgKICAkb3duZXI6IFN0cmluZyEsCiAgJHJlcG86IFN0cmluZyEsCiAgJG51bWJlcjogSW50ISwKICAkY29tbWVudHNDdXJzb3I6IFN0cmluZywKICAkcmV2aWV3c0N1cnNvcjogU3RyaW5nLAogICR0aHJlYWRzQ3Vyc29yOiBTdHJpbmcKKSB7CiAgcmVwb3NpdG9yeShvd25lcjogJG93bmVyLCBuYW1lOiAkcmVwbykgewogICAgcHVsbFJlcXVlc3QobnVtYmVyOiAkbnVtYmVyKSB7CiAgICAgIG51bWJlcgogICAgICB1cmwKICAgICAgdGl0bGUKICAgICAgc3RhdGUKCiAgICAgICMgVG9wLWxldmVsICJDb252ZXJzYXRpb24iIGNvbW1lbnRzIChpc3N1ZSBjb21tZW50cyBvbiB0aGUgUFIpCiAgICAgIGNvbW1lbnRzKGZpcnN0OiAxMDAsIGFmdGVyOiAkY29tbWVudHNDdXJzb3IpIHsKICAgICAgICBwYWdlSW5mbyB7IGhhc05leHRQYWdlIGVuZEN1cnNvciB9CiAgICAgICAgbm9kZXMgewogICAgICAgICAgaWQKICAgICAgICAgIGJvZHkKICAgICAgICAgIGNyZWF0ZWRBdAogICAgICAgICAgdXBkYXRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIFJldmlldyBzdWJtaXNzaW9ucyAoQXBwcm92ZSAvIFJlcXVlc3QgY2hhbmdlcyAvIENvbW1lbnQpLCB3aXRoIGJvZHkgaWYgcHJlc2VudAogICAgICByZXZpZXdzKGZpcnN0OiAxMDAsIGFmdGVyOiAkcmV2aWV3c0N1cnNvcikgewogICAgICAgIHBhZ2VJbmZvIHsgaGFzTmV4dFBhZ2UgZW5kQ3Vyc29yIH0KICAgICAgICBub2RlcyB7CiAgICAgICAgICBpZAogICAgICAgICAgc3RhdGUKICAgICAgICAgIGJvZHkKICAgICAgICAgIHN1Ym1pdHRlZEF0CiAgICAgICAgICBhdXRob3IgeyBsb2dpbiB9CiAgICAgICAgfQogICAgICB9CgogICAgICAjIElubGluZSByZXZpZXcgdGhyZWFkcyAoZ3JvdXBlZCksIGluY2x1ZGVzIHJlc29sdmVkIHN0YXRlCiAgICAgIHJldmlld1RocmVhZHMoZmlyc3Q6IDEwMCwgYWZ0ZXI6ICR0aHJlYWRzQ3Vyc29yKSB7CiAgICAgICAgcGFnZUluZm8geyBoYXNOZXh0UGFnZSBlbmRDdXJzb3IgfQogICAgICAgIG5vZGVzIHsKICAgICAgICAgIGlkCiAgICAgICAgICBpc1Jlc29sdmVkCiAgICAgICAgICBpc091dGRhdGVkCiAgICAgICAgICBwYXRoCiAgICAgICAgICBsaW5lCiAgICAgICAgICBkaWZmU2lkZQogICAgICAgICAgc3RhcnRMaW5lCiAgICAgICAgICBzdGFydERpZmZTaWRlCiAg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"
     }
   },
-  "predecessor_backup": "b1291659bf5ea189cc198d5cd61b3b973633f8f4",
+  "predecessor_backup": "b300b51c45b6cd8952811682807e794108a6bc6f",
   "recovery_evidence": {
     "source_map_sha256": "bd0e671d5e2a38866aaeefa57e43f79eb109de6eaa43e1161c61c79525d0c87e",
     "earlier_full_replay": {
@@ -33474,7 +33504,17 @@
         "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
         "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045"
       ]
+    },
+    "four_after_wait_20261128": {
+      "personal_agent_skills_commit": "8ff1951",
+      "ids": [
+        "1cdb6375-786a-4761-8d71-75434a46c4d3",
+        "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+        "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
+        "d6f4b572-e20c-4939-ad75-18f8d364a00c"
+      ],
+      "rehearsal": "personal-agent-skills build/runtime/work/takeover-20261127/rehearsal-cua-dd.json, rehearsal-dd-removal-reversed.json, rehearsal-pm2.json (all ok)"
     }
   },
-  "scope": "Owner 2026-11-28 08:02:39: three undeployed entries removed (airtable e4fd49ec, weights-and-biases 26f942cd, notion 77c737f9); document-to-action-items updated in place (same ID, not deployed). 267 IDs. 185 entries carry only the Manager's newer recorded source revision (no file change)."
+  "scope": "Four Skills updated in place (same IDs, deployments unchanged): cua-driver (0.63.2), diagram-design (main 795eec47fd), accessibility-audit and risk-register (pm-claude-skills v84.1.0 rule ported). 267 IDs, 478 literal deployments."
 }
