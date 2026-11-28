@@ -5,7 +5,7 @@ description: "Use when creating onboarding guides, whole-repo orientation, role-
 
 # Onboarding Map — Complete Source
 
-Host integration: complete `alirezarezvani/claude-skills` stable `v2.12.0` `codebase-onboarding` at `437f321c8cadf9f68ba0d8440ef02dc21ebb3d72`, with the full original analyzer, both templates and MIT notice. Existing UI, source ID and consumer choices stay with Skills Manager. This is a same-task forward source, not the old card's historical parent.
+Host integration: complete `alirezarezvani/claude-skills` stable `v2.14.18` `codebase-onboarding` at `d3cc4c620288c571a95efc898edc91f522acaa7f`, with the full original analyzer, both templates and MIT notice. Existing UI, source ID and consumer choices stay with Skills Manager. This is a same-task forward source, not the old card's historical parent.
 
 ## Ground the actual newcomer task
 
