@@ -1,8 +1,8 @@
 {
-  "purpose": "Record the cua-driver pack brought to cua-driver-rs-v0.64.3.",
+  "purpose": "Record hindsight-coding-agent's companion Skills handed to the Hindsight coding-agents plugin 0.9.0 in the four agents it wires (Claude Code, Codex, Cursor, Qwen Code); the library entry stays for the other nine.",
   "schema_version": 2,
-  "captured_at_utc": "2026-11-28T06:24:49+00:00",
-  "library_head_before_snapshot": "ab65f597cffb01a721ef06a91f39693a868fd2f1",
+  "captured_at_utc": "2026-11-29T13:53:43+00:00",
+  "library_head_before_snapshot": "5889e260e86bddeea7885e872f2b3fde35222952",
   "manager_version": "1.44.0",
   "skills": [
     {
@@ -374,39 +374,6 @@
       ],
       "deployments": [
         {
-          "agent": "claude_code",
-          "path": "/Users/yheng/.claude/skills/hindsight-coding-agent",
-          "agent_root": "/Users/yheng/.claude/skills",
-          "link_text": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "canonical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "kind": "central_symlink",
-          "installed": true,
-          "globally_enabled": true,
-          "files_equal_to_library": true
-        },
-        {
-          "agent": "codex",
-          "path": "/Users/yheng/.codex/skills/hindsight-coding-agent",
-          "agent_root": "/Users/yheng/.codex/skills",
-          "link_text": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "canonical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "kind": "central_symlink",
-          "installed": true,
-          "globally_enabled": true,
-          "files_equal_to_library": true
-        },
-        {
-          "agent": "cursor",
-          "path": "/Users/yheng/.cursor/skills/hindsight-coding-agent",
-          "agent_root": "/Users/yheng/.cursor/skills",
-          "link_text": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "canonical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "kind": "central_symlink",
-          "installed": true,
-          "globally_enabled": true,
-          "files_equal_to_library": true
-        },
-        {
           "agent": "hermes",
           "path": "/Users/yheng/.hermes/skills/hindsight-coding-agent",
           "agent_root": "/Users/yheng/.hermes/skills",
@@ -484,17 +451,6 @@
           "files_equal_to_library": true
         },
         {
-          "agent": "qwen_code",
-          "path": "/Users/yheng/.qwen/skills/hindsight-coding-agent",
-          "agent_root": "/Users/yheng/.qwen/skills",
-          "link_text": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "canonical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
-          "kind": "central_symlink",
-          "installed": true,
-          "globally_enabled": true,
-          "files_equal_to_library": true
-        },
-        {
           "agent": "trae_cn",
           "path": "/Users/yheng/.trae-cn/skills/hindsight-coding-agent",
           "agent_root": "/Users/yheng/.trae-cn/skills",
@@ -518,9 +474,6 @@
         }
       ],
       "agents": [
-        "claude_code",
-        "codex",
-        "cursor",
         "hermes",
         "jetbrains_codex",
         "junie",
@@ -528,7 +481,6 @@
         "omp_agent",
         "opencode",
         "qoder",
-        "qwen_code",
         "trae_cn",
         "workbuddy"
       ]
