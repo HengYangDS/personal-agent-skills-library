@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffe6f430-b6b0-45cd-9f62-50568a6b856c",
+  "path": "hindsight-coding-agent-setup",
+  "path_key": "hindsight-coding-agent-setup",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/hindsight-coding-agent-setup",
+    "branch": null
+  }
+}
