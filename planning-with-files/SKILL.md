@@ -4,7 +4,7 @@ description: "Use when a multi-session task needs a persistent file-based plan a
 license: MIT
 allowed-tools: "Read Write Edit Bash Glob Grep"
 metadata:
-  version: "3.29.0"
+  version: "3.29.3"
   host_adaptation: "codex-no-hooks"
 ---
 
