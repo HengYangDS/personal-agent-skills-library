@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/addyosmani/agent-skills.git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/planning-and-task-breakdown",
-    "branch": "0.6.13"
+    "branch": null
   }
 }
