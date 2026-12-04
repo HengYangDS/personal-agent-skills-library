@@ -274,7 +274,7 @@ git log -1 --format=%H -- src/rate-limiter.js
 git log -1 --format=%H -- docs/rate-limiter.md
 ```
 
-For each claim, identify the code, configuration, or public contract that controls the current behavior. Use the project's tests or a bounded reproduction when the behavior depends on runtime inputs or defaults. Record the revision and the evidence for each verdict.
+For each claim, identify the code, configuration, or public contract that controls the current behavior. Use the project's tests or a bounded reproduction when the behavior depends on runtime inputs or defaults. Record the revision and the evidence for each verdict. A shallow clone weighs against comparing commits at all: git treats the oldest fetched commit as a root, so every path last changed below that cut resolves to it and two such paths compare equal, reporting "changed together" for files that never moved together. CI checkouts are shallow by default, so fetch history (`git fetch --unshallow`) before relying on a comparison when the answer matters.
 
 - **Verified:** The current behavior agrees with the documented claim in the checked environment.
 - **Stale:** Evidence shows a specific difference between the claim and current behavior.

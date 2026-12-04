@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/tt-a1i/archify/tree/v3.3.2/archify",
-    "subpath": "archify",
-    "branch": "v3.3.2"
+    "ref": "https://github.com/HengYangDS/personal-agent-skills",
+    "subpath": "skills/archify",
+    "branch": null
   }
 }
