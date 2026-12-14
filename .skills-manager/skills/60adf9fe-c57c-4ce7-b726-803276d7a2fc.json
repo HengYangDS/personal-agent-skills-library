@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60adf9fe-c57c-4ce7-b726-803276d7a2fc",
+  "path": "data-department-work",
+  "path_key": "data-department-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",
+    "subpath": ".agents/skills/data-department-work",
+    "branch": "v11.0.0"
+  }
+}
