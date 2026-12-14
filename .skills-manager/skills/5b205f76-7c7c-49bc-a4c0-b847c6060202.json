@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b205f76-7c7c-49bc-a4c0-b847c6060202",
+  "path": "archify-review",
+  "path_key": "archify-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "tt-a1i/archify/archify-review",
+    "subpath": ".agents/skills/archify-review",
+    "branch": null
+  }
+}

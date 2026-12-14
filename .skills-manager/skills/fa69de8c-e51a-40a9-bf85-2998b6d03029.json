@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa69de8c-e51a-40a9-bf85-2998b6d03029",
+  "path": "archify",
+  "path_key": "archify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "tt-a1i/archify/archify",
+    "subpath": "archify",
+    "branch": null
+  }
+}
