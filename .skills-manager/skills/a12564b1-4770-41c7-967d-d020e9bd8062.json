@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/rlaope/oh-my-hermes.git",
     "subpath": "skills/omh-executor-runtime-readiness",
     "branch": null
   }

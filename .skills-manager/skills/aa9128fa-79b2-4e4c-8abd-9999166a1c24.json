@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/release-notes",
+    "ref": "https://github.com/phuryn/pm-skills.git",
+    "subpath": "pm-execution/skills/release-notes",
     "branch": null
   }
 }

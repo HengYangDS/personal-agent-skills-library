@@ -1,114 +1,174 @@
-#!/usr/bin/env python3
-"""Search arXiv and display results in a clean format.
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
 
-Usage:
-    python search_arxiv.py "GRPO reinforcement learning"
-    python search_arxiv.py "GRPO reinforcement learning" --max 10
-    python search_arxiv.py "GRPO reinforcement learning" --sort date
-    python search_arxiv.py --author "Yann LeCun" --max 5
-    python search_arxiv.py --category cs.AI --sort date --max 10
-    python search_arxiv.py --id 2402.03300
-    python search_arxiv.py --id 2402.03300,2401.12345
+"""Searches the arXiv API and returns results in a clean JSON format.
+
+This script allows querying the arXiv API using either a search query string
+or a list of arXiv IDs. It parses the XML response and outputs a JSON object
+containing the search results.
 """
+
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#   "polite-http",
+# ]
+# ///
+
+import argparse
+import json
 import sys
-import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 
-NS = {'a': 'http://www.w3.org/2005/Atom'}
+from polite_http import http_client
 
-def search(query=None, author=None, category=None, ids=None, max_results=5, sort="relevance"):
-    params = {}
-    
-    if ids:
-        params['id_list'] = ids
-    else:
-        parts = []
-        if query:
-            parts.append(f'all:{urllib.parse.quote(query)}')
-        if author:
-            parts.append(f'au:{urllib.parse.quote(author)}')
-        if category:
-            parts.append(f'cat:{category}')
-        if not parts:
-            print("Error: provide a query, --author, --category, or --id")
-            sys.exit(1)
-        params['search_query'] = '+AND+'.join(parts)
-    
-    params['max_results'] = str(max_results)
-    
-    sort_map = {"relevance": "relevance", "date": "submittedDate", "updated": "lastUpdatedDate"}
-    params['sortBy'] = sort_map.get(sort, sort)
-    params['sortOrder'] = 'descending'
-    
-    url = "https://export.arxiv.org/api/query?" + "&".join(f"{k}={v}" for k, v in params.items())
-    
-    req = urllib.request.Request(url, headers={'User-Agent': 'HermesAgent/1.0'})
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        data = resp.read()
-    
-    root = ET.fromstring(data)
-    entries = root.findall('a:entry', NS)
-    
-    if not entries:
-        print("No results found.")
-        return
-    
-    total = root.find('{http://a9.com/-/spec/opensearch/1.1/}totalResults')
-    if total is not None:
-        print(f"Found {total.text} results (showing {len(entries)})\n")
-    
-    for i, entry in enumerate(entries):
-        title = entry.find('a:title', NS).text.strip().replace('\n', ' ')
-        raw_id = entry.find('a:id', NS).text.strip()
-        full_id = raw_id.split('/abs/')[-1] if '/abs/' in raw_id else raw_id
-        arxiv_id = full_id.split('v')[0]  # base ID for links
-        published = entry.find('a:published', NS).text[:10]
-        updated = entry.find('a:updated', NS).text[:10]
-        authors = ', '.join(a.find('a:name', NS).text for a in entry.findall('a:author', NS))
-        summary = entry.find('a:summary', NS).text.strip().replace('\n', ' ')
-        cats = ', '.join(c.get('term') for c in entry.findall('a:category', NS))
-        
-        version = full_id[len(arxiv_id):] if full_id != arxiv_id else ""
-        print(f"{i+1}. {title}")
-        print(f"   ID: {arxiv_id}{version} | Published: {published} | Updated: {updated}")
-        print(f"   Authors: {authors}")
-        print(f"   Categories: {cats}")
-        print(f"   Abstract: {summary[:300]}{'...' if len(summary) > 300 else ''}")
-        print(f"   Links: https://arxiv.org/abs/{arxiv_id} | https://arxiv.org/pdf/{arxiv_id}")
-        print()
+_BASE_URL = "http://export.arxiv.org/api/query?"
+_CLIENT = http_client.HttpClient(_BASE_URL, qps=1.0 / 3.0)
+
+
+def parse_args() -> argparse.Namespace:
+  """Parses command-line arguments for the arXiv search script.
+
+  Returns:
+    argparse.Namespace: An object containing the parsed command-line arguments.
+  """
+  parser = argparse.ArgumentParser(
+      description="Search arXiv API and return clean JSON"
+  )
+  parser.add_argument(
+      "--query",
+      type=str,
+      help="Search query string (e.g., 'au:einstein AND ti:relativity')",
+  )
+  parser.add_argument(
+      "--id_list", type=str, help="Comma-separated list of arXiv IDs"
+  )
+  parser.add_argument("--start", type=int, default=0, help="Pagination offset")
+  parser.add_argument(
+      "--max_results", type=int, default=10, help="Number of results to return"
+  )
+  parser.add_argument(
+      "--sort_by",
+      type=str,
+      choices=["relevance", "lastUpdatedDate", "submittedDate"],
+      help="Sort by",
+  )
+  parser.add_argument(
+      "--sort_order",
+      type=str,
+      choices=["ascending", "descending"],
+      help="Sort order",
+  )
+  return parser.parse_args()
+
+
+def strip_namespace(tag: str) -> str:
+  if tag.startswith("{"):
+    return tag.split("}", 1)[1]
+  return tag
+
+
+def search_arxiv(args: argparse.Namespace):
+  """Searches the arXiv API and prints results as a JSON string.
+
+  Constructs a query to the arXiv API based on the provided arguments,
+  fetches the XML response, parses it, and prints a JSON object containing
+  the extracted paper information.
+
+  Args:
+    args: An argparse.Namespace object containing the search parameters (query,
+      id_list, start, max_results, sort_by, sort_order).
+  """
+  params = {"start": args.start, "max_results": args.max_results}
+  if args.query:
+    params["search_query"] = args.query
+  if args.id_list:
+    params["id_list"] = args.id_list
+  if args.sort_by:
+    params["sortBy"] = args.sort_by
+  if args.sort_order:
+    params["sortOrder"] = args.sort_order
+
+  # Use quote_plus to ensure spaces become '+' as required by arXiv API
+  query_string = urllib.parse.urlencode(
+      params, quote_via=urllib.parse.quote_plus
+  )
+  url = _BASE_URL + query_string
+
+  results = []
+  xml_data = _CLIENT.fetch_bytes(url)
+  root = ET.fromstring(xml_data)
+
+  for entry in root.findall("{http://www.w3.org/2005/Atom}entry"):
+    paper = {}
+    authors = []
+
+    for child in entry:
+      tag = strip_namespace(child.tag)
+      if tag == "id":
+        # Extract just the ID part (e.g., http://arxiv.org/abs/2305.10601v1
+        # -> 2305.10601v1)
+        if child.text:
+          paper["id"] = child.text.split("/abs/")[-1]
+      elif tag == "title":
+        paper["title"] = (
+            child.text.replace("\n", " ").strip() if child.text else ""
+        )
+      elif tag == "summary":
+        paper["summary"] = (
+            child.text.replace("\n", " ").strip() if child.text else ""
+        )
+      elif tag == "published":
+        paper["published"] = child.text
+      elif tag == "author":
+        for name_node in child.findall("{http://www.w3.org/2005/Atom}name"):
+          authors.append(name_node.text)
+      elif tag == "link":
+        if child.get("title") == "pdf":
+          paper["pdf_url"] = child.get("href")
+      elif tag == "primary_category":
+        paper["primary_category"] = child.get("term")
+      elif tag in {"doi", "journal_ref", "comment"}:
+        paper[tag] = child.text
+
+    paper["authors"] = authors
+    results.append(paper)
+
+    print(
+        json.dumps(
+            {
+                "status": "success",
+                "results_count": len(results),
+                "papers": results,
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if not args or args[0] in {"-h", "--help"}:
-        print(__doc__)
-        sys.exit(0)
-    
-    query = None
-    author = None
-    category = None
-    ids = None
-    max_results = 5
-    sort = "relevance"
-    
-    i = 0
-    positional = []
-    while i < len(args):
-        if args[i] == "--max" and i + 1 < len(args):
-            max_results = int(args[i + 1]); i += 2
-        elif args[i] == "--sort" and i + 1 < len(args):
-            sort = args[i + 1]; i += 2
-        elif args[i] == "--author" and i + 1 < len(args):
-            author = args[i + 1]; i += 2
-        elif args[i] == "--category" and i + 1 < len(args):
-            category = args[i + 1]; i += 2
-        elif args[i] == "--id" and i + 1 < len(args):
-            ids = args[i + 1]; i += 2
-        else:
-            positional.append(args[i]); i += 1
-    
-    if positional:
-        query = " ".join(positional)
-    
-    search(query=query, author=author, category=category, ids=ids, max_results=max_results, sort=sort)
+  main_args = parse_args()
+  if not main_args.query and not main_args.id_list:
+    print(
+        json.dumps(
+            {
+                "status": "error",
+                "message": "Must provide either --query or --id_list",
+            },
+            indent=2,
+        )
+    )
+    sys.exit(1)
+  search_arxiv(main_args)

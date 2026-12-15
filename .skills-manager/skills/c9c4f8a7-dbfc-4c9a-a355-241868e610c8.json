@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/risk-register",
+    "ref": "https://github.com/mohitagw15856/pm-claude-skills.git",
+    "subpath": "plugins/pm-operations/skills/risk-register",
     "branch": null
   }
 }

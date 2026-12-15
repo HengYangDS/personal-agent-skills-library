@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/grill-me",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills/productivity/grill-me",
     "branch": null
   }
 }

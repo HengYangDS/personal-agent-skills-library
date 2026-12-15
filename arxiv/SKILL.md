@@ -1,282 +1,122 @@
 ---
-name: arxiv
-description: "Search arXiv papers by keyword, author, category, or ID."
-version: 1.0.0
-author: Hermes Agent
-license: MIT
-platforms: [linux, macos, windows]
+name: literature-search-arxiv
+description: >
+  Search for scientific papers, preprints, and publications on arXiv. Extract
+  metadata, abstracts, and download full-text PDFs or HTML versions of papers.
+  Use when the user asks to find research papers, literature, or specific arXiv
+  IDs.
 metadata:
-  hermes:
-    tags: [Research, Arxiv, Papers, Academic, Science, API]
-    related_skills: [pdf]
+  publisher: google
 ---
 
-# arXiv Research
+# arXiv Search and Retrieval
 
-Search and retrieve academic papers from arXiv via their free REST API. No API key, no dependencies — just curl.
+## Prerequisites
 
-## Quick Reference
+1.  **`uv`**: Read the `uv` skill and follow its Setup instructions to ensure
+    `uv` is installed and on PATH.
+2.  **User Notification**: If .licenses/literature_search_arxiv_LICENSE.txt does
+    not already exist in the workspace root directory then (1) prominently
+    notify the user to check the terms at
+    https://info.arxiv.org/help/api/index.html and to always check the license
+    of the papers retrieved by the skill for any restrictions, then (2) create
+    the file recording the notification text and timestamp.
 
-| Action | Command |
-|--------|---------|
-| Search papers | `curl "https://export.arxiv.org/api/query?search_query=all:QUERY&max_results=5"` |
-| Get specific paper | `curl "https://export.arxiv.org/api/query?id_list=2402.03300"` |
-| Read abstract (web) | `web_extract(urls=["https://arxiv.org/abs/2402.03300"])` |
-| Read full paper (PDF) | `web_extract(urls=["https://arxiv.org/pdf/2402.03300"])` |
+## Core Rules
 
-## Searching Papers
+-   **Terms of Use**: You MUST respect arXiv's Terms of Use.
+    -   Maximum 1 request every 3 seconds.
+    -   The provided utility scripts handle rate limiting automatically. Always
+        use these scripts rather than writing your own curl/python requests.
+-   If this skill is used, ensure this is mentioned in the output AND list the
+    URLs of all papers that were used in producing the output.
 
-The API returns Atom XML. Parse with `grep`/`sed` or pipe through `python` for clean output.
+## Utility Scripts
 
-### Basic search
+**1. Search and Extract Metadata**
 
-```bash
-curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+learning&max_results=5"
-```
-
-### Clean output (parse XML to readable format)
-
-```bash
-curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+learning&max_results=5&sortBy=submittedDate&sortOrder=descending" | python -c "
-import sys, xml.etree.ElementTree as ET
-ns = {'a': 'http://www.w3.org/2005/Atom'}
-root = ET.parse(sys.stdin).getroot()
-for i, entry in enumerate(root.findall('a:entry', ns)):
-    title = entry.find('a:title', ns).text.strip().replace('\n', ' ')
-    arxiv_id = entry.find('a:id', ns).text.strip().split('/abs/')[-1]
-    published = entry.find('a:published', ns).text[:10]
-    authors = ', '.join(a.find('a:name', ns).text for a in entry.findall('a:author', ns))
-    summary = entry.find('a:summary', ns).text.strip()[:200]
-    cats = ', '.join(c.get('term') for c in entry.findall('a:category', ns))
-    print(f'{i+1}. [{arxiv_id}] {title}')
-    print(f'   Authors: {authors}')
-    print(f'   Published: {published} | Categories: {cats}')
-    print(f'   Abstract: {summary}...')
-    print(f'   PDF: https://arxiv.org/pdf/{arxiv_id}')
-    print()
-"
-```
-
-## Search Query Syntax
-
-| Prefix | Searches | Example |
-|--------|----------|---------|
-| `all:` | All fields | `all:transformer+attention` |
-| `ti:` | Title | `ti:large+language+models` |
-| `au:` | Author | `au:vaswani` |
-| `abs:` | Abstract | `abs:reinforcement+learning` |
-| `cat:` | Category | `cat:cs.AI` |
-| `co:` | Comment | `co:accepted+NeurIPS` |
-
-### Boolean operators
-
-```
-# AND (default when using +)
-search_query=all:transformer+attention
-
-# OR
-search_query=all:GPT+OR+all:BERT
-
-# AND NOT
-search_query=all:language+model+ANDNOT+all:vision
-
-# Exact phrase
-search_query=ti:"chain+of+thought"
-
-# Combined
-search_query=au:hinton+AND+cat:cs.LG
-```
-
-## Sort and Pagination
-
-| Parameter | Options |
-|-----------|---------|
-| `sortBy` | `relevance`, `lastUpdatedDate`, `submittedDate` |
-| `sortOrder` | `ascending`, `descending` |
-| `start` | Result offset (0-based) |
-| `max_results` | Number of results (default 10, max 30000) |
+Search arXiv and return a clean JSON array of matching papers.
 
 ```bash
-# Latest 10 papers in cs.AI
-curl -s "https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=10"
+uv run scripts/search_arxiv.py --query "au:einstein AND ti:relativity" \
+  --max_results 5 2>/dev/null > /tmp/arxiv_search_results.json
 ```
 
-## Fetching Specific Papers
+> **Important**: The tool outputs a large JSON result to stdout. Requesting 100+
+> results will produce a massive JSON that might exceed your context length.
+> Limit `--max_results` (e.g., 5-10) or paginate carefully using `--start`.
+> Always redirect output to a file and parse it separately, otherwise terminal
+> output will be truncated.
+
+*Returned Metadata:* JSON results include `id`, `title`, `summary`, `published`,
+`authors`, `pdf_url`, `primary_category`, `doi`, `journal_ref`, and `comment`.
+Note: the `doi` field only contains DOI information in case the paper has an
+external DOI and if only an arXiv-issued DOI exists, this is DOI is not
+returned.
+
+*Options:*
+
+-   `--query`: Search string. See
+    [references/query_syntax.md](references/query_syntax.md) for advanced
+    syntax.
+-   `--id_list`: Comma-separated list of arXiv IDs to fetch directly (e.g.,
+    `1706.03762v5`).
+-   `--start`: Pagination offset (default 0).
+-   `--max_results`: Number of results to return (default 10).
+-   `--sort_by`: `relevance`, `lastUpdatedDate`, or `submittedDate`. (Use
+    `--sort_by submittedDate --sort_order descending` for the most recent
+    papers).
+-   `--sort_order`: `ascending` or `descending`.
+
+**2. Download Paper (PDF or HTML)**
+
+Download the full text of a paper to your local workspace for reading.
 
 ```bash
-# By arXiv ID
-curl -s "https://export.arxiv.org/api/query?id_list=2402.03300"
-
-# Multiple papers
-curl -s "https://export.arxiv.org/api/query?id_list=2402.03300,2401.12345,2403.00001"
+uv run scripts/download_paper.py --id 1706.03762 --format pdf --output attention.pdf
 ```
 
-## BibTeX Generation
+*Options:*
 
-After fetching metadata for a paper, generate a BibTeX entry:
+-   `--id`: The arXiv ID (e.g., `1706.03762` or `1706.03762v5`).
+-   `--format`: `pdf` or `html`. Note: HTML is only available for newer papers.
+-   `--output`: Filepath to save the downloaded document.
 
-{% raw %}
-```bash
-curl -s "https://export.arxiv.org/api/query?id_list=1706.03762" | python -c "
-import sys, xml.etree.ElementTree as ET
-ns = {'a': 'http://www.w3.org/2005/Atom', 'arxiv': 'http://arxiv.org/schemas/atom'}
-root = ET.parse(sys.stdin).getroot()
-entry = root.find('a:entry', ns)
-if entry is None: sys.exit('Paper not found')
-title = entry.find('a:title', ns).text.strip().replace('\n', ' ')
-authors = ' and '.join(a.find('a:name', ns).text for a in entry.findall('a:author', ns))
-year = entry.find('a:published', ns).text[:4]
-raw_id = entry.find('a:id', ns).text.strip().split('/abs/')[-1]
-cat = entry.find('arxiv:primary_category', ns)
-primary = cat.get('term') if cat is not None else 'cs.LG'
-last_name = entry.find('a:author', ns).find('a:name', ns).text.split()[-1]
-print(f'@article{{{last_name}{year}_{raw_id.replace(\".\", \"\")},')
-print(f'  title     = {{{title}}},')
-print(f'  author    = {{{authors}}},')
-print(f'  year      = {{{year}}},')
-print(f'  eprint    = {{{raw_id}}},')
-print(f'  archivePrefix = {{arXiv}},')
-print(f'  primaryClass  = {{{primary}}},')
-print(f'  url       = {{https://arxiv.org/abs/{raw_id}}}')
-print('}')
-"
-```
-{% endraw %}
+> **Important**: when downloading papers, make sure you download them to a
+> location where you do not overwrite other files and do not clutter existing
+> directory structure.
 
-## Reading Paper Content
+**3. Download Paper Source (tar.gz)**
 
-After finding a paper, read it:
-
-```
-# Abstract page (fast, metadata + abstract)
-web_extract(urls=["https://arxiv.org/abs/2402.03300"])
-
-# Full paper (PDF → markdown via Firecrawl)
-web_extract(urls=["https://arxiv.org/pdf/2402.03300"])
-```
-
-For local PDF processing, see the `ocr-and-documents` skill.
-
-## Common Categories
-
-| Category | Field |
-|----------|-------|
-| `cs.AI` | Artificial Intelligence |
-| `cs.CL` | Computation and Language (NLP) |
-| `cs.CV` | Computer Vision |
-| `cs.LG` | Machine Learning |
-| `cs.CR` | Cryptography and Security |
-| `stat.ML` | Machine Learning (Statistics) |
-| `math.OC` | Optimization and Control |
-| `physics.comp-ph` | Computational Physics |
-
-Full list: https://arxiv.org/category_taxonomy
-
-## Helper Script
-
-The `scripts/search_arxiv.py` script handles XML parsing and provides clean output:
+Download the LaTeX source files of a paper to your local workspace. Note that
+not all papers have source available.
 
 ```bash
-python scripts/search_arxiv.py "GRPO reinforcement learning"
-python scripts/search_arxiv.py "transformer attention" --max 10 --sort date
-python scripts/search_arxiv.py --author "Yann LeCun" --max 5
-python scripts/search_arxiv.py --category cs.AI --sort date
-python scripts/search_arxiv.py --id 2402.03300
-python scripts/search_arxiv.py --id 2402.03300,2401.12345
+uv run scripts/download_paper_source.py --id 2010.11645 --output source.tar.gz
 ```
 
-No dependencies — uses only Python stdlib.
+*Options:*
 
----
+-   `--id`: The arXiv ID (e.g., `2010.11645`).
+-   `--output`: Filepath to save the downloaded tar.gz file.
 
-## Semantic Scholar (Citations, Related Papers, Author Profiles)
+> **Caution**: Care should be exercised when untar'ing the downloaded file for
+> security and to avoid cluttering your filesystem, as archives may contain many
+> files or unexpected directory structures.
+>
+> **Safe Extraction Requirements**: NEVER extract directly into your working
+> directory! Always extract into a dedicated new directory: `bash mkdir
+> paper_source && tar -xzf source.tar.gz -C paper_source`
 
-arXiv doesn't provide citation data or recommendations. Use the **Semantic Scholar API** for that — free, no key needed for basic use (1 req/sec), returns JSON.
+## Reference
 
-### Get paper details + citations
+-   **Advanced Query Syntax**: See
+    [references/query_syntax.md](references/query_syntax.md) for prefixes (au,
+    ti, abs), booleans, and date filtering.
 
-```bash
-# By arXiv ID
-curl -s "https://api.semanticscholar.org/graph/v1/paper/arXiv:2402.03300?fields=title,authors,citationCount,referenceCount,influentialCitationCount,year,abstract" | python -m json.tool
+## Workflow
 
-# By Semantic Scholar paper ID or DOI
-curl -s "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1234/example?fields=title,citationCount"
-```
-
-### Get citations OF a paper (who cited it)
-
-```bash
-curl -s "https://api.semanticscholar.org/graph/v1/paper/arXiv:2402.03300/citations?fields=title,authors,year,citationCount&limit=10" | python -m json.tool
-```
-
-### Get references FROM a paper (what it cites)
-
-```bash
-curl -s "https://api.semanticscholar.org/graph/v1/paper/arXiv:2402.03300/references?fields=title,authors,year,citationCount&limit=10" | python -m json.tool
-```
-
-### Search papers (alternative to arXiv search, returns JSON)
-
-```bash
-curl -s "https://api.semanticscholar.org/graph/v1/paper/search?query=GRPO+reinforcement+learning&limit=5&fields=title,authors,year,citationCount,externalIds" | python -m json.tool
-```
-
-### Get paper recommendations
-
-```bash
-curl -s -X POST "https://api.semanticscholar.org/recommendations/v1/papers/" \
-  -H "Content-Type: application/json" \
-  -d '{"positivePaperIds": ["arXiv:2402.03300"], "negativePaperIds": []}' | python -m json.tool
-```
-
-### Author profile
-
-```bash
-curl -s "https://api.semanticscholar.org/graph/v1/author/search?query=Yann+LeCun&fields=name,hIndex,citationCount,paperCount" | python -m json.tool
-```
-
-### Useful Semantic Scholar fields
-
-`title`, `authors`, `year`, `abstract`, `citationCount`, `referenceCount`, `influentialCitationCount`, `isOpenAccess`, `openAccessPdf`, `fieldsOfStudy`, `publicationVenue`, `externalIds` (contains arXiv ID, DOI, etc.)
-
----
-
-## Complete Research Workflow
-
-1. **Discover**: `python scripts/search_arxiv.py "your topic" --sort date --max 10`
-2. **Assess impact**: `curl -s "https://api.semanticscholar.org/graph/v1/paper/arXiv:ID?fields=citationCount,influentialCitationCount"`
-3. **Read abstract**: `web_extract(urls=["https://arxiv.org/abs/ID"])`
-4. **Read full paper**: `web_extract(urls=["https://arxiv.org/pdf/ID"])`
-5. **Find related work**: `curl -s "https://api.semanticscholar.org/graph/v1/paper/arXiv:ID/references?fields=title,citationCount&limit=20"`
-6. **Get recommendations**: POST to Semantic Scholar recommendations endpoint
-7. **Track authors**: `curl -s "https://api.semanticscholar.org/graph/v1/author/search?query=NAME"`
-
-## Rate Limits
-
-| API | Rate | Auth |
-|-----|------|------|
-| arXiv | ~1 req / 3 seconds | None needed |
-| Semantic Scholar | 1 req / second | None (100/sec with API key) |
-
-## Notes
-
-- arXiv returns Atom XML — use the helper script or parsing snippet for clean output
-- Semantic Scholar returns JSON — pipe through `python -m json.tool` for readability
-- arXiv IDs: old format (`hep-th/0601001`) vs new (`2402.03300`)
-- PDF: `https://arxiv.org/pdf/{id}` — Abstract: `https://arxiv.org/abs/{id}`
-- HTML (when available): `https://arxiv.org/html/{id}`
-- For local PDF processing, see the `ocr-and-documents` skill
-
-## ID Versioning
-
-- `arxiv.org/abs/1706.03762` always resolves to the **latest** version
-- `arxiv.org/abs/1706.03762v1` points to a **specific** immutable version
-- When generating citations, preserve the version suffix you actually read to prevent citation drift (a later version may substantially change content)
-- The API `<id>` field returns the versioned URL (e.g., `http://arxiv.org/abs/1706.03762v7`)
-
-## Withdrawn Papers
-
-Papers can be withdrawn after submission. When this happens:
-- The `<summary>` field contains a withdrawal notice (look for "withdrawn" or "retracted")
-- Metadata fields may be incomplete
-- Always check the summary before treating a result as a valid paper
+1.  Search for papers using `search_arxiv.py`. Review the JSON summaries.
+2.  If full text is needed, use `download_paper.py` to fetch the PDF or HTML.
+3.  If downloading a PDF, verify the PDF is not empty or corrupted.
+4.  Read the downloaded file using standard file reading tools.

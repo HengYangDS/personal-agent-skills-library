@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/cathrynlavery/diagram-design.git",
     "subpath": "skills/diagram-design",
     "branch": null
   }

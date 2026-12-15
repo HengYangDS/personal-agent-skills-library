@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/openclaw/openclaw",
     "subpath": "skills/apple-notes",
     "branch": null
   }

@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/soumyaRauth/skills-hub.git",
     "subpath": "skills/dependency-guard",
     "branch": null
   }

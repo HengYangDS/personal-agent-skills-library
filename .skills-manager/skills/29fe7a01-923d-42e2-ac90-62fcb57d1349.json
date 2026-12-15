@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/architecture-diagram",
+    "ref": "https://github.com/Cocoon-AI/architecture-diagram-generator.git",
+    "subpath": "architecture-diagram",
     "branch": null
   }
 }

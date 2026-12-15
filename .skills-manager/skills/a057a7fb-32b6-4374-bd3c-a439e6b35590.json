@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/remotion-dev/skills.git",
     "subpath": "skills/remotion-best-practices",
     "branch": null
   }

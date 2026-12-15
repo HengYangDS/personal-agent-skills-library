@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/sdlc-review",
+    "ref": "https://github.com/NousResearch/hermes-agent.git",
+    "subpath": "skills/devops/sdlc-review",
     "branch": null
   }
 }

@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/JimLiu/baoyu-skills.git",
+    "ref": "https://github.com/JimLiu/baoyu-skills",
     "subpath": "skills/baoyu-infographic",
-    "branch": "v2.5.2"
+    "branch": null
   }
 }

@@ -9,7 +9,7 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "ref": "https://github.com/solvemotive/claude-project-kit.git",
     "subpath": "skills/ship-checklist",
     "branch": null
   }

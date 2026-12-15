@@ -5,12 +5,13 @@
   "path_key": "data-lineage",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "data-quant",
+    "quant-data-lineage"
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/data-lineage",
+    "ref": "https://github.com/j4flmao/agent-skills.git",
+    "subpath": "skills/data/data-lineage",
     "branch": null
   }
 }

@@ -1,44 +1,50 @@
 ---
 name: openhue
-description: "Control Philips Hue lights, scenes, rooms via OpenHue CLI."
-version: 1.0.1
-author: community
-license: MIT
-platforms: [linux, macos, windows]
+description: "Control Philips Hue lights and scenes via the OpenHue CLI."
+homepage: https://www.openhue.io/cli
 metadata:
-  hermes:
-    tags: [Smart-Home, Hue, Lights, IoT, Automation]
-    homepage: https://www.openhue.io/cli
-prerequisites:
-  commands: [openhue]
+  {
+    "openclaw":
+      {
+        "emoji": "💡",
+        "requires": { "bins": ["openhue"] },
+        "install":
+          [
+            {
+              "id": "brew",
+              "kind": "brew",
+              "formula": "openhue/cli/openhue-cli",
+              "bins": ["openhue"],
+              "label": "Install OpenHue CLI (brew)",
+            },
+          ],
+      },
+  }
 ---
 
 # OpenHue CLI
 
-Control Philips Hue lights and scenes via a Hue Bridge from the terminal.
-
-## Prerequisites
-
-```bash
-# Linux (pre-built binary — releases ship tarballs, not bare binaries)
-curl -sL "https://github.com/openhue/openhue-cli/releases/latest/download/openhue_Linux_x86_64.tar.gz" \
-  | tar -xz -C ~/.hermes/cache/scratch openhue \
-  && install -m 0755 ~/.hermes/cache/scratch/openhue ~/.local/bin/openhue
-# (use openhue_Linux_arm64.tar.gz on ARM64)
-
-# macOS
-brew install openhue/cli/openhue-cli
-```
-
-First run requires pressing the button on your Hue Bridge to pair. The bridge must be on the same local network.
+Use `openhue` to control Philips Hue lights and scenes via a Hue Bridge.
 
 ## When to Use
+
+Use when:
 
 - "Turn on/off the lights"
 - "Dim the living room lights"
 - "Set a scene" or "movie mode"
-- Controlling specific Hue rooms, zones, or individual bulbs
+- Controlling specific Hue rooms or zones
 - Adjusting brightness, color, or color temperature
+
+## When NOT to Use
+
+Do not use when:
+
+- Non-Hue smart devices (other brands) -> not supported
+- HomeKit scenes or Shortcuts -> use Apple's Home app or Shortcuts
+- TV or entertainment system control
+- Thermostat or HVAC
+- Smart plugs (unless Hue smart plugs)
 
 ## Common Commands
 
@@ -60,7 +66,7 @@ openhue set light "Bedroom Lamp" --off
 # Brightness (0-100)
 openhue set light "Bedroom Lamp" --on --brightness 50
 
-# Color temperature (warm to cool: 153-500 mirek)
+# Color temperature (cool to warm: 153-500 mirek)
 openhue set light "Bedroom Lamp" --on --temperature 300
 
 # Color (by name or hex)
@@ -81,6 +87,7 @@ openhue set room "Bedroom" --on --brightness 30
 ### Scenes
 
 ```bash
+# Activate scene
 openhue set scene "Relax" --room "Bedroom"
 openhue set scene "Concentrate" --room "Office"
 ```
@@ -96,17 +103,10 @@ openhue set room "Office" --on --brightness 100 --temperature 250
 
 # Movie mode (dim)
 openhue set room "Living Room" --on --brightness 10
-
-# Everything off
-openhue set room "Bedroom" --off
-openhue set room "Office" --off
-openhue set room "Living Room" --off
 ```
 
 ## Notes
 
-- Bridge must be on the same local network as the machine running Hermes
-- First run requires physically pressing the button on the Hue Bridge to authorize
-- Colors only work on color-capable bulbs (not white-only models)
-- Light and room names are case-sensitive — use `openhue get light` to check exact names
-- Works great with cron jobs for scheduled lighting (e.g. dim at bedtime, bright at wake)
+- Bridge must be on local network
+- First run requires button press on Hue bridge to pair
+- Colors only work on color-capable bulbs (not white-only)

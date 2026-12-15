@@ -5,12 +5,13 @@
   "path_key": "weekly-review-planning",
   "enabled": true,
   "tags": [
-    "planning"
+    "planning",
+    "weekly-local-ops-sweep"
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/weekly-review-planning",
+    "ref": "https://github.com/NousResearch/hermes-agent.git",
+    "subpath": "skills/productivity/weekly-review-planning",
     "branch": null
   }
 }
