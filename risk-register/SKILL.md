@@ -1,19 +1,15 @@
 ---
 name: risk-register
-description: Use when tracking engineering or product risks, assumptions, mitigations, owners, residual risk or go/no-go readiness, or creating and reviewing the corresponding risk register. Not automatic tracking, scoring or launch approval.
+description: "Build and maintain a project or product risk register. Use when asked to create a risk register, identify project risks, build a risk matrix, or document risks and mitigations for a programme. Produces a complete risk register with likelihood/impact scoring, RAG status, ownership, and prioritised mitigations."
 ---
 
-# Risk Register
+# Risk Register Skill
 
-Host integration (1 October 2026): preserves the complete same-name project/product procedure from `mohitagw15856/pm-claude-skills` latest stable `v80.2.0`, commit `2335f59c5cd370cafd928b0e91015338a6ec18c6`, and its MIT notice. Current main has the same selected package/notice blobs. This is a forward qualified source replacement, not proof of the older local card's historical ancestry.
-
-Use the existing project risk/task/issue owner and its IDs, taxonomy and acceptance. The full template below is reference: use only the sections the requested decision requires, never create a second register, automatic cadence or scheduler. Keep facts, future hazards, realized issues, accepted residual risk and missing acceptance evidence distinct. Unknown probabilities, owners and dates stay explicit; do not populate the rubric with invented measurements.
-
-This skill produces a complete risk register for a project, programme, or product. Output supports a project-defined likelihood × impact rubric, risk status, and specific mitigation/contingency plans. The illustrative heat map below is optional only for a requested risk visualization; do not draw or inspect an unrelated image by default. Ready to share with a project board, steering committee, or programme office.
+This skill produces a complete risk register for a project, programme, or product. Output follows standard risk management practice with likelihood × impact scoring, RAG status, a risk heat map, and specific mitigation and contingency plans. Ready to share with a project board, steering committee, or programme office.
 
 ## Required Inputs
 
-Derive these from the request, current source and existing owner. Ask only when a missing decision materially changes scope or substance; otherwise still produce the register, mark the gap unknown or unassigned rather than inventing it, and list those gaps and any stated assumptions at the end, marked *(assumed, confirm)*:
+Work from what is given. If any of these is missing, still produce the complete output: fill each gap with a reasonable assumption marked *(assumed, confirm)* and list those assumptions at the end. Ask a question first only when the core subject itself is missing (there is nothing to write about).
 - **Project or product name**
 - **Project stage** (discovery / delivery / launch / live / programme-level)
 - **Key objectives** — what is the project trying to achieve?
@@ -32,14 +28,12 @@ Derive these from the request, current source and existing owner. Ask only when 
 **Version:** [1.0]
 **Owner:** [PM / Programme Manager / Risk Lead]
 **Last reviewed:** [Date]
-**Next review:** [Owner-approved date or observable trigger; unassigned when no cadence is defined]
+**Next review:** [Date — recommend weekly during delivery, monthly during discovery]
 **Status:** [Active / Archived]
 
 ---
 
 ## 1. Risk Scoring Framework
-
-The following complete publisher rubric is an illustrative option, not calibrated probability evidence. Prefer the current project rubric; preserve its thresholds and label subjective estimates and assumptions. When probability/impact is unknown, report it as unknown with the evidence needed, not a fabricated number. Risk color and multiplication are prioritization aids, not proof of readiness or mandatory overrides.
 
 **Likelihood (L)**
 
@@ -65,10 +59,10 @@ The following complete publisher rubric is an illustrative option, not calibrate
 
 | Score | RAG | Action |
 |---|---|---|
-| 20–25 | 🔴 Critical | Proposed immediate escalation under the current owner; no automatic contact or activation |
-| 12–19 | 🔴 High | Owner-assigned mitigation; review at the actual approved cadence/trigger |
-| 8–11 | 🟡 Medium | Mitigation planned; owner-approved review trigger |
-| 4–7 | 🟡 Low | Monitor only when the actual owner defines an actionable trigger |
+| 20–25 | 🔴 Critical | Immediate escalation; active management required |
+| 12–19 | 🔴 High | Owner-assigned mitigation; weekly review |
+| 8–11 | 🟡 Medium | Mitigation planned; fortnightly review |
+| 4–7 | 🟡 Low | Monitor; monthly review |
 | 1–3 | 🟢 Negligible | Accept; review if context changes |
 
 ---
@@ -131,9 +125,9 @@ Use these to prompt risk identification. Add, remove, or customise for your proj
 
 ---
 
-## 4. Risk Heat Map (requested visualization only)
+## 4. Risk Heat Map
 
-Only when the user requests this visualization, plot supported estimates by likelihood (Y axis) and impact (X axis). Use the numeric rubric above rather than the decorative color example as authority; preserve unknowns. This optional textual example does not require an image renderer or a new artifact:
+Plot risks by likelihood (Y axis) and impact (X axis):
 
 ```
          │  Low     Medium    High    Critical
@@ -191,8 +185,8 @@ For steering committee or board-level reporting:
 
 A risk is closed when:
 - The risk event can no longer occur (e.g. milestone passed, contract signed), OR
-- The project policy permits closure of an explicitly accepted negligible residual risk; otherwise use Accepted and keep its trigger/decision visible, OR
-- The risk has materialised and the existing authoritative issue/task owns the response, with a linked transition. Its continuing recurrence risk remains separately visible when still possible; do not automatically create a new issue/log.
+- The residual risk score drops to Negligible (1–3) AND the team formally accepts it, OR
+- The risk has materialised and transitioned to an **issue** (tracked separately)
 
 **Issues log:** [Link to issues log — risks that have materialised and are now active problems being managed]
 
@@ -200,11 +194,11 @@ A risk is closed when:
 
 ## Quality Checks
 
-- [ ] Each risk has a real accountable owner/role or is explicitly Unassigned with a decision owner; never invent an individual to make the checklist pass
+- [ ] Every risk has a specific owner — not "the team" or "TBD"
 - [ ] Mitigations describe what is actively being done — not "monitor and review"
 - [ ] Contingency plans exist for all Critical and High risks
 - [ ] Risk descriptions are specific — "vendor may be late" is not specific enough; name the vendor and the dependency
-- [ ] The actual review evidence matches the owner-approved cadence or material trigger; absence of a new incident is not mitigation evidence
+- [ ] Register has been reviewed in the last [X] days
 - [ ] Closed risks are archived, not deleted — they provide audit trail
 - [ ] Risks are distinguished from issues — a risk is something that might happen; an issue is something that has happened
 
@@ -218,12 +212,10 @@ A risk is closed when:
 
 ## Anti-Patterns
 
-- [ ] Do not hide unowned risk behind "the team"; retain the actual accountable owner/role or explicit Unassigned rather than fabricate a name
+- [ ] Do not assign risks to "the team" or "TBD" — every risk must have a named individual owner
 - [ ] Do not write mitigations as "monitor and review" — mitigations must describe what is actively being done to reduce likelihood or impact
 - [ ] Do not delete closed risks — they provide an audit trail; archive them instead
 - [ ] Do not confuse risks with issues — a risk is something that might happen; an issue is something that has already happened
 - [ ] Do not leave Critical or High risks without a contingency plan — what happens if the mitigation fails must be documented
 
-## Evidence and current-task boundary
-
-Link risk claims to current source/runtime, test results, rejected paths or explicit assumptions; a historic snapshot and a metadata-only green state are not present acceptance. Before changing the register, identify its exact source/destination and permitted fields. Preserve current IDs, accepted decisions, closed-risk history and foreign owners. Use `risk-aging-review` for an explicit review of existing rows, and `issue-gardener` only for requested issue drafts. Neither selection authorizes external assignment, escalation, publication, memory writes, a model retry or a new tracking surface. A real rollout hold stays held at its native evidence/budget owner until its prerequisite materially changes.
+Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/risk-register.html

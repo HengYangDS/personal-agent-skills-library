@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "41373b88-99a0-44db-af64-6919b9175cbd",
+  "path": "codebase-onboarding",
+  "path_key": "codebase-onboarding",
+  "enabled": true,
+  "tags": [
+    "productivity"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/codebase-onboarding",
+    "subpath": "engineering/skills/codebase-onboarding",
+    "branch": "main"
+  }
+}

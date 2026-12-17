@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63f43cb3-bd75-48bd-a942-e0a6ec084e44",
+  "path": "install-duckdb",
+  "path_key": "install-duckdb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/install-duckdb",
+    "subpath": "skills/install-duckdb",
+    "branch": "main"
+  }
+}

@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
-    "subpath": "skills/.curated/notion-research-documentation",
+    "ref": "https://github.com/makenotion/notion-cookbook.git",
+    "subpath": "skills/mcp-clients/research-documentation",
     "branch": "main"
   }
 }

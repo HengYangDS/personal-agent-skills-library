@@ -1,24 +1,9 @@
 ---
 name: cli-anything
-description: Build, refine, test, validate or discover CLI-Anything harnesses for GUI applications and source repositories using the complete official methodology and real backend. Not a general software installer.
+description: Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format.
 ---
 
 # CLI-Anything for Codex
-
-## Workstation integration
-
-The official Hub is already installed and owned by UV. Resolve `cli-hub` on PATH; do not reinstall it through pip or an Agent plugin. Use the Hub's original telemetry opt-out for every invocation:
-
-```sh
-CLI_HUB_NO_ANALYTICS=1 cli-hub list
-CLI_HUB_NO_ANALYTICS=1 cli-hub search video
-CLI_HUB_NO_ANALYTICS=1 cli-hub launch obsidian-cli vaults verbose
-```
-
-Hub discovery, workflow preflight, preview inspection and launch do not authorize installation. Review a new harness's exact official release, source, dependencies and real backend first, then use its existing native installation owner. Python CLI packages without a Brew formula use UV tool environments; existing applications retain their Brew/native owner. The current Hub's pip/Git-head and matrix-install examples are upstream documentation, not the workstation's installation path. Do not seed pip into the Hub, bulk-install registry entries, edit its package, or create another Skills manager.
-
-The complete publisher instructions remain below and in `references/upstream/entry.md`; all full methodology, commands, guides, helpers and notices are preserved. The Codex generator adapter is officially Experimental/Community, not a claim that every generated harness is stable or accepted. Use it on demand; a real backend and checked artifacts are required before calling a harness usable. This installation does not restart or rewrite existing conversations.
-
 
 Use this skill when the user wants Codex to act like the `CLI-Anything` builder.
 

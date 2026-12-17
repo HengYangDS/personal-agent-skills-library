@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "167f71bc-68bd-430b-b002-e427e4c51764",
+  "path": "differential-review",
+  "path_key": "differential-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review",
+    "subpath": "plugins/differential-review/skills/differential-review",
+    "branch": "main"
+  }
+}

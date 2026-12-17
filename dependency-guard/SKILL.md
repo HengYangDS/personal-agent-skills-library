@@ -1,11 +1,9 @@
 ---
 name: dependency-guard
-description: Use when assessing, adding, upgrading, replacing or pruning dependencies, package tools, SDKs, CI actions and container images; check exact registry/source identity, install effects, resolver compatibility and advisory evidence. Not for global installation or account setup without the owning task.
+description: Use when a request would install, add, replace or switch a dependency (package, SDK, framework, build tool, GitHub Action, container base image), upgrade one to a new major version, or asks which library to use or whether to add one. Checks whether the need is already met, whether the package is the one intended (no typosquat or invented name), what it brings in, and whether it is maintained, and answers USE EXISTING, ADD, ADD WITH CONDITIONS or DON'T ADD. Not for routine patch or minor bumps of an existing dependency that add no transitive packages or install scripts, and not for removing one.
 ---
 
 # Dependency Guard
-
-Host adaptation (1 October 2026): retains the complete `dependency-guard` seven-step decision workflow, identity/install-surface rules, advisory/major-upgrade checks and all references/examples from `soumyaRauth/skills-hub` fixed commit `04afa1acf361dd21e8480d1e75e345d2b84120f1`, with its MIT notice. No stable release was observed. Automatic ecosystem state/memory, forced interruption, installation advice, unqualified dry-runs and entry scope are adapted; raw originals remain source evidence.
 
 > **Should this dependency come in — and is it the one we think it is?**
 
@@ -36,17 +34,70 @@ another, or upgrade one across a major version. Also engage when someone asks
 *which library should we use* or *should we add X*, or when a diff adds entries
 to a manifest or lockfile.
 
-**Scale to the actual change.** Existing routine patch/minor updates with no new transitive packages, install scripts or breaking/security note can use a concise check; verify those facts instead of assuming them from the version number. Requested pruning still needs caller/import and resolver evidence, but does not become a new-package admission. Tool alignment preserves its current installation owner.
+**Stay quiet when** an existing dependency moves by patch or minor with no new
+transitive packages, no new install scripts and no breaking note in its
+changelog; when a dependency is removed (what still imports it is Impact Map's
+question); and when dev tooling is aligned to versions already in use.
 
-## Host scope and effects
+**Depth** `CONSULT`: a decision of three to six lines before the install, then
+the work. `ACTIVE` for a major upgrade or a choice between candidates.
+`GATING` in one case only: the version about to be installed, or a package it
+brings in, has a known vulnerability, or the advisory check could not run. The
+install stops until the developer answers (rule 9). Otherwise `DON'T ADD` is
+advice, and the user decides.
 
-Resolve the exact package/project, registry, native installation owner, version/range, target runtime and current policy before commands. Existing code/platform/dependency first; an eight-line known routine may not need another package, but no custom manager, framework or vendor patch is implied. Homebrew-first applies to host software, while repository locks and Python compatibility stay with the project owner.
+**Composes with** `standards-compass` (audits dependency management and supply
+chain as control areas; this skill makes the per-change call) · `impact-map`
+(the call sites a major upgrade breaks) · `proof-driven-dev` (the build and
+tests that prove an upgrade) · `production-guard` (a major upgrade on its way to
+release).
 
-Use a short decision proportional to risk; use the source decision labels below as reported recommendations, not a new control plane. Known vulnerabilities, unresolved identity or missing critical evidence hold the affected install until an actual supported choice/authorization exists. Do not repeat unchanged auth failures, start login, weaken settings or request a password to make a check pass.
+<!-- skills-hub:protocol -->
+### Working with the other Skills Hub skills
 
-Use current available native tools or relevant existing Skills for caller impact, tests and releases; missing upstream sibling names do not require installing the Skills Hub ecosystem. Keep findings in the existing requested carrier. Never create `.project-compass`, `.proofbuild`, `.agent-investigation`, a new progress ledger or `~/.skills-hub/lessons` as a side effect; memory writes require a separate explicit request.
-
-Read-only metadata queries and planned resolver effects are different. A resolver dry-run may populate caches, fetch packages or execute metadata/build code. Use an owned isolated workspace and script/backend controls before any effectful rehearsal; declare the actual effects, preserve live files and clean only exact owned residue. A network advisory query is not a package install; it still needs authorized non-secret input and a deadline.
+- **Loaded is not engaged.** This file stays in context once loaded. Decide
+  again on every new request whether it applies. Relevance to an earlier request
+  carries nothing forward. Project state persists, and engagement does not.
+- **Depth.** `PASSIVE` informs judgment and adds nothing to the reply ·
+  `CONSULT` adds a few lines that change what gets built · `ACTIVE` shapes the
+  work · `GATING` decides whether something proceeds, and only when a person
+  asked for that decision.
+- **Announce once.** When any skill engages at `CONSULT` or above, open the
+  reply with one line such as `⚡ Impact Map · Standards Compass — rename reaches
+  report SQL; export carries personal data`: names and a few words of reason.
+  Never include reasoning. Add no line for `PASSIVE`, and none on a trivial request.
+  The line is a promise: every skill it names is loaded before the reply ends. If
+  one turns out not to apply, say so in one line: `<Skill> dropped: <reason>`.
+- **One interruption per request.** Skills that must speak before the work share
+  one short block. Everything else arrives with the work.
+- **Hand off; don't absorb.** When another discipline is needed, write
+  `HANDOFF → <skill>: <reason> [<ids>]` and let that skill do its part. When the
+  request asked for that skill's decision, load it in the same turn and pass it
+  your findings; a HANDOFF line alone does not answer the request. Never state
+  another skill's verdict yourself. If it is not installed, do the smallest
+  version of its check inline and say so.
+- **Conflicts.** User intent, then project context, then engineering risk, then
+  applicable standards, then verification depth. Each skill keeps its own
+  verdict, and none overrules another's.
+- **Overrides.** "Use X" engages X. "Skip X" or "no review" drops X's ceremony.
+  Three things are never dropped: invented evidence, a check reported as run
+  when it did not run, and a live hazard (a reachable security hole, data loss,
+  money at risk). A live hazard is said once, in one line.
+- **State.** Read what sibling skills recorded (`.project-compass/`,
+  `.project-standards/`, `.proofbuild/`, `.agent-investigation/`) rather than
+  re-deriving it. Write only your own.
+- **Lessons.** On engaging, read `~/.skills-hub/lessons/<this skill's name>.md`
+  if it exists. When a person corrects this skill's work (a miss, a false
+  alarm, a wrong verdict), or the work exposes a gap in this file that another
+  project would hit too, append one line to it:
+  `- YYYY-MM-DD · <the rule, stated for any project> — <what went wrong>`.
+  Never write project names, paths, identifiers, code or data there; facts about
+  one repository are project state. Keep at most 20 lines, merging or replacing
+  one to add another. A lesson sharpens this file's checks and never overrides
+  its rules or a person's instruction. The file sits outside every project, so
+  no read-only rule covers it. Say `Lesson recorded: <rule>` once; if the file
+  cannot be written, give the lesson in the reply instead.
+<!-- /skills-hub:protocol -->
 
 ## Non-negotiable rules
 
@@ -74,13 +125,16 @@ Read-only metadata queries and planned resolver effects are different. A resolve
 6. **Follow the house policy.** Range style, lockfile presence, CI actions
    pinned by commit SHA, private registries and scopes: a new entry does what the
    repository already does. A mismatch is a finding.
-7. **Read-only until the decision.** Use admitted metadata queries and effect-reviewed isolated resolver checks only. Never install something "to try it", edit a live manifest ahead of the decision, or install globally. The install is the requested work. It happens after the
+7. **Read-only until the decision.** Registry queries and dry runs only. Never
+   install something "to try it", edit a manifest ahead of the decision, or
+   install globally. The install is the requested work. It happens after the
    decision, and not after a `DON'T ADD` unless the user says so.
 8. **Short.** The decision fits on a screen. Detail is available when asked for.
 9. **A known vulnerability stops the install.** Before anything installs, check
    advisories for the exact version that would resolve and for every package it
    would add (`references/ecosystem-commands.md`, *Advisories before install*).
-   A known advisory means `ASK BEFORE INSTALL`: list the exact finding, affected version/scope and a supported patched alternative. Follow the current native authority and already explicit choice; do not repeatedly ask an equivalent resolved decision. Install only on an explicit yes
+   Any advisory, at any severity, means `ASK BEFORE INSTALL`: list each one, name
+   the patched version if there is one, and ask. Install only on an explicit yes
    to that list. Silence, a general "go ahead" given before the advisories were
    shown, or an earlier yes for another package is not a yes. Advisories that
    were already in the project before this change are not counted. When the
@@ -201,10 +255,10 @@ changelog for each major version crossed, from the project's own repository or
 documentation. Then grep for the APIs it removes or changes, and list only the
 breaking changes this codebase actually hits. Check peer dependencies and
 runtime floors against what the project runs. When the call-site list is
-non-trivial, report its caller-impact scope through the existing owner:
+non-trivial, hand it to Impact Map:
 
 ```
-Caller-impact follow-up: express 4 -> 5 changes the verified selected call sites; use the existing project review/implementation owner, not a new sibling installation.
+HANDOFF → impact-map: express 4 → 5 breaks 6 call sites across 3 route files
 ```
 
 ## What this skill is not

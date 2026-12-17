@@ -1,7 +1,0 @@
-interface:
-  display_name: 'Prompt Red Team'
-  short_description: 'Run and triage red team scans'
-  default_prompt: 'Use $prompt-red-team to execute this generated redteam scan with its HTTP, Python, or JS target and summarize failures.'
-
-policy:
-  allow_implicit_invocation: true

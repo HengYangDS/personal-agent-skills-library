@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "93fe47b5-7c37-4224-bf11-36f49bb3d301",
+  "path": "promptfoo-provider-setup",
+  "path_key": "promptfoo-provider-setup",
+  "enabled": true,
+  "tags": [
+    "security"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-provider-setup",
+    "subpath": "plugins/promptfoo/skills/promptfoo-provider-setup",
+    "branch": "main"
+  }
+}

@@ -159,8 +159,6 @@ Picking a dimension means installing something. Don't leave the user with a numb
 | Architecture | dependency-cruiser | `npm i -D dependency-cruiser` | `depcruise src` | any violation |
 | Assertion quality | Stryker | `npm i -D @stryker-mutator/core` | `stryker run --mutate <changed files>` | mutation score |
 
-Use the project's existing dependency-cruiser command. For version 13 and later, `depcruise src` loads the default configuration. When the project uses a custom config path or a version that requires an explicit config, keep its configured invocation. Gate on violations from the project's rules.
-
 Five things that will bite you if you skip them:
 
 1. **`--redact` on gitleaks is not optional.** Without it the matched secret lands in the agent's transcript, which is how a leaked key ends up in a log, a summary, or a commit message. Report the rule and the location, never the value.

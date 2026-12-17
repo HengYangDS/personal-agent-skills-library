@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "58db2c08-7345-44e5-8e43-684cc0148625",
+  "path": "codex-memory-curator",
+  "path_key": "codex-memory-curator",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/stark-ai-de/agent-skills/tree/main/skills/codex-operations/codex-memory-curator",
+    "subpath": "skills/codex-operations/codex-memory-curator",
+    "branch": "main"
+  }
+}

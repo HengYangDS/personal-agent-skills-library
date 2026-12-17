@@ -1,21 +1,8 @@
 ---
 name: remotion-best-practices
-description: Create, edit, review and export Remotion videos, animated explainers, captions or motion graphics; not a default Studio launch or cloud rendering request.
-metadata:
-  version: "4.0.547"
+description: Router for all Remotion skills
+version: 4.0.550
 ---
-
-## Host execution, preview and license boundary
-
-The quiet-execution policy has priority over the automatic preview instructions below. Open Studio or a browser only when the user explicitly requests an interactive preview. During unattended production or export, do not open/refocus a user window; use an existing project-local CLI for bounded still/video rendering, review actual frames and the exported file, and stop exact owned processes afterward. If an interactive preview is requested later, retain the complete Studio workflow below and use its native `--no-open` path when appropriate.
-
-For unattended exports on this host, prefer an existing Chrome Headless Shell with the original default `--chrome-mode=headless-shell`. The qualified full Chrome-for-Testing executable could list compositions but failed the actual multi-page render, including with its matching mode; catalog success is not rendering acceptance. Resolve the current executable through its native installation owner and qualify a bounded real export before reuse. Keep temporary profiles isolated; do not reuse a historical cache path, modify vendor code, download another browser or take over a user window merely to hide this failure.
-
-Resolve the existing Node, package manager, browser and project lockfile before dependency/scaffold examples. Prefer an official project-local, stable runtime; never install a second global manager or modify vendor code. Keep every complete referenced workflow. Automatic captions, remote map tiles, transcription, cloud rendering, paid models and SaaS deployment require their own data/authorization contract; a local video request does not authorize them. Use local original/authorized assets and preserve caption text, numbers, source claims and uncertainty.
-
-The official Remotion License is retained in `LICENSE.md`. Its evaluation/noncommercial eligibility does not establish that a large for-profit employer may use the runtime commercially for free. Verify the legal entity and applicable company license before such production; no payment, account or upload is authorized by this package. Installation/format checks, a rendered frame and a model task are separate acceptance claims.
-
-Read the map and render credentials in the complete publisher examples as placeholders. Supply authorized MapTiler and Google Maps credentials at runtime through the project’s existing secret configuration. Keep real values out of source, example files, logs and shell history. For Remotion license keys, follow the runtime’s documented input and keep private keys on the server or local render process. Use the free-license sentinel only when the legal entity qualifies.
 
 ## Preserve user changes
 
@@ -59,7 +46,7 @@ New markup is editable in Studio by default. When writing or restructuring marku
 
 When creating or editing a video, you SHOULD open Studio once the project can run, so the user can preview changes and steer.
 
-### If you are using Cursor
+### If you are using Grok Build
 
 Run Studio without `--no-open` so it opens the browser automatically:
 
@@ -125,8 +112,14 @@ To find and read current Remotion documentation, load [Remotion Docs](./remotion
 
 ## Licensing
 
-For Remotion license information, FAQs, terms, or buying a license, load [Remotion License](./remotion-license/REFERENCE.md).
+For Remotion license information, FAQs, terms, checkout, or project team management, load [Remotion License](./remotion-license/REFERENCE.md).
 
 ## Upgrading
 
 To upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills, load [Remotion Upgrade](./remotion-upgrade/REFERENCE.md).
+
+## Deploy Remotion Studio
+
+When the user asks to host Remotion Studio or share it via a URL, run `bunx remotion bundle` (`npx remotion bundle` for npm) from the project root. Publish the resulting `build/` directory to a static host.
+
+For Vercel, Netlify, or GitHub Pages setup, see [Deploy Remotion Studio as a static site](https://www.remotion.dev/docs/studio/deploy-static).

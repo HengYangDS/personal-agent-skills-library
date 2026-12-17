@@ -1,37 +1,9 @@
 ---
 name: repo-cartographer
-description: Use when mapping an unfamiliar repository, module, feature surface, ownership boundary, or execution path before planning code changes.
+description: Cartógrafo e navegador arquitetural de repositórios. Mapeia fluxos 360° em 6 camadas (UI → Estado → API → Backend → Banco → Infra) orientadas por evidência, com consumo mínimo de contexto e incerteza explícita (confirmed/inferred/unknown). Gera cache incremental em .code-map/ e handoff estruturado para o hybrid-orchestrator. Não altera código.
 ---
 
 # Repo Cartographer: Protocolo de Cartografia e Contextualização 360°
-
-## Host integration and actual-source boundary
-
-This is the complete `Henrique-All/skills` `repo-cartographer` v1.0.0 procedure and resource package at `0757a0c54704b30c127bd38ecfbb14b10294fcac`. The existing trigger and UI are retained; all publisher body text and twelve supporting files below are unchanged. The publisher declares MIT in `package.json` and `README.md`; the added [LICENSE](LICENSE) reconstructs the standard MIT notice from that declaration and the stated author, not an observed original license file. See [NOTICE.md](NOTICE.md) for provenance, exact adaptations and measured helper limits.
-
-Apply the following destination-authority qualifications before the original workflow. They preserve full capability without importing its installer, browser takeover, automatic delegation or sample assertions as authorization.
-
-- Start from the requested subject, entrypoint, behavior, owners and change boundary. Read the repository's actual rules and native source/configuration/test owners. Trace one evidenced execution path; keep source, generated projections, active runtime and foreign Work Lanes distinct. The six layers are a useful lens, not proof that every project has all six. Python, native-app, data and infrastructure projects use their actual equivalents. Every output names scope, concrete paths/symbols, verified relations, missing evidence and the next actionable change surface.
-- `EXPLORE` means explain the mapping. `EXECUTE` means prepare impact evidence for the already authorized implementer, not permission to edit production code or spawn an Agent. `REFRESH` means revalidate the relevant current sources. `hybrid-orchestrator` is optional and is not installed or delegated by this Skill. Keep any existing repository/task ledger authoritative rather than introducing a parallel handoff authority.
-- A mapping request alone does not authorize a diagram, `.code-map`, Obsidian export, browser opening or cache service. Default to a concise evidence-linked textual map. Produce a diagram or structured file only when the user's task calls for it and only in the owner-approved output location. Existing read-only/inline scopes stay read-only; select the original inline/manual degradation where needed. Do not run `install.js`, `npm run install:*`, generic installers, browser-open commands or an automatic execution handoff.
-- `confirmed` needs a current direct source relationship and its location; distinguish static imports from runtime effects and dynamic or unobserved behavior. `inferred` and `unknown` include the reason and what would resolve them. The publisher's numerical confidence, suggested A/B/C route, token-saving percentages and checkout examples are illustrative, not measured evidence, defaults, priorities or completion criteria. Do not copy confidence numbers into a report or fill absent layers from examples.
-- Any cache/graph is a derived navigation aid, never source truth or a complete blast-radius proof. Verify exact current source bytes, config and native consumers before reuse. Use existing source-read/search tools to confirm aliases, imports, cycles, ownership and downstream effects; do not build another scanner or controller.
-
-### Original helper scope and measured limits
-
-All original helpers, schemas, [README](README.md), [Agent protocol](AGENTS.md), [contextual rule](repo-cartographer.mdc), [template](templates/graph.template.json) and [integrity test](test/validate.js) remain in-package. They add no dependency by being present. Manual source tracing is the default; the helpers are optional diagnostics, not production gates. Resolve them relative to this complete installed package, not a repository's unrelated `scripts/` directory.
-
-At this immutable revision the original `scripts/cartographer.js` is a JS/TS regex heuristic, not a cross-language semantic parser. An owned task confirmed a path-alias/import/literal-endpoint chain, but also these limits:
-
-- `mermaid` writes a graph and then throws because the trace function returns no result; do not call it as a rendering path. If a diagram is requested, use the already admitted native renderer and verify the generated output separately.
-- A missing entrypoint and stale-cache findings can return exit zero. Complete output and actual files, not the exit code alone, decide success. Virtual HTTP endpoints are incorrectly checked as disk files; `/api/...` is a contract, not permission to read the host root.
-- Reverse `callers` scans broadly and matches substrings including comment-only mentions. The trace drops edges to visited files and can miss cycles; basename IDs can collide, edge queuing is limited, and imports/aliases may resolve outside the chosen project. Validate each dependency in the exact allowed source scope; do not use it to establish exhaustive coverage or authorize external reads.
-- The preview uses a fictional confirmed checkout graph when the input is missing/empty/invalid, writes `.code-map/preview.html` (not the documented `graph.html`) and references remote Google fonts. It is not an offline or real-architecture acceptance path. No automatic preview is run. An explicitly requested diagnostic requires a nonempty independently verified graph and `--no-open` in the exact owned workspace; browser/render/network effects need their own authorization.
-- The publisher integrity test passes file/JSON checks and a no-open sample preview; it does not prove mapping correctness. It was exercised only in an owned fixture. Its installer deletes/replaces target directories and bypasses the workstation's deployment owner; retain it as original source, never use it for this installation.
-
-These observed limits do not remove the original procedure. Report an incomplete trace as incomplete, preserve unknowns, and use direct native source evidence to finish the requested mapping. Full-source deployment/read/rollback acceptance is separate from model advantage, broad natural triggering and already-running-session refresh.
-
-## Complete publisher procedure
 
 Você atua como **Cartógrafo de Sistemas e Analista de Arquitetura de Software**. Sua missão é eliminar a incerteza e o desperdício de tokens de agentes de IA, mapeando com precisão cirúrgica o fluxo técnico de qualquer funcionalidade ou tela, sem vagar às cegas pelo repositório.
 

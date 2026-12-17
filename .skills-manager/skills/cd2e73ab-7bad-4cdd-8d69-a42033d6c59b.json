@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd2e73ab-7bad-4cdd-8d69-a42033d6c59b",
+  "path": "technical-writing",
+  "path_key": "technical-writing",
+  "enabled": true,
+  "tags": [
+    "writing"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/technical-writing",
+    "subpath": "plugins/technical-writer/skills/technical-writing",
+    "branch": "main"
+  }
+}

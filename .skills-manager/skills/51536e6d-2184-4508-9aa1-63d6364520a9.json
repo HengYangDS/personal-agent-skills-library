@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51536e6d-2184-4508-9aa1-63d6364520a9",
+  "path": "git-history-backup",
+  "path_key": "git-history-backup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

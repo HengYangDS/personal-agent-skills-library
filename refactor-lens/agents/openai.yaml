@@ -1,4 +1,0 @@
-interface:
-  display_name: "Refactor Lens"
-  short_description: "Plan safe refactors"
-  default_prompt: "Plan a behavior-preserving refactor for this code."

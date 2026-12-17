@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "300f36bf-378e-4e7b-b12b-1c6b23f9170a",
+  "path": "backup-and-restore-verification",
+  "path_key": "backup-and-restore-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

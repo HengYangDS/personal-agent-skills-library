@@ -7,16 +7,6 @@ description: >-
 
 # CLI-Hub Meta-Skill
 
-## Host invocation
-
-Keep the existing native installation owner; the publisher's installation examples do not override the workstation's installation policy. For every Hub command, apply its documented telemetry opt-out in the same process:
-
-```sh
-CLI_HUB_NO_ANALYTICS=1 cli-hub matrix preflight video-creation -c text.transcribe --json
-```
-
-The complete publisher instructions below are unchanged. Their byte-exact original is also retained in `references/upstream/entry.md`.
-
 CLI-Hub is a marketplace of agent-native command-line interfaces that make professional software accessible to AI agents.
 
 ## Quick Start

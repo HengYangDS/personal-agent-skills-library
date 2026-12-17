@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1cc1d10-a19f-4aa8-b9c9-e353c47b7502",
+  "path": "evaluation-methodology",
+  "path_key": "evaluation-methodology",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wshobson/agents/tree/main/plugins/plugin-eval/skills/evaluation-methodology",
+    "subpath": "plugins/plugin-eval/skills/evaluation-methodology",
+    "branch": "main"
+  }
+}

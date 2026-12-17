@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b150b3c-bc9b-4a71-ad70-41e32acef5af",
+  "path": "run-provenance",
+  "path_key": "run-provenance",
+  "enabled": true,
+  "tags": [
+    "data-quant"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/e-eight/scicomp-skills/tree/main/skills/run-provenance",
+    "subpath": "skills/run-provenance",
+    "branch": "main"
+  }
+}

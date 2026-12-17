@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f92a1f8-0116-4800-bf67-c68893e704fc",
+  "path": "web-design-reviewer",
+  "path_key": "web-design-reviewer",
+  "enabled": true,
+  "tags": [
+    "design"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/github/awesome-copilot/tree/main/skills/web-design-reviewer",
+    "subpath": "skills/web-design-reviewer",
+    "branch": "main"
+  }
+}

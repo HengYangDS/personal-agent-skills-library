@@ -1,42 +1,7 @@
 ---
 name: migrate-to-codex
-description: Use when importing Claude Code, Claude Cowork, or Cursor setup or work into Codex; not for model migrations or ordinary Codex config edits.
+description: Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.
 ---
-
-# Migrate to Codex — Complete Original Source
-
-Complete host integration of the nineteen-file `openai/skills` package at `49f948faa9258a0c61caceaf225e179651397431`, with its full Apache-2.0 notice, differences reference, UI and unchanged scripts. The [original entry](references/upstream-SKILL.md) is retained verbatim. This is complete current fixed official source, not a tagged stable release or proof of the former host card's ancestry.
-
-## Native import is the default owner
-
-Use the original product import instead of running the legacy migrator by default. Current [official import documentation](https://learn.chatgpt.com/docs/import) distinguishes these surfaces:
-
-- In the ChatGPT desktop app, use **Settings > Import**, or **General > Import other agent setup** when present. The documented desktop flow supports Claude Code, Claude Cowork and Cursor; do not assume that every Codex desktop build exposes the same Settings route.
-- In a new local interactive Codex CLI session, type `/import` for Claude Code or Cursor. It is unavailable during a running task, in a remote session, or while connected to a local app-server daemon. Do not end an active task or launch another app-server solely to work around this boundary.
-- Select only the requested source, project and item types. Import leaves the source agent setup unchanged but writes selected destinations. Optional automatic synchronization is not authorization to enable a scheduler or overwrite independent changes.
-
-Before a migration, inventory the source, exact destination parent/root, selected files, existing content, non-native follow-up work, protected state and rollback. Existing central Skills Manager ownership remains authoritative for shared packages; native import does not authorize copying a second maintained library. Review permission semantics, MCP authentication, hooks, plugins, model choices, disabled UI policy and command placeholders before relying on an imported item.
-
-Keep credentials in their current authoritative store. Never rewrite existing session history, JSONL, SQLite, model metadata or the user's per-conversation native model selection. Do not enable a hook, change sandbox policy, copy provider keys, widen tool trust or install dependencies as migration recovery. Restore destination-specific comments, stricter policies, disabled entries and foreign siblings through the owning native interface. Confirm exact paths, complete file hashes/modes, preserved content and actual consumer; import metadata and a file existing are not live-task acceptance.
-
-## Complete legacy procedure and demonstrated limits
-
-The original procedure below remains intact as reference. Its autonomy, replacement and self-healing examples do not override the selected native owner, current host authority, explicit write scope or a closed failure budget. Keep one current task ledger and the requested report format; the original table-only output convention applies only to a requested migration report, not every review or status answer.
-
-Run a legacy helper only when the user explicitly requires the offline scripted route and its current package, exact source/target, caller deadline, noninteractive effects and full rollback have been qualified. Resolve scripts relative to this loaded package and the destination's compatible Python runtime. This source requires Python 3.11 or later; keep this workstation's Python 3.12 compatibility line and pinned project runtimes. No tool installation follows from reading the examples.
-
-Original helper behavior matters:
-
-- `--plan`, `--doctor`, `--scan-only` and `--dry-run` are read-only inspection modes on the tested inputs, not complete source/safety or native import guarantees. The legacy path ending `.codex` is normalized to its parent before writes; name the exact resulting destination root.
-- The `--skills` selector still converts instructions, plugin reports and hooks. It is not a write allowlist. Do not run it against real state assuming only Skill files can change.
-- The helper copies `scripts/`, `references/` and `assets/`, but omits package-root notices and `agents/` UI metadata. A copied entry is not a complete source, attribution or implicit-invocation-policy transfer. Do not use it as the central package projector.
-- Existing Skill/subagent paths can be overwritten even in the default merge mode. `--replace` deletes discovered orphan directories/files for selected components. Never classify an orphan as disposable solely from that label; require exact ownership, full preimage and authorized scope before any effect.
-- Config generation replaces its existing target file and can drop unrelated settings/comments while mapping source models to legacy defaults. It is not a comment-preserving native settings merge and is not authorized against this host's current model/provider/config. Preserve the original implementation, not a false safe-merge claim.
-- `allowed-tools` and provider placeholders become prompt guidance/manual-review text, not enforced permissions or executed argument expansion. Native format/TOML validation is not semantic parity, package completeness, hook activation, credential authorization or an accepted model task.
-
-The complete [differences reference](references/differences.md) contains the original conversion matrix and limitations. Refresh current official documentation before a live migration; historical hook/model mapping rows describe this fixed source, not current product authority. Tests of these unchanged scripts use synthetic data only; this Skills repair never imports real state.
-
-## Full original migration procedure
 
 # Migrate to Codex
 

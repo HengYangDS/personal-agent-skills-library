@@ -1,4 +1,0 @@
-interface:
-  display_name: "Changelog Miner"
-  short_description: "Mine changes from history"
-  default_prompt: "Summarize meaningful changes from this history range."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Grill Me"
-  short_description: "Clarify material decisions before action"
-  default_prompt: "Grill me on this plan one decision at a time before acting."

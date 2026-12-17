@@ -1,6 +1,8 @@
 # Read-only commands per ecosystem
 
-Separate metadata reads from resolver rehearsals. Commands can fetch artifacts or update caches; lockfile-only resolutions write their exact scratch inputs. Python/Cargo/Ruby metadata or builds can execute third-party code even when no runtime package is installed. Run only after reviewing those effects in an owned isolated workspace, never on the live manifest merely to obtain a score. Prefer the project's own package manager and preserve its lockfile.
+Every command here reads. None installs, writes a manifest, or changes the
+lockfile the project commits. Prefer the project's own package manager: a
+`pnpm-lock.yaml` means pnpm, not npm.
 
 When a command needs the network and the environment has none, the fact it would
 have produced is `UNVERIFIED`. Never fill the gap from memory.
@@ -16,7 +18,7 @@ have produced is `UNVERIFIED`. Never fill the gap from memory.
 | Known advisories | See *Advisories before install* below. Never only after the install |
 | Runtime floor | `npm view <name>@<version> engines --json`, set against `engines` / `.nvmrc` / the CI matrix |
 
-A dry run that executes lifecycle scripts is not read-only. Keep `--ignore-scripts`, review resolver/backend behavior and permit writes only to the exact owned fixture/caches. Do not launch source metadata hooks merely because a command says dry-run.
+A dry run that executes lifecycle scripts is not read-only. Keep `--ignore-scripts`.
 
 ### Advisories before install
 
@@ -40,11 +42,10 @@ pnpm and yarn projects use the same bulk query for step 1, and
 | Question | Command |
 | --- | --- |
 | Does the name resolve? | `pip index versions <name>` · `curl -s https://pypi.org/pypi/<name>/json` (read `info.home_page`, `info.project_urls`, `info.license`, `info.requires_python`) |
-| What would installing add? | Only after scope/effect review in scratch, `pip install <name> --dry-run --report - --quiet --only-binary=:all:`; no source backend allowed. Failure means wheel-only resolution was unavailable, not permission to execute the sdist |
-| Latest version | Read `info.version` from `https://pypi.org/pypi/<name>/json` itself. A configured mirror (`index-url`) can lag, so it cannot back a "latest" claim |
-| Already installed? | Against the interpreter the app actually loads (launcher/shim target, or `lsof -p <pid>` site-packages): `<python> -m pip show <name>` · `uv pip show --python <python> <name>` · `pipdeptree -p <name>` when present · `uv tree` / `poetry show --tree` |
+| What would installing add? | `pip install <name> --dry-run --report - --quiet` |
+| Already installed? | `pip show <name>` · `pipdeptree -p <name>` when present · `uv tree` / `poetry show --tree` |
 | Build-time code | A source distribution with no wheel for the platform runs its build backend at install time. Check the files list on the JSON API for wheels |
-| Known advisories | Before install: use existing `pip-audit` on an exact owned requirements file with resolver/backend controls, or the exact OSV query below. Without pip-audit, `curl -s -X POST https://api.osv.dev/v1/query -d '{"package":{"name":"<name>","ecosystem":"PyPI"},"version":"<version>"}'` |
+| Known advisories | Before install: `pip-audit -r <(echo '<name>==<version>')`. Without pip-audit, `curl -s -X POST https://api.osv.dev/v1/query -d '{"package":{"name":"<name>","ecosystem":"PyPI"},"version":"<version>"}'` |
 
 ## Other ecosystems
 
@@ -54,7 +55,7 @@ pnpm and yarn projects use the same bulk query for step 1, and
 | Go | `go list -m -versions <module>` · `go list -m -json <module>@latest` | `go mod graph`; no install scripts, but `go generate` directives are worth a look |
 | Ruby | `gem info -r <name>` · `gem specification -r <name>` | `bundle lock --update <name>` in a scratch copy; native extensions compile at install |
 | Java / Kotlin | Maven Central search API for the group and artifact | `mvn dependency:tree` · `gradle dependencies` |
-| GitHub Actions | The action's repository and the tag's commit: `git ls-remote https://github.com/<owner>/<repo> refs/tags/<tag>` | Resolve tag to exact SHA under the current repository policy; the tag is a mutable pointer |
+| GitHub Actions | The action's repository and the tag's commit: `git ls-remote https://github.com/<owner>/<repo> refs/tags/<tag>` | Pin by SHA when the workflow already does; the tag is a mutable pointer |
 | Containers | `docker buildx imagetools inspect <image>:<tag>` for the digest | Pin `FROM` by digest when the project already does |
 
 ## Reading the lockfile diff

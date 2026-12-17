@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
-    "subpath": "skills/.curated/notion-meeting-intelligence",
+    "ref": "https://github.com/makenotion/notion-cookbook.git",
+    "subpath": "skills/mcp-clients/meeting-prep",
     "branch": "main"
   }
 }

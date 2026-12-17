@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "91fc7976-c70b-43c5-9f32-634c1ecf07a7",
+  "path": "ce-handoff",
+  "path_key": "ce-handoff",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/skills/ce-handoff",
+    "subpath": "skills/ce-handoff",
+    "branch": "main"
+  }
+}

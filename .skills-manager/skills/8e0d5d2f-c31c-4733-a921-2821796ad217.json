@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e0d5d2f-c31c-4733-a921-2821796ad217",
+  "path": "duckdb-docs",
+  "path_key": "duckdb-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs",
+    "subpath": "skills/duckdb-docs",
+    "branch": "main"
+  }
+}

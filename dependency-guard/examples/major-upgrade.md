@@ -48,9 +48,9 @@ UNVERIFIED  Behavior under the new path matcher for URLs already in clients'
 ```
 
 ```
-Caller-impact follow-up: express 5 breaks 6 call sites across 5 files; route syntax
+HANDOFF → impact-map: express 5 breaks 6 call sites across 5 files; route syntax
           changes affect public URLs
-Focused verification follow-up: route-matching tests for /files/* and /:id? before
+HANDOFF → proof-driven-dev: route-matching tests for /files/* and /:id? before
           and after the upgrade
 ```
 

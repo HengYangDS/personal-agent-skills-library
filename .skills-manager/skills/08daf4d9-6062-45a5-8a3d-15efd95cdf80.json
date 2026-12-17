@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "08daf4d9-6062-45a5-8a3d-15efd95cdf80",
+  "path": "writing-issues",
+  "path_key": "writing-issues",
+  "enabled": true,
+  "tags": [
+    "operations"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/writing-issues",
+    "subpath": "plugins/technical-writer/skills/writing-issues",
+    "branch": "main"
+  }
+}

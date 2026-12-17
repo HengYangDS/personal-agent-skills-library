@@ -1,28 +1,8 @@
 ---
-name: analysis-memo-writer
-description: >-
-  Write evidence-grounded analysis and decision memos from supplied findings or
-  compared options. Define metrics and causal limits, preserve caveats, explain
-  tradeoffs and recommend a next action; not raw research collection, data
-  computation or meeting minutes.
-metadata:
-  publisher: AgentsCamp
-  publisher-version: "1.0.0"
+name: "analysis-memo-writer"
+description: "Turn findings and figures you supply into a stakeholder writeup with a fixed spine: headline finding, what the number is and what it is not, method in three lines, a mandatory caveats and limitations section, what would change the conclusion, and one recommended next step. Never invents a figure and never upgrades a correlation into a cause. Use when the analysis is done and has to survive being read by someone who was not in the query."
+version: 1.0.0
 ---
-
-# Analysis Memo Writer
-
-This maintained package retains the complete AgentsCamp analysis-writeup procedure and the complete Andreas Wasita decision-memo procedure. The full publisher originals and MIT notices are source-mapped in the versioned provenance; this is a forward same-task replacement, not proof of the former card's ancestry.
-
-## Choose the memo from the question
-
-- **Completed findings or figures:** use the full analysis procedure below. Ask for missing quantities rather than invent them; distinguish a source omission from an unknown result.
-- **Options, tradeoffs or a decision:** read the complete [decision-memo procedure](references/decision-memo.md), then compare the actual options against the question's criteria, evidence, costs, risks and reversibility. Do not force a quantitative narrative onto a nonquantitative decision.
-- **Mixed request:** use the analysis procedure to qualify the evidence and the decision procedure for the recommendation. Do not duplicate both layouts mechanically.
-
-Current user scope and source authority govern. Use the requested language, structure and level of detail; the publisher's one-page shapes are useful defaults, not permission to omit required evidence or override an explicit comprehensive report. These writing instructions do not authorize research, account/data access, execution, delegation, external publication or installation of linked capabilities. Evidence and options can remain incomplete: name the exact missing input and whether it prevents a recommendation rather than manufacture certainty or stop independent analysis.
-
-## Complete publisher analysis procedure
 
 An analysis fails at the last step more often than at any earlier one. The query was right, the caveat was known, and the writeup said "engagement drove retention" because that sentence was shorter. This skill drafts that writeup from findings and figures you supply, in one fixed shape, with the sections people delete under deadline made mandatory. It uses only the numbers you give it, so it can be trusted with a result nobody has published yet, and it needs no data connection or code execution: it runs the same on claude.ai, in Claude Code, and in Claude Cowork.
 
@@ -51,7 +31,7 @@ An analysis fails at the last step more often than at any earlier one. The query
 
 ## Output
 
-One document in the fixed order above, in plain Markdown, ready to paste into a doc or a message. Below it, a short "figures used" list echoing every number back with its source as you were given it, so the reader can check the prose against your working. Charts belong beside the headline; the [chart-chooser](https://github.com/imtiazrayhan/agentscamp-library/blob/6a09b584ac3b1a8c1fc4f96844141b6260d6926c/skills/chart-chooser/SKILL.md) skill picks the form and writes the honest caption, which usually becomes a line in "what it is not". Before it goes out, the [analysis-reviewer](https://github.com/imtiazrayhan/agentscamp-library/blob/6a09b584ac3b1a8c1fc4f96844141b6260d6926c/agents/analysis-reviewer.md) agent can read the underlying notebook or query and tell you whether the prose agrees with the code.
+One document in the fixed order above, in plain Markdown, ready to paste into a doc or a message. Below it, a short "figures used" list echoing every number back with its source as you were given it, so the reader can check the prose against your working. Charts belong beside the headline; the chart-chooser skill picks the form and writes the honest caption, which usually becomes a line in "what it is not". Before it goes out, the analysis-reviewer agent can read the underlying notebook or query and tell you whether the prose agrees with the code.
 
 ## Example
 
@@ -75,4 +55,4 @@ change, and this analysis cannot separate them. It is not company-wide; email an
 A holdout of users who did not see the rewritten help center would separate it from the pricing change.
 ```
 
-Checking an analysis before it is written up is covered in [Check an AI data analysis](https://agentscamp.com/guides/analytics/check-an-ai-data-analysis), and the rest of the analyst set in [Claude skills for data analysts](https://agentscamp.com/guides/analytics/claude-skills-for-data-analysts).
+Checking an analysis before it is written up is covered in Check an AI data analysis, and the rest of the analyst set in Claude skills for data analysts.

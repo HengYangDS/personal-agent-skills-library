@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8232c64-b5f1-432c-a60c-e89631918c6d",
+  "path": "playwright-cli",
+  "path_key": "playwright-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/microsoft/playwright/tree/main/packages/playwright-core/src/tools/skills/playwright-cli",
+    "subpath": "packages/playwright-core/src/tools/skills/playwright-cli",
+    "branch": "main"
+  }
+}

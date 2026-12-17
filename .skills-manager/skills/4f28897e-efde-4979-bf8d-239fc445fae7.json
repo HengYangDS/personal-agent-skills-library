@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f28897e-efde-4979-bf8d-239fc445fae7",
+  "path": "api-contract-guard",
+  "path_key": "api-contract-guard",
+  "enabled": true,
+  "tags": [
+    "testing-review"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/soumyaRauth/skills-hub/tree/main/skills/api-contract-guard",
+    "subpath": "skills/api-contract-guard",
+    "branch": "main"
+  }
+}

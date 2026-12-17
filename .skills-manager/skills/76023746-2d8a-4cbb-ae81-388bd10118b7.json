@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76023746-2d8a-4cbb-ae81-388bd10118b7",
+  "path": "local-model-ops",
+  "path_key": "local-model-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

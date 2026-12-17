@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcff8baa-859b-4928-8d86-2493364218e9",
+  "path": "obsidian-bases",
+  "path_key": "obsidian-bases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obsidianmd/obsidian-skills/obsidian-bases",
+    "subpath": "plugins/obsidian/skills/obsidian-bases",
+    "branch": null
+  }
+}

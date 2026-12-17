@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a393459-6be9-4696-98d3-5b3a670f77ab",
+  "path": "promptfoo-redteam-setup",
+  "path_key": "promptfoo-redteam-setup",
+  "enabled": true,
+  "tags": [
+    "security"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-redteam-setup",
+    "subpath": "plugins/promptfoo/skills/promptfoo-redteam-setup",
+    "branch": "main"
+  }
+}

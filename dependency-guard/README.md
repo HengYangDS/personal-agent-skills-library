@@ -1,10 +1,21 @@
 # Dependency Guard
 
+> Part of **[Skills Hub](https://github.com/soumyaRauth/skills-hub)**, engineering skills for Claude Code and any Agent Skills-compatible agent.
+> Install this one: `npx skills add soumyaRauth/skills-hub --skill dependency-guard` · [See all the skills](https://github.com/soumyaRauth/skills-hub#-the-skills)
+
 An Agent Skill that asks one question before a dependency comes in:
 
 > **Should this dependency come in — and is it the one we think it is?**
 
-The selected complete package is centrally maintained through the existing native Skills Manager. Installation is not implied by this reference; do not run `npx`, add another CLI or deploy all agents from this README.
+```bash
+npx skills add soumyaRauth/skills-hub --skill dependency-guard
+```
+
+For Claude Code specifically:
+
+```bash
+npx skills add soumyaRauth/skills-hub --skill dependency-guard --agent claude-code --copy
+```
 
 ---
 
@@ -44,7 +55,10 @@ Four worked examples: [a library for one function](examples/use-existing.md) ·
 
 ## When it activates
 
-Use it for the selected dependency change or requested decision. Routine patch/minor changes use proportional checks after verifying their real transitive/script/registry effects. Requested removals still need caller and resolver evidence; they are not new-package admission. See [Activation](SKILL.md#activation).
+It activates on its own when the work would add, replace, or major-upgrade a
+dependency, or when someone asks which library to use. It stays quiet for
+routine patch bumps that bring no new packages or install scripts, and for
+removals. See [Activation](SKILL.md#activation).
 
 ## What it will not do
 
@@ -63,11 +77,12 @@ Use it for the selected dependency change or requested decision. Routine patch/m
   tree already installed. License combinations that might conflict go to a
   person.
 
-A separate requested supply-chain audit remains with its current owner. This package makes a bounded dependency decision; it does not install the publisher ecosystem.
+Standards Compass audits dependency management across the whole project. This
+skill decides one dependency at a time, as it arrives.
 
 References: [`ecosystem-commands.md`](references/ecosystem-commands.md) ·
 [`identity-checks.md`](references/identity-checks.md)
 
 ## License
 
-MIT - the full publisher notice is included in [`LICENSE`](LICENSE).
+MIT — see [`LICENSE`](../../LICENSE).

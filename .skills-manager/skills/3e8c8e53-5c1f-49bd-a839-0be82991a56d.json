@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e8c8e53-5c1f-49bd-a839-0be82991a56d",
+  "path": "omh-memory-curation",
+  "path_key": "omh-memory-curation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

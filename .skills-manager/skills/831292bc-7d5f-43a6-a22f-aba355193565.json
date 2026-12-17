@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831292bc-7d5f-43a6-a22f-aba355193565",
+  "path": "query",
+  "path_key": "query",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/query",
+    "subpath": "skills/query",
+    "branch": "main"
+  }
+}

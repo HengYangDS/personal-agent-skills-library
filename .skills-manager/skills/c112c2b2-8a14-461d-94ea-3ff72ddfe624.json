@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c112c2b2-8a14-461d-94ea-3ff72ddfe624",
+  "path": "spatial",
+  "path_key": "spatial",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/spatial",
+    "subpath": "skills/spatial",
+    "branch": "main"
+  }
+}

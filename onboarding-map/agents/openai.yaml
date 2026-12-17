@@ -1,4 +1,0 @@
-interface:
-  display_name: "Onboarding Map"
-  short_description: "Create onboarding paths"
-  default_prompt: "Create an onboarding map for this repo or workflow."

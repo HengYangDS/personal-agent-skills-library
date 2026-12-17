@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cfa4230-80f0-4948-9b09-85848ee4fbcb",
+  "path": "writing-runbooks",
+  "path_key": "writing-runbooks",
+  "enabled": true,
+  "tags": [
+    "operations"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/writing-runbooks",
+    "subpath": "plugins/technical-writer/skills/writing-runbooks",
+    "branch": "main"
+  }
+}

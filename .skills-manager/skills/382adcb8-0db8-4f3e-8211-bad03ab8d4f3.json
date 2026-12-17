@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "382adcb8-0db8-4f3e-8211-bad03ab8d4f3",
+  "path": "hermes-local-maintenance",
+  "path_key": "hermes-local-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

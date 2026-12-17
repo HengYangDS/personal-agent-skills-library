@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7a6e2eb-b6d5-44eb-a3ab-36a71cc289d9",
+  "path": "promptfoo-redteam-run",
+  "path_key": "promptfoo-redteam-run",
+  "enabled": true,
+  "tags": [
+    "security"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-redteam-run",
+    "subpath": "plugins/promptfoo/skills/promptfoo-redteam-run",
+    "branch": "main"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8766c8b-f996-4d4a-a479-6bceda00ff9a",
+  "path": "data-context-setup",
+  "path_key": "data-context-setup",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/06-workflow-optimization/data-context-setup",
+    "subpath": "06-workflow-optimization/data-context-setup",
+    "branch": "main"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "30cef862-75cf-4de2-ae99-2d4fe50422c7",
+  "path": "promptfoo-evals",
+  "path_key": "promptfoo-evals",
+  "enabled": true,
+  "tags": [
+    "agent-tooling"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-evals",
+    "subpath": "plugins/promptfoo/skills/promptfoo-evals",
+    "branch": "main"
+  }
+}

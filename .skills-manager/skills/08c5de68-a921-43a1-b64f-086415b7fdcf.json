@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "08c5de68-a921-43a1-b64f-086415b7fdcf",
+  "path": "threat-mitigation-mapping",
+  "path_key": "threat-mitigation-mapping",
+  "enabled": true,
+  "tags": [
+    "security"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/threat-mitigation-mapping",
+    "subpath": "plugins/security-scanning/skills/threat-mitigation-mapping",
+    "branch": "main"
+  }
+}

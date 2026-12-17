@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "221da80c-1645-48d2-a6ba-3205cc2a9be7",
+  "path": "diagnose-ci-failures",
+  "path_key": "diagnose-ci-failures",
+  "enabled": true,
+  "tags": [
+    "operations"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/diagnose-ci-failures",
+    "subpath": ".agents/skills/diagnose-ci-failures",
+    "branch": "main"
+  }
+}

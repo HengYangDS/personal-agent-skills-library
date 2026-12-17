@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "bee84905-8481-4a2f-ab09-380bb755c885",
+  "path": "write-pr-description",
+  "path_key": "write-pr-description",
+  "enabled": true,
+  "tags": [
+    "writing"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/write-pr-description",
+    "subpath": ".agents/skills/write-pr-description",
+    "branch": "main"
+  }
+}

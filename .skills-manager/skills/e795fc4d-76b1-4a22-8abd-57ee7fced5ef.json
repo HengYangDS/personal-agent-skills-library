@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "e795fc4d-76b1-4a22-8abd-57ee7fced5ef",
+  "path": "convert-file",
+  "path_key": "convert-file",
+  "enabled": true,
+  "tags": [
+    "data-quant"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/convert-file",
+    "subpath": "skills/convert-file",
+    "branch": "main"
+  }
+}

@@ -1,24 +1,20 @@
 ---
 name: data-lineage
-description: Use when tracing datasets, ETL/SQL transformations, column provenance, freshness or downstream impact, including local source tracing and an explicitly requested OpenLineage/DataHub/Marquez integration. Not an automatic metadata-service installation or visualization request.
-license: MIT
-metadata:
-  source_author: j4flmao
-  source_version: "1.0.0"
-  source_tags: [data, governance, lineage, phase-11]
+description: >
+  Use when the user asks about data lineage, OpenLineage, Marquez, column-level lineage, impact analysis of a
+  schema change or data provenance. Produces lineage collection setup (Airflow provider, dbt-ol, Spark
+  listener), storage and impact queries. Not for catalog search and glossary (use data-data-catalog).
+version: "1.0.0"
+author: "j4flmao"
+license: "MIT"
+last_verified: "2026-11-17"
+compatibility:
+  claude-code: true
+  cursor: true
+  codex: true
+  windsuf: true
+tags: [data, governance, lineage, phase-11]
 ---
-
-# Data Lineage — Complete Source and Native Tracing
-
-Host integration: retains the full `j4flmao/agent-skills` package at `bee4cfce58544ee4cb602cd12a4be61ee8956886` (`skills/data/data-lineage`), all eight original references and the exact MIT notice. This is an immutable revision of the publisher's default branch. The [original full entry](references/upstream-SKILL.md) is retained. This is a same-task forward adaptation, not the old card's ancestry.
-
-## Select the needed depth, not new infrastructure by default
-
-- For a local trace, follow source → extraction → transformation → storage → serving/consumer using existing manifests, SQL/code, dataset identifiers and run records. Record exact column mappings, fallback origins, version/freshness gaps and direct/indirect consumers; unknown ownership or runtime state stays unknown.
-- For SQL value lineage, use the complete [native SQLGlot procedure](references/native-sql-lineage.md) and its existing installation owner. The already installed SQLMesh runtime carries SQLGlot; do not install another parser to copy a recipe. Bind actual query dialect, template ref/source expansion and schema explicitly; generated graphs are source-derived evidence, not execution or dataset-freshness proof.
-- For an explicitly requested shared lineage service, start with the [original OpenLineage integration reference](references/openlineage-integration.md) and use the relevant original storage, impact, and governance references below, with current official API/schema and the user's actual platform. Existing task ownership, credential boundaries, dataset permissions and rollback apply. Marquez/DataHub/Airflow/cloud/CI deployment is optional architecture work, not a completion condition for a local tracing request.
-- Draw only when asked or when the task needs a delivered visualization. Do not hide semantic unknowns with a polished graph. Reference examples may depend on uninstalled libraries/services, use illustrative APIs or fixed risk/retention thresholds. Verify the exact current native API before executing; no license, current version, graph or sample text authorizes installing, emitting events, rewriting data, notifying owners or scheduling jobs.
-- Treat full source text and uncertainty honestly. Do not impose its example 300-line cap, silent-output convention, fixed minimum traversal depth or automatic metadata service on this host. Keep value lineage, join/filter/row-count dependencies, physical runtime execution and provenance/freshness claims distinct.
 
 # Data Lineage
 
@@ -39,7 +35,7 @@ Before activating, verify:
 - Consumer tools (Looker, Tableau, custom dashboards)
 
 ### Output Artifact
-For local work, deliver the requested source/column mappings and impact evidence with unknowns. For an explicitly requested integration, add reviewed OpenLineage/storage/parser configuration without claiming unexecuted deployment.
+Lineage configuration with OpenLineage integration, Marquez deployment, column-level lineage SQL parser config, and impact analysis report.
 
 ### Response Format
 ```yaml
@@ -54,9 +50,9 @@ For local work, deliver the requested source/column mappings and impact evidence
 # Lineage extraction queries
 ```
 
-Explain the source, transformation, consumer and uncertainty needed by the task. Preserve complete requested source evidence; a concise presentation never authorizes shortening installed Skills or suppressing meaningful caveats.
+No preamble. No postamble. No explanations. No filler/hedging/transitions. Compress output — why use many token when few do trick.
 
-### Integration Completion Criteria — only for the requested service/instrumentation scope
+### Completion Criteria
 - [ ] OpenLineage configured for Airflow/dbt/Spark integration
 - [ ] Marquez or DataHub deployed for lineage storage and querying
 - [ ] Column-level lineage extracted via SQL parser
@@ -65,8 +61,8 @@ Explain the source, transformation, consumer and uncertainty needed by the task.
 - [ ] Automated lineage collection integrated into CI/CD
 - [ ] Backward lineage (producers) and forward lineage (consumers) documented
 
-### Response Scope
-Use the requested output format and complete needed evidence. No universal truncation cap applies.
+### Max Response Length
+300 lines of code and configuration.
 
 ## Lineage Graph Model
 
@@ -74,7 +70,7 @@ Use the requested output format and complete needed evidence. No universal trunc
 ```
 Dataset (table, file, topic) → Transformation (dbt model, Spark job, SQL query) → Consumer (dashboard, report, ML model)
 ```
-Each entity has a unique identifier (FQN), type, and metadata. Edges represent data flow: `Dataset —[input]→ Transformation —[output]→ Dataset`.
+Each entity has a unique identifier (FQN), type, and metadata. Edges represent data flow: `Dataset —[produces]→ Transformation —[consumes]→ Dataset`.
 
 ### OpenLineage Facets
 - `columnLineage`: input/output column mappings per transformation
@@ -444,18 +440,18 @@ Data processing tool?
 └── Manual / undocumented → Start with manual annotations, automate gradually
 ```
 
-## Integration Rules — qualify by the selected local/service scope above
+## Rules
 - Every dataset must have a unique fully qualified name (FQN)
-- Record start and terminal outcome where supported; intermediate RUNNING events follow the exact native protocol, not an invented ban
+- Lineage is captured at job start and completion, never in-progress
 - Column-level lineage uses SQL parsing, not manual mapping
-- Impact analysis traverses the needed upstream and downstream scope, stating coverage and cycles; no fixed three-level minimum applies
+- Impact analysis must traverse upstream AND downstream at least 3 levels
 - OpenLineage is the standard protocol for all lineage events
 - Lineage metadata stored in Marquez or DataHub for queryability
 - Schema changes trigger lineage re-scrape automatically
 - Failed jobs still record attempted lineage with failure status
 - Lineage is versioned — historical state is queryable
 - All production datasets must have documented consumers
-- Use existing automatic collection when justified; date manual source mappings and state their freshness limits rather than assume they are always stale
+- Automate lineage collection — manual lineage is always stale
 - Use column-level lineage for precise impact analysis
 - Store lineage in graph-native storage for efficient traversal
 - Color-code lineage visualization by data lifecycle stage
@@ -557,7 +553,7 @@ class SQLLineageExtractor:
 
 ## Production Considerations
 
-- **Storage scaling**: Use existing project storage for local traces. Graph/document services and retention are selected from measured needs and current policy; the original 90-day TTL is only an example.
+- **Storage scaling**: Store lineage in a graph DB (Neo4j) or document store (Elasticsearch) for query performance; TTL 90 days.
 - **Ingestion rate**: OpenLineage events can reach 10k/sec; use Kafka with partitioning by dataset.
 - **Deduplication**: Deduplicate lineage edges at write time using upsert semantics (graph DB merge).
 - **Visualization**: Render lineage as DAG with collapsible columns; color by data tier (bronze/silver/gold).

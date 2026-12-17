@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c433089-44d1-480d-b72c-fe3017565c02",
+  "path": "stride-analysis-patterns",
+  "path_key": "stride-analysis-patterns",
+  "enabled": true,
+  "tags": [
+    "security"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns",
+    "subpath": "plugins/security-scanning/skills/stride-analysis-patterns",
+    "branch": "main"
+  }
+}

@@ -21,11 +21,6 @@ metadata:
 
 # Open Code Review — Delegation Mode
 
-This Codex plugin skill intentionally mirrors the canonical skill at
-`skills/open-code-review-delegate/SKILL.md`. Keep both files synchronized when
-updating OCR delegation instructions; a symlink is avoided because plugin
-installs may only materialize the plugin subtree.
-
 ## Workflow
 
 ### Step 1: Preview — Determine What to Review
@@ -37,18 +32,6 @@ ocr delegate preview --format json [--from <ref> [--to <ref>]] [--commit <hash>]
 ```
 
 With `--from` and no `--to`, both delegate subcommands default to `HEAD`. Range review compares the merge-base to the target commit and excludes staged, unstaged, and untracked changes. Omit range/commit flags for workspace mode; range and commit flags are mutually exclusive.
-
-OCR 1.14.3 and 1.14.4 resolve repository rules and exclusions from the
-checkout they open. Resolve the commit or both range endpoints in the caller's
-repository before making a temporary checkout. For a range without
-`--to`, resolve the caller's `HEAD` as the target. Create a detached Git
-worktree at the target commit. Pass its absolute path as `--repo` to
-both delegate subcommands, with the same resolved revision arguments.
-Preserve any explicitly selected rule file, resolving a relative path
-from the caller's directory before changing checkouts. Keep the
-temporary worktree until the review is complete, then remove that
-worktree through Git after checking it for changes. Workspace reviews
-use the caller's live checkout.
 
 This outputs:
 - **mode** (workspace / range / commit)
@@ -73,8 +56,7 @@ ocr delegate rule --format json [--from <ref> [--to <ref>]] [--commit <hash>] <p
 
 Pass the reviewable file paths from Step 1. Output is grouped by rule content — files sharing the same rule appear under one group, avoiding repetition.
 
-Use the checkout and frozen revision arguments selected in Step 1.
-Pass an explicit `--rule` to both subcommands when the caller selects one.
+Pass the same range or commit flags as in Step 1 so rules are resolved against the same target. For example, pair `ocr delegate preview --from main` with `ocr delegate rule --from main --format json <path...>`.
 
 ### Step 3: Get Diffs
 

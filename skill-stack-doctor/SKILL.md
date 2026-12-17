@@ -39,7 +39,24 @@ For Skills Manager detail inspection, use its native command palette rather than
 
 Treat a Manager deployment change and its consumer-native reference/policy reconciliation as one operation. A correct link is not sufficient: verify that the actual reader can discover and read the complete selected package, then that withdrawal makes the same entry unavailable and restoration returns the same files. Preserve native plugins, stricter permissions, disabled choices and foreign roots. Reconcile from the current exact Manager IDs and target links, never from a copied count or the entire library.
 
-For Hermes, `skills.external_dirs` can point to profile-relative `skills/<selected-name>` entries. Its Dashboard reader skips child directory links, while its CLI and external-root resolver follow them. Direct central-package references bypass link withdrawal. The resolver also caches resolved paths until configuration identity changes, so removing a Manager link alone is not immediate refusal. After each Hermes deploy/undeploy, use the original `hermes_cli.config.atomic_config_write` with the complete readable destination state: reconcile exactly the remaining selected relative paths plus preserved native extras, remove only previously managed deselected references, and keep all unrelated bytes, comments, settings, mode and ownership. Refuse ambiguity, foreign references or concurrent changes instead of guessing. Preview, rehearse exact rollback and verify the original CLI lookup and Dashboard GET both refuse a withdrawn package before calling the transaction complete. Do not patch the reader, edit the database, add a whole-library root, clear a live cache through a test hook, restart a user session or invent a synchronizer.
+For Hermes (v1.0.3 source and on-host check, 2026-12-15), discovery has one
+scanner shared by the CLI, the Dashboard `GET /api/skills`, slash commands and
+the prompt index, and it follows directory symlinks. A Manager link under
+`~/.hermes/skills` is therefore enough to make a deployed skill visible and
+loadable, and removing that link withdraws it; keep no second record of the
+same skill. `skills.external_dirs` is for roots outside the profile only, such
+as `~/.agents/skills`; per-skill `skills/<name>` entries are shadowed by the
+local tier, add no loadable skill, and go stale on every deployment, so do not
+write them. Precedence is trusted project, then `~/.hermes/skills`, then
+`skills.create_dir`, then external roots; a same-name, different-content pair
+at one tier is ambiguous and refuses to guess, and aliases are shared across
+tiers. A configuration write takes effect on the next request, without
+`/reload-skills`; only the system-prompt skill index waits for a new session.
+`hermes update` seeds a builtin only when no external dir already provides that
+name, so after an update check for a seeded builtin that now shares a name
+with a Manager link. Do not add a whole-library root, patch the reader, edit
+the database, clear a cache through a test hook, restart a user session or
+invent a synchronizer.
 
 Reconcile the native slash-command catalog after the complete-state write as well. In the Hermes terminal, `/reload-skills` calls the original `agent.skill_commands.reload_skills`; rescanning alone does not invalidate cached external roots. In Hermes Desktop, resolve the exact installed command surface first: the qualified native registry marks `/reload-skills` unavailable (`advanced`), so do not submit it as a supported composer refresh. Its original `/help` reads `commands.catalog` but does not reload the backend platform/HOME/project command cache or invalidate the separate composer-completion cache. Actual same-connection withdrawal retained the selected autocomplete entry after `/help`; this is a failed refresh path, not a workaround. Original `skills.reload` exists as a backend RPC, but backend availability or source inspection alone does not qualify a supported Desktop control. Hold live catalog/invocation refresh until the existing authorized consumer exposes an effective native operation and demonstrates withdrawal, refusal and full restoration on that same connection. Do not invoke a stale Skill entry just to test refusal: the original Desktop Skill dispatch can submit or queue a model prompt. Preserve closed model budgets, native caches, user sessions and source integrity rather than manufacturing a refresh.
 

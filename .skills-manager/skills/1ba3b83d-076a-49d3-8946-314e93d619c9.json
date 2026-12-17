@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ba3b83d-076a-49d3-8946-314e93d619c9",
+  "path": "attach-db",
+  "path_key": "attach-db",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db",
+    "subpath": "skills/attach-db",
+    "branch": "main"
+  }
+}

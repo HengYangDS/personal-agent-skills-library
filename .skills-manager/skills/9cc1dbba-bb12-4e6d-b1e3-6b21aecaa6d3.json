@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cc1dbba-bb12-4e6d-b1e3-6b21aecaa6d3",
+  "path": "framework-builder",
+  "path_key": "framework-builder",
+  "enabled": true,
+  "tags": [
+    "architecture"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/framework-creator/framework-builder",
+    "subpath": null,
+    "branch": null
+  }
+}

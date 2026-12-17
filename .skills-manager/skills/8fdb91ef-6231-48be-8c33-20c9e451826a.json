@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fdb91ef-6231-48be-8c33-20c9e451826a",
+  "path": "agentic-actions-auditor",
+  "path_key": "agentic-actions-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/trailofbits/skills/tree/main/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+    "subpath": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+    "branch": "main"
+  }
+}

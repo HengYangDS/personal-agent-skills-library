@@ -1,4 +1,0 @@
-interface:
-  display_name: "Meeting Doc Writer"
-  short_description: "Write agendas, minutes, and recaps"
-  default_prompt: "Use $meeting-doc-writer to turn meeting context into decisions, actions, open questions, and follow-ups."

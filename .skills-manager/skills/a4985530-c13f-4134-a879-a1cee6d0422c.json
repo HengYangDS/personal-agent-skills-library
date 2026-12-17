@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4985530-c13f-4134-a879-a1cee6d0422c",
+  "path": "refactor-plan",
+  "path_key": "refactor-plan",
+  "enabled": true,
+  "tags": [
+    "engineering"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/github/awesome-copilot/tree/main/skills/refactor-plan",
+    "subpath": "skills/refactor-plan",
+    "branch": "main"
+  }
+}

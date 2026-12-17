@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "003432e1-dd51-41ed-83b9-0290926e6d11",
+  "path": "writing-postmortems",
+  "path_key": "writing-postmortems",
+  "enabled": true,
+  "tags": [
+    "operations"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/writing-postmortems",
+    "subpath": "plugins/technical-writer/skills/writing-postmortems",
+    "branch": "main"
+  }
+}
