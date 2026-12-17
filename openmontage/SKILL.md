@@ -12,7 +12,7 @@ This is a local discovery entry for the official toolkit, not a replacement prod
 Use the current user's home, not a copied username:
 
 ```sh
-OPENMONTAGE_ROOT="$HOME/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7"
+OPENMONTAGE_ROOT="$HOME/.local/share/openmontage/current"
 ```
 
 Read `AGENT_GUIDE.md` under that root **in full** before a production request. It owns pipeline selection, provider discovery, stage directors, approvals, checkpoints, review and output delivery. Read `PROJECT_CONTEXT.md` when architecture or file ownership matters. Do not replace these documents with this entry, a generic video skill, or the bundled HeyGen/OpenClaw integration cards.

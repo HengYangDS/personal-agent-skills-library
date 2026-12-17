@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/writing-issues",
+    "ref": "https://github.com/riekelt/technical-writer.git",
     "subpath": "plugins/technical-writer/skills/writing-issues",
-    "branch": "main"
+    "branch": "v1.9.0"
   }
 }

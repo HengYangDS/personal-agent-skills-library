@@ -9,8 +9,8 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/codebase-onboarding",
+    "ref": "https://github.com/alirezarezvani/claude-skills.git",
     "subpath": "engineering/skills/codebase-onboarding",
-    "branch": "main"
+    "branch": "v2.14.20"
   }
 }

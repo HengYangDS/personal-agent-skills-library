@@ -12,6 +12,6 @@
     "type": "git",
     "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/ci-cd-and-automation",
-    "branch": null
+    "branch": "0.6.19"
   }
 }
