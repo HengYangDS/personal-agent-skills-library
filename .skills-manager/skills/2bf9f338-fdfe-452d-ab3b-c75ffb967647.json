@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bf9f338-fdfe-452d-ab3b-c75ffb967647",
+  "path": "hyperframes",
+  "path_key": "hyperframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "heygen-com/hyperframes/hyperframes",
+    "subpath": "skills/hyperframes",
+    "branch": null
+  }
+}

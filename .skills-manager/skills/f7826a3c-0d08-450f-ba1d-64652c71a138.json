@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7826a3c-0d08-450f-ba1d-64652c71a138",
+  "path": "style-sampling",
+  "path_key": "style-sampling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "heygen-com/hyperframes/style-sampling",
+    "subpath": "skills/style-sampling",
+    "branch": null
+  }
+}

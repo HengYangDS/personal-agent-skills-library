@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4cbcbff-7ea0-4d9d-b739-5faca8cb341c",
+  "path": "media-use",
+  "path_key": "media-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "heygen-com/hyperframes/media-use",
+    "subpath": "skills/media-use",
+    "branch": null
+  }
+}

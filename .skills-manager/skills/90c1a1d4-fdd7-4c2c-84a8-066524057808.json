@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90c1a1d4-fdd7-4c2c-84a8-066524057808",
+  "path": "remotion-to-hyperframes",
+  "path_key": "remotion-to-hyperframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "heygen-com/hyperframes/remotion-to-hyperframes",
+    "subpath": "skills/remotion-to-hyperframes",
+    "branch": null
+  }
+}

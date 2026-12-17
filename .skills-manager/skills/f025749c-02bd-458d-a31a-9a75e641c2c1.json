@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f025749c-02bd-458d-a31a-9a75e641c2c1",
+  "path": "reverse-any-video",
+  "path_key": "reverse-any-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "heygen-com/hyperframes/reverse-any-video",
+    "subpath": "skills/reverse-any-video",
+    "branch": null
+  }
+}
