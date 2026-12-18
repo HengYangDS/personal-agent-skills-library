@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4aa46c64-478d-4f4f-8a6a-9ab02212f946",
+  "path": "architecture-designer",
+  "path_key": "architecture-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "jeffallan/claude-skills/architecture-designer",
+    "subpath": "plugin/skills/architecture-designer",
+    "branch": null
+  }
+}
