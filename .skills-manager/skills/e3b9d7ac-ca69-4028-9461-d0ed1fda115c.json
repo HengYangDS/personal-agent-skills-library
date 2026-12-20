@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3b9d7ac-ca69-4028-9461-d0ed1fda115c",
+  "path": "rust-anything",
+  "path_key": "rust-anything",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "erkamyaman/rust-anything/rust-anything",
+    "subpath": "skills/rust-anything",
+    "branch": null
+  }
+}
