@@ -32,6 +32,14 @@ common failure here.
 - `hermes update --check` is read-only and safe to run anytime.
 - Foreign untracked dirs in the checkout (tool indexes like `.repowise/`):
   add to `.git/info/exclude`, not `.gitignore` — keeps upstream source clean.
+- The checkout is a partial clone (`remote.origin.partialclonefilter =
+  blob:none`). Commands that read old blobs — `git log -S` / `-G`,
+  `git show <old-rev>:<path>`, `git diff` between old commits — fetch them
+  from origin on demand; one `git log -S` on 2026-12-19 pulled a 1.35 GB
+  pack. In a read-only check run them with `GIT_NO_LAZY_FETCH=1` so they
+  fail instead of downloading, or use `git log --name-only` / `--raw` /
+  `git rev-list`, which need no blob content. Packs a check does fetch this
+  way belong to the clone; do not report or delete them as update residue.
 
 ## 3. Doctor findings that are not actions
 
