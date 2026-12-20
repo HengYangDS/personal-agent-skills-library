@@ -7,8 +7,8 @@
   "tags": [],
   "source": {
     "type": "git",
-    "ref": "https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything",
+    "ref": "https://github.com/erkamyaman/rust-anything.git",
     "subpath": "skills/rust-anything",
-    "branch": "main"
+    "branch": "v6.3.0"
   }
 }
