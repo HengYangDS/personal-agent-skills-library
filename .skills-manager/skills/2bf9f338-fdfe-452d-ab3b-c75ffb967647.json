@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "heygen-com/hyperframes/hyperframes",
+    "type": "git",
+    "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes",
     "subpath": "skills/hyperframes",
-    "branch": null
+    "branch": "main"
   }
 }

@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "obsidianmd/obsidian-skills/obsidian-bases",
+    "type": "git",
+    "ref": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases",
     "subpath": "plugins/obsidian/skills/obsidian-bases",
-    "branch": null
+    "branch": "main"
   }
 }

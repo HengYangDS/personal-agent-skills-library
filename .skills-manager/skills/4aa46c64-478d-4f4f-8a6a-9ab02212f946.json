@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "jeffallan/claude-skills/architecture-designer",
+    "type": "git",
+    "ref": "https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer",
     "subpath": "plugin/skills/architecture-designer",
-    "branch": null
+    "branch": "main"
   }
 }

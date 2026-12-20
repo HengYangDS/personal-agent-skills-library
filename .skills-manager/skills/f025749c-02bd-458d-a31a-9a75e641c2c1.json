@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "heygen-com/hyperframes/reverse-any-video",
+    "type": "git",
+    "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
     "subpath": "skills/reverse-any-video",
-    "branch": null
+    "branch": "main"
   }
 }

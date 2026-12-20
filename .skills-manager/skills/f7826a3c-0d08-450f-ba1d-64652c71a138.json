@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "heygen-com/hyperframes/style-sampling",
+    "type": "git",
+    "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling",
     "subpath": "skills/style-sampling",
-    "branch": null
+    "branch": "main"
   }
 }

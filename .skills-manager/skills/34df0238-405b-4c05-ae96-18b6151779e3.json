@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "tt-a1i/archify/archify-pr",
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify/tree/main/archify-pr",
     "subpath": "archify-pr",
-    "branch": null
+    "branch": "main"
   }
 }

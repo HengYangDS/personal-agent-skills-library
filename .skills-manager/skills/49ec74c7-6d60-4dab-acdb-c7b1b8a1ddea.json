@@ -6,9 +6,9 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "heygen-com/hyperframes/slideshow",
+    "type": "git",
+    "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow",
     "subpath": "skills/slideshow",
-    "branch": null
+    "branch": "main"
   }
 }
