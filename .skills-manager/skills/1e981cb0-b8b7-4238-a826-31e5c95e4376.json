@@ -5,7 +5,7 @@
   "path_key": "review-animations",
   "enabled": true,
   "tags": [
-    "media"
+    "review"
   ],
   "source": {
     "type": "git",

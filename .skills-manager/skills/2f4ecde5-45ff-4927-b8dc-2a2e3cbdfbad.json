@@ -5,7 +5,7 @@
   "path_key": "huggingface-hub",
   "enabled": true,
   "tags": [
-    "machine-learning"
+    "operations"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "security-and-hardening",
   "enabled": true,
   "tags": [
-    "security"
+    "development"
   ],
   "source": {
     "type": "git",

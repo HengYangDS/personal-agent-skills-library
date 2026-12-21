@@ -5,7 +5,7 @@
   "path_key": "xlsx",
   "enabled": true,
   "tags": [
-    "productivity"
+    "office"
   ],
   "source": {
     "type": "git",

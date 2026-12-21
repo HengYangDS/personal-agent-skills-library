@@ -5,7 +5,7 @@
   "path_key": "answer-me-with-html",
   "enabled": true,
   "tags": [
-    "design"
+    "visualization"
   ],
   "source": {
     "type": "git",

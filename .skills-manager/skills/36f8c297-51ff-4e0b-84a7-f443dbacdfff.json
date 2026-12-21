@@ -5,7 +5,7 @@
   "path_key": "open-code-review-delegate",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

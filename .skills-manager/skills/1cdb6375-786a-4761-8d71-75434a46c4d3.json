@@ -5,7 +5,7 @@
   "path_key": "accessibility-audit",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

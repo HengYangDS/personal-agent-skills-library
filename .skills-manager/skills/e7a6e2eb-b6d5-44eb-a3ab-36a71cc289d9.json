@@ -5,7 +5,7 @@
   "path_key": "promptfoo-redteam-run",
   "enabled": true,
   "tags": [
-    "security"
+    "testing"
   ],
   "source": {
     "type": "git",

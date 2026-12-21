@@ -5,7 +5,7 @@
   "path_key": "i-have-adhd",
   "enabled": true,
   "tags": [
-    "productivity"
+    "writing"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "apple-notes",
   "enabled": true,
   "tags": [
-    "productivity"
+    "knowledge"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "obsidian-bases",
   "enabled": true,
   "tags": [
-    "productivity"
+    "knowledge"
   ],
   "source": {
     "type": "git",

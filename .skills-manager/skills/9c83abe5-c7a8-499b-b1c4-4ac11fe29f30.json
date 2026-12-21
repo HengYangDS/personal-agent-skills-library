@@ -5,7 +5,7 @@
   "path_key": "jupyter-notebook",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "data"
   ],
   "source": {
     "type": "git",

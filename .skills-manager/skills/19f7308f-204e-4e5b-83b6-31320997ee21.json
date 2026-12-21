@@ -5,7 +5,7 @@
   "path_key": "domain-modeling",
   "enabled": true,
   "tags": [
-    "architecture"
+    "development"
   ],
   "source": {
     "type": "git",

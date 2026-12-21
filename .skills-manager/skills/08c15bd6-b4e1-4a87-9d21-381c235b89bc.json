@@ -5,7 +5,7 @@
   "path_key": "source-driven-development",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

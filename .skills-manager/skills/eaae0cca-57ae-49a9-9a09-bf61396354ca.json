@@ -5,7 +5,7 @@
   "path_key": "notion-meeting-intelligence",
   "enabled": true,
   "tags": [
-    "productivity"
+    "planning"
   ],
   "source": {
     "type": "git",

@@ -5,8 +5,7 @@
   "path_key": "archify",
   "enabled": true,
   "tags": [
-    "architecture",
-    "design"
+    "visualization"
   ],
   "source": {
     "type": "git",

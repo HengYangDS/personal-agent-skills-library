@@ -5,7 +5,7 @@
   "path_key": "ai-sdk",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "incremental-implementation",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

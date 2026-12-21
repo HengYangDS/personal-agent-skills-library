@@ -5,7 +5,7 @@
   "path_key": "email-inbox-triage",
   "enabled": true,
   "tags": [
-    "productivity"
+    "operations"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "reverse-engineer-anything",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "local",

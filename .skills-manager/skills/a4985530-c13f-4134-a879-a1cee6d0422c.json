@@ -5,7 +5,7 @@
   "path_key": "refactor-plan",
   "enabled": true,
   "tags": [
-    "engineering"
+    "planning"
   ],
   "source": {
     "type": "git",

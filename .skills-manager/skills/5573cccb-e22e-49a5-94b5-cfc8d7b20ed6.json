@@ -5,7 +5,7 @@
   "path_key": "security-ownership-map",
   "enabled": true,
   "tags": [
-    "security"
+    "review"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "dependency-guard",
   "enabled": true,
   "tags": [
-    "security"
+    "review"
   ],
   "source": {
     "type": "git",

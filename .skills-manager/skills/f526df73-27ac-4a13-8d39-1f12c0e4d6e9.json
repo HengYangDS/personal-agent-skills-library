@@ -5,7 +5,7 @@
   "path_key": "performance-optimization",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

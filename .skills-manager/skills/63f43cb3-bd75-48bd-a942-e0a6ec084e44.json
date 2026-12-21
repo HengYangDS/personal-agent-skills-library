@@ -5,7 +5,7 @@
   "path_key": "install-duckdb",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "operations"
   ],
   "source": {
     "type": "git",

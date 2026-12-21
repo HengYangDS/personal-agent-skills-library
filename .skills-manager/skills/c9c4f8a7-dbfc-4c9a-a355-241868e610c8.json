@@ -5,7 +5,7 @@
   "path_key": "risk-register",
   "enabled": true,
   "tags": [
-    "operations"
+    "planning"
   ],
   "source": {
     "type": "git",

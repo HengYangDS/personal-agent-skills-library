@@ -5,7 +5,7 @@
   "path_key": "promptfoo-evals",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "testing"
   ],
   "source": {
     "type": "git",

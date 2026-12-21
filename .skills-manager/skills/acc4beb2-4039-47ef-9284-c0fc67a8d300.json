@@ -5,7 +5,7 @@
   "path_key": "knowledge-base",
   "enabled": true,
   "tags": [
-    "productivity"
+    "knowledge"
   ],
   "source": {
     "type": "git",

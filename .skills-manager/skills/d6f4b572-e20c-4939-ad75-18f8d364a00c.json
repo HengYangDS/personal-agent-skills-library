@@ -5,7 +5,7 @@
   "path_key": "cua-driver",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "operations"
   ],
   "source": {
     "type": "git",

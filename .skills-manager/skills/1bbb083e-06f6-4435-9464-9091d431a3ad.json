@@ -5,7 +5,7 @@
   "path_key": "pick-ui-library",
   "enabled": true,
   "tags": [
-    "design"
+    "development"
   ],
   "source": {
     "type": "git",

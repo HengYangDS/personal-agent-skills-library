@@ -5,7 +5,7 @@
   "path_key": "browser-testing-with-devtools",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "testing"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "terminal-sense",
   "enabled": true,
   "tags": [
-    "operations"
+    "debugging"
   ],
   "source": {
     "type": "git",

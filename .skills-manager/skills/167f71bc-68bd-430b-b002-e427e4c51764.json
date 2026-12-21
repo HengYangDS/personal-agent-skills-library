@@ -5,8 +5,7 @@
   "path_key": "differential-review",
   "enabled": true,
   "tags": [
-    "security",
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

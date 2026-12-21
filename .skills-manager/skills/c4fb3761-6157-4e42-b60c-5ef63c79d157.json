@@ -5,7 +5,7 @@
   "path_key": "agent-reach",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "research"
   ],
   "source": {
     "type": "git",

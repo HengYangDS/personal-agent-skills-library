@@ -5,7 +5,7 @@
   "path_key": "attach-db",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "data"
   ],
   "source": {
     "type": "git",

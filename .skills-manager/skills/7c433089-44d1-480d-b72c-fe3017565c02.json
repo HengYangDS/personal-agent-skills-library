@@ -5,7 +5,7 @@
   "path_key": "stride-analysis-patterns",
   "enabled": true,
   "tags": [
-    "security"
+    "review"
   ],
   "source": {
     "type": "git",

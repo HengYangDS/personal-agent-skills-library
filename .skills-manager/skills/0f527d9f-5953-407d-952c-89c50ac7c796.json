@@ -5,7 +5,6 @@
   "path_key": "hindsight-server-operations",
   "enabled": true,
   "tags": [
-    "agent-tooling",
     "operations"
   ],
   "source": {

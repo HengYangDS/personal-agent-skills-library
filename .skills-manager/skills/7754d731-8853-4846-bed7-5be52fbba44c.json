@@ -5,7 +5,7 @@
   "path_key": "notion-knowledge-capture",
   "enabled": true,
   "tags": [
-    "productivity"
+    "knowledge"
   ],
   "source": {
     "type": "git",

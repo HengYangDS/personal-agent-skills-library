@@ -5,7 +5,7 @@
   "path_key": "backup-and-restore-verification",
   "enabled": true,
   "tags": [
-    "operations"
+    "testing"
   ],
   "source": {
     "type": "local",

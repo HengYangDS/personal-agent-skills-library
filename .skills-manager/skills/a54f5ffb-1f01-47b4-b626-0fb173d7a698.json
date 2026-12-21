@@ -5,7 +5,7 @@
   "path_key": "spike",
   "enabled": true,
   "tags": [
-    "planning"
+    "development"
   ],
   "source": {
     "type": "git",

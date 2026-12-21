@@ -5,7 +5,7 @@
   "path_key": "mermaid-design-review",
   "enabled": true,
   "tags": [
-    "design"
+    "visualization"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "hermes-local-maintenance",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "local",

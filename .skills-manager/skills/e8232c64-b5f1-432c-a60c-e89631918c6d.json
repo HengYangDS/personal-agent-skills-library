@@ -5,7 +5,7 @@
   "path_key": "playwright-cli",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "testing"
   ],
   "source": {
     "type": "git",

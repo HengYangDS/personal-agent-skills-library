@@ -5,7 +5,7 @@
   "path_key": "cli-creator",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "apple-reminders",
   "enabled": true,
   "tags": [
-    "productivity"
+    "operations"
   ],
   "source": {
     "type": "git",

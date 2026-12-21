@@ -5,7 +5,7 @@
   "path_key": "screenshot-qa",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

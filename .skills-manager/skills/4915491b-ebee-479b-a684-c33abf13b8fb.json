@@ -5,7 +5,7 @@
   "path_key": "api-integration-specialist",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

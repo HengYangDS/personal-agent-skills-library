@@ -5,7 +5,7 @@
   "path_key": "show-me",
   "enabled": true,
   "tags": [
-    "design"
+    "visualization"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "cli-anything",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "development"
   ],
   "source": {
     "type": "git",

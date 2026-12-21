@@ -5,7 +5,7 @@
   "path_key": "doubt-driven-development",
   "enabled": true,
   "tags": [
-    "engineering"
+    "review"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "market-data-contract-test",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "testing"
   ],
   "source": {
     "type": "git",

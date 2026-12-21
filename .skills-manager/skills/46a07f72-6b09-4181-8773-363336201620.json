@@ -5,7 +5,7 @@
   "path_key": "docx-2",
   "enabled": true,
   "tags": [
-    "productivity"
+    "office"
   ],
   "source": {
     "type": "git",

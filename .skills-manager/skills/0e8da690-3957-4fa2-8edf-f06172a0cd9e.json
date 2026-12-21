@@ -5,7 +5,7 @@
   "path_key": "capability-admission",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "review"
   ],
   "source": {
     "type": "git",

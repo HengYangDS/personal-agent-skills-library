@@ -5,7 +5,7 @@
   "path_key": "config-doctor",
   "enabled": true,
   "tags": [
-    "operations"
+    "debugging"
   ],
   "source": {
     "type": "git",

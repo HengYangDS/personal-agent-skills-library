@@ -5,7 +5,7 @@
   "path_key": "quant-experiment-admission",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "review"
   ],
   "source": {
     "type": "git",

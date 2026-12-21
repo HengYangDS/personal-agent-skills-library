@@ -5,7 +5,7 @@
   "path_key": "marketplace-inventory-router",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "git",

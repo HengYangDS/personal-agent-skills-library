@@ -5,7 +5,7 @@
   "path_key": "convergence-engine",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "development"
   ],
   "source": {
     "type": "git",

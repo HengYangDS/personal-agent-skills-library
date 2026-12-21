@@ -5,7 +5,7 @@
   "path_key": "find-animation-opportunities",
   "enabled": true,
   "tags": [
-    "media"
+    "review"
   ],
   "source": {
     "type": "git",

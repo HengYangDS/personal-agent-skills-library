@@ -5,7 +5,7 @@
   "path_key": "convert-file",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "data"
   ],
   "source": {
     "type": "git",

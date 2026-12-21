@@ -5,7 +5,7 @@
   "path_key": "code-review",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

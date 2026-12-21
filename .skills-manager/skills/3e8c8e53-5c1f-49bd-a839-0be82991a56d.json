@@ -5,7 +5,7 @@
   "path_key": "omh-memory-curation",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "local",

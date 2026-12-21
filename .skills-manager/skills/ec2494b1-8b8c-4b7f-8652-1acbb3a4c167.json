@@ -5,7 +5,7 @@
   "path_key": "ask-sonner",
   "enabled": true,
   "tags": [
-    "design"
+    "development"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "owner-intent",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "local",

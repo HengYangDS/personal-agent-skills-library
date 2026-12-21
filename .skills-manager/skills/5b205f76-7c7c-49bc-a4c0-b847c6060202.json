@@ -5,7 +5,7 @@
   "path_key": "archify-review",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "review"
   ],
   "source": {
     "type": "git",

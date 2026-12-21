@@ -5,7 +5,7 @@
   "path_key": "automation-governance",
   "enabled": true,
   "tags": [
-    "operations"
+    "review"
   ],
   "source": {
     "type": "git",

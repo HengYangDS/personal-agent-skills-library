@@ -5,7 +5,7 @@
   "path_key": "diagram-design",
   "enabled": true,
   "tags": [
-    "design"
+    "visualization"
   ],
   "source": {
     "type": "git",

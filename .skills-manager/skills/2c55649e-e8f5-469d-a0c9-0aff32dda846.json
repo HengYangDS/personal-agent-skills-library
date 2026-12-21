@@ -5,7 +5,7 @@
   "path_key": "inspecting-hermes-desktop-dom",
   "enabled": true,
   "tags": [
-    "operations"
+    "debugging"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "agent-swarm",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "git",

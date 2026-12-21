@@ -5,7 +5,7 @@
   "path_key": "mcp-builder",
   "enabled": true,
   "tags": [
-    "engineering"
+    "development"
   ],
   "source": {
     "type": "git",

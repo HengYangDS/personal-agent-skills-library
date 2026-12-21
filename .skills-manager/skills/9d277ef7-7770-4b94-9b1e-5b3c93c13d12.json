@@ -5,7 +5,7 @@
   "path_key": "knowledge-distillation-writer",
   "enabled": true,
   "tags": [
-    "writing"
+    "knowledge"
   ],
   "source": {
     "type": "git",

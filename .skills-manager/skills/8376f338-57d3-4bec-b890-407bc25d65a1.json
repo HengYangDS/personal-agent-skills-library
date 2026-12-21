@@ -5,7 +5,7 @@
   "path_key": "xurl",
   "enabled": true,
   "tags": [
-    "research"
+    "operations"
   ],
   "source": {
     "type": "git",

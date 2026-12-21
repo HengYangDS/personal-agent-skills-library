@@ -5,7 +5,7 @@
   "path_key": "diagnose-ci-failures",
   "enabled": true,
   "tags": [
-    "operations"
+    "debugging"
   ],
   "source": {
     "type": "git",

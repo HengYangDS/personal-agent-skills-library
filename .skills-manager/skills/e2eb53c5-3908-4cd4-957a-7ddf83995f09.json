@@ -5,7 +5,7 @@
   "path_key": "ship-checklist",
   "enabled": true,
   "tags": [
-    "operations"
+    "review"
   ],
   "source": {
     "type": "git",

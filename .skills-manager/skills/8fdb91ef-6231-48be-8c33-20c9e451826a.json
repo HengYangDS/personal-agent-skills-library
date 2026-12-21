@@ -5,7 +5,7 @@
   "path_key": "agentic-actions-auditor",
   "enabled": true,
   "tags": [
-    "security"
+    "review"
   ],
   "source": {
     "type": "git",

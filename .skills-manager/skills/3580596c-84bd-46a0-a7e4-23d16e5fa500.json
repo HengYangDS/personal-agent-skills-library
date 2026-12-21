@@ -5,7 +5,7 @@
   "path_key": "context-engineering",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "git",

@@ -5,7 +5,7 @@
   "path_key": "observability-and-instrumentation",
   "enabled": true,
   "tags": [
-    "operations"
+    "development"
   ],
   "source": {
     "type": "git",

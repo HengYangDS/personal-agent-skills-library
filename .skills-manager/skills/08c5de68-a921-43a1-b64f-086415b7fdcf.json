@@ -5,7 +5,7 @@
   "path_key": "threat-mitigation-mapping",
   "enabled": true,
   "tags": [
-    "security"
+    "planning"
   ],
   "source": {
     "type": "git",

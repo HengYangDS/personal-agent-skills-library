@@ -5,7 +5,7 @@
   "path_key": "research-synthesis",
   "enabled": true,
   "tags": [
-    "writing"
+    "research"
   ],
   "source": {
     "type": "git",

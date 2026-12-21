@@ -5,7 +5,7 @@
   "path_key": "repo-cartographer",
   "enabled": true,
   "tags": [
-    "architecture"
+    "visualization"
   ],
   "source": {
     "type": "git",

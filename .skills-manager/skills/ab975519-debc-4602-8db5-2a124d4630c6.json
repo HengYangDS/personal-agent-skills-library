@@ -5,7 +5,7 @@
   "path_key": "improve-codebase-architecture",
   "enabled": true,
   "tags": [
-    "architecture"
+    "review"
   ],
   "source": {
     "type": "git",

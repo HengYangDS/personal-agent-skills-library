@@ -5,7 +5,7 @@
   "path_key": "llm-wiki",
   "enabled": true,
   "tags": [
-    "productivity"
+    "knowledge"
   ],
   "source": {
     "type": "git",

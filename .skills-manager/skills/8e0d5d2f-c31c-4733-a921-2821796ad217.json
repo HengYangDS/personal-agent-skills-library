@@ -5,7 +5,7 @@
   "path_key": "duckdb-docs",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "data"
   ],
   "source": {
     "type": "git",

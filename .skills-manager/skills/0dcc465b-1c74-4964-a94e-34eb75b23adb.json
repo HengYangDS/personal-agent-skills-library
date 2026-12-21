@@ -5,7 +5,7 @@
   "path_key": "cli-hub-meta-skill",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "agent-ops"
   ],
   "source": {
     "type": "git",

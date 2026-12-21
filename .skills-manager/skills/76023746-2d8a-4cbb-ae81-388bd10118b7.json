@@ -5,7 +5,7 @@
   "path_key": "local-model-ops",
   "enabled": true,
   "tags": [
-    "machine-learning"
+    "operations"
   ],
   "source": {
     "type": "local",

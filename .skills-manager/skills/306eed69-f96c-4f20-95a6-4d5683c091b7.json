@@ -5,7 +5,7 @@
   "path_key": "himalaya",
   "enabled": true,
   "tags": [
-    "productivity"
+    "operations"
   ],
   "source": {
     "type": "git",

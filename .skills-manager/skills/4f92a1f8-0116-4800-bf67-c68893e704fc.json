@@ -5,7 +5,7 @@
   "path_key": "web-design-reviewer",
   "enabled": true,
   "tags": [
-    "design"
+    "review"
   ],
   "source": {
     "type": "git",
