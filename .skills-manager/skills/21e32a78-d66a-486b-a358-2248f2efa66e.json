@@ -5,7 +5,7 @@
   "path_key": "architecture-decision-records",
   "enabled": true,
   "tags": [
-    "planning"
+    "writing"
   ],
   "source": {
     "type": "git",

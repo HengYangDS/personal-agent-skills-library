@@ -4,7 +4,9 @@
   "path": "s3-explore",
   "path_key": "s3-explore",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/s3-explore",

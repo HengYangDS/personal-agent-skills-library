@@ -4,7 +4,9 @@
   "path": "git-history-backup",
   "path_key": "git-history-backup",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "operations"
+  ],
   "source": {
     "type": "local",
     "ref": null,

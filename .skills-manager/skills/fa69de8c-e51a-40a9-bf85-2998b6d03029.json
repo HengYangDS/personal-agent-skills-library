@@ -4,7 +4,10 @@
   "path": "archify",
   "path_key": "archify",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "architecture",
+    "design"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/tt-a1i/archify/tree/main/archify",

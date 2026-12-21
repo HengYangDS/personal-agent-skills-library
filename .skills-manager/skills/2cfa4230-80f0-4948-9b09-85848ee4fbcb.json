@@ -5,7 +5,7 @@
   "path_key": "writing-runbooks",
   "enabled": true,
   "tags": [
-    "operations"
+    "writing"
   ],
   "source": {
     "type": "git",

@@ -5,8 +5,7 @@
   "path_key": "code-simplification",
   "enabled": true,
   "tags": [
-    "engineering",
-    "refactor-lens"
+    "engineering"
   ],
   "source": {
     "type": "git",

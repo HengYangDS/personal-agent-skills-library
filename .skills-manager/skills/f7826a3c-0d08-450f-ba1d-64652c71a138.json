@@ -4,7 +4,9 @@
   "path": "style-sampling",
   "path_key": "style-sampling",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling",

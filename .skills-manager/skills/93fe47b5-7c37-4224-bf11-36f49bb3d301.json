@@ -5,7 +5,7 @@
   "path_key": "promptfoo-provider-setup",
   "enabled": true,
   "tags": [
-    "security"
+    "agent-tooling"
   ],
   "source": {
     "type": "git",

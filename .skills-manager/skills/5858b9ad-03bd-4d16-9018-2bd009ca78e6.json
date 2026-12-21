@@ -4,7 +4,9 @@
   "path": "obsidian-markdown",
   "path_key": "obsidian-markdown",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",

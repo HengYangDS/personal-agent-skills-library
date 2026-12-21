@@ -4,7 +4,9 @@
   "path": "install-duckdb",
   "path_key": "install-duckdb",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/install-duckdb",

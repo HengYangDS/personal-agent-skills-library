@@ -4,7 +4,9 @@
   "path": "slideshow",
   "path_key": "slideshow",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow",

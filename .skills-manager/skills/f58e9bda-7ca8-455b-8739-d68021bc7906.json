@@ -5,7 +5,7 @@
   "path_key": "product-price-monitor",
   "enabled": true,
   "tags": [
-    "data-quant"
+    "research"
   ],
   "source": {
     "type": "git",

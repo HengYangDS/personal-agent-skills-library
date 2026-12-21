@@ -5,8 +5,7 @@
   "path_key": "data-lineage",
   "enabled": true,
   "tags": [
-    "data-quant",
-    "quant-data-lineage"
+    "data-quant"
   ],
   "source": {
     "type": "git",

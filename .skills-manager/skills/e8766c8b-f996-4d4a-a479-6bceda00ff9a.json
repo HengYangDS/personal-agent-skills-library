@@ -5,7 +5,7 @@
   "path_key": "data-context-setup",
   "enabled": true,
   "tags": [
-    "agent-tooling"
+    "data-quant"
   ],
   "source": {
     "type": "git",

@@ -4,7 +4,9 @@
   "path": "supply-chain-risk-auditor",
   "path_key": "supply-chain-risk-auditor",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "security"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/trailofbits/skills/tree/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",

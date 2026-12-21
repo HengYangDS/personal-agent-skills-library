@@ -4,7 +4,9 @@
   "path": "spatial",
   "path_key": "spatial",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/spatial",

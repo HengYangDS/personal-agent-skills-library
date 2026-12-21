@@ -5,7 +5,7 @@
   "path_key": "birdview",
   "enabled": true,
   "tags": [
-    "design"
+    "architecture"
   ],
   "source": {
     "type": "git",

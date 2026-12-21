@@ -4,7 +4,9 @@
   "path": "docx-2",
   "path_key": "docx-2",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/anthropics/skills/tree/main/skills/docx",

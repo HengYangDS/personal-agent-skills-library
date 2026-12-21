@@ -4,7 +4,10 @@
   "path": "differential-review",
   "path_key": "differential-review",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "security",
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review",

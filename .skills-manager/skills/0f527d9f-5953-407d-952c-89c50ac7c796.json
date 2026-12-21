@@ -4,7 +4,10 @@
   "path": "hindsight-server-operations",
   "path_key": "hindsight-server-operations",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling",
+    "operations"
+  ],
   "source": {
     "type": "local",
     "ref": null,

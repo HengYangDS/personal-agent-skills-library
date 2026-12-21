@@ -4,7 +4,9 @@
   "path": "backup-and-restore-verification",
   "path_key": "backup-and-restore-verification",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "operations"
+  ],
   "source": {
     "type": "local",
     "ref": null,

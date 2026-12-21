@@ -4,7 +4,9 @@
   "path": "agentic-actions-auditor",
   "path_key": "agentic-actions-auditor",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "security"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/trailofbits/skills/tree/main/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",

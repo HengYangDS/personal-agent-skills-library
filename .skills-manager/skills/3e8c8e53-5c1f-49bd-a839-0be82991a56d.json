@@ -4,7 +4,9 @@
   "path": "omh-memory-curation",
   "path_key": "omh-memory-curation",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "local",
     "ref": null,

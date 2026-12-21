@@ -5,7 +5,7 @@
   "path_key": "ask-sonner",
   "enabled": true,
   "tags": [
-    "productivity"
+    "design"
   ],
   "source": {
     "type": "git",

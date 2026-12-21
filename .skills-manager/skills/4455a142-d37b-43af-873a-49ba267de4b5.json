@@ -4,7 +4,9 @@
   "path": "read-memories",
   "path_key": "read-memories",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "agent-tooling"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-memories",

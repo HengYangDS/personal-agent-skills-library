@@ -4,7 +4,9 @@
   "path": "attach-db",
   "path_key": "attach-db",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db",

@@ -4,7 +4,9 @@
   "path": "archify-review",
   "path_key": "archify-review",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "testing-review"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",

@@ -1,6 +1,6 @@
 ---
 name: hindsight-server-operations
-description: Self-hosted Hindsight server: daemon, models, paused pages.
+description: "Self-hosted Hindsight server: daemon, models, paused pages."
 ---
 
 # Self-Hosted Hindsight Server Operations

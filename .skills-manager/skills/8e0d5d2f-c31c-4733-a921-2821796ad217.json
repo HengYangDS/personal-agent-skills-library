@@ -4,7 +4,9 @@
   "path": "duckdb-docs",
   "path_key": "duckdb-docs",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs",

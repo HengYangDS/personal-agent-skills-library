@@ -4,7 +4,9 @@
   "path": "archify-pr",
   "path_key": "archify-pr",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/tt-a1i/archify/tree/main/archify-pr",

@@ -4,7 +4,9 @@
   "path": "read-file",
   "path_key": "read-file",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-file",

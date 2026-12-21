@@ -4,7 +4,9 @@
   "path": "hyperframes-registry",
   "path_key": "hyperframes-registry",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry",

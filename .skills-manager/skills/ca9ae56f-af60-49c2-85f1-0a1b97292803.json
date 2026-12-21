@@ -5,8 +5,7 @@
   "path_key": "weekly-review-planning",
   "enabled": true,
   "tags": [
-    "planning",
-    "weekly-local-ops-sweep"
+    "planning"
   ],
   "source": {
     "type": "git",

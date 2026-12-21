@@ -4,7 +4,10 @@
   "path": "data-department-work",
   "path_key": "data-department-work",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "data-quant",
+    "planning"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",

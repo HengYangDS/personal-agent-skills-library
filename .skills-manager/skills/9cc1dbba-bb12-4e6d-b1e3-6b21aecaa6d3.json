@@ -5,7 +5,7 @@
   "path_key": "framework-builder",
   "enabled": true,
   "tags": [
-    "architecture"
+    "planning"
   ],
   "source": {
     "type": "git",

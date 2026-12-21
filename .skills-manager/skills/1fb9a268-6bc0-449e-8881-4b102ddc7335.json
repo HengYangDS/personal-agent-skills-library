@@ -5,7 +5,7 @@
   "path_key": "ideation",
   "enabled": true,
   "tags": [
-    "design"
+    "planning"
   ],
   "source": {
     "type": "git",

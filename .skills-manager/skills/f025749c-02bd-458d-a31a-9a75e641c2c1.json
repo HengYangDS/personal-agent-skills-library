@@ -4,7 +4,9 @@
   "path": "reverse-any-video",
   "path_key": "reverse-any-video",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "media"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",

@@ -4,7 +4,9 @@
   "path": "rust-anything",
   "path_key": "rust-anything",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/erkamyaman/rust-anything.git",

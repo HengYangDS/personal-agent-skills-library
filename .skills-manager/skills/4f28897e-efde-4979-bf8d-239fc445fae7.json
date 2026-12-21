@@ -5,7 +5,7 @@
   "path_key": "api-contract-guard",
   "enabled": true,
   "tags": [
-    "testing-review"
+    "architecture"
   ],
   "source": {
     "type": "git",
