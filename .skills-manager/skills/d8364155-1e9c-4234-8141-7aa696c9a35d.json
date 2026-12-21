@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8364155-1e9c-4234-8141-7aa696c9a35d",
+  "path": "cli-anything",
+  "path_key": "cli-anything",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/HKUDS/CLI-Anything/tree/main/codex-skill",
+    "subpath": "codex-skill",
+    "branch": "main"
+  }
+}
