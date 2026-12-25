@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/j4flmao/agent-skills.git",
     "subpath": "skills/data/data-lineage",
-    "branch": null
+    "branch": null,
+    "revision": "bee4cfce58544ee4cb602cd12a4be61ee8956886"
   }
 }

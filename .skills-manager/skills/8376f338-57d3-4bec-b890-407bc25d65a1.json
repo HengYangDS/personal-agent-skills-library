@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/openclaw/openclaw",
     "subpath": "skills/xurl",
-    "branch": null
+    "branch": null,
+    "revision": "16e1b8f78895f05e13f5eba103eebbf0a141103f"
   }
 }

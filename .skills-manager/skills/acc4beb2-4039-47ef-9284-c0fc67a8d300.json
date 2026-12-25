@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/knowledge-base",
-    "branch": null
+    "branch": null,
+    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
   }
 }

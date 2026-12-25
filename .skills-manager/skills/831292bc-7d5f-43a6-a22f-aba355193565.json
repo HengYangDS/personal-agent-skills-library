@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/query",
     "subpath": "skills/query",
-    "branch": "main"
+    "branch": "main",
+    "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9"
   }
 }

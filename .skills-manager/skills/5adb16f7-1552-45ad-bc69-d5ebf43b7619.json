@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/OthmanAdi/planning-with-files.git",
     "subpath": "skills/planning-with-files",
-    "branch": null
+    "branch": null,
+    "revision": "82adfce16fc17cafae3b4c1d6999208fe8645a7c"
   }
 }

@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/threat-mitigation-mapping",
     "subpath": "plugins/security-scanning/skills/threat-mitigation-mapping",
-    "branch": "main"
+    "branch": "main",
+    "revision": "dcc9d9131f7005a1b21e215919c591c916f7900f"
   }
 }

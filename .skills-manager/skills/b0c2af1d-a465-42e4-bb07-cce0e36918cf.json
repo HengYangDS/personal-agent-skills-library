@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/blader/humanizer.git",
     "subpath": null,
-    "branch": "v4.0.0"
+    "branch": "v4.0.0",
+    "revision": "b48c832f0f809c1b5658edbb838c2521b72f2413"
   }
 }

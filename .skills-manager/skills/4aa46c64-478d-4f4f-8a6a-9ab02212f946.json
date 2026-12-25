@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer",
     "subpath": "plugin/skills/architecture-designer",
-    "branch": "main"
+    "branch": "main",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d"
   }
 }

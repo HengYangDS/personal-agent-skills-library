@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/stark-ai-de/agent-skills/tree/main/skills/codex-operations/codex-memory-curator",
     "subpath": "skills/codex-operations/codex-memory-curator",
-    "branch": "main"
+    "branch": "main",
+    "revision": "272c86d828a5db5a9b4b76f849243ddf6dd81e0c"
   }
 }

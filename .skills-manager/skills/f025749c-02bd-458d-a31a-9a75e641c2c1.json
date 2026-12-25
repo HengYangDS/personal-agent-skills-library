@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
     "subpath": "skills/reverse-any-video",
-    "branch": "main"
+    "branch": "main",
+    "revision": "f3faf400795622fe31085d3731e8fd37838ab239"
   }
 }

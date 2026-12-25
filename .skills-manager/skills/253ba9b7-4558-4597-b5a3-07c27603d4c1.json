@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
     "subpath": "skills/fireworks-tech-graph",
-    "branch": "v1.2.0"
+    "branch": "v1.2.0",
+    "revision": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3"
   }
 }

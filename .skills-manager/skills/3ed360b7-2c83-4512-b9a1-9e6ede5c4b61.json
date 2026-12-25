@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/soumyaRauth/skills-hub.git",
     "subpath": "skills/dependency-guard",
-    "branch": null
+    "branch": null,
+    "revision": "885378974a3947d854c58a2f195a18e44cb561c6"
   }
 }

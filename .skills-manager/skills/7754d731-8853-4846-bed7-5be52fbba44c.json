@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/makenotion/notion-cookbook.git",
     "subpath": "skills/mcp-clients/knowledge-capture",
-    "branch": "main"
+    "branch": "main",
+    "revision": "fcdc0558704597b921d9f1daf64dc533fb1ceaaf"
   }
 }

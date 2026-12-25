@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/solvemotive/claude-project-kit.git",
     "subpath": "skills/ship-checklist",
-    "branch": null
+    "branch": null,
+    "revision": "e768a69bc995688d4acb9d66b223101f2805110c"
   }
 }

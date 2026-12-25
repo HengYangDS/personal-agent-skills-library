@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
     "subpath": ".claude/skills/ui-ux-pro-max",
-    "branch": null
+    "branch": null,
+    "revision": "da1055ec70df4e4945eb4250e13aeacc01411ae7"
   }
 }

@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/JimLiu/baoyu-skills",
     "subpath": "skills/baoyu-infographic",
-    "branch": "v2.5.2"
+    "branch": "v2.5.2",
+    "revision": "f490f7e5e347a356cbce30fee193766b7de792cf"
   }
 }

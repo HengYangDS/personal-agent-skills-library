@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/cathrynlavery/diagram-design.git",
     "subpath": "skills/diagram-design",
-    "branch": null
+    "branch": null,
+    "revision": "aadb0331b392a43329d6bae45f5976e22a519a24"
   }
 }

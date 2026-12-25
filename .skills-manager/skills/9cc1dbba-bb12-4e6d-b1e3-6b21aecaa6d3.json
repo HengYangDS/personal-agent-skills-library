@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/framework-creator/framework-builder",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea"
   }
 }

@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/openclaw/openclaw",
     "subpath": "skills/himalaya",
-    "branch": null
+    "branch": null,
+    "revision": "010a7672886f3db6e70748f29ac61d5a56231fb1"
   }
 }

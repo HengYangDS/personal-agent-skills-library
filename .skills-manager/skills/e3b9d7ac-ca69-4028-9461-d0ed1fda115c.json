@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/erkamyaman/rust-anything.git",
     "subpath": "skills/rust-anything",
-    "branch": "v6.3.0"
+    "branch": "v6.3.0",
+    "revision": "eb1940ff64a678511e25e2cc1d4f883b210fcd73"
   }
 }

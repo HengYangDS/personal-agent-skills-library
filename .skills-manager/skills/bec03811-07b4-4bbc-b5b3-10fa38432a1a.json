@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/monoes/monomind.git",
     "subpath": "packages/@monomind/cli/org-skills/automation-governance",
-    "branch": null
+    "branch": null,
+    "revision": "43e1447323a290a0db59ccf291557c3d695d8177"
   }
 }

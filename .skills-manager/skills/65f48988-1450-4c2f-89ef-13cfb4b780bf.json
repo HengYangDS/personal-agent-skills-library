@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/openclaw/openclaw",
     "subpath": "skills/apple-notes",
-    "branch": null
+    "branch": null,
+    "revision": "785132e2d8f0e3474381f1e75d853b3b5167f872"
   }
 }

@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/riekelt/technical-writer.git",
     "subpath": "plugins/technical-writer/skills/writing-changelogs",
-    "branch": "v1.9.0"
+    "branch": "v1.9.0",
+    "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d"
   }
 }

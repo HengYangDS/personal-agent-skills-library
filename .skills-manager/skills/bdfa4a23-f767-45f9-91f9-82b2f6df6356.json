@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/google-deepmind/science-skills",
     "subpath": "skills/literature_search_arxiv",
-    "branch": "v1.4.0"
+    "branch": "v1.4.0",
+    "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce"
   }
 }

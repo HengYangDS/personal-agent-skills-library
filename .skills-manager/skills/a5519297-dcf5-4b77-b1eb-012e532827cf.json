@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/Henrique-All/skills.git",
     "subpath": "repo-cartographer",
-    "branch": null
+    "branch": null,
+    "revision": "9271b5f8fbb04807eef57dc9346416f40f8a198b"
   }
 }

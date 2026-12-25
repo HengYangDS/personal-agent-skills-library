@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/andreaswasita/copilot-cowork-dojo/tree/main/skills/research-synthesis",
     "subpath": "skills/research-synthesis",
-    "branch": "main"
+    "branch": "main",
+    "revision": "10605ba267c18dfd725a3507f4cf14b607a64e9a"
   }
 }

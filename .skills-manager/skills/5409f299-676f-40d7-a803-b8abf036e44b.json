@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/xcrrr/claude-skills.git",
     "subpath": "skills/data/data-cleaner",
-    "branch": null
+    "branch": null,
+    "revision": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9"
   }
 }

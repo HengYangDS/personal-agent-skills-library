@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/frontend-ui-engineering",
-    "branch": "0.6.19"
+    "branch": "0.6.19",
+    "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488"
   }
 }

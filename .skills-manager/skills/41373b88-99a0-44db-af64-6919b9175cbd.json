@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/alirezarezvani/claude-skills.git",
     "subpath": "engineering/skills/codebase-onboarding",
-    "branch": "v2.14.20"
+    "branch": "v2.14.20",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61"
   }
 }

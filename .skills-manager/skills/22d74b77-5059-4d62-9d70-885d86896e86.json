@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/imtiazrayhan/agentscamp-library.git",
     "subpath": "skills/analysis-memo-writer",
-    "branch": null
+    "branch": null,
+    "revision": "987c4ecb73029e45c714d68770daee8a1b60329c"
   }
 }

@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/HKUDS/CLI-Anything.git",
     "subpath": "skills/cli-hub-meta-skill",
-    "branch": null
+    "branch": null,
+    "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
   }
 }

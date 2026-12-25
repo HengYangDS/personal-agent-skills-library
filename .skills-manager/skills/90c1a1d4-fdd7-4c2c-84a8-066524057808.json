@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes",
     "subpath": "skills/remotion-to-hyperframes",
-    "branch": "main"
+    "branch": "main",
+    "revision": "e413783b3de250806ea56a58fdee6ddd641b19f6"
   }
 }

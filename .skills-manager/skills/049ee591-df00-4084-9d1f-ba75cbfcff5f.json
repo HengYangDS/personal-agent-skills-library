@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/trailofbits/skills/tree/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
     "subpath": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
-    "branch": "main"
+    "branch": "main",
+    "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
   }
 }

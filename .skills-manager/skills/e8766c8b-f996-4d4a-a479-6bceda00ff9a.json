@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/06-workflow-optimization/data-context-setup",
     "subpath": "06-workflow-optimization/data-context-setup",
-    "branch": "main"
+    "branch": "main",
+    "revision": "edf0420f40fb7f5889f846e93740d8cfea813ccf"
   }
 }

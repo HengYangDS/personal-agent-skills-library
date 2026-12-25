@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/Nutlope/hallmark",
     "subpath": "skills/hallmark",
-    "branch": null
+    "branch": null,
+    "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
   }
 }

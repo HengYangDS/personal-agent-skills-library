@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/trailofbits/skills/tree/main/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
     "subpath": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
-    "branch": "main"
+    "branch": "main",
+    "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
   }
 }

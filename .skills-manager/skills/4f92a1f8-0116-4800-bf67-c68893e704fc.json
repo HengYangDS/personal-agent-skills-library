@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/github/awesome-copilot/tree/main/skills/web-design-reviewer",
     "subpath": "skills/web-design-reviewer",
-    "branch": "main"
+    "branch": "main",
+    "revision": "72b50b3a8e3730d0d4f715cb8202740894414f74"
   }
 }

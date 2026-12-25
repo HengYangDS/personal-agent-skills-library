@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/MiniMax-AI/skills.git",
     "subpath": "skills/pptx-generator",
-    "branch": null
+    "branch": null,
+    "revision": "02853d885acb1abc157477ce00c4d98a8ed14a71"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "097c4683-60ad-4ab9-9abd-0c20e8757a9d",
+  "path": "wayfinder",
+  "path_key": "wayfinder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/wayfinder",
+    "subpath": "skills/engineering/wayfinder",
+    "branch": null,
+    "revision": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+  }
+}

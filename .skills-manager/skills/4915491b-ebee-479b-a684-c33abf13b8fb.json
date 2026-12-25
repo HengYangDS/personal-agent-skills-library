@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/api-integration-specialist",
     "subpath": "cli-tool/components/skills/development/api-integration-specialist",
-    "branch": "main"
+    "branch": "main",
+    "revision": "1c7e268428bedd77ebac16662747a78780ea95f3"
   }
 }

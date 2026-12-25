@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/getsentry/skills.git",
     "subpath": "skills/code-review",
-    "branch": null
+    "branch": null,
+    "revision": "6bc9c0e69772c3511c424a063e78f396566927dd"
   }
 }

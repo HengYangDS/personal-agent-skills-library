@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/vercel/ai.git",
     "subpath": "skills/ai-sdk",
-    "branch": "ai@7.1.10"
+    "branch": "ai@7.1.10",
+    "revision": "478ce7f153a529dd656a92d732ae43407502bcef"
   }
 }

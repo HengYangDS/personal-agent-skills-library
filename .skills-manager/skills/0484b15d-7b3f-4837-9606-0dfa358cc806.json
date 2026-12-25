@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/vectorize-io/hindsight.git",
     "subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent",
-    "branch": null
+    "branch": null,
+    "revision": "fc7ea87f381ddba852e4038da6d8fb1539415ec7"
   }
 }

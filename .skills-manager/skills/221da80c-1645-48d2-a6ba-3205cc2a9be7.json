@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/diagnose-ci-failures",
     "subpath": ".agents/skills/diagnose-ci-failures",
-    "branch": "main"
+    "branch": "main",
+    "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d"
   }
 }

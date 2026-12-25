@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/soumyaRauth/skills-hub/tree/main/skills/api-contract-guard",
     "subpath": "skills/api-contract-guard",
-    "branch": "main"
+    "branch": "main",
+    "revision": "885378974a3947d854c58a2f195a18e44cb561c6"
   }
 }

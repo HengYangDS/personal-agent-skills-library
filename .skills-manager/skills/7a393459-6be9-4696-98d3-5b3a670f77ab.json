@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-redteam-setup",
     "subpath": "plugins/promptfoo/skills/promptfoo-redteam-setup",
-    "branch": "main"
+    "branch": "main",
+    "revision": "d8aa25b47def040b2ba7ae7811e6c57a588890d9"
   }
 }

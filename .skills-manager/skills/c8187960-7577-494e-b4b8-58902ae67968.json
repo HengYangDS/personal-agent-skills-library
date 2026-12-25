@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/vercel-labs/skills.git",
     "subpath": "skills/find-skills",
-    "branch": "v1.7.2"
+    "branch": "v1.7.2",
+    "revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812"
   }
 }

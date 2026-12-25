@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/Qiuner/birdview.git",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "5dfc2d31b98a30491207a606f89ea790e80eec69"
   }
 }

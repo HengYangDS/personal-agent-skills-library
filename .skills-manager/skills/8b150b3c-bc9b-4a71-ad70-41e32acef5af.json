@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/e-eight/scicomp-skills/tree/main/skills/run-provenance",
     "subpath": "skills/run-provenance",
-    "branch": "main"
+    "branch": "main",
+    "revision": "2401c9f165320fb0c1fdd879b3fb63e264f138d5"
   }
 }

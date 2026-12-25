@@ -11,6 +11,7 @@
     "type": "git",
     "ref": "https://github.com/addyosmani/agent-skills.git",
     "subpath": "skills/interview-me",
-    "branch": "0.6.13"
+    "branch": "0.6.13",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
   }
 }
