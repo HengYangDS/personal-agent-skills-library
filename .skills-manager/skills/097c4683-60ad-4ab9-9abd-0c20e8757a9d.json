@@ -6,8 +6,8 @@
   "enabled": true,
   "tags": [],
   "source": {
-    "type": "skillssh",
-    "ref": "mattpocock/skills/wayfinder",
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
     "subpath": "skills/engineering/wayfinder",
     "branch": null,
     "revision": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
