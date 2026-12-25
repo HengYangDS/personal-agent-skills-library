@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ec2494b1-8b8c-4b7f-8652-1acbb3a4c167",
-  "path": "ask-sonner",
-  "path_key": "ask-sonner",
+  "name": "emilkowalski--ask-sonner",
+  "path": "emilkowalski--ask-sonner",
+  "path_key": "emilkowalski--ask-sonner",
   "enabled": true,
   "tags": [
     "development"

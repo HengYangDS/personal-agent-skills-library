@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "59ce281d-695c-415d-b49c-f29c71acb1b4",
-  "path": "worktree-guardian",
-  "path_key": "worktree-guardian",
+  "name": "hengyangds--worktree-guardian",
+  "path": "hengyangds--worktree-guardian",
+  "path_key": "hengyangds--worktree-guardian",
   "enabled": true,
   "tags": [
     "operations"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/worktree-guardian",
+    "subpath": "skills/hengyangds--worktree-guardian",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "42d9097e-5b76-437f-87a8-b053c015151d",
-  "path": "writing-clearly-and-concisely",
-  "path_key": "writing-clearly-and-concisely",
+  "name": "obra--writing-clearly-and-concisely",
+  "path": "obra--writing-clearly-and-concisely",
+  "path_key": "obra--writing-clearly-and-concisely",
   "enabled": true,
   "tags": [
     "writing"

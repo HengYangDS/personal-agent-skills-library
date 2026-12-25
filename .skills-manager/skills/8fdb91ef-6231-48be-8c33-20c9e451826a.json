@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "8fdb91ef-6231-48be-8c33-20c9e451826a",
-  "path": "agentic-actions-auditor",
-  "path_key": "agentic-actions-auditor",
+  "name": "trailofbits--agentic-actions-auditor",
+  "path": "trailofbits--agentic-actions-auditor",
+  "path_key": "trailofbits--agentic-actions-auditor",
   "enabled": true,
   "tags": [
     "review"

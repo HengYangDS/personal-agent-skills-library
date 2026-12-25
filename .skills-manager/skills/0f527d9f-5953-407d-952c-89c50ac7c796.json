@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "0f527d9f-5953-407d-952c-89c50ac7c796",
-  "path": "hindsight-server-operations",
-  "path_key": "hindsight-server-operations",
+  "name": "hengyangds--hindsight-server-operations",
+  "path": "hengyangds--hindsight-server-operations",
+  "path_key": "hengyangds--hindsight-server-operations",
   "enabled": true,
   "tags": [
     "operations"

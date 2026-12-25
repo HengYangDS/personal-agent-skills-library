@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a4985530-c13f-4134-a879-a1cee6d0422c",
-  "path": "refactor-plan",
-  "path_key": "refactor-plan",
+  "name": "github--refactor-plan",
+  "path": "github--refactor-plan",
+  "path_key": "github--refactor-plan",
   "enabled": true,
   "tags": [
     "planning"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4f28897e-efde-4979-bf8d-239fc445fae7",
-  "path": "api-contract-guard",
-  "path_key": "api-contract-guard",
+  "name": "soumyarauth--api-contract-guard",
+  "path": "soumyarauth--api-contract-guard",
+  "path_key": "soumyarauth--api-contract-guard",
   "enabled": true,
   "tags": [
     "development"

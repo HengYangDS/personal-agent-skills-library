@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "bee84905-8481-4a2f-ab09-380bb755c885",
-  "path": "write-pr-description",
-  "path_key": "write-pr-description",
+  "name": "warpdotdev--write-pr-description",
+  "path": "warpdotdev--write-pr-description",
+  "path_key": "warpdotdev--write-pr-description",
   "enabled": true,
   "tags": [
     "writing"

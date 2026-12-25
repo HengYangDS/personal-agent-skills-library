@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4915491b-ebee-479b-a684-c33abf13b8fb",
-  "path": "api-integration-specialist",
-  "path_key": "api-integration-specialist",
+  "name": "davila7--api-integration-specialist",
+  "path": "davila7--api-integration-specialist",
+  "path_key": "davila7--api-integration-specialist",
   "enabled": true,
   "tags": [
     "development"

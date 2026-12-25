@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1373fef8-317e-4130-835b-b317a06b5f23",
-  "path": "improve-animations",
-  "path_key": "improve-animations",
+  "name": "emilkowalski--improve-animations",
+  "path": "emilkowalski--improve-animations",
+  "path_key": "emilkowalski--improve-animations",
   "enabled": true,
   "tags": [
     "review"

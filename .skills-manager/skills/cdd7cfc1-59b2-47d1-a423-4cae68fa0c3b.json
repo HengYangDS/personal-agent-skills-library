@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b",
-  "path": "screenshot-qa",
-  "path_key": "screenshot-qa",
+  "name": "hengyangds--screenshot-qa",
+  "path": "hengyangds--screenshot-qa",
+  "path_key": "hengyangds--screenshot-qa",
   "enabled": true,
   "tags": [
     "review"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/screenshot-qa",
+    "subpath": "skills/hengyangds--screenshot-qa",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

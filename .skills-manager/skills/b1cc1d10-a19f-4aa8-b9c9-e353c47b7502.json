@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "b1cc1d10-a19f-4aa8-b9c9-e353c47b7502",
-  "path": "evaluation-methodology",
-  "path_key": "evaluation-methodology",
+  "name": "wshobson--evaluation-methodology",
+  "path": "wshobson--evaluation-methodology",
+  "path_key": "wshobson--evaluation-methodology",
   "enabled": true,
   "tags": [
     "agent-ops"

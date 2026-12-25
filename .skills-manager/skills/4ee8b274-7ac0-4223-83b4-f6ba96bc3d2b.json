@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
-  "path": "show-me",
-  "path_key": "show-me",
+  "name": "humanlayer--show-me",
+  "path": "humanlayer--show-me",
+  "path_key": "humanlayer--show-me",
   "enabled": true,
   "tags": [
     "visualization"

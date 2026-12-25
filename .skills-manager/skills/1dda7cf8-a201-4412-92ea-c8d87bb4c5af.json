@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
-  "path": "market-data-contract-test",
-  "path_key": "market-data-contract-test",
+  "name": "hengyangds--market-data-contract-test",
+  "path": "hengyangds--market-data-contract-test",
+  "path_key": "hengyangds--market-data-contract-test",
   "enabled": true,
   "tags": [
     "testing"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/market-data-contract-test",
+    "subpath": "skills/hengyangds--market-data-contract-test",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

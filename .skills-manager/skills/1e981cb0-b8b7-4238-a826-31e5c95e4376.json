@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
-  "path": "review-animations",
-  "path_key": "review-animations",
+  "name": "emilkowalski--review-animations",
+  "path": "emilkowalski--review-animations",
+  "path_key": "emilkowalski--review-animations",
   "enabled": true,
   "tags": [
     "review"

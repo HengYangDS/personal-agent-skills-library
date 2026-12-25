@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "21e32a78-d66a-486b-a358-2248f2efa66e",
-  "path": "architecture-decision-records",
-  "path_key": "architecture-decision-records",
+  "name": "wshobson--architecture-decision-records",
+  "path": "wshobson--architecture-decision-records",
+  "path_key": "wshobson--architecture-decision-records",
   "enabled": true,
   "tags": [
     "writing"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e0b84866-5633-4c19-8793-4e4b01497878",
-  "path": "songwriting-and-ai-music",
-  "path_key": "songwriting-and-ai-music",
+  "name": "nousresearch--songwriting-and-ai-music",
+  "path": "nousresearch--songwriting-and-ai-music",
+  "path_key": "nousresearch--songwriting-and-ai-music",
   "enabled": true,
   "tags": [
     "media"

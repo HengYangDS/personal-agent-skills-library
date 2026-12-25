@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c112c2b2-8a14-461d-94ea-3ff72ddfe624",
-  "path": "spatial",
-  "path_key": "spatial",
+  "name": "duckdb--spatial",
+  "path": "duckdb--spatial",
+  "path_key": "duckdb--spatial",
   "enabled": true,
   "tags": [
     "data"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
-  "path": "ideation",
-  "path_key": "ideation",
+  "name": "nousresearch--creative-ideation",
+  "path": "nousresearch--creative-ideation",
+  "path_key": "nousresearch--creative-ideation",
   "enabled": true,
   "tags": [
     "planning"

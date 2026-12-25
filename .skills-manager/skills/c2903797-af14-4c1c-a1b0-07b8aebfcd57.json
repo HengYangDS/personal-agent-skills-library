@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c2903797-af14-4c1c-a1b0-07b8aebfcd57",
-  "path": "write-swift",
-  "path_key": "write-swift",
+  "name": "emilkowalski--write-swift",
+  "path": "emilkowalski--write-swift",
+  "path_key": "emilkowalski--write-swift",
   "enabled": true,
   "tags": [
     "development"

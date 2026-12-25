@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "dd2d40ea-6f93-418e-b7a6-d604146958bb",
-  "path": "document-to-action-items",
-  "path_key": "document-to-action-items",
+  "name": "nousresearch--document-to-action-items",
+  "path": "nousresearch--document-to-action-items",
+  "path_key": "nousresearch--document-to-action-items",
   "enabled": true,
   "tags": [
     "planning"

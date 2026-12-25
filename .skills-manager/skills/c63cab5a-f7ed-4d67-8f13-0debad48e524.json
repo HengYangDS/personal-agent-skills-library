@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
-  "path": "python-debugpy",
-  "path_key": "python-debugpy",
+  "name": "openclaw--python-debugpy",
+  "path": "openclaw--python-debugpy",
+  "path_key": "openclaw--python-debugpy",
   "enabled": true,
   "tags": [
     "debugging"

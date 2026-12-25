@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "58db2c08-7345-44e5-8e43-684cc0148625",
-  "path": "codex-memory-curator",
-  "path_key": "codex-memory-curator",
+  "name": "stark-ai-de--codex-memory-curator",
+  "path": "stark-ai-de--codex-memory-curator",
+  "path_key": "stark-ai-de--codex-memory-curator",
   "enabled": true,
   "tags": [
     "agent-ops"

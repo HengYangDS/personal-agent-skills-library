@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
-  "path": "risk-register",
-  "path_key": "risk-register",
+  "name": "mohitagw15856--risk-register",
+  "path": "mohitagw15856--risk-register",
+  "path_key": "mohitagw15856--risk-register",
   "enabled": true,
   "tags": [
     "planning"

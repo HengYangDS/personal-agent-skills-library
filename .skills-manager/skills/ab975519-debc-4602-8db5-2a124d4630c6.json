@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ab975519-debc-4602-8db5-2a124d4630c6",
-  "path": "improve-codebase-architecture",
-  "path_key": "improve-codebase-architecture",
+  "name": "mattpocock--improve-codebase-architecture",
+  "path": "mattpocock--improve-codebase-architecture",
+  "path_key": "mattpocock--improve-codebase-architecture",
   "enabled": true,
   "tags": [
     "review"

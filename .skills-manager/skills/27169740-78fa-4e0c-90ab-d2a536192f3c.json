@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "27169740-78fa-4e0c-90ab-d2a536192f3c",
-  "path": "documenting-legacy-codebases",
-  "path_key": "documenting-legacy-codebases",
+  "name": "riekelt--documenting-legacy-codebases",
+  "path": "riekelt--documenting-legacy-codebases",
+  "path_key": "riekelt--documenting-legacy-codebases",
   "enabled": true,
   "tags": [
     "writing"

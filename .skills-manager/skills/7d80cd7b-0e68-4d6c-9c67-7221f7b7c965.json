@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "7d80cd7b-0e68-4d6c-9c67-7221f7b7c965",
-  "path": "animation-vocabulary",
-  "path_key": "animation-vocabulary",
+  "name": "emilkowalski--animation-vocabulary",
+  "path": "emilkowalski--animation-vocabulary",
+  "path_key": "emilkowalski--animation-vocabulary",
   "enabled": true,
   "tags": [
     "knowledge"

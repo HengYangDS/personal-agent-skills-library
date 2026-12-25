@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a380a022-7437-4a6b-87d7-a3984f9feb26",
-  "path": "spec-aligner",
-  "path_key": "spec-aligner",
+  "name": "hengyangds--spec-aligner",
+  "path": "hengyangds--spec-aligner",
+  "path_key": "hengyangds--spec-aligner",
   "enabled": true,
   "tags": [
     "review"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/spec-aligner",
+    "subpath": "skills/hengyangds--spec-aligner",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

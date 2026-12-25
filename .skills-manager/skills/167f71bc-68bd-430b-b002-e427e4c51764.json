@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "167f71bc-68bd-430b-b002-e427e4c51764",
-  "path": "differential-review",
-  "path_key": "differential-review",
+  "name": "trailofbits--differential-review",
+  "path": "trailofbits--differential-review",
+  "path_key": "trailofbits--differential-review",
   "enabled": true,
   "tags": [
     "review"

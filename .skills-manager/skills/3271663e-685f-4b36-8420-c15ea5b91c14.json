@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "3271663e-685f-4b36-8420-c15ea5b91c14",
-  "path": "meeting-recap",
-  "path_key": "meeting-recap",
+  "name": "andreaswasita--meeting-recap",
+  "path": "andreaswasita--meeting-recap",
+  "path_key": "andreaswasita--meeting-recap",
   "enabled": true,
   "tags": [
     "writing"

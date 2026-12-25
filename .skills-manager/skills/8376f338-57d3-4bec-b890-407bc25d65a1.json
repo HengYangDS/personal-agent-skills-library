@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "8376f338-57d3-4bec-b890-407bc25d65a1",
-  "path": "xurl",
-  "path_key": "xurl",
+  "name": "openclaw--xurl",
+  "path": "openclaw--xurl",
+  "path_key": "openclaw--xurl",
   "enabled": true,
   "tags": [
     "operations"

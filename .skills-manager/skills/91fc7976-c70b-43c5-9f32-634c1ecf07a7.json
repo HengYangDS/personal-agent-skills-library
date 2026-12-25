@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "91fc7976-c70b-43c5-9f32-634c1ecf07a7",
-  "path": "ce-handoff",
-  "path_key": "ce-handoff",
+  "name": "everyinc--ce-handoff",
+  "path": "everyinc--ce-handoff",
+  "path_key": "everyinc--ce-handoff",
   "enabled": true,
   "tags": [
     "agent-ops"

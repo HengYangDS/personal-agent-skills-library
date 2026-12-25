@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e2eb53c5-3908-4cd4-957a-7ddf83995f09",
-  "path": "ship-checklist",
-  "path_key": "ship-checklist",
+  "name": "solvemotive--ship-checklist",
+  "path": "solvemotive--ship-checklist",
+  "path_key": "solvemotive--ship-checklist",
   "enabled": true,
   "tags": [
     "review"

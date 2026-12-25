@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "7af058f1-0027-4dba-801e-db4135bf7a82",
-  "path": "code-review",
-  "path_key": "code-review",
+  "name": "getsentry--code-review",
+  "path": "getsentry--code-review",
+  "path_key": "getsentry--code-review",
   "enabled": true,
   "tags": [
     "review"

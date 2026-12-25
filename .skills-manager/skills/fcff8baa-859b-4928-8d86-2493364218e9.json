@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "fcff8baa-859b-4928-8d86-2493364218e9",
-  "path": "obsidian-bases",
-  "path_key": "obsidian-bases",
+  "name": "obsidianmd--obsidian-bases",
+  "path": "obsidianmd--obsidian-bases",
+  "path_key": "obsidianmd--obsidian-bases",
   "enabled": true,
   "tags": [
     "knowledge"

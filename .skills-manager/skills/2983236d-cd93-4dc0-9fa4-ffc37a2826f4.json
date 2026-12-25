@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
-  "path": "ai-sdk",
-  "path_key": "ai-sdk",
+  "name": "vercel--ai-sdk",
+  "path": "vercel--ai-sdk",
+  "path_key": "vercel--ai-sdk",
   "enabled": true,
   "tags": [
     "development"

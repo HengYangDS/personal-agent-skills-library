@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "d8364155-1e9c-4234-8141-7aa696c9a35d",
-  "path": "cli-anything",
-  "path_key": "cli-anything",
+  "name": "hkuds--cli-anything",
+  "path": "hkuds--cli-anything",
+  "path_key": "hkuds--cli-anything",
   "enabled": true,
   "tags": [
     "development"

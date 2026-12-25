@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
-  "path": "codex-thread-messaging",
-  "path_key": "codex-thread-messaging",
+  "name": "hengyangds--codex-thread-messaging",
+  "path": "hengyangds--codex-thread-messaging",
+  "path_key": "hengyangds--codex-thread-messaging",
   "enabled": true,
   "tags": [
     "agent-ops"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/codex-thread-messaging",
+    "subpath": "skills/hengyangds--codex-thread-messaging",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

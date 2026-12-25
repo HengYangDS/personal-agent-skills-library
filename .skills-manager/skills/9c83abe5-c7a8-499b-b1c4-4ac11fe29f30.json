@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
-  "path": "jupyter-notebook",
-  "path_key": "jupyter-notebook",
+  "name": "openai--jupyter-notebook",
+  "path": "openai--jupyter-notebook",
+  "path_key": "openai--jupyter-notebook",
   "enabled": true,
   "tags": [
     "data"

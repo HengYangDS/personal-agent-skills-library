@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "003432e1-dd51-41ed-83b9-0290926e6d11",
-  "path": "writing-postmortems",
-  "path_key": "writing-postmortems",
+  "name": "riekelt--writing-postmortems",
+  "path": "riekelt--writing-postmortems",
+  "path_key": "riekelt--writing-postmortems",
   "enabled": true,
   "tags": [
     "writing"

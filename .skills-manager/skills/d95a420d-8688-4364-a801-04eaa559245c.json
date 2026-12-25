@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "d95a420d-8688-4364-a801-04eaa559245c",
-  "path": "public-market-data-ingestion",
-  "path_key": "public-market-data-ingestion",
+  "name": "hengyangds--public-market-data-ingestion",
+  "path": "hengyangds--public-market-data-ingestion",
+  "path_key": "hengyangds--public-market-data-ingestion",
   "enabled": true,
   "tags": [
     "data"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/public-market-data-ingestion",
+    "subpath": "skills/hengyangds--public-market-data-ingestion",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

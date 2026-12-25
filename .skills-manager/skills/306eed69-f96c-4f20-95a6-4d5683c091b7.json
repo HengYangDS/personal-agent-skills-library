@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
-  "path": "himalaya",
-  "path_key": "himalaya",
+  "name": "openclaw--himalaya",
+  "path": "openclaw--himalaya",
+  "path_key": "openclaw--himalaya",
   "enabled": true,
   "tags": [
     "operations"

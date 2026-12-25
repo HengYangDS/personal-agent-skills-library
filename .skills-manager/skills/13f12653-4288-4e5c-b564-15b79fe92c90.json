@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "13f12653-4288-4e5c-b564-15b79fe92c90",
-  "path": "hyperframes-cli",
-  "path_key": "hyperframes-cli",
+  "name": "heygen-com--hyperframes-cli",
+  "path": "heygen-com--hyperframes-cli",
+  "path_key": "heygen-com--hyperframes-cli",
   "enabled": true,
   "tags": [
     "media"

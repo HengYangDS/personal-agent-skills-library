@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
-  "path": "security-ownership-map",
-  "path_key": "security-ownership-map",
+  "name": "openai--security-ownership-map",
+  "path": "openai--security-ownership-map",
+  "path_key": "openai--security-ownership-map",
   "enabled": true,
   "tags": [
     "review"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
-  "path": "convergence-engine",
-  "path_key": "convergence-engine",
+  "name": "hengyangds--convergence-engine",
+  "path": "hengyangds--convergence-engine",
+  "path_key": "hengyangds--convergence-engine",
   "enabled": true,
   "tags": [
     "development"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/convergence-engine",
+    "subpath": "skills/hengyangds--convergence-engine",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "8b150b3c-bc9b-4a71-ad70-41e32acef5af",
-  "path": "run-provenance",
-  "path_key": "run-provenance",
+  "name": "e-eight--run-provenance",
+  "path": "e-eight--run-provenance",
+  "path_key": "e-eight--run-provenance",
   "enabled": true,
   "tags": [
     "data"

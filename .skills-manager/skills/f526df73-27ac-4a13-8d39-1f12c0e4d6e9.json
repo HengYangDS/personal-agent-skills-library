@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
-  "path": "performance-optimization",
-  "path_key": "performance-optimization",
+  "name": "addyosmani--performance-optimization",
+  "path": "addyosmani--performance-optimization",
+  "path_key": "addyosmani--performance-optimization",
   "enabled": true,
   "tags": [
     "development"

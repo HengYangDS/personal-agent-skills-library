@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "acec04bc-5040-48bb-ada9-b7d9579a9638",
-  "path": "config-doctor",
-  "path_key": "config-doctor",
+  "name": "hengyangds--config-doctor",
+  "path": "hengyangds--config-doctor",
+  "path_key": "hengyangds--config-doctor",
   "enabled": true,
   "tags": [
     "debugging"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/config-doctor",
+    "subpath": "skills/hengyangds--config-doctor",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

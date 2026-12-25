@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
-  "path": "merge-reconciler",
-  "path_key": "merge-reconciler",
+  "name": "nousresearch--agent-merge-conflict-arbiter",
+  "path": "nousresearch--agent-merge-conflict-arbiter",
+  "path_key": "nousresearch--agent-merge-conflict-arbiter",
   "enabled": true,
   "tags": [
     "development"

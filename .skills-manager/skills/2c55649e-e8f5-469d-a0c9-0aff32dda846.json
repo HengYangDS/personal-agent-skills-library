@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "2c55649e-e8f5-469d-a0c9-0aff32dda846",
-  "path": "inspecting-hermes-desktop-dom",
-  "path_key": "inspecting-hermes-desktop-dom",
+  "name": "nousresearch--inspecting-hermes-desktop-dom",
+  "path": "nousresearch--inspecting-hermes-desktop-dom",
+  "path_key": "nousresearch--inspecting-hermes-desktop-dom",
   "enabled": true,
   "tags": [
     "debugging"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "6c653449-4a8f-46d4-a0f9-b41b5b3de3db",
-  "path": "apple-design",
-  "path_key": "apple-design",
+  "name": "emilkowalski--apple-design",
+  "path": "emilkowalski--apple-design",
+  "path_key": "emilkowalski--apple-design",
   "enabled": true,
   "tags": [
     "design"

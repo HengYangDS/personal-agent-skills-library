@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "f4cbcbff-7ea0-4d9d-b739-5faca8cb341c",
-  "path": "media-use",
-  "path_key": "media-use",
+  "name": "heygen-com--media-use",
+  "path": "heygen-com--media-use",
+  "path_key": "heygen-com--media-use",
   "enabled": true,
   "tags": [
     "media"

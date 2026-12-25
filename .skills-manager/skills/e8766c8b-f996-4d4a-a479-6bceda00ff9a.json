@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e8766c8b-f996-4d4a-a479-6bceda00ff9a",
-  "path": "data-context-setup",
-  "path_key": "data-context-setup",
+  "name": "nimrodfisher--data-context-setup",
+  "path": "nimrodfisher--data-context-setup",
+  "path_key": "nimrodfisher--data-context-setup",
   "enabled": true,
   "tags": [
     "data"

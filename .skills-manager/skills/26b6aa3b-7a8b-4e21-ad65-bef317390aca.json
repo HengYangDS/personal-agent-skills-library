@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
-  "path": "notion-research-documentation",
-  "path_key": "notion-research-documentation",
+  "name": "makenotion--notion-research-documentation",
+  "path": "makenotion--notion-research-documentation",
+  "path_key": "makenotion--notion-research-documentation",
   "enabled": true,
   "tags": [
     "research"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "153a9309-4937-4884-8eba-80258d63a4a8",
-  "path": "canvas-design",
-  "path_key": "canvas-design",
+  "name": "anthropics--canvas-design",
+  "path": "anthropics--canvas-design",
+  "path_key": "anthropics--canvas-design",
   "enabled": true,
   "tags": [
     "design"

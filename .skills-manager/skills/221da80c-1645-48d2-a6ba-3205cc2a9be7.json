@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "221da80c-1645-48d2-a6ba-3205cc2a9be7",
-  "path": "diagnose-ci-failures",
-  "path_key": "diagnose-ci-failures",
+  "name": "warpdotdev--diagnose-ci-failures",
+  "path": "warpdotdev--diagnose-ci-failures",
+  "path_key": "warpdotdev--diagnose-ci-failures",
   "enabled": true,
   "tags": [
     "debugging"

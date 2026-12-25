@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "76023746-2d8a-4cbb-ae81-388bd10118b7",
-  "path": "local-model-ops",
-  "path_key": "local-model-ops",
+  "name": "hengyangds--local-model-ops",
+  "path": "hengyangds--local-model-ops",
+  "path_key": "hengyangds--local-model-ops",
   "enabled": true,
   "tags": [
     "operations"

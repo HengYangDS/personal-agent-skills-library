@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "cc4ffdc3-5cc7-438f-8b30-777de36cdc81",
-  "path": "grilling",
-  "path_key": "grilling",
+  "name": "mattpocock--grilling",
+  "path": "mattpocock--grilling",
+  "path_key": "mattpocock--grilling",
   "enabled": true,
   "tags": [
     "planning"

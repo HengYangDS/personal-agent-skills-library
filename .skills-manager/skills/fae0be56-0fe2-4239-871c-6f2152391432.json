@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "fae0be56-0fe2-4239-871c-6f2152391432",
-  "path": "mobile-native",
-  "path_key": "mobile-native",
+  "name": "emilkowalski--mobile-native",
+  "path": "emilkowalski--mobile-native",
+  "path_key": "emilkowalski--mobile-native",
   "enabled": true,
   "tags": [
     "design"

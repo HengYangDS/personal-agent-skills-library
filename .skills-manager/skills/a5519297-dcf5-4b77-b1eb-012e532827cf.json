@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
-  "path": "repo-cartographer",
-  "path_key": "repo-cartographer",
+  "name": "henrique-all--repo-cartographer",
+  "path": "henrique-all--repo-cartographer",
+  "path_key": "henrique-all--repo-cartographer",
   "enabled": true,
   "tags": [
     "visualization"

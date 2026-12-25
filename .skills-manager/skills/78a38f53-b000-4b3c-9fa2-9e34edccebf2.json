@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
-  "path": "source-grounded-research",
-  "path_key": "source-grounded-research",
+  "name": "egoistdeveloper--source-grounded-research",
+  "path": "egoistdeveloper--source-grounded-research",
+  "path_key": "egoistdeveloper--source-grounded-research",
   "enabled": true,
   "tags": [
     "research"

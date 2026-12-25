@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
-  "path": "gh-address-comments",
-  "path_key": "gh-address-comments",
+  "name": "openai--gh-address-comments",
+  "path": "openai--gh-address-comments",
+  "path_key": "openai--gh-address-comments",
   "enabled": true,
   "tags": [
     "operations"

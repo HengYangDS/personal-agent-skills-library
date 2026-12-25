@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
-  "path": "grounded-citations",
-  "path_key": "grounded-citations",
+  "name": "nousresearch--grounded-citations",
+  "path": "nousresearch--grounded-citations",
+  "path_key": "nousresearch--grounded-citations",
   "enabled": true,
   "tags": [
     "research"

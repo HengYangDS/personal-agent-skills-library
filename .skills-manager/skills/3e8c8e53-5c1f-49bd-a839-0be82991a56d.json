@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "3e8c8e53-5c1f-49bd-a839-0be82991a56d",
-  "path": "omh-memory-curation",
-  "path_key": "omh-memory-curation",
+  "name": "hengyangds--omh-memory-curation",
+  "path": "hengyangds--omh-memory-curation",
+  "path_key": "hengyangds--omh-memory-curation",
   "enabled": true,
   "tags": [
     "agent-ops"

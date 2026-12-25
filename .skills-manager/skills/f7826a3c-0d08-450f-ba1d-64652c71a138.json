@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "f7826a3c-0d08-450f-ba1d-64652c71a138",
-  "path": "style-sampling",
-  "path_key": "style-sampling",
+  "name": "heygen-com--style-sampling",
+  "path": "heygen-com--style-sampling",
+  "path_key": "heygen-com--style-sampling",
   "enabled": true,
   "tags": [
     "media"

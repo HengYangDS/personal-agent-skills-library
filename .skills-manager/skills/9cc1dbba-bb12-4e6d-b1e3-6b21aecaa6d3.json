@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "9cc1dbba-bb12-4e6d-b1e3-6b21aecaa6d3",
-  "path": "framework-builder",
-  "path_key": "framework-builder",
+  "name": "framework-creator--framework-builder",
+  "path": "framework-creator--framework-builder",
+  "path_key": "framework-creator--framework-builder",
   "enabled": true,
   "tags": [
     "writing"

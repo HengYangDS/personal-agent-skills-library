@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
-  "path": "planning-and-task-breakdown",
-  "path_key": "planning-and-task-breakdown",
+  "name": "addyosmani--planning-and-task-breakdown",
+  "path": "addyosmani--planning-and-task-breakdown",
+  "path_key": "addyosmani--planning-and-task-breakdown",
   "enabled": true,
   "tags": [
     "planning"

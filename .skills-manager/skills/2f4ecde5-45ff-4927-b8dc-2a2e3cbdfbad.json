@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
-  "path": "huggingface-hub",
-  "path_key": "huggingface-hub",
+  "name": "huggingface--hf-cli",
+  "path": "huggingface--hf-cli",
+  "path_key": "huggingface--hf-cli",
   "enabled": true,
   "tags": [
     "operations"

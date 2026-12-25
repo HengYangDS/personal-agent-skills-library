@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "5eca554b-dcc7-47a3-a96f-d329766d23dc",
-  "path": "browser-testing-with-devtools",
-  "path_key": "browser-testing-with-devtools",
+  "name": "addyosmani--browser-testing-with-devtools",
+  "path": "addyosmani--browser-testing-with-devtools",
+  "path_key": "addyosmani--browser-testing-with-devtools",
   "enabled": true,
   "tags": [
     "testing"

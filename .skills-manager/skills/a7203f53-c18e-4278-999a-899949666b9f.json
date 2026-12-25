@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a7203f53-c18e-4278-999a-899949666b9f",
-  "path": "competitor-news-monitor",
-  "path_key": "competitor-news-monitor",
+  "name": "nousresearch--competitor-news-monitor",
+  "path": "nousresearch--competitor-news-monitor",
+  "path_key": "nousresearch--competitor-news-monitor",
   "enabled": true,
   "tags": [
     "research"

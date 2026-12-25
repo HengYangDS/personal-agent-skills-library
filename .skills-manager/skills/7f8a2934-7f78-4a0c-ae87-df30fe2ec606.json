@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "7f8a2934-7f78-4a0c-ae87-df30fe2ec606",
-  "path": "research-synthesis",
-  "path_key": "research-synthesis",
+  "name": "andreaswasita--research-synthesis",
+  "path": "andreaswasita--research-synthesis",
+  "path_key": "andreaswasita--research-synthesis",
   "enabled": true,
   "tags": [
     "research"

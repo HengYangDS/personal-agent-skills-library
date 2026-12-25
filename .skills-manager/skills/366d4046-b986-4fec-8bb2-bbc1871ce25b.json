@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "366d4046-b986-4fec-8bb2-bbc1871ce25b",
-  "path": "animate-expo",
-  "path_key": "animate-expo",
+  "name": "emilkowalski--animate-expo",
+  "path": "emilkowalski--animate-expo",
+  "path_key": "emilkowalski--animate-expo",
   "enabled": true,
   "tags": [
     "design"

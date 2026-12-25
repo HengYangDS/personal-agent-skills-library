@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
-  "path": "birdview",
-  "path_key": "birdview",
+  "name": "qiuner--birdview",
+  "path": "qiuner--birdview",
+  "path_key": "qiuner--birdview",
   "enabled": true,
   "tags": [
     "visualization"

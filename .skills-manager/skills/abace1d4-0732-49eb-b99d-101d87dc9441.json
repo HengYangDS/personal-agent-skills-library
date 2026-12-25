@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "abace1d4-0732-49eb-b99d-101d87dc9441",
-  "path": "shipping-and-launch",
-  "path_key": "shipping-and-launch",
+  "name": "addyosmani--shipping-and-launch",
+  "path": "addyosmani--shipping-and-launch",
+  "path_key": "addyosmani--shipping-and-launch",
   "enabled": true,
   "tags": [
     "operations"

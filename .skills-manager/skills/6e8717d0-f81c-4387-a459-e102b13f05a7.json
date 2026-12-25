@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "6e8717d0-f81c-4387-a459-e102b13f05a7",
-  "path": "gh",
-  "path_key": "gh",
+  "name": "cli--gh",
+  "path": "cli--gh",
+  "path_key": "cli--gh",
   "enabled": true,
   "tags": [
     "operations"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "6af50af5-593a-4b72-bbd5-dfddd50577dc",
-  "path": "pptx",
-  "path_key": "pptx",
+  "name": "anthropics--pptx",
+  "path": "anthropics--pptx",
+  "path_key": "anthropics--pptx",
   "enabled": true,
   "tags": [
     "office"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "08c5de68-a921-43a1-b64f-086415b7fdcf",
-  "path": "threat-mitigation-mapping",
-  "path_key": "threat-mitigation-mapping",
+  "name": "wshobson--threat-mitigation-mapping",
+  "path": "wshobson--threat-mitigation-mapping",
+  "path_key": "wshobson--threat-mitigation-mapping",
   "enabled": true,
   "tags": [
     "planning"

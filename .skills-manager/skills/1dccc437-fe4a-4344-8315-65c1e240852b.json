@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1dccc437-fe4a-4344-8315-65c1e240852b",
-  "path": "hermes-agent-skill-authoring",
-  "path_key": "hermes-agent-skill-authoring",
+  "name": "nousresearch--hermes-agent-skill-authoring",
+  "path": "nousresearch--hermes-agent-skill-authoring",
+  "path_key": "nousresearch--hermes-agent-skill-authoring",
   "enabled": true,
   "tags": [
     "agent-ops"

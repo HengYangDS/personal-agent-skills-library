@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "976adfdd-9067-4f02-8508-b2e099acdab0",
-  "path": "screenshot",
-  "path_key": "screenshot",
+  "name": "openai--screenshot",
+  "path": "openai--screenshot",
+  "path_key": "openai--screenshot",
   "enabled": true,
   "tags": [
     "operations"

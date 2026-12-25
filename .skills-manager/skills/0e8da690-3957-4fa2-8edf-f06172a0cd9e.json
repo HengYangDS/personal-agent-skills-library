@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "0e8da690-3957-4fa2-8edf-f06172a0cd9e",
-  "path": "capability-admission",
-  "path_key": "capability-admission",
+  "name": "hengyangds--capability-admission",
+  "path": "hengyangds--capability-admission",
+  "path_key": "hengyangds--capability-admission",
   "enabled": true,
   "tags": [
     "review"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/capability-admission",
+    "subpath": "skills/hengyangds--capability-admission",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
-  "path": "ocr-and-documents",
-  "path_key": "ocr-and-documents",
+  "name": "nousresearch--pdf",
+  "path": "nousresearch--pdf",
+  "path_key": "nousresearch--pdf",
   "enabled": true,
   "tags": [
     "office"

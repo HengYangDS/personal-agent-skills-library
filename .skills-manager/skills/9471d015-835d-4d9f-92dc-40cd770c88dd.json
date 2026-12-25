@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "9471d015-835d-4d9f-92dc-40cd770c88dd",
-  "path": "obsidian-cli",
-  "path_key": "obsidian-cli",
+  "name": "obsidianmd--obsidian-cli",
+  "path": "obsidianmd--obsidian-cli",
+  "path_key": "obsidianmd--obsidian-cli",
   "enabled": true,
   "tags": [
     "knowledge"

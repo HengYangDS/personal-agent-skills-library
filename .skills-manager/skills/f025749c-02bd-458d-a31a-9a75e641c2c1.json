@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "f025749c-02bd-458d-a31a-9a75e641c2c1",
-  "path": "reverse-any-video",
-  "path_key": "reverse-any-video",
+  "name": "heygen-com--reverse-any-video",
+  "path": "heygen-com--reverse-any-video",
+  "path_key": "heygen-com--reverse-any-video",
   "enabled": true,
   "tags": [
     "media"

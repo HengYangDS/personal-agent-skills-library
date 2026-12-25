@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a179dfbe-902e-4e66-b5ec-761caa198855",
-  "path": "migrate-to-codex",
-  "path_key": "migrate-to-codex",
+  "name": "openai--migrate-to-codex",
+  "path": "openai--migrate-to-codex",
+  "path_key": "openai--migrate-to-codex",
   "enabled": true,
   "tags": [
     "agent-ops"

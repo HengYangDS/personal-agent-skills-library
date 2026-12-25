@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
-  "path": "manage-skills",
-  "path_key": "manage-skills",
+  "name": "xingkongliang--manage-skills",
+  "path": "xingkongliang--manage-skills",
+  "path_key": "xingkongliang--manage-skills",
   "enabled": true,
   "tags": [
     "agent-ops"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "5fbca808-7b15-4320-aa40-b93ca4530bf0",
-  "path": "api-and-interface-design",
-  "path_key": "api-and-interface-design",
+  "name": "addyosmani--api-and-interface-design",
+  "path": "addyosmani--api-and-interface-design",
+  "path_key": "addyosmani--api-and-interface-design",
   "enabled": true,
   "tags": [
     "development"

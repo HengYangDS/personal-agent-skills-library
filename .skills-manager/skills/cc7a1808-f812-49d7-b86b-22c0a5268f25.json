@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
-  "path": "ui-ux-pro-max",
-  "path_key": "ui-ux-pro-max",
+  "name": "nextlevelbuilder--ui-ux-pro-max",
+  "path": "nextlevelbuilder--ui-ux-pro-max",
+  "path_key": "nextlevelbuilder--ui-ux-pro-max",
   "enabled": true,
   "tags": [
     "design"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "5f9d3f3b-81b3-4542-a726-016ace46776e",
-  "path": "hyperframes-registry",
-  "path_key": "hyperframes-registry",
+  "name": "heygen-com--hyperframes-registry",
+  "path": "heygen-com--hyperframes-registry",
+  "path_key": "heygen-com--hyperframes-registry",
   "enabled": true,
   "tags": [
     "media"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "8c782234-1c0c-412d-ad92-c20217d78929",
-  "path": "spec-driven-development",
-  "path_key": "spec-driven-development",
+  "name": "addyosmani--spec-driven-development",
+  "path": "addyosmani--spec-driven-development",
+  "path_key": "addyosmani--spec-driven-development",
   "enabled": true,
   "tags": [
     "planning"

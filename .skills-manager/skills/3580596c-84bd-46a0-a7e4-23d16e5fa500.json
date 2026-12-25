@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "3580596c-84bd-46a0-a7e4-23d16e5fa500",
-  "path": "context-engineering",
-  "path_key": "context-engineering",
+  "name": "addyosmani--context-engineering",
+  "path": "addyosmani--context-engineering",
+  "path_key": "addyosmani--context-engineering",
   "enabled": true,
   "tags": [
     "agent-ops"

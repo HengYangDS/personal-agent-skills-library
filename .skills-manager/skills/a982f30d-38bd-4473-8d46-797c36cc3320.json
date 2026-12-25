@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "a982f30d-38bd-4473-8d46-797c36cc3320",
-  "path": "interview-me",
-  "path_key": "interview-me",
+  "name": "addyosmani--interview-me",
+  "path": "addyosmani--interview-me",
+  "path_key": "addyosmani--interview-me",
   "enabled": true,
   "tags": [
     "planning"

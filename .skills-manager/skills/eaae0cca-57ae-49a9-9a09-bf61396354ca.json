@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
-  "path": "notion-meeting-intelligence",
-  "path_key": "notion-meeting-intelligence",
+  "name": "makenotion--notion-meeting-prep",
+  "path": "makenotion--notion-meeting-prep",
+  "path_key": "makenotion--notion-meeting-prep",
   "enabled": true,
   "tags": [
     "planning"

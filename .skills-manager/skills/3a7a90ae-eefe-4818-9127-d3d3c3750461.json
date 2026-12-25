@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
-  "path": "theme-factory",
-  "path_key": "theme-factory",
+  "name": "anthropics--theme-factory",
+  "path": "anthropics--theme-factory",
+  "path_key": "anthropics--theme-factory",
   "enabled": true,
   "tags": [
     "design"

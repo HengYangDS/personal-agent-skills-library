@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "02cbfa76-f19e-4fca-8903-b84c7ff1420f",
-  "path": "xlsx",
-  "path_key": "xlsx",
+  "name": "anthropics--xlsx",
+  "path": "anthropics--xlsx",
+  "path_key": "anthropics--xlsx",
   "enabled": true,
   "tags": [
     "office"

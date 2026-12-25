@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "f58e9bda-7ca8-455b-8739-d68021bc7906",
-  "path": "product-price-monitor",
-  "path_key": "product-price-monitor",
+  "name": "nousresearch--product-price-monitor",
+  "path": "nousresearch--product-price-monitor",
+  "path_key": "nousresearch--product-price-monitor",
   "enabled": true,
   "tags": [
     "research"

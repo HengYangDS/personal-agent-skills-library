@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "253ba9b7-4558-4597-b5a3-07c27603d4c1",
-  "path": "fireworks-tech-graph",
-  "path_key": "fireworks-tech-graph",
+  "name": "yizhiyanhua-ai--fireworks-tech-graph",
+  "path": "yizhiyanhua-ai--fireworks-tech-graph",
+  "path_key": "yizhiyanhua-ai--fireworks-tech-graph",
   "enabled": true,
   "tags": [
     "visualization"

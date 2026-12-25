@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
-  "path": "hindsight-coding-agent",
-  "path_key": "hindsight-coding-agent",
+  "name": "vectorize-io--hindsight-coding-agent",
+  "path": "vectorize-io--hindsight-coding-agent",
+  "path_key": "vectorize-io--hindsight-coding-agent",
   "enabled": true,
   "tags": [
     "agent-ops"

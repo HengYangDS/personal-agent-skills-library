@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4aa04164-d32b-421e-bb4d-66d0e1df449a",
-  "path": "owner-intent",
-  "path_key": "owner-intent",
+  "name": "hengyangds--owner-intent",
+  "path": "hengyangds--owner-intent",
+  "path_key": "hengyangds--owner-intent",
   "enabled": true,
   "tags": [
     "agent-ops"

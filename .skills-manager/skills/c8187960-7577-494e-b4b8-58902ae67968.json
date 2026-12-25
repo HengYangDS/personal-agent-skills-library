@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c8187960-7577-494e-b4b8-58902ae67968",
-  "path": "find-skills",
-  "path_key": "find-skills",
+  "name": "vercel-labs--find-skills",
+  "path": "vercel-labs--find-skills",
+  "path_key": "vercel-labs--find-skills",
   "enabled": true,
   "tags": [
     "agent-ops"

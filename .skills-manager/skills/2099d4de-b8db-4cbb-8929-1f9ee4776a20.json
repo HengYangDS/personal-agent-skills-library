@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
-  "path": "security-best-practices",
-  "path_key": "security-best-practices",
+  "name": "openai--security-best-practices",
+  "path": "openai--security-best-practices",
+  "path_key": "openai--security-best-practices",
   "enabled": true,
   "tags": [
     "review"

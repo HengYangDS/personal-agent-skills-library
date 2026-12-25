@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "df7457e8-9386-4c0f-9969-e86444ec592f",
-  "path": "meeting-action-items",
-  "path_key": "meeting-action-items",
+  "name": "nousresearch--meeting-action-items",
+  "path": "nousresearch--meeting-action-items",
+  "path_key": "nousresearch--meeting-action-items",
   "enabled": true,
   "tags": [
     "planning"

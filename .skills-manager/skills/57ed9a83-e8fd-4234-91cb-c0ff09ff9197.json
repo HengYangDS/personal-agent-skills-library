@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "57ed9a83-e8fd-4234-91cb-c0ff09ff9197",
-  "path": "openhue",
-  "path_key": "openhue",
+  "name": "openclaw--openhue",
+  "path": "openclaw--openhue",
+  "path_key": "openclaw--openhue",
   "enabled": true,
   "tags": [
     "operations"

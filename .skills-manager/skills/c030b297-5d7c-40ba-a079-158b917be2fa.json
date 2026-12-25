@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "c030b297-5d7c-40ba-a079-158b917be2fa",
-  "path": "s3-explore",
-  "path_key": "s3-explore",
+  "name": "duckdb--s3-explore",
+  "path": "duckdb--s3-explore",
+  "path_key": "duckdb--s3-explore",
   "enabled": true,
   "tags": [
     "data"

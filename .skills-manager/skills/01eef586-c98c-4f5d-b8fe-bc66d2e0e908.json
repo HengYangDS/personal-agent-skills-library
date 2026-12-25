@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
-  "path": "songsee",
-  "path_key": "songsee",
+  "name": "openclaw--songsee",
+  "path": "openclaw--songsee",
+  "path_key": "openclaw--songsee",
   "enabled": true,
   "tags": [
     "media"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "08daf4d9-6062-45a5-8a3d-15efd95cdf80",
-  "path": "writing-issues",
-  "path_key": "writing-issues",
+  "name": "riekelt--writing-issues",
+  "path": "riekelt--writing-issues",
+  "path_key": "riekelt--writing-issues",
   "enabled": true,
   "tags": [
     "writing"

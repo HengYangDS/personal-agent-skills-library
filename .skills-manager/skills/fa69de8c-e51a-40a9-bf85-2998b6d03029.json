@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "fa69de8c-e51a-40a9-bf85-2998b6d03029",
-  "path": "archify",
-  "path_key": "archify",
+  "name": "tt-a1i--archify",
+  "path": "tt-a1i--archify",
+  "path_key": "tt-a1i--archify",
   "enabled": true,
   "tags": [
     "visualization"

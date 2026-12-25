@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
-  "path": "terminal-sense",
-  "path_key": "terminal-sense",
+  "name": "hengyangds--terminal-sense",
+  "path": "hengyangds--terminal-sense",
+  "path_key": "hengyangds--terminal-sense",
   "enabled": true,
   "tags": [
     "debugging"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/terminal-sense",
+    "subpath": "skills/hengyangds--terminal-sense",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

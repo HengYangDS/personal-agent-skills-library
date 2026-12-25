@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
-  "path": "hermes-agent",
-  "path_key": "hermes-agent",
+  "name": "nousresearch--hermes-agent",
+  "path": "nousresearch--hermes-agent",
+  "path_key": "nousresearch--hermes-agent",
   "enabled": true,
   "tags": [
     "agent-ops"

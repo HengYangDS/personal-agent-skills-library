@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4aa46c64-478d-4f4f-8a6a-9ab02212f946",
-  "path": "architecture-designer",
-  "path_key": "architecture-designer",
+  "name": "jeffallan--architecture-designer",
+  "path": "jeffallan--architecture-designer",
+  "path_key": "jeffallan--architecture-designer",
   "enabled": true,
   "tags": [
     "development"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
-  "path": "pptx-generator",
-  "path_key": "pptx-generator",
+  "name": "minimax-ai--pptx-generator",
+  "path": "minimax-ai--pptx-generator",
+  "path_key": "minimax-ai--pptx-generator",
   "enabled": true,
   "tags": [
     "office"

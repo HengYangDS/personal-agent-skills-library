@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "cd2e73ab-7bad-4cdd-8d69-a42033d6c59b",
-  "path": "technical-writing",
-  "path_key": "technical-writing",
+  "name": "riekelt--technical-writing",
+  "path": "riekelt--technical-writing",
+  "path_key": "riekelt--technical-writing",
   "enabled": true,
   "tags": [
     "writing"

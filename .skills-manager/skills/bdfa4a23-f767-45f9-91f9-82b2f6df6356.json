@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
-  "path": "arxiv",
-  "path_key": "arxiv",
+  "name": "google-deepmind--literature-search-arxiv",
+  "path": "google-deepmind--literature-search-arxiv",
+  "path_key": "google-deepmind--literature-search-arxiv",
   "enabled": true,
   "tags": [
     "research"

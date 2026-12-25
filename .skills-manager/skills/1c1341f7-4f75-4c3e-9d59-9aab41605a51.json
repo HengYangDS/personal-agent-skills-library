@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
-  "path": "cli-creator",
-  "path_key": "cli-creator",
+  "name": "openai--cli-creator",
+  "path": "openai--cli-creator",
+  "path_key": "openai--cli-creator",
   "enabled": true,
   "tags": [
     "development"

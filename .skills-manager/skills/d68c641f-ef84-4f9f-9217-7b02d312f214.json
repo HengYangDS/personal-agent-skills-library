@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
-  "path": "reverse-engineer-anything",
-  "path_key": "reverse-engineer-anything",
+  "name": "morluto--reverse-engineer-anything",
+  "path": "morluto--reverse-engineer-anything",
+  "path_key": "morluto--reverse-engineer-anything",
   "enabled": true,
   "tags": [
     "development"

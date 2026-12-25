@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "842017eb-e9ff-401b-9742-8d6fc5e74f15",
-  "path": "test-pilot",
-  "path_key": "test-pilot",
+  "name": "hengyangds--test-pilot",
+  "path": "hengyangds--test-pilot",
+  "path_key": "hengyangds--test-pilot",
   "enabled": true,
   "tags": [
     "testing"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/test-pilot",
+    "subpath": "skills/hengyangds--test-pilot",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

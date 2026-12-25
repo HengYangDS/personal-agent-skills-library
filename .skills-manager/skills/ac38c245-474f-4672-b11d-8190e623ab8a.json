@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ac38c245-474f-4672-b11d-8190e623ab8a",
-  "path": "mcporter",
-  "path_key": "mcporter",
+  "name": "openclaw--mcporter",
+  "path": "openclaw--mcporter",
+  "path_key": "openclaw--mcporter",
   "enabled": true,
   "tags": [
     "agent-ops"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "60adf9fe-c57c-4ce7-b726-803276d7a2fc",
-  "path": "data-department-work",
-  "path_key": "data-department-work",
+  "name": "hengyangds--data-department-work",
+  "path": "hengyangds--data-department-work",
+  "path_key": "hengyangds--data-department-work",
   "enabled": true,
   "tags": [
     "planning"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "eb2ce1ac-e750-4db4-abc1-0d5bd5563e8f",
-  "path": "frontend-design",
-  "path_key": "frontend-design",
+  "name": "anthropics--frontend-design",
+  "path": "anthropics--frontend-design",
+  "path_key": "anthropics--frontend-design",
   "enabled": true,
   "tags": [
     "design"

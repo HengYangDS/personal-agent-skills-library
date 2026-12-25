@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
-  "path": "humanizer",
-  "path_key": "humanizer",
+  "name": "blader--humanizer",
+  "path": "blader--humanizer",
+  "path_key": "blader--humanizer",
   "enabled": true,
   "tags": [
     "writing"

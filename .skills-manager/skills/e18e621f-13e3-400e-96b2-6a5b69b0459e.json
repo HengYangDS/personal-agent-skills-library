@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
-  "path": "hallmark",
-  "path_key": "hallmark",
+  "name": "nutlope--hallmark",
+  "path": "nutlope--hallmark",
+  "path_key": "nutlope--hallmark",
   "enabled": true,
   "tags": [
     "design"

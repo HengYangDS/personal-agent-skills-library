@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "125923d4-d940-41e4-9fd3-b1e0dd517890",
-  "path": "writing-changelogs",
-  "path_key": "writing-changelogs",
+  "name": "riekelt--writing-changelogs",
+  "path": "riekelt--writing-changelogs",
+  "path_key": "riekelt--writing-changelogs",
   "enabled": true,
   "tags": [
     "writing"

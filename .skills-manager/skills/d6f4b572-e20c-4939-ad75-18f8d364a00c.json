@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
-  "path": "cua-driver",
-  "path_key": "cua-driver",
+  "name": "trycua--cua-driver",
+  "path": "trycua--cua-driver",
+  "path_key": "trycua--cua-driver",
   "enabled": true,
   "tags": [
     "operations"

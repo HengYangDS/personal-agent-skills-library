@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "4f92a1f8-0116-4800-bf67-c68893e704fc",
-  "path": "web-design-reviewer",
-  "path_key": "web-design-reviewer",
+  "name": "github--web-design-reviewer",
+  "path": "github--web-design-reviewer",
+  "path_key": "github--web-design-reviewer",
   "enabled": true,
   "tags": [
     "review"

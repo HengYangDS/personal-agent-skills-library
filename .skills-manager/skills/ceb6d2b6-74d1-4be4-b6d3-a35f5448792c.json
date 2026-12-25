@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
-  "path": "review-router",
-  "path_key": "review-router",
+  "name": "hengyangds--review-router",
+  "path": "hengyangds--review-router",
+  "path_key": "hengyangds--review-router",
   "enabled": true,
   "tags": [
     "review"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/review-router",
+    "subpath": "skills/hengyangds--review-router",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

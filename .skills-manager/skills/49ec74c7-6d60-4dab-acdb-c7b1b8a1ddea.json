@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "49ec74c7-6d60-4dab-acdb-c7b1b8a1ddea",
-  "path": "slideshow",
-  "path_key": "slideshow",
+  "name": "heygen-com--slideshow",
+  "path": "heygen-com--slideshow",
+  "path_key": "heygen-com--slideshow",
   "enabled": true,
   "tags": [
     "media"

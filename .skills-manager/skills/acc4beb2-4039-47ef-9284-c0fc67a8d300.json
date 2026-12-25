@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
-  "path": "knowledge-base",
-  "path_key": "knowledge-base",
+  "name": "hengyangds--knowledge-base",
+  "path": "hengyangds--knowledge-base",
+  "path_key": "hengyangds--knowledge-base",
   "enabled": true,
   "tags": [
     "knowledge"
@@ -10,8 +11,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "subpath": "skills/knowledge-base",
+    "subpath": "skills/hengyangds--knowledge-base",
     "branch": null,
-    "revision": "ef54775fab1db8c03f04027be9a814a5834de5d6"
+    "revision": "c376813ea789fc7785b971e3a6c1d19f5c732599"
   }
 }

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "7c433089-44d1-480d-b72c-fe3017565c02",
-  "path": "stride-analysis-patterns",
-  "path_key": "stride-analysis-patterns",
+  "name": "wshobson--stride-analysis-patterns",
+  "path": "wshobson--stride-analysis-patterns",
+  "path_key": "wshobson--stride-analysis-patterns",
   "enabled": true,
   "tags": [
     "review"

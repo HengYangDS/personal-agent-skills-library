@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "026cfabb-fcfa-42c2-83d8-01556802243a",
-  "path": "llm-wiki",
-  "path_key": "llm-wiki",
+  "name": "nousresearch--llm-wiki",
+  "path": "nousresearch--llm-wiki",
+  "path_key": "nousresearch--llm-wiki",
   "enabled": true,
   "tags": [
     "knowledge"

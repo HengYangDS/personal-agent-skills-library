@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
-  "path": "open-code-review",
-  "path_key": "open-code-review",
+  "name": "alibaba--open-code-review",
+  "path": "alibaba--open-code-review",
+  "path_key": "alibaba--open-code-review",
   "enabled": true,
   "tags": [
     "review"

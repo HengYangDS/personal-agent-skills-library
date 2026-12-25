@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "41373b88-99a0-44db-af64-6919b9175cbd",
-  "path": "codebase-onboarding",
-  "path_key": "codebase-onboarding",
+  "name": "alirezarezvani--codebase-onboarding",
+  "path": "alirezarezvani--codebase-onboarding",
+  "path_key": "alirezarezvani--codebase-onboarding",
   "enabled": true,
   "tags": [
     "writing"

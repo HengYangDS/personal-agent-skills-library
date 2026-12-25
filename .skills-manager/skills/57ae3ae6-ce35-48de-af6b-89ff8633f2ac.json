@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
-  "path": "blogwatcher",
-  "path_key": "blogwatcher",
+  "name": "openclaw--blogwatcher",
+  "path": "openclaw--blogwatcher",
+  "path_key": "openclaw--blogwatcher",
   "enabled": true,
   "tags": [
     "research"

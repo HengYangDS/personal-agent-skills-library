@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
-  "path": "incremental-implementation",
-  "path_key": "incremental-implementation",
+  "name": "addyosmani--incremental-implementation",
+  "path": "addyosmani--incremental-implementation",
+  "path_key": "addyosmani--incremental-implementation",
   "enabled": true,
   "tags": [
     "development"

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
-  "path": "github",
-  "path_key": "github",
+  "name": "openclaw--github",
+  "path": "openclaw--github",
+  "path_key": "openclaw--github",
   "enabled": true,
   "tags": [
     "operations"

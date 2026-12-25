@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "84a307a1-09ba-4260-a07d-fff77b4e3e49",
-  "path": "figma",
-  "path_key": "figma",
+  "name": "heygen-com--figma",
+  "path": "heygen-com--figma",
+  "path_key": "heygen-com--figma",
   "enabled": true,
   "tags": [
     "media"

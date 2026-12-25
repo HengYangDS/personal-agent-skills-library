@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "skill_id": "63f43cb3-bd75-48bd-a942-e0a6ec084e44",
-  "path": "install-duckdb",
-  "path_key": "install-duckdb",
+  "name": "duckdb--install-duckdb",
+  "path": "duckdb--install-duckdb",
+  "path_key": "duckdb--install-duckdb",
   "enabled": true,
   "tags": [
     "operations"
