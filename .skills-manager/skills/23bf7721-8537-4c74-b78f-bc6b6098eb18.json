@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "skills/email/email-inbox-triage",
     "branch": null,
-    "revision": "805631ea2769f1b219141369cd35266791a182cb"
+    "revision": "c44bf18ff8fda7a3dd70324c1fc1cb6161c733fd"
   }
 }
