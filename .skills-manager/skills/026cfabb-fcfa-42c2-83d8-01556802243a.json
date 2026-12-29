@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "optional-skills/research/llm-wiki",
     "branch": null,
-    "revision": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+    "revision": "65723c309431362f4c635c357d96fe8570017ec8"
   }
 }

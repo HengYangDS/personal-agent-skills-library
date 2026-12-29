@@ -13,6 +13,6 @@
     "ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns",
     "subpath": "plugins/security-scanning/skills/stride-analysis-patterns",
     "branch": "main",
-    "revision": "dcc9d9131f7005a1b21e215919c591c916f7900f"
+    "revision": "6bd882757248cbe78282d8625b61fec169bf3045"
   }
 }

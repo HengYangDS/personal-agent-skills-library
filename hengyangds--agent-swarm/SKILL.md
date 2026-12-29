@@ -1,6 +1,6 @@
 ---
 name: agent-swarm
-description: Use when splitting agent work.
+description: Use when a task can be split into independent, bounded, read-only subagent work items that can run in parallel — for example two or more unrelated inspections, audits or classifications that do not share mutable state. For each item state its inputs, limits, output, stop condition and merge boundary; keep stateful or mutating work in the primary task.
 ---
 
 # Agent Swarm
