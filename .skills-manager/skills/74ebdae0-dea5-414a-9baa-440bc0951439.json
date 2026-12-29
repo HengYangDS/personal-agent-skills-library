@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "skills/research/grounded-citations",
     "branch": null,
-    "revision": "6360300f5a57a8a4bb57f44caffad134789588d4"
+    "revision": "0ed9bc2211f34fdcba228f3d23610b6c1d661bfc"
   }
 }
