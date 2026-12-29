@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "optional-skills/software-development/hermes-agent-skill-authoring",
     "branch": null,
-    "revision": "d6e2cedb83ac47f91633f526e5e7cab24a840dde"
+    "revision": "c44bf18ff8fda7a3dd70324c1fc1cb6161c733fd"
   }
 }
