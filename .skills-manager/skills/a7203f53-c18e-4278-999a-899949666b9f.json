@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "skills/research/competitor-news-monitor",
     "branch": null,
-    "revision": "6360300f5a57a8a4bb57f44caffad134789588d4"
+    "revision": "b3705a3a90b69870541f53f72edf1ea33b5233d6"
   }
 }

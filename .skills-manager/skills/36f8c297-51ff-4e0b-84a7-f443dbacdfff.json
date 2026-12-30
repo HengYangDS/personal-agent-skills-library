@@ -13,6 +13,6 @@
     "ref": "https://github.com/alibaba/open-code-review.git",
     "subpath": "plugins/open-code-review/skills/open-code-review-delegate",
     "branch": null,
-    "revision": "fcc59d0f86d7ea7249d9678eb3efa71327c42576"
+    "revision": "6b811e1eb01efb9dc5512e2c879af69ae5db1af3"
   }
 }
