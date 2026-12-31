@@ -13,6 +13,6 @@
     "ref": "https://github.com/NousResearch/hermes-agent.git",
     "subpath": "optional-skills/software-development/inspecting-hermes-desktop-dom",
     "branch": null,
-    "revision": "b3705a3a90b69870541f53f72edf1ea33b5233d6"
+    "revision": "44172cfd798d5db8739e4dc10fde974f0feaace9"
   }
 }

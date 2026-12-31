@@ -13,6 +13,6 @@
     "ref": "https://github.com/microsoft/playwright/tree/main/packages/playwright-core/src/tools/skills/playwright-cli",
     "subpath": "packages/playwright-core/src/tools/skills/playwright-cli",
     "branch": "main",
-    "revision": "0b42939eb4c6c2a6920eebefa130c29e52f411a2"
+    "revision": "693ed1cbeecefc1d69e02a20dd7283b07e2af6d4"
   }
 }
