@@ -10,9 +10,9 @@
   ],
   "source": {
     "type": "git",
-    "ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.4.0/.agents/skills/data-department-work",
+    "ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.5.0/.agents/skills/data-department-work",
     "subpath": ".agents/skills/data-department-work",
-    "branch": "v11.4.0",
-    "revision": "83dfcf850fe12c2837865de20e1853eaedfe552d"
+    "branch": "v11.5.0",
+    "revision": "bd2b9588c3667c83b0e38975032c26a3bbe1730d"
   }
 }
